@@ -33,7 +33,7 @@
 
 #### Redis
 
-[Redis 高可用篇](/后端笔记/redis/Redis 高可用篇.md)
+[Redis高可用篇](/后端笔记/redis/Redis高可用篇.md)
 
 #### 代码习惯积累
 
