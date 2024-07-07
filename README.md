@@ -41,7 +41,11 @@
 
 ### 工具笔记
 
-#### typora
+#### Typora
 
 [Typora实现图片自动上传](/工具笔记/typora/Typora实现图片自动上传.md)
+
+[Typora安装PicGo-Core太慢的解决办法](/工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.md)
+
+#### Idea
 
