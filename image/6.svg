@@ -1,0 +1,1317 @@
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="801px" height="662px" viewBox="-0.5 -0.5 801 662" content="&lt;mxfile host=&quot;app.diagrams.net&quot; modified=&quot;2024-03-07T13:03:16.091Z&quot; agent=&quot;Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&quot; version=&quot;24.0.0&quot; etag=&quot;02PZzEbKjbWkzEa0nxQF&quot; type=&quot;device&quot; scale=&quot;1&quot; border=&quot;30&quot;&gt;
+  &lt;diagram id=&quot;mZPfh7PBlxqPz3dLiV9p&quot; name=&quot;第 1 页&quot;&gt;
+    &lt;mxGraphModel dx=&quot;920&quot; dy=&quot;609&quot; grid=&quot;0&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;827&quot; pageHeight=&quot;1169&quot; background=&quot;#FFFFFA&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-8&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;dashed=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;33&quot; y=&quot;46&quot; width=&quot;224&quot; height=&quot;260&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-5&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;comic=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-1&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-3&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-6&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-1&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-4&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-1&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;App&amp;lt;/font&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;104&quot; y=&quot;114&quot; width=&quot;88&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-3&quot; value=&quot;&quot; style=&quot;sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.rds_mysql_instance;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;70&quot; y=&quot;203&quot; width=&quot;56&quot; height=&quot;56&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-4&quot; value=&quot;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;170&quot; y=&quot;206.5&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-7&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;单机版 Redis&amp;lt;/font&amp;gt;&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;96.5&quot; y=&quot;59&quot; width=&quot;103&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-10&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;dashed=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;282&quot; y=&quot;49&quot; width=&quot;224&quot; height=&quot;260&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-11&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Redis 持久化&amp;lt;/font&amp;gt;&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;346&quot; y=&quot;59&quot; width=&quot;103&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-12&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;App&amp;lt;/font&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;350&quot; y=&quot;97&quot; width=&quot;88&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-17&quot; style=&quot;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-13&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-15&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-18&quot; style=&quot;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-13&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-16&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-13&quot; value=&quot;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;370.00000000000006&quot; y=&quot;173&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-14&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.414;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-12&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-13&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-15&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;AOF&amp;lt;/font&amp;gt;&quot; style=&quot;shape=document;whiteSpace=wrap;html=1;boundedLbl=1;comic=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;304&quot; y=&quot;255.5&quot; width=&quot;70&quot; height=&quot;39&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-16&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;RDB快照&amp;lt;/font&amp;gt;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;aspect=fixed;comic=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;428.33&quot; y=&quot;242&quot; width=&quot;62&quot; height=&quot;62&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-19&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;dashed=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;533.99&quot; y=&quot;52&quot; width=&quot;224&quot; height=&quot;260&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-20&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Redis 主从复制&amp;lt;/font&amp;gt;&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;599&quot; y=&quot;59&quot; width=&quot;103&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-25&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-21&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-22&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-21&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;App&amp;lt;/font&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;602&quot; y=&quot;92&quot; width=&quot;88&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-26&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-22&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-23&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-30&quot; value=&quot;同步数据&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;bACSdbj2M8xb5XfiAnXa-26&quot;&gt;
+          &lt;mxGeometry x=&quot;0.2213&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-27&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-22&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-24&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-31&quot; value=&quot;同步数据&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;bACSdbj2M8xb5XfiAnXa-27&quot;&gt;
+          &lt;mxGeometry x=&quot;0.2164&quot; y=&quot;3&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-22&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Master&amp;lt;/font&amp;gt;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;616.83&quot; y=&quot;167&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-23&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;554&quot; y=&quot;240&quot; width=&quot;48&quot; height=&quot;48.5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-24&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;687&quot; y=&quot;240.75&quot; width=&quot;45&quot; height=&quot;45.25&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-38&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;dashed=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;30&quot; y=&quot;341&quot; width=&quot;367&quot; height=&quot;296&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-39&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Redis 哨兵集群&amp;lt;/font&amp;gt;&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;171.17&quot; y=&quot;346&quot; width=&quot;103&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-56&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35&quot; y=&quot;438&quot; width=&quot;205&quot; height=&quot;184&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-40&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-41&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-46&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-41&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;App&amp;lt;/font&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;98.00999999999999&quot; y=&quot;381&quot; width=&quot;88&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-42&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-46&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-47&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-43&quot; value=&quot;同步数据&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;bACSdbj2M8xb5XfiAnXa-42&quot;&gt;
+          &lt;mxGeometry x=&quot;0.2213&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-46&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Master&amp;lt;/font&amp;gt;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;112.84000000000003&quot; y=&quot;456&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-44&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-46&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-48&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-45&quot; value=&quot;同步数据&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;bACSdbj2M8xb5XfiAnXa-44&quot;&gt;
+          &lt;mxGeometry x=&quot;0.2164&quot; y=&quot;3&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-47&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;50.00999999999999&quot; y=&quot;529&quot; width=&quot;48&quot; height=&quot;48.5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-48&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;183.01&quot; y=&quot;529.75&quot; width=&quot;45&quot; height=&quot;45.25&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-50&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;301&quot; y=&quot;425&quot; width=&quot;77&quot; height=&quot;195&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-51&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;哨兵&amp;lt;/font&amp;gt;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;aspect=fixed;comic=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;313.5&quot; y=&quot;436&quot; width=&quot;51&quot; height=&quot;51&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-52&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;哨兵&amp;lt;/font&amp;gt;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;aspect=fixed;comic=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;313.5&quot; y=&quot;495&quot; width=&quot;51&quot; height=&quot;51&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-53&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;哨兵&amp;lt;/font&amp;gt;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;aspect=fixed;comic=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;313.50000000000006&quot; y=&quot;559&quot; width=&quot;51&quot; height=&quot;51&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-59&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.467;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-50&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-56&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-60&quot; value=&quot;监控状态&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;244&quot; y=&quot;487&quot; width=&quot;60&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-61&quot; value=&quot;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;dashed=1;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;422&quot; y=&quot;341&quot; width=&quot;348&quot; height=&quot;301&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-62&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Redis Cluster集群&amp;lt;/font&amp;gt;&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;539&quot; y=&quot;348&quot; width=&quot;125&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-74&quot; style=&quot;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-63&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-64&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-63&quot; value=&quot;&amp;lt;font style=&amp;quot;font-size: 14px;&amp;quot; face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;App&amp;lt;/font&amp;gt;&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;comic=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;554&quot; y=&quot;385&quot; width=&quot;88&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-64&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Master&amp;lt;/font&amp;gt;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;455.00000000000006&quot; y=&quot;484&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-65&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Master&amp;lt;/font&amp;gt;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;568.84&quot; y=&quot;484&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-73&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-66&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-70&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-66&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Master&amp;lt;/font&amp;gt;&quot; style=&quot;image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;676.84&quot; y=&quot;484&quot; width=&quot;58.33&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-67&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;461.16&quot; y=&quot;577.5&quot; width=&quot;46&quot; height=&quot;40.5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-69&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;575.01&quot; y=&quot;581.5&quot; width=&quot;46&quot; height=&quot;40.5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-70&quot; value=&quot;&amp;lt;font face=&amp;quot;Comic Sans MS&amp;quot;&amp;gt;Slave&amp;lt;/font&amp;gt;&quot; style=&quot;outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.redis;fillColor=#2E73B8;gradientColor=none;comic=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;683.0100000000001&quot; y=&quot;585&quot; width=&quot;46&quot; height=&quot;40.5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-71&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-64&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-67&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-72&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-65&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-69&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-75&quot; style=&quot;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0.041;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-63&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-65&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;bACSdbj2M8xb5XfiAnXa-76&quot; style=&quot;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.514;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;bACSdbj2M8xb5XfiAnXa-63&quot; target=&quot;bACSdbj2M8xb5XfiAnXa-66&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;
+" style="background-color: rgb(255, 255, 250);">
+   <defs>
+   </defs>
+   <rect fill="#FFFFFA" width="100%" height="100%" x="0" y="0">
+   </rect>
+   <g>
+    <g>
+     <path d="M 66.6 30 L 66.6 29.3 L 76.4 30.5 L 86.2 29.79 L 96 30.95 L 105.8 30.54 L 115.6 30.72 L 125.4 30.95 L 135.2 30.22 L 145 29.35 L 154.8 29.7 L 164.6 30.86 L 174.4 29.89 L 184.2 29.91 L 194 30.41 L 203.8 30.67 L 213.6 30.28 L 223.4 30 Q 257 30 257 63.6 L 257.44 63.6 L 256.73 73.75 L 256.85 83.89 L 256.74 94.04 L 257.88 104.19 L 257.41 114.34 L 256.11 124.48 L 256.72 134.63 L 257.85 144.78 L 257.05 154.93 L 257.27 165.07 L 257.08 175.22 L 256.68 185.37 L 257.62 195.52 L 256.67 205.66 L 257.27 215.81 L 257.69 225.96 L 256.36 236.11 L 256.89 246.25 L 257 256.4 Q 257 290 223.4 290 L 223.4 289.99 L 213.6 290.56 L 203.8 289.91 L 194 290.52 L 184.2 290.85 L 174.4 289.6 L 164.6 289.34 L 154.8 289.82 L 145 289.89 L 135.2 290.64 L 125.4 289.6 L 115.6 290.53 L 105.8 289.3 L 96 290.72 L 86.2 289.92 L 76.4 289.14 L 66.6 290 Q 33 290 33 256.4 L 32.75 256.4 L 33.1 246.25 L 33.87 236.11 L 32.14 225.96 L 33.17 215.81 L 32.63 205.66 L 33.3 195.52 L 32.3 185.37 L 33.92 175.22 L 32.56 165.07 L 32.08 154.93 L 32.64 144.78 L 32.94 134.63 L 33.15 124.48 L 33.6 114.34 L 33.5 104.19 L 33.89 94.04 L 33.95 83.89 L 32.97 73.75 L 33 63.6 Q 33 30 66.6 30 L 66.6 30 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 148 142 L 148.06 142 L 147.75 146.52 L 148.24 151.04 L 148.03 155.56 L 148.2 160.08 L 148 164.6 L 148 165.52 L 138 164.86 L 128 163.67 L 118 165.08 L 108 164.89 L 98 164.6 L 98.04 164.6 L 97.83 167.82 L 97.73 171.04 L 98.15 174.26 L 97.87 177.48 L 98 180.7" fill="none" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 98 185.95 L 97.97 185.94 L 97.01 184.41 L 96.56 183.13 L 95.72 181.67 L 95.2 180.35 L 94.5 178.95 L 94.4 178.76 L 95.11 179.12 L 95.89 179.63 L 96.56 179.92 L 97.17 180.09 L 98 180.7 L 97.87 180.44 L 98.72 180.4 L 99.43 180.06 L 100.04 179.54 L 100.68 179.06 L 101.5 178.95 L 101.66 179.04 L 100.63 180.27 L 99.84 181.62 L 99.62 183.26 L 98.7 184.55 L 98 185.95 Z Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 148 142 L 148 166.3 L 199.2 166.3 L 199.2 184.13" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 199.2 189.38 L 195.7 182.38 L 199.2 184.13 L 202.7 182.38 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path d="M 110.6 98 L 110.6 97.21 L 121.29 98.72 L 131.97 98.58 L 142.66 98.94 L 153.34 98.46 L 164.03 97.35 L 174.71 98.93 L 185.4 98 Q 192 98 192 104.6 L 192.03 104.6 L 191.7 110.76 L 192.23 116.92 L 192.14 123.08 L 192.16 129.24 L 192 135.4 Q 192 142 185.4 142 L 185.4 141.62 L 174.71 142.61 L 164.03 141.36 L 153.34 141.29 L 142.66 142.1 L 131.97 141.51 L 121.29 142.15 L 110.6 142 Q 104 142 104 135.4 L 103.87 135.4 L 104.07 129.24 L 103.81 123.08 L 103.89 116.92 L 103.85 110.76 L 104 104.6 Q 104 98 110.6 98 L 110.6 98 Z Z" fill="#1ba1e2" stroke="#006eaf" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 86px; height: 1px; padding-top: 120px; margin-left: 105px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">App</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="105" y="112" width="86" height="32"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <rect x="70" y="187" width="56" height="56" fill="none" stroke="none" pointer-events="all">
+     </rect>
+     <path d="M 123.45 222.71 L 123.36 222.71 L 123.77 221.81 L 123.74 220.91 L 123.56 220.01 L 123.14 219.11 L 123.45 218.21 C 121.25 219.41 117.91 220.04 114.59 220.04 C 111.27 220.04 107.93 219.41 105.73 218.21 L 105.47 218.21 L 105.53 219.11 L 105.47 220.01 L 105.81 220.91 L 105.67 221.81 L 105.73 222.71 C 105.73 223.51 108.74 225.39 114.59 225.39 C 120.44 225.39 123.45 223.51 123.45 222.71 L 123.45 222.71 Z Z M 123.45 230.47 L 123.7 230.47 L 123.51 229.6 L 123.43 228.73 L 123.33 227.86 L 123.55 226.99 L 123.45 226.11 C 121.25 227.31 117.91 227.94 114.59 227.94 C 111.27 227.94 107.93 227.31 105.73 226.11 L 106.04 226.11 L 105.42 226.99 L 105.97 227.86 L 105.86 228.73 L 105.99 229.6 L 105.73 230.47 C 105.73 231.27 108.74 233.15 114.59 233.15 C 120.44 233.15 123.45 231.27 123.45 230.47 L 123.45 230.47 Z Z M 123.45 237.4 L 123.67 237.4 L 123.47 236.69 L 123.34 235.99 L 123.19 235.28 L 123.32 234.58 L 123.45 233.87 C 121.25 235.07 117.91 235.69 114.59 235.69 C 111.27 235.69 107.93 235.07 105.73 233.87 L 105.71 233.87 L 105.58 234.58 L 105.67 235.28 L 105.59 235.99 L 105.79 236.69 L 105.73 237.4 C 105.73 238.2 108.74 240.08 114.59 240.08 C 120.44 240.08 123.45 238.2 123.45 237.4 L 123.45 237.4 Z Z M 105.73 214.81 C 105.73 215.61 108.74 217.49 114.59 217.49 C 120.44 217.49 123.45 215.61 123.45 214.81 C 123.45 214.01 120.44 212.14 114.59 212.14 C 108.74 212.14 105.73 214.01 105.73 214.81 L 105.73 214.81 Z Z M 126 214.81 L 126.07 214.81 L 126.06 219.33 L 125.99 223.85 L 125.75 228.36 L 125.98 232.88 L 126 237.4 C 126 240.83 120.26 242.62 114.59 242.62 C 108.92 242.62 103.18 240.83 103.18 237.4 L 103.06 237.4 L 102.98 232.88 L 102.9 228.36 L 102.94 223.85 L 103.51 219.33 L 103.18 214.81 C 103.18 211.38 108.92 209.59 114.59 209.59 C 120.26 209.59 126 211.38 126 214.81 L 126 214.81 Z Z M 72.55 235.6 L 72.88 235.6 L 72.29 227.36 L 72.58 219.12 L 72.4 210.88 L 72.58 202.64 L 72.55 194.4 C 72.55 191.76 74.69 189.62 77.32 189.62 L 77.32 189.87 L 85.57 189.79 L 93.81 189.37 L 102.05 189.38 L 110.29 189.82 L 118.53 189.62 C 121.17 189.62 123.31 191.76 123.31 194.4 L 123.57 194.4 L 123.51 197.63 L 123.54 200.86 L 123.46 204.09 L 123.31 207.32 L 123.31 210.56 L 123.31 210.48 L 123.82 210.56 L 124.33 210.51 L 124.84 210.41 L 125.35 210.56 L 125.86 210.56 L 125.86 210.56 L 126.04 207.32 L 125.85 204.09 L 126.19 200.86 L 125.88 197.63 L 125.86 194.4 C 125.86 190.36 122.57 187.07 118.53 187.07 L 118.53 187.28 L 110.29 186.99 L 102.05 186.84 L 93.81 186.94 L 85.57 186.85 L 77.32 187.07 C 73.29 187.07 70 190.36 70 194.4 L 70.12 194.4 L 69.72 202.64 L 70.21 210.88 L 70.15 219.12 L 70.11 227.36 L 70 235.6 C 70 239.64 73.29 242.93 77.32 242.93 L 77.32 242.74 L 82.33 242.63 L 87.34 242.68 L 92.35 243.15 L 97.36 242.75 L 102.37 242.93 L 102.59 242.93 L 102.14 242.42 L 102.41 241.91 L 102.69 241.4 L 102.7 240.89 L 102.37 240.38 L 102.37 240.43 L 97.36 240.25 L 92.35 240.44 L 87.34 240.5 L 82.33 240.55 L 77.32 240.38 C 74.69 240.38 72.55 238.24 72.55 235.6 L 72.55 235.6 Z Z M 112.01 195.2 L 112.04 195.2 L 112.1 197.2 L 111.94 199.21 L 112.13 201.21 L 111.92 203.21 L 112.01 205.21 L 112.01 205.42 L 113.09 205.42 L 114.18 205.46 L 115.26 205.11 L 116.35 205.42 L 117.44 205.21 L 117.44 203.61 L 117.44 203.76 L 116.75 203.37 L 116.07 203.44 L 115.39 203.92 L 114.71 203.9 L 114.03 203.61 L 113.77 203.61 L 113.78 201.93 L 114.28 200.24 L 114.35 198.56 L 113.7 196.88 L 114.03 195.2 L 114.03 195.07 L 113.62 194.97 L 113.22 195.45 L 112.82 195.09 L 112.41 195.27 L 112.01 195.2 Z Z M 108.22 200.2 C 108.22 198.99 108.07 198.09 107.75 197.5 C 107.43 196.91 106.94 196.62 106.29 196.62 C 105.64 196.62 105.15 196.91 104.83 197.5 C 104.51 198.09 104.36 198.99 104.36 200.2 C 104.36 201.38 104.52 202.28 104.85 202.89 C 105.17 203.49 105.65 203.79 106.29 203.79 C 106.92 203.79 107.41 203.49 107.73 202.89 C 108.06 202.28 108.22 201.38 108.22 200.2 L 108.22 200.2 Z Z M 107.75 205.18 C 108.05 205.42 108.38 205.61 108.74 205.74 C 109.11 205.88 109.56 205.98 110.09 206.03 L 110.09 207.68 C 109.33 207.56 108.59 207.31 107.89 206.91 C 107.19 206.52 106.59 206.02 106.09 205.43 C 104.87 205.38 103.94 204.9 103.27 203.99 C 102.61 203.08 102.27 201.82 102.27 200.2 C 102.27 198.54 102.63 197.26 103.33 196.35 C 104.03 195.44 105.02 194.99 106.29 194.99 C 107.56 194.99 108.55 195.44 109.25 196.35 C 109.95 197.26 110.3 198.54 110.3 200.2 C 110.3 201.49 110.08 202.56 109.65 203.42 C 109.21 204.28 108.57 204.86 107.75 205.18 L 107.75 205.18 Z Z M 97.57 203.81 C 97.25 203.81 96.87 203.76 96.42 203.67 C 95.97 203.58 95.57 203.47 95.22 203.33 L 95.22 204.85 C 95.52 205.02 95.9 205.16 96.36 205.27 C 96.81 205.37 97.26 205.43 97.71 205.43 C 98.75 205.43 99.57 205.16 100.16 204.63 C 100.75 204.09 101.05 203.37 101.05 202.45 C 101.05 201.98 100.98 201.58 100.84 201.25 C 100.7 200.91 100.48 200.61 100.19 200.34 C 99.9 200.08 99.5 199.81 99 199.54 L 98.22 199.12 C 97.79 198.89 97.51 198.67 97.36 198.48 C 97.21 198.29 97.14 198.04 97.14 197.74 C 97.14 197.39 97.25 197.11 97.48 196.91 C 97.71 196.7 98.03 196.6 98.44 196.6 C 99.03 196.6 99.72 196.75 100.5 197.04 L 100.5 195.51 C 99.75 195.16 98.99 194.99 98.23 194.99 C 97.63 194.99 97.09 195.1 96.62 195.34 C 96.16 195.58 95.79 195.91 95.52 196.35 C 95.25 196.79 95.11 197.3 95.11 197.89 C 95.11 198.53 95.27 199.06 95.58 199.51 C 95.88 199.95 96.4 200.36 97.11 200.75 L 97.89 201.17 C 98.28 201.38 98.56 201.59 98.73 201.79 C 98.9 202 98.98 202.25 98.98 202.55 C 98.98 202.96 98.86 203.27 98.62 203.48 C 98.38 203.7 98.03 203.81 97.57 203.81 L 97.57 203.81 Z Z M 90.15 206.58 C 89.97 206.77 89.69 206.87 89.32 206.87 C 89.12 206.87 88.89 206.85 88.63 206.81 L 88.63 208.14 C 89.06 208.29 89.49 208.36 89.9 208.36 C 90.45 208.36 90.89 208.2 91.23 207.88 C 91.57 207.56 91.84 207.05 92.04 206.34 L 92.24 206.39 L 92.24 204.55 L 93.06 202.95 L 93.36 201.19 L 94.18 199.59 L 94.48 197.83 L 94.48 197.71 L 94.07 197.65 L 93.66 197.59 L 93.26 197.97 L 92.85 197.92 L 92.44 197.83 L 92.64 197.87 L 92.48 198.97 L 91.82 199.97 L 91.83 201.1 L 91.42 202.14 L 91.36 203.26 L 91.16 203.22 L 91.42 202.23 L 91 201.11 L 90.81 200.03 L 90.41 198.9 L 90.25 197.83 L 90.25 197.87 L 89.83 197.72 L 89.41 197.66 L 88.99 197.67 L 88.57 198.06 L 88.15 197.83 L 87.89 197.75 L 88.86 199.41 L 89.03 200.82 L 89.5 202.32 L 90.21 203.9 L 90.54 205.35 L 90.51 205.61 C 90.45 206.07 90.33 206.39 90.15 206.58 L 90.15 206.58 Z Z M 85.31 205.21 L 85.36 205.21 L 85.22 203.81 L 85.28 202.4 L 85.12 201 L 85.08 199.6 L 85.31 198.19 L 85.14 198.13 L 85.01 199.12 L 84.4 199.92 L 84.27 200.91 L 84.02 201.85 L 83.62 202.74 L 81.9 202.74 L 81.88 202.73 L 81.58 201.84 L 80.93 200.83 L 80.92 200.04 L 80.27 199.03 L 80.23 198.24 L 80.56 198.24 L 80.29 199.63 L 80.32 201.03 L 80.49 202.42 L 80.08 203.82 L 80.23 205.21 L 78.42 205.21 L 78.09 205.21 L 78.61 203.21 L 78.74 201.21 L 78.51 199.21 L 78.13 197.2 L 78.42 195.2 L 78.42 195.45 L 78.88 195.14 L 79.35 195.49 L 79.81 194.92 L 80.27 195.4 L 80.73 195.2 L 80.69 195.19 L 80.88 196.23 L 81.8 197.53 L 82.27 198.67 L 82.66 199.79 L 82.8 200.81 L 83.01 200.88 L 83.36 199.74 L 83.55 198.54 L 84.22 197.51 L 84.43 196.32 L 84.86 195.2 L 84.86 195.1 L 85.31 195.02 L 85.76 195.47 L 86.21 195.02 L 86.66 195.53 L 87.12 195.2 L 87.05 195.2 L 87.15 197.2 L 87.42 199.21 L 87.17 201.21 L 87.15 203.21 L 87.12 205.21 L 85.31 205.21 Z Z" fill="#c925d1" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="169.5" y="190">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <rect x="96.5" y="43" width="103" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 101px; height: 1px; padding-top: 58px; margin-left: 98px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">单机版 Redis</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="98" y="50" width="101" height="20"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 315.6 33 L 315.6 33.48 L 325.4 33.84 L 335.2 33.34 L 345 32.92 L 354.8 33.01 L 364.6 32.46 L 374.4 32.97 L 384.2 33.3 L 394 32.24 L 403.8 33.9 L 413.6 32.88 L 423.4 33.8 L 433.2 33.25 L 443 33.49 L 452.8 32.17 L 462.6 33.57 L 472.4 33 Q 506 33 506 66.6 L 505.47 66.6 L 506.26 76.75 L 505.34 86.89 L 506.59 97.04 L 506.87 107.19 L 505.95 117.34 L 505.26 127.48 L 505.02 137.63 L 506.85 147.78 L 506.27 157.93 L 506.64 168.07 L 506.33 178.22 L 505.17 188.37 L 506.68 198.52 L 506.72 208.66 L 505.38 218.81 L 506.44 228.96 L 506.44 239.11 L 505.34 249.25 L 506 259.4 Q 506 293 472.4 293 L 472.4 292.5 L 462.6 293.42 L 452.8 293.3 L 443 293.33 L 433.2 292.22 L 423.4 293.79 L 413.6 292.81 L 403.8 293.68 L 394 293.39 L 384.2 293.52 L 374.4 293.92 L 364.6 293.72 L 354.8 293.95 L 345 293.55 L 335.2 292.98 L 325.4 293.58 L 315.6 293 Q 282 293 282 259.4 L 281.34 259.4 L 282.74 249.25 L 282.57 239.11 L 282.74 228.96 L 281.5 218.81 L 281.51 208.66 L 281.86 198.52 L 282.69 188.37 L 281.8 178.22 L 282.18 168.07 L 281.32 157.93 L 282.06 147.78 L 281.02 137.63 L 281.22 127.48 L 282.72 117.34 L 281.85 107.19 L 281.14 97.04 L 282.1 86.89 L 281.7 76.75 L 282 66.6 Q 282 33 315.6 33 L 315.6 33 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <rect x="346" y="43" width="103" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 101px; height: 1px; padding-top: 58px; margin-left: 347px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">Redis 持久化</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="347" y="50" width="101" height="20"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 356.6 81 L 356.6 80.72 L 367.29 80.96 L 377.97 81.01 L 388.66 81.42 L 399.34 81.6 L 410.03 80.94 L 420.71 81.51 L 431.4 81 Q 438 81 438 87.6 L 438.14 87.6 L 437.89 93.76 L 438.15 99.92 L 437.82 106.08 L 437.78 112.24 L 438 118.4 Q 438 125 431.4 125 L 431.4 125.34 L 420.71 124.01 L 410.03 125 L 399.34 125.97 L 388.66 124.86 L 377.97 125.31 L 367.29 125.72 L 356.6 125 Q 350 125 350 118.4 L 350.11 118.4 L 350.18 112.24 L 349.8 106.08 L 350.1 99.92 L 349.82 93.76 L 350 87.6 Q 350 81 356.6 81 L 356.6 81 Z Z" fill="#1ba1e2" stroke="#006eaf" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 86px; height: 1px; padding-top: 103px; margin-left: 351px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">App</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="351" y="93.5" width="86" height="32"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 373.75 206 L 343.58 235.08" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 339.8 238.72 L 342.42 231.35 L 343.58 235.08 L 347.27 236.39 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 418.65 206 L 436 227.81" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 439.27 231.92 L 432.17 228.62 L 436 227.81 L 437.65 224.26 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="369.5" y="156.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 394 125 L 394 145 L 394.08 151.61" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 394.14 156.86 L 390.56 149.9 L 394.08 151.61 L 397.56 149.82 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path d="M 304 239.5 L 304 240.31 L 314 239.4 L 324 240.11 L 334 238.95 L 344 240.12 L 354 239.6 L 364 240.22 L 374 239.5 L 374.01 239.5 L 373.82 246.13 L 373.83 252.76 L 373.97 259.39 L 373.82 266.02 L 374 272.65 Q 356.5 262.12 339 272.65 Q 321.5 283.18 304 272.65 L 303.82 272.65 L 303.73 267.19 L 304.17 261.73 L 303.96 256.27 L 304.22 250.81 L 304 245.35 L 304.33 245.35 L 303.92 244.18 L 303.97 243.01 L 303.88 241.84 L 303.94 240.67 L 304 239.5 Z Z" fill="#fa6800" stroke="#c73500" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 68px; height: 1px; padding-top: 253px; margin-left: 305px;">
+         <div data-drawio-colors="color: #000000; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS">AOF</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="305" y="246" width="68" height="18"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <ellipse cx="459.33" cy="257" rx="31" ry="31" fill="#fa6800" stroke="#c73500" pointer-events="all">
+     </ellipse>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 60px; height: 1px; padding-top: 257px; margin-left: 429px;">
+         <div data-drawio-colors="color: #000000; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS">RDB快照</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="429" y="250" width="60" height="18"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 567.59 36 L 567.59 35.09 L 577.39 36.05 L 587.19 35.07 L 596.99 35.85 L 606.79 35.66 L 616.59 36.65 L 626.39 35.92 L 636.19 35.58 L 645.99 36.24 L 655.79 35.89 L 665.59 36.66 L 675.39 35.19 L 685.19 36.87 L 694.99 36.58 L 704.79 36.23 L 714.59 35.06 L 724.39 36 Q 757.99 36 757.99 69.6 L 758.35 69.6 L 758.42 79.75 L 758.43 89.89 L 757.49 100.04 L 757.47 110.19 L 757.82 120.34 L 757.32 130.48 L 758.64 140.63 L 758.91 150.78 L 757.67 160.93 L 758.8 171.07 L 758.19 181.22 L 757.86 191.37 L 757.7 201.52 L 757.4 211.66 L 758.12 221.81 L 758.73 231.96 L 758.88 242.11 L 758.21 252.25 L 757.99 262.4 Q 757.99 296 724.39 296 L 724.39 296.56 L 714.59 296.95 L 704.79 296.44 L 694.99 295.21 L 685.19 295.13 L 675.39 296.87 L 665.59 295.74 L 655.79 295.79 L 645.99 295.99 L 636.19 296.22 L 626.39 295.18 L 616.59 296.81 L 606.79 296.72 L 596.99 295.98 L 587.19 295.47 L 577.39 296.78 L 567.59 296 Q 533.99 296 533.99 262.4 L 533.48 262.4 L 533.54 252.25 L 533.53 242.11 L 534.1 231.96 L 533.08 221.81 L 534.6 211.66 L 533.89 201.52 L 534.26 191.37 L 534.19 181.22 L 534.91 171.07 L 533.88 160.93 L 533.9 150.78 L 533.36 140.63 L 533.39 130.48 L 533.97 120.34 L 533.53 110.19 L 533.61 100.04 L 534.97 89.89 L 533.62 79.75 L 533.99 69.6 Q 533.99 36 567.59 36 L 567.59 36 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <rect x="599" y="43" width="103" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 101px; height: 1px; padding-top: 58px; margin-left: 600px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">Redis 主从复制</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="600" y="50" width="101" height="20"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 646 120 L 646 140 L 646 144.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 646 149.88 L 642.5 142.88 L 646 144.63 L 649.5 142.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path d="M 608.6 76 L 608.6 75.47 L 619.29 76.25 L 629.97 76.09 L 640.66 75.4 L 651.34 75.06 L 662.03 75.76 L 672.71 75.59 L 683.4 76 Q 690 76 690 82.6 L 690.01 82.6 L 689.68 88.76 L 690.05 94.92 L 690.15 101.08 L 690.12 107.24 L 690 113.4 Q 690 120 683.4 120 L 683.4 119.13 L 672.71 119.6 L 662.03 120.68 L 651.34 120.66 L 640.66 119.85 L 629.97 120.53 L 619.29 119.28 L 608.6 120 Q 602 120 602 113.4 L 602.24 113.4 L 601.97 107.24 L 601.85 101.08 L 601.87 94.92 L 602.31 88.76 L 602 82.6 Q 602 76 608.6 76 L 608.6 76 Z Z" fill="#1ba1e2" stroke="#006eaf" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 86px; height: 1px; padding-top: 98px; margin-left: 603px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">App</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="603" y="87" width="86" height="32"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 616.83 175.5 L 578 175.5 L 578 217.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 578 222.88 L 574.5 215.88 L 578 217.63 L 581.5 215.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 190px; margin-left: 579px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+           
+           
+           
+           同步数据
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="557" y="184" width="44" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 675.16 175.5 L 709.5 175.5 L 709.5 218.38" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 709.5 223.63 L 706 216.63 L 709.5 218.38 L 713 216.63 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 193px; margin-left: 713px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+           
+           
+           
+           同步数据
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="691" y="185.625" width="44" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="616.33" y="150.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 207px; margin-left: 646px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+<font face="Comic Sans MS">Master</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="625.5" y="207.5" width="41" height="30"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 562.32 272.5 C 557.56 272.5 554 268.67 554 264.73 L 554.23 264.73 L 554.3 258.15 L 553.84 251.58 L 553.82 245 L 553.86 238.43 L 554 231.86 C 554 227.75 557.62 224 562.17 224 L 562.17 224.27 L 568.51 224.18 L 574.84 223.72 L 581.18 223.83 L 587.52 223.74 L 593.85 224 C 598.08 224 602 227.42 602 231.98 L 602.25 231.98 L 601.87 238.52 L 601.68 245.05 L 601.86 251.59 L 601.9 258.12 L 602 264.66 C 602 268.48 598.72 272.5 593.8 272.5 L 593.8 272.4 L 587.51 272.45 L 581.21 272.34 L 574.91 272.36 L 568.61 272.39 L 562.32 272.5 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 554 262.57 C 554 266.22 557.19 270.4 562.33 270.4 L 562.33 270.46 L 568.65 270.26 L 574.97 270.28 L 581.29 270.59 L 587.61 270.6 L 593.94 270.4 C 598.52 270.4 602 266.45 602 262.52 L 601.74 262.52 L 601.79 262.95 L 602.28 263.37 L 602.06 263.8 L 601.87 264.23 L 602 264.66 C 602 268.59 598.63 272.5 593.8 272.5 L 593.8 272.57 L 587.51 272.2 L 581.21 272.61 L 574.91 272.8 L 568.61 272.68 L 562.32 272.5 C 557.49 272.5 554 268.65 554 264.73 L 553.89 264.73 L 554.24 264.29 L 553.98 263.86 L 554.07 263.43 L 554.03 263 L 554 262.57 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="554" y="224" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 574.37 246.5 L 574.39 246.5 L 574.08 245.63 L 574.69 244.75 L 574.7 243.88 L 574.59 243 L 574.37 242.13 L 574.37 242.38 L 575.19 242.38 L 576.02 242.35 L 576.85 242.2 L 577.68 242.08 L 578.51 242.13 C 579.73 242.13 580.84 242.54 580.89 244.18 C 580.95 245.82 579.96 246.5 578.47 246.5 L 578.47 246.78 L 577.65 246.44 L 576.83 246.74 L 576.01 246.55 L 575.19 246.29 L 574.37 246.5 Z Z M 570.76 255.26 L 570.76 255.2 L 571.48 255.4 L 572.2 255.44 L 572.92 254.93 L 573.64 255.17 L 574.37 255.26 L 574.68 255.26 L 574.46 254.03 L 574.53 252.8 L 574.18 251.58 L 574.18 250.35 L 574.37 249.12 L 574.37 248.84 L 575.1 249.18 L 575.83 249.02 L 576.57 249.26 L 577.3 249.22 L 578.04 249.12 C 579.07 249.12 580.08 249.35 580.49 250.58 C 580.85 251.55 580.79 252.95 580.92 253.93 C 580.98 254.44 581.1 254.94 581.25 255.26 L 581.25 255.14 L 581.95 255.31 L 582.66 255.25 L 583.37 255.34 L 584.08 255.52 L 584.78 255.26 C 584.35 254.66 584.12 253.43 584.01 251.92 C 583.9 250.12 583.6 249.2 582.9 248.43 C 582.61 248.13 582.14 247.75 581.37 247.61 C 582.72 247.1 583.66 246.33 584.05 245.07 C 584.4 243.95 584.28 242.57 583.75 241.65 C 582.89 240.08 581.28 239.5 579.76 239.5 L 579.76 239.31 L 577.96 239.72 L 576.16 239.24 L 574.36 239.41 L 572.56 239.39 L 570.76 239.5 L 570.93 239.5 L 571.02 242.65 L 570.8 245.8 L 570.95 248.96 L 570.55 252.11 L 570.76 255.26 Z Z M 560.8 259.64 L 561.05 259.64 L 561.01 258.93 L 560.7 258.23 L 560.54 257.53 L 561.11 256.83 L 560.8 256.12 L 560.8 256.08 L 561.7 255.8 L 562.6 256.21 L 563.51 256.24 L 564.41 255.85 L 565.31 256.12 L 565.31 254.38 L 565.31 254.16 L 564.41 254.27 L 563.5 254.56 L 562.6 254.44 L 561.69 254.65 L 560.78 254.38 L 561.06 254.38 L 560.96 253.68 L 560.95 252.98 L 560.69 252.28 L 560.87 251.57 L 560.8 250.87 L 560.8 250.62 L 561.7 250.98 L 562.6 250.62 L 563.51 251.14 L 564.41 250.73 L 565.31 250.87 L 565.31 249.13 L 565.31 248.86 L 564.41 249.35 L 563.5 249.14 L 562.6 249.11 L 561.69 248.98 L 560.78 249.13 L 561 249.13 L 560.96 248.43 L 560.94 247.73 L 560.68 247.02 L 560.51 246.32 L 560.78 245.62 L 560.78 245.84 L 561.69 245.35 L 562.6 245.37 L 563.5 245.36 L 564.41 245.66 L 565.31 245.62 L 565.31 243.88 L 565.31 243.6 L 564.41 243.94 L 563.5 244.06 L 562.6 244.16 L 561.69 243.57 L 560.78 243.88 L 560.59 243.88 L 560.88 243.18 L 560.86 242.47 L 560.78 241.77 L 560.68 241.07 L 560.78 240.37 L 560.78 240.4 L 561.69 240.26 L 562.6 240.03 L 563.5 240.31 L 564.41 240.1 L 565.31 240.37 L 565.31 238.63 L 565.31 238.67 L 564.41 238.54 L 563.5 238.93 L 562.6 238.34 L 561.69 238.37 L 560.78 238.63 L 560.73 238.63 L 560.81 237.92 L 561.06 237.22 L 561.11 236.52 L 561.03 235.82 L 560.8 235.11 L 560.8 234.9 L 561.7 234.79 L 562.6 235.37 L 563.51 234.93 L 564.41 234.82 L 565.31 235.11 L 565.26 235.11 L 565.57 234.24 L 565.07 233.36 L 565.47 232.49 L 565.29 231.61 L 565.31 230.74 L 565.31 230.67 L 566.04 230.53 L 566.76 230.63 L 567.48 230.71 L 568.21 230.79 L 568.93 230.74 L 568.93 230.74 L 568.67 231.61 L 568.67 232.49 L 568.64 233.36 L 568.72 234.24 L 568.93 235.11 L 570.74 235.11 L 570.96 235.11 L 570.8 234.24 L 570.72 233.36 L 571.06 232.49 L 570.82 231.61 L 570.74 230.74 L 570.74 230.49 L 571.47 230.97 L 572.19 230.68 L 572.92 230.6 L 573.64 231.04 L 574.37 230.74 L 574.61 230.74 L 574.24 231.61 L 574.24 232.49 L 574.58 233.36 L 574.36 234.24 L 574.37 235.11 L 576.19 235.11 L 576.38 235.11 L 575.95 234.24 L 576.04 233.36 L 576.33 232.49 L 576.17 231.61 L 576.19 230.74 L 576.19 231 L 576.91 230.82 L 577.63 230.88 L 578.35 231.02 L 579.08 230.91 L 579.8 230.74 L 580.07 230.74 L 579.62 231.61 L 579.77 232.49 L 579.63 233.36 L 580.01 234.24 L 579.8 235.11 L 581.61 235.11 L 581.87 235.11 L 581.38 234.24 L 581.52 233.36 L 581.56 232.49 L 581.43 231.61 L 581.61 230.74 L 581.61 230.99 L 582.34 230.61 L 583.06 230.51 L 583.79 230.6 L 584.52 230.52 L 585.24 230.74 L 585.54 230.74 L 585.36 231.61 L 585.03 232.49 L 585.4 233.36 L 585.19 234.24 L 585.24 235.11 L 587.05 235.11 L 587.1 235.11 L 586.75 234.24 L 587.32 233.36 L 587.37 232.49 L 586.99 231.61 L 587.05 230.74 L 587.05 230.8 L 587.78 231.03 L 588.5 230.99 L 589.23 230.96 L 589.95 230.46 L 590.68 230.74 L 590.87 230.74 L 590.64 231.61 L 590.95 232.49 L 590.97 233.36 L 590.82 234.24 L 590.68 235.11 L 590.68 235.12 L 591.58 235.15 L 592.48 235.3 L 593.39 235.41 L 594.29 235.31 L 595.19 235.11 L 595.23 235.11 L 595.02 235.82 L 595.46 236.52 L 594.94 237.22 L 594.96 237.92 L 595.19 238.63 L 595.19 238.33 L 594.29 238.31 L 593.39 238.82 L 592.48 238.9 L 591.58 238.83 L 590.68 238.63 L 590.68 240.37 L 590.68 240.57 L 591.58 240.33 L 592.48 240.44 L 593.39 240.68 L 594.29 240.3 L 595.19 240.37 L 595.52 240.37 L 595.25 241.07 L 595.31 241.77 L 594.96 242.47 L 595 243.18 L 595.19 243.88 L 595.19 243.95 L 594.29 243.83 L 593.39 243.95 L 592.48 243.58 L 591.58 243.76 L 590.68 243.88 L 590.68 245.62 L 590.68 245.57 L 591.58 245.89 L 592.48 245.94 L 593.39 245.36 L 594.29 245.49 L 595.19 245.62 L 595.31 245.62 L 595.14 246.32 L 595.01 247.02 L 595.52 247.73 L 595.13 248.43 L 595.19 249.13 L 595.19 249.37 L 594.29 248.87 L 593.39 249.11 L 592.48 248.99 L 591.58 248.92 L 590.68 249.13 L 590.68 250.87 L 590.68 251 L 591.58 251.09 L 592.48 250.97 L 593.39 251.11 L 594.29 251.08 L 595.19 250.87 L 595.28 250.87 L 594.95 251.57 L 595.42 252.28 L 594.88 252.98 L 595.04 253.68 L 595.19 254.38 L 595.19 254.57 L 594.29 254.71 L 593.39 254.27 L 592.48 254.55 L 591.58 254.1 L 590.68 254.38 L 590.68 256.12 L 590.68 256 L 591.58 256.01 L 592.48 256.31 L 593.39 256.11 L 594.29 256.13 L 595.19 256.12 L 595.07 256.12 L 594.93 256.83 L 594.89 257.53 L 594.86 258.23 L 595.24 258.93 L 595.19 259.64 L 595.19 259.88 L 594.29 259.4 L 593.39 259.83 L 592.48 259.49 L 591.58 259.54 L 590.68 259.64 L 590.39 259.64 L 590.67 260.51 L 590.44 261.39 L 590.87 262.26 L 590.95 263.14 L 590.68 264.01 L 590.68 263.72 L 589.95 263.79 L 589.23 264.17 L 588.5 264 L 587.78 264.17 L 587.05 264.01 L 586.96 264.01 L 586.85 263.14 L 587.23 262.26 L 587.03 261.39 L 586.81 260.51 L 587.05 259.64 L 585.24 259.64 L 585.44 259.64 L 585.19 260.51 L 585.12 261.39 L 585.33 262.26 L 585 263.14 L 585.24 264.01 L 585.24 263.91 L 584.52 264.19 L 583.79 263.74 L 583.06 263.84 L 582.34 263.74 L 581.61 264.01 L 581.3 264.01 L 581.68 263.14 L 581.45 262.26 L 581.4 261.39 L 581.74 260.51 L 581.61 259.64 L 579.8 259.64 L 579.96 259.64 L 579.53 260.51 L 579.57 261.39 L 579.79 262.26 L 579.54 263.14 L 579.8 264.01 L 579.8 263.94 L 579.08 263.99 L 578.35 263.86 L 577.63 264.32 L 576.91 263.83 L 576.19 264.01 L 576.49 264.01 L 576.4 263.14 L 576.37 262.26 L 576 261.39 L 576.03 260.51 L 576.19 259.64 L 574.37 259.64 L 574.31 259.64 L 574.36 260.51 L 574.27 261.39 L 574.68 262.26 L 574.52 263.14 L 574.37 264.01 L 574.37 264.17 L 573.64 263.9 L 572.92 264.31 L 572.19 264.28 L 571.47 263.98 L 570.74 264.01 L 570.52 264.01 L 570.42 263.14 L 570.43 262.26 L 570.87 261.39 L 570.67 260.51 L 570.74 259.64 L 568.93 259.64 L 568.89 259.64 L 568.98 260.51 L 568.91 261.39 L 569.26 262.26 L 568.85 263.14 L 568.93 264.01 L 568.93 264.14 L 568.21 264 L 567.48 264.25 L 566.76 264.24 L 566.04 264.12 L 565.31 264.01 L 565.03 264.01 L 565.08 263.14 L 565.16 262.26 L 565.6 261.39 L 565.58 260.51 L 565.31 259.64 L 565.31 259.71 L 564.41 259.52 L 563.51 259.57 L 562.6 259.81 L 561.7 259.44 L 560.8 259.64 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 280px; margin-left: 578px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="563" y="280.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 694.8 270 C 690.34 270 687 266.43 687 262.75 L 686.97 262.75 L 686.76 256.61 L 687.05 250.48 L 687.17 244.35 L 687.01 238.21 L 687 232.08 C 687 228.25 690.4 224.75 694.66 224.75 L 694.66 225.02 L 700.6 224.66 L 706.54 224.51 L 712.48 225.08 L 718.42 224.8 L 724.36 224.75 C 728.32 224.75 732 227.94 732 232.2 L 731.82 232.2 L 732.13 238.3 L 732.15 244.39 L 731.76 250.49 L 731.89 256.59 L 732 262.68 C 732 266.25 728.92 270 724.32 270 L 724.32 270.29 L 718.41 270.3 L 712.51 270.31 L 706.6 270.06 L 700.7 270.23 L 694.8 270 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 687 260.73 C 687 264.14 689.99 268.04 694.81 268.04 L 694.81 268.07 L 700.74 268.35 L 706.66 267.72 L 712.59 267.82 L 718.51 268.35 L 724.44 268.04 C 728.74 268.04 732 264.36 732 260.69 L 732 262.68 C 732 266.35 728.84 270 724.32 270 L 724.32 270.01 L 718.41 269.77 L 712.51 270.21 L 706.6 270.01 L 700.7 269.82 L 694.8 270 C 690.27 270 687 266.41 687 262.75 L 687.25 262.75 L 687.22 262.34 L 686.68 261.94 L 686.98 261.54 L 686.8 261.14 L 687 260.73 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="687" y="224.75" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 706.09 245.75 L 706.25 245.75 L 705.96 244.93 L 706.21 244.11 L 705.8 243.3 L 705.91 242.48 L 706.09 241.66 L 706.09 241.69 L 706.87 241.68 L 707.65 241.85 L 708.42 241.75 L 709.2 241.95 L 709.98 241.66 C 711.12 241.66 712.16 242.04 712.2 243.58 C 712.26 245.1 711.33 245.75 709.94 245.75 L 709.94 245.57 L 709.17 245.69 L 708.4 245.87 L 707.63 245.42 L 706.86 245.91 L 706.09 245.75 Z Z M 702.71 253.91 L 702.71 254.23 L 703.39 254.14 L 704.06 253.67 L 704.74 254.09 L 705.42 253.75 L 706.09 253.91 L 705.79 253.91 L 706.18 252.77 L 705.94 251.62 L 706.27 250.48 L 705.76 249.33 L 706.09 248.19 L 706.09 248.1 L 706.78 248.49 L 707.47 248.33 L 708.16 248.45 L 708.85 247.87 L 709.53 248.19 C 710.51 248.19 711.45 248.4 711.83 249.55 C 712.17 250.45 712.11 251.76 712.24 252.67 C 712.3 253.15 712.41 253.62 712.54 253.91 L 712.54 254.16 L 713.21 253.67 L 713.87 254.13 L 714.53 254 L 715.2 253.8 L 715.86 253.91 C 715.45 253.36 715.24 252.2 715.14 250.8 C 715.03 249.12 714.75 248.26 714.1 247.54 C 713.82 247.26 713.38 246.91 712.66 246.78 C 713.93 246.3 714.81 245.58 715.17 244.41 C 715.5 243.36 715.39 242.08 714.89 241.22 C 714.08 239.76 712.58 239.21 711.15 239.21 L 711.15 239.28 L 709.46 239.48 L 707.78 239.14 L 706.09 239.22 L 704.4 238.96 L 702.71 239.21 L 702.97 239.21 L 702.89 242.15 L 702.58 245.09 L 702.83 248.03 L 702.92 250.97 L 702.71 253.91 Z Z M 693.37 258 L 693.13 258 L 693.6 257.34 L 693.66 256.69 L 693.33 256.03 L 693.47 255.38 L 693.37 254.72 L 693.37 254.65 L 694.22 254.61 L 695.07 254.95 L 695.91 254.98 L 696.76 254.91 L 697.6 254.72 L 697.6 253.1 L 697.6 253.03 L 696.76 253.28 L 695.91 253.09 L 695.06 253.26 L 694.21 252.88 L 693.36 253.1 L 693.4 253.1 L 693.59 252.44 L 693.52 251.79 L 693.7 251.13 L 693.36 250.48 L 693.37 249.82 L 693.37 249.6 L 694.22 249.53 L 695.07 249.5 L 695.91 249.71 L 696.76 249.96 L 697.6 249.82 L 697.6 248.2 L 697.6 248.52 L 696.76 248.4 L 695.91 248.05 L 695.06 248.22 L 694.21 247.89 L 693.36 248.2 L 693.54 248.2 L 693.65 247.54 L 693.14 246.89 L 693.21 246.23 L 693.18 245.57 L 693.36 244.92 L 693.36 244.64 L 694.21 244.89 L 695.06 244.62 L 695.91 244.69 L 696.76 244.87 L 697.6 244.92 L 697.6 243.3 L 697.6 243.12 L 696.76 243.48 L 695.91 243.37 L 695.06 243.44 L 694.21 243.07 L 693.36 243.3 L 693.59 243.3 L 693.61 242.64 L 693.39 241.99 L 693.48 241.33 L 693.46 240.67 L 693.36 240.02 L 693.36 239.86 L 694.21 239.79 L 695.06 240.17 L 695.91 239.77 L 696.76 239.73 L 697.6 240.02 L 697.6 238.4 L 697.6 238.63 L 696.76 238.47 L 695.91 238.51 L 695.06 238.55 L 694.21 238.62 L 693.36 238.4 L 693.11 238.39 L 693.21 237.74 L 693.41 237.08 L 693.66 236.43 L 693.37 235.77 L 693.37 235.12 L 693.37 235.17 L 694.22 234.91 L 695.07 234.99 L 695.91 235.13 L 696.76 234.97 L 697.6 235.12 L 697.75 235.12 L 697.73 234.3 L 697.41 233.48 L 697.51 232.67 L 697.63 231.85 L 697.6 231.03 L 697.6 231.33 L 698.28 230.9 L 698.96 231.08 L 699.64 231.17 L 700.32 231.26 L 701 231.03 L 700.78 231.03 L 701.33 231.85 L 700.99 232.67 L 700.81 233.48 L 701.11 234.3 L 701 235.12 L 702.7 235.12 L 702.51 235.12 L 702.52 234.3 L 702.8 233.48 L 702.41 232.67 L 702.43 231.85 L 702.7 231.03 L 702.7 231 L 703.38 230.82 L 704.06 231.17 L 704.74 231.15 L 705.41 231.14 L 706.09 231.03 L 706.13 231.03 L 705.95 231.85 L 706.23 232.67 L 705.94 233.48 L 706.24 234.3 L 706.09 235.12 L 707.8 235.12 L 707.83 235.12 L 708.11 234.3 L 708.02 233.48 L 708.02 232.67 L 708.05 231.85 L 707.8 231.03 L 707.8 231.23 L 708.48 230.72 L 709.16 230.87 L 709.83 230.78 L 710.51 230.83 L 711.19 231.03 L 711.49 231.03 L 710.96 231.85 L 711.4 232.67 L 711.09 233.48 L 711.21 234.3 L 711.19 235.12 L 712.88 235.12 L 712.88 235.12 L 712.89 234.3 L 713.04 233.48 L 713.02 232.67 L 712.72 231.85 L 712.88 231.03 L 712.88 230.96 L 713.57 231.14 L 714.25 230.87 L 714.93 230.89 L 715.61 231.09 L 716.29 231.03 L 716.48 231.03 L 716.11 231.85 L 716.36 232.67 L 716.6 233.48 L 716.07 234.3 L 716.29 235.12 L 717.99 235.12 L 718.19 235.12 L 717.83 234.3 L 717.78 233.48 L 717.96 232.67 L 718.05 231.85 L 717.99 231.03 L 717.99 231.36 L 718.67 231.07 L 719.35 231.1 L 720.03 230.91 L 720.7 230.87 L 721.38 231.03 L 721.23 231.03 L 721.21 231.85 L 721.23 232.67 L 721.23 233.48 L 721.23 234.3 L 721.38 235.12 L 721.38 235.25 L 722.23 235.06 L 723.08 235.3 L 723.92 234.94 L 724.77 235.22 L 725.62 235.12 L 725.29 235.12 L 725.65 235.77 L 725.95 236.43 L 725.86 237.08 L 725.64 237.74 L 725.62 238.4 L 725.62 238.07 L 724.77 238.73 L 723.92 238.54 L 723.08 238.71 L 722.23 238.47 L 721.38 238.4 L 721.38 240.02 L 721.38 239.72 L 722.23 240.2 L 723.08 239.72 L 723.92 240.16 L 724.77 240.24 L 725.62 240.02 L 725.51 240.02 L 725.71 240.67 L 725.87 241.33 L 725.58 241.99 L 725.88 242.64 L 725.62 243.3 L 725.62 243.34 L 724.77 243.02 L 723.92 243.61 L 723.08 243.5 L 722.23 243.08 L 721.38 243.3 L 721.38 244.92 L 721.38 244.8 L 722.23 244.81 L 723.08 244.66 L 723.92 244.78 L 724.77 245.14 L 725.62 244.92 L 725.42 244.92 L 725.45 245.57 L 725.5 246.23 L 725.88 246.89 L 725.53 247.54 L 725.62 248.2 L 725.62 247.89 L 724.77 248.35 L 723.92 248.18 L 723.08 248.11 L 722.23 248.01 L 721.38 248.2 L 721.38 249.82 L 721.38 249.83 L 722.23 249.67 L 723.08 250 L 723.92 249.5 L 724.77 249.89 L 725.62 249.82 L 725.75 249.82 L 725.43 250.48 L 725.67 251.13 L 725.39 251.79 L 725.67 252.44 L 725.62 253.1 L 725.62 252.84 L 724.77 253.04 L 723.92 252.9 L 723.08 252.99 L 722.23 253.33 L 721.38 253.1 L 721.38 254.72 L 721.38 254.86 L 722.23 254.77 L 723.08 255.05 L 723.92 255.02 L 724.77 254.47 L 725.62 254.72 L 725.46 254.72 L 725.7 255.38 L 725.87 256.03 L 725.31 256.69 L 725.84 257.34 L 725.62 258 L 725.62 258.17 L 724.77 257.77 L 723.92 258.07 L 723.08 257.98 L 722.23 257.74 L 721.38 258 L 721.39 258 L 721.68 258.82 L 721.51 259.63 L 721.23 260.45 L 721.55 261.27 L 721.38 262.08 L 721.38 262.41 L 720.7 262.22 L 720.03 262.41 L 719.35 262.04 L 718.67 261.76 L 717.99 262.08 L 718.09 262.08 L 718.22 261.27 L 717.93 260.45 L 717.86 259.63 L 718.32 258.82 L 717.99 258 L 716.29 258 L 715.99 258 L 716.12 258.82 L 716.19 259.63 L 716.28 260.45 L 715.97 261.27 L 716.29 262.08 L 716.29 262 L 715.61 261.84 L 714.93 262.21 L 714.25 262.3 L 713.57 262.3 L 712.88 262.08 L 712.83 262.08 L 712.59 261.27 L 713.08 260.45 L 713.09 259.63 L 713.1 258.82 L 712.88 258 L 711.19 258 L 711.08 258 L 711.47 258.82 L 711.04 259.63 L 710.97 260.45 L 711.14 261.27 L 711.19 262.08 L 711.19 262.16 L 710.51 262.41 L 709.83 262 L 709.16 262.18 L 708.48 262.21 L 707.8 262.08 L 708.11 262.08 L 707.49 261.27 L 707.56 260.45 L 707.95 259.63 L 707.79 258.82 L 707.8 258 L 706.09 258 L 705.86 258 L 706.22 258.82 L 706.21 259.63 L 706.12 260.45 L 706.13 261.27 L 706.09 262.08 L 706.09 262.12 L 705.41 262.17 L 704.74 261.9 L 704.06 261.83 L 703.38 261.99 L 702.7 262.08 L 702.8 262.08 L 702.41 261.27 L 702.56 260.45 L 702.81 259.63 L 703.02 258.82 L 702.7 258 L 701 258 L 700.81 258 L 701.3 258.82 L 700.79 259.63 L 700.73 260.45 L 701.11 261.27 L 701 262.08 L 701 262.01 L 700.32 261.92 L 699.64 261.97 L 698.96 262.14 L 698.28 262.4 L 697.6 262.08 L 697.76 262.08 L 697.83 261.27 L 697.66 260.45 L 697.55 259.63 L 697.31 258.82 L 697.6 258 L 697.6 257.91 L 696.76 258.15 L 695.91 257.83 L 695.07 257.88 L 694.22 258.22 L 693.37 258 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 277px; margin-left: 710px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="695" y="277.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 74.4 325 L 74.4 324.07 L 84.34 325.79 L 94.27 324.03 L 104.21 325.83 L 114.14 324.06 L 124.08 325.6 L 134.01 325.63 L 143.95 324.49 L 153.89 325.95 L 163.82 324.67 L 173.76 324.05 L 183.69 325.65 L 193.63 324.04 L 203.56 325.12 L 213.5 325.03 L 223.44 325.4 L 233.37 325.57 L 243.31 325.22 L 253.24 324.43 L 263.18 325.68 L 273.11 325.04 L 283.05 325.98 L 292.99 325.52 L 302.92 325.81 L 312.86 325.34 L 322.79 325.89 L 332.73 324.6 L 342.66 324.41 L 352.6 325 Q 397 325 397 369.4 L 397.4 369.4 L 396.76 379.27 L 396.68 389.13 L 396.82 399 L 396.48 408.87 L 396.19 418.73 L 396.48 428.6 L 396.07 438.47 L 397.97 448.33 L 397.6 458.2 L 396.8 468.07 L 397.53 477.93 L 397.71 487.8 L 397.82 497.67 L 396.33 507.53 L 397.28 517.4 L 397.69 527.27 L 397.5 537.13 L 397.95 547 L 397.4 556.87 L 396.13 566.73 L 397 576.6 Q 397 621 352.6 621 L 352.6 620.8 L 342.66 620.45 L 332.73 621.52 L 322.79 620.21 L 312.86 621.93 L 302.92 620.81 L 292.99 620.77 L 283.05 620 L 273.11 621.15 L 263.18 620.62 L 253.24 621.71 L 243.31 621.19 L 233.37 621.75 L 223.44 620.16 L 213.5 621.22 L 203.56 621.1 L 193.63 621.15 L 183.69 621.49 L 173.76 620.99 L 163.82 620.58 L 153.89 621.96 L 143.95 620.97 L 134.01 620.23 L 124.08 620.95 L 114.14 620.99 L 104.21 620.25 L 94.27 620.39 L 84.34 621.92 L 74.4 621 Q 30 621 30 576.6 L 30 576.6 L 29.99 566.73 L 30.61 556.87 L 29.5 547 L 30.33 537.13 L 29.69 527.27 L 29.3 517.4 L 29.24 507.53 L 29.66 497.67 L 29.83 487.8 L 29.27 477.93 L 29.95 468.07 L 30.25 458.2 L 30.7 448.33 L 30.57 438.47 L 29.85 428.6 L 29.05 418.73 L 30.76 408.87 L 30.34 399 L 30.22 389.13 L 30.37 379.27 L 30 369.4 Q 30 325 74.4 325 L 74.4 325 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <rect x="171.17" y="330" width="103" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 101px; height: 1px; padding-top: 345px; margin-left: 172px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">Redis 哨兵集群</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="172" y="337" width="101" height="20"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 62.6 422 L 62.6 422.33 L 72.59 422.99 L 82.57 422.14 L 92.56 421.58 L 102.55 421.88 L 112.53 422.75 L 122.52 421.73 L 132.51 422.98 L 142.49 421.12 L 152.48 421.87 L 162.47 422.72 L 172.45 422.78 L 182.44 422.24 L 192.43 422.51 L 202.41 421.19 L 212.4 422 Q 240 422 240 449.6 L 240.35 449.6 L 239.03 459.51 L 239.94 469.42 L 240.3 479.32 L 240.64 489.23 L 240.99 499.14 L 239.3 509.05 L 239.78 518.95 L 240.31 528.86 L 239.1 538.77 L 240.86 548.68 L 239.71 558.58 L 239.37 568.49 L 240 578.4 Q 240 606 212.4 606 L 212.4 606.88 L 202.41 606.29 L 192.43 605.42 L 182.44 606.37 L 172.45 606.69 L 162.47 605.47 L 152.48 605.19 L 142.49 606.31 L 132.51 605.47 L 122.52 605.72 L 112.53 606.86 L 102.55 606.06 L 92.56 606.94 L 82.57 605.7 L 72.59 606.15 L 62.6 606 Q 35 606 35 578.4 L 34.79 578.4 L 35.13 568.49 L 35.31 558.58 L 34.45 548.68 L 34.81 538.77 L 35.97 528.86 L 35.64 518.95 L 35.62 509.05 L 35.59 499.14 L 34.86 489.23 L 34.41 479.32 L 35.38 469.42 L 34.81 459.51 L 35 449.6 Q 35 422 62.6 422 L 62.6 422 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 142 409 L 142 429 L 142 433.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 142 438.88 L 138.5 431.88 L 142 433.63 L 145.5 431.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path d="M 104.61 365 L 104.61 364.27 L 115.3 365.26 L 125.98 365.17 L 136.67 365.7 L 147.35 365.6 L 158.04 365.15 L 168.72 364.14 L 179.41 365 Q 186.01 365 186.01 371.6 L 185.83 371.6 L 186.31 377.76 L 186.32 383.92 L 186.18 390.08 L 186.25 396.24 L 186.01 402.4 Q 186.01 409 179.41 409 L 179.41 409.58 L 168.72 408.88 L 158.04 409.23 L 147.35 409.67 L 136.67 409.25 L 125.98 409.88 L 115.3 408.83 L 104.61 409 Q 98.01 409 98.01 402.4 L 98.21 402.4 L 98.05 396.24 L 97.77 390.08 L 98.04 383.92 L 98.02 377.76 L 98.01 371.6 Q 98.01 365 104.61 365 L 104.61 365 Z Z" fill="#1ba1e2" stroke="#006eaf" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 86px; height: 1px; padding-top: 387px; margin-left: 99px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">App</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="99" y="374.5" width="86" height="32"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 112.84 464.5 L 74 464.5 L 74 506.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 74 511.88 L 70.5 504.88 L 74 506.63 L 77.5 504.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 479px; margin-left: 75px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+           
+           
+           
+           同步数据
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="53" y="470.25" width="44" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="112.34" y="439.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 496px; margin-left: 142px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+<font face="Comic Sans MS">Master</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="121.5" y="496.5" width="41" height="30"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 171.17 464.5 L 205.5 464.5 L 205.5 507.38" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 205.5 512.63 L 202 505.63 L 205.5 507.38 L 209 505.63 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 482px; margin-left: 209px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+           
+           
+           
+           同步数据
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="187" y="471.875" width="44" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 58.33 561.5 C 53.57 561.5 50.01 557.67 50.01 553.73 L 49.89 553.73 L 49.74 547.15 L 49.85 540.58 L 50.07 534 L 50.07 527.43 L 50.01 520.86 C 50.01 516.75 53.63 513 58.18 513 L 58.18 513.2 L 64.52 513.21 L 70.85 513.31 L 77.19 513.21 L 83.53 513.08 L 89.86 513 C 94.09 513 98.01 516.42 98.01 520.98 L 97.71 520.98 L 97.98 527.52 L 97.81 534.05 L 98.21 540.59 L 98.24 547.12 L 98.01 553.66 C 98.01 557.48 94.73 561.5 89.81 561.5 L 89.81 561.73 L 83.52 561.26 L 77.22 561.27 L 70.92 561.19 L 64.62 561.5 L 58.33 561.5 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 50.01 551.57 C 50.01 555.22 53.2 559.4 58.34 559.4 L 58.34 559.25 L 64.66 559.48 L 70.98 559.28 L 77.3 559.72 L 83.62 559.57 L 89.95 559.4 C 94.53 559.4 98.01 555.45 98.01 551.52 L 98.25 551.52 L 98.04 551.95 L 98 552.37 L 98.09 552.8 L 98.16 553.23 L 98.01 553.66 C 98.01 557.59 94.64 561.5 89.81 561.5 L 89.81 561.21 L 83.52 561.42 L 77.22 561.35 L 70.92 561.65 L 64.62 561.19 L 58.33 561.5 C 53.5 561.5 50.01 557.65 50.01 553.73 L 49.77 553.73 L 50.11 553.29 L 50.18 552.86 L 50.19 552.43 L 49.7 552 L 50.01 551.57 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="50.01" y="513" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 70.38 535.5 L 70.14 535.5 L 70.32 534.63 L 70.34 533.75 L 70.15 532.88 L 70.7 532 L 70.38 531.13 L 70.38 531.09 L 71.2 531.09 L 72.03 531.11 L 72.86 531.19 L 73.69 531.1 L 74.52 531.13 C 75.74 531.13 76.85 531.54 76.9 533.18 C 76.96 534.82 75.97 535.5 74.48 535.5 L 74.48 535.74 L 73.66 535.23 L 72.84 535.83 L 72.02 535.61 L 71.2 535.54 L 70.38 535.5 Z Z M 66.77 544.26 L 66.77 544.15 L 67.49 544.24 L 68.21 544.13 L 68.93 544.12 L 69.65 544.24 L 70.38 544.26 L 70.44 544.26 L 70.41 543.03 L 70.15 541.8 L 70.24 540.58 L 70.07 539.35 L 70.38 538.12 L 70.38 538.25 L 71.11 538.14 L 71.84 538.17 L 72.58 538.17 L 73.31 538.05 L 74.05 538.12 C 75.08 538.12 76.09 538.35 76.5 539.58 C 76.86 540.55 76.8 541.95 76.93 542.93 C 76.99 543.44 77.11 543.94 77.26 544.26 L 77.26 544.04 L 77.96 544.43 L 78.67 544.01 L 79.38 544.46 L 80.09 544.54 L 80.79 544.26 C 80.36 543.66 80.13 542.43 80.02 540.92 C 79.91 539.12 79.61 538.2 78.91 537.43 C 78.62 537.13 78.15 536.75 77.38 536.61 C 78.73 536.1 79.67 535.33 80.06 534.07 C 80.41 532.95 80.29 531.57 79.76 530.65 C 78.9 529.08 77.29 528.5 75.77 528.5 L 75.77 528.17 L 73.97 528.21 L 72.17 528.51 L 70.37 528.73 L 68.57 528.53 L 66.77 528.5 L 66.56 528.5 L 66.82 531.65 L 66.44 534.8 L 66.99 537.96 L 67.02 541.11 L 66.77 544.26 Z Z M 56.81 548.64 L 56.57 548.64 L 56.87 547.93 L 57.03 547.23 L 56.48 546.53 L 56.61 545.83 L 56.81 545.12 L 56.81 544.86 L 57.71 544.86 L 58.61 545.28 L 59.52 545.38 L 60.42 545.41 L 61.32 545.12 L 61.32 543.38 L 61.32 543.17 L 60.42 543.48 L 59.51 543.62 L 58.61 543.14 L 57.7 543.33 L 56.79 543.38 L 56.51 543.38 L 57.06 542.68 L 56.74 541.98 L 56.71 541.28 L 56.64 540.57 L 56.81 539.87 L 56.81 540.07 L 57.71 540.15 L 58.61 539.68 L 59.52 539.87 L 60.42 539.82 L 61.32 539.87 L 61.32 538.13 L 61.32 537.9 L 60.42 538.38 L 59.51 538.17 L 58.61 538.24 L 57.7 538.08 L 56.79 538.13 L 56.71 538.13 L 56.82 537.43 L 56.64 536.73 L 56.95 536.02 L 56.64 535.32 L 56.79 534.62 L 56.79 534.91 L 57.7 534.31 L 58.61 534.88 L 59.51 534.61 L 60.42 534.37 L 61.32 534.62 L 61.32 532.88 L 61.32 532.61 L 60.42 532.6 L 59.51 532.95 L 58.61 532.84 L 57.7 533.19 L 56.79 532.88 L 56.94 532.88 L 57.04 532.18 L 56.83 531.47 L 57.12 530.77 L 56.82 530.07 L 56.79 529.37 L 56.79 529.39 L 57.7 529.17 L 58.61 529.25 L 59.51 529.61 L 60.42 529.55 L 61.32 529.37 L 61.32 527.63 L 61.32 527.6 L 60.42 527.91 L 59.51 527.63 L 58.61 527.61 L 57.7 527.84 L 56.79 527.63 L 56.89 527.63 L 56.95 526.92 L 56.97 526.22 L 56.59 525.52 L 57.04 524.82 L 56.81 524.11 L 56.81 523.87 L 57.71 523.86 L 58.61 524.44 L 59.52 523.83 L 60.42 524.29 L 61.32 524.11 L 61.63 524.11 L 61.19 523.24 L 61.29 522.36 L 61.03 521.49 L 61.25 520.61 L 61.32 519.74 L 61.32 519.92 L 62.05 520.06 L 62.77 519.96 L 63.49 519.68 L 64.22 519.91 L 64.94 519.74 L 64.83 519.74 L 65.09 520.61 L 65.22 521.49 L 64.68 522.36 L 64.92 523.24 L 64.94 524.11 L 66.75 524.11 L 66.5 524.11 L 66.64 523.24 L 67.08 522.36 L 66.63 521.49 L 66.46 520.61 L 66.75 519.74 L 66.75 519.46 L 67.48 519.5 L 68.2 519.53 L 68.93 519.41 L 69.65 519.87 L 70.38 519.74 L 70.52 519.74 L 70.53 520.61 L 70.39 521.49 L 70.49 522.36 L 70.41 523.24 L 70.38 524.11 L 72.2 524.11 L 72.23 524.11 L 71.88 523.24 L 71.94 522.36 L 71.89 521.49 L 72.08 520.61 L 72.2 519.74 L 72.2 519.8 L 72.92 519.66 L 73.64 519.9 L 74.36 519.73 L 75.09 519.75 L 75.81 519.74 L 75.53 519.74 L 75.74 520.61 L 75.72 521.49 L 75.66 522.36 L 75.68 523.24 L 75.81 524.11 L 77.62 524.11 L 77.73 524.11 L 77.44 523.24 L 77.46 522.36 L 77.48 521.49 L 77.41 520.61 L 77.62 519.74 L 77.62 519.66 L 78.35 519.66 L 79.07 519.65 L 79.8 519.91 L 80.53 520 L 81.25 519.74 L 81.51 519.74 L 81.31 520.61 L 81.55 521.49 L 81.49 522.36 L 81.12 523.24 L 81.25 524.11 L 83.06 524.11 L 82.99 524.11 L 82.74 523.24 L 82.9 522.36 L 82.84 521.49 L 83.3 520.61 L 83.06 519.74 L 83.06 519.42 L 83.79 519.43 L 84.51 519.86 L 85.24 519.68 L 85.96 519.79 L 86.69 519.74 L 86.36 519.74 L 86.82 520.61 L 86.69 521.49 L 86.9 522.36 L 86.41 523.24 L 86.69 524.11 L 86.69 524.22 L 87.59 523.83 L 88.49 523.86 L 89.4 523.96 L 90.3 523.86 L 91.2 524.11 L 91.51 524.11 L 90.89 524.82 L 91.37 525.52 L 91.48 526.22 L 90.87 526.92 L 91.2 527.63 L 91.2 527.79 L 90.3 527.83 L 89.4 527.47 L 88.49 527.64 L 87.59 527.67 L 86.69 527.63 L 86.69 529.37 L 86.69 529.1 L 87.59 529.39 L 88.49 529.6 L 89.4 529.4 L 90.3 529.33 L 91.2 529.37 L 91.2 529.37 L 91.48 530.07 L 91.07 530.77 L 91.01 531.47 L 91.26 532.18 L 91.2 532.88 L 91.2 533.07 L 90.3 532.77 L 89.4 532.81 L 88.49 532.83 L 87.59 532.81 L 86.69 532.88 L 86.69 534.62 L 86.69 534.78 L 87.59 534.47 L 88.49 534.59 L 89.4 534.49 L 90.3 534.43 L 91.2 534.62 L 91.2 534.62 L 90.87 535.32 L 91.09 536.02 L 91.52 536.73 L 90.97 537.43 L 91.2 538.13 L 91.2 538.1 L 90.3 538.35 L 89.4 538.27 L 88.49 537.85 L 87.59 538.23 L 86.69 538.13 L 86.69 539.87 L 86.69 539.78 L 87.59 539.95 L 88.49 540.13 L 89.4 540.13 L 90.3 539.85 L 91.2 539.87 L 91.48 539.87 L 91.25 540.57 L 91.2 541.28 L 90.98 541.98 L 91.36 542.68 L 91.2 543.38 L 91.2 543.63 L 90.3 543.16 L 89.4 543.18 L 88.49 543.4 L 87.59 543.33 L 86.69 543.38 L 86.69 545.12 L 86.69 544.83 L 87.59 544.93 L 88.49 545.44 L 89.4 545.42 L 90.3 544.89 L 91.2 545.12 L 91.24 545.12 L 91.05 545.83 L 91.39 546.53 L 90.9 547.23 L 91.45 547.93 L 91.2 548.64 L 91.2 548.51 L 90.3 548.53 L 89.4 548.67 L 88.49 548.76 L 87.59 548.8 L 86.69 548.64 L 86.58 548.64 L 86.5 549.51 L 86.77 550.39 L 86.71 551.26 L 86.56 552.14 L 86.69 553.01 L 86.69 552.99 L 85.96 552.94 L 85.24 552.98 L 84.51 553.1 L 83.79 552.76 L 83.06 553.01 L 83.23 553.01 L 83.35 552.14 L 83.31 551.26 L 83.34 550.39 L 82.9 549.51 L 83.06 548.64 L 81.25 548.64 L 81.07 548.64 L 81.43 549.51 L 81.09 550.39 L 81.38 551.26 L 81.13 552.14 L 81.25 553.01 L 81.25 553.27 L 80.53 552.73 L 79.8 552.89 L 79.07 552.94 L 78.35 552.71 L 77.62 553.01 L 77.52 553.01 L 77.69 552.14 L 77.68 551.26 L 77.54 550.39 L 77.83 549.51 L 77.62 548.64 L 75.81 548.64 L 76.09 548.64 L 75.9 549.51 L 75.52 550.39 L 75.7 551.26 L 75.65 552.14 L 75.81 553.01 L 75.81 553.29 L 75.09 553.23 L 74.36 552.76 L 73.64 552.73 L 72.92 553.33 L 72.2 553.01 L 72.07 553.01 L 72 552.14 L 72.03 551.26 L 72.15 550.39 L 72.19 549.51 L 72.2 548.64 L 70.38 548.64 L 70.22 548.64 L 70.47 549.51 L 70.36 550.39 L 70.3 551.26 L 70.51 552.14 L 70.38 553.01 L 70.38 552.94 L 69.65 552.82 L 68.93 553.04 L 68.2 552.88 L 67.48 552.69 L 66.75 553.01 L 66.71 553.01 L 66.87 552.14 L 66.68 551.26 L 67.06 550.39 L 66.48 549.51 L 66.75 548.64 L 64.94 548.64 L 65.04 548.64 L 64.72 549.51 L 65.02 550.39 L 64.97 551.26 L 64.66 552.14 L 64.94 553.01 L 64.94 552.96 L 64.22 552.74 L 63.49 552.72 L 62.77 553.24 L 62.05 552.84 L 61.32 553.01 L 61.4 553.01 L 61.17 552.14 L 61.26 551.26 L 61.52 550.39 L 61.45 549.51 L 61.32 548.64 L 61.32 548.64 L 60.42 548.85 L 59.52 548.34 L 58.61 548.37 L 57.71 548.45 L 56.81 548.64 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 569px; margin-left: 74px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="59" y="569.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 190.81 559 C 186.35 559 183.01 555.43 183.01 551.75 L 182.9 551.75 L 182.77 545.61 L 183.24 539.48 L 183.33 533.35 L 183.31 527.21 L 183.01 521.08 C 183.01 517.25 186.41 513.75 190.67 513.75 L 190.67 513.63 L 196.61 513.71 L 202.55 513.45 L 208.49 514.02 L 214.43 513.94 L 220.37 513.75 C 224.33 513.75 228.01 516.94 228.01 521.2 L 227.9 521.2 L 227.77 527.3 L 228.33 533.39 L 227.82 539.49 L 227.81 545.59 L 228.01 551.68 C 228.01 555.25 224.93 559 220.33 559 L 220.33 558.98 L 214.42 559.19 L 208.52 559 L 202.61 558.84 L 196.71 559.21 L 190.81 559 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 183.01 549.73 C 183.01 553.14 186 557.04 190.82 557.04 L 190.82 557.11 L 196.75 556.83 L 202.67 557.07 L 208.6 557 L 214.52 556.81 L 220.45 557.04 C 224.75 557.04 228.01 553.36 228.01 549.69 L 228.01 551.68 C 228.01 555.35 224.85 559 220.33 559 L 220.33 559.05 L 214.42 558.69 L 208.52 558.93 L 202.61 559.11 L 196.71 558.89 L 190.81 559 C 186.28 559 183.01 555.41 183.01 551.75 L 182.92 551.75 L 183.23 551.34 L 183.25 550.94 L 183.26 550.54 L 183.17 550.14 L 183.01 549.73 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="183.01" y="513.75" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 202.1 534.75 L 202.02 534.75 L 201.93 533.93 L 201.94 533.11 L 202.27 532.3 L 202.14 531.48 L 202.1 530.66 L 202.1 530.65 L 202.88 530.65 L 203.66 530.84 L 204.43 530.69 L 205.21 530.57 L 205.99 530.66 C 207.13 530.66 208.17 531.04 208.21 532.58 C 208.27 534.1 207.34 534.75 205.95 534.75 L 205.95 534.65 L 205.18 534.46 L 204.41 534.78 L 203.64 534.73 L 202.87 534.84 L 202.1 534.75 Z Z M 198.72 542.91 L 198.72 543.2 L 199.4 542.98 L 200.07 542.61 L 200.75 542.71 L 201.43 543.03 L 202.1 542.91 L 202.14 542.91 L 202.13 541.77 L 202.02 540.62 L 202.13 539.48 L 201.89 538.33 L 202.1 537.19 L 202.1 536.91 L 202.79 537.34 L 203.48 537.25 L 204.17 536.94 L 204.86 536.91 L 205.54 537.19 C 206.52 537.19 207.46 537.4 207.84 538.55 C 208.18 539.45 208.12 540.76 208.25 541.67 C 208.31 542.15 208.42 542.62 208.55 542.91 L 208.55 543.01 L 209.22 543 L 209.88 542.99 L 210.54 542.61 L 211.21 542.77 L 211.87 542.91 C 211.46 542.36 211.25 541.2 211.15 539.8 C 211.04 538.12 210.76 537.26 210.11 536.54 C 209.83 536.26 209.39 535.91 208.67 535.78 C 209.94 535.3 210.82 534.58 211.18 533.41 C 211.51 532.36 211.4 531.08 210.9 530.22 C 210.09 528.76 208.59 528.21 207.16 528.21 L 207.16 528.54 L 205.47 528.3 L 203.79 528.49 L 202.1 528.2 L 200.41 528.02 L 198.72 528.21 L 198.91 528.21 L 198.84 531.15 L 198.89 534.09 L 198.81 537.03 L 198.69 539.97 L 198.72 542.91 Z Z M 189.38 547 L 189.17 547 L 189.42 546.34 L 189.62 545.69 L 189.22 545.03 L 189.5 544.38 L 189.38 543.72 L 189.38 543.58 L 190.23 543.75 L 191.08 543.46 L 191.92 543.87 L 192.77 543.72 L 193.61 543.72 L 193.61 542.1 L 193.61 541.89 L 192.77 542.16 L 191.92 541.84 L 191.07 542.04 L 190.22 541.95 L 189.37 542.1 L 189.08 542.1 L 189.25 541.44 L 189.47 540.79 L 189.31 540.13 L 189.71 539.48 L 189.38 538.82 L 189.38 538.68 L 190.23 538.73 L 191.08 538.83 L 191.92 539.02 L 192.77 538.92 L 193.61 538.82 L 193.61 537.2 L 193.61 537.49 L 192.77 537.01 L 191.92 537.01 L 191.07 536.95 L 190.22 536.9 L 189.37 537.2 L 189.09 537.2 L 189.63 536.54 L 189.15 535.89 L 189.52 535.23 L 189.37 534.57 L 189.37 533.92 L 189.37 533.7 L 190.22 533.75 L 191.07 534.09 L 191.92 534.18 L 192.77 533.96 L 193.61 533.92 L 193.61 532.3 L 193.61 532.55 L 192.77 532.09 L 191.92 532.16 L 191.07 532.34 L 190.22 532.62 L 189.37 532.3 L 189.39 532.3 L 189.67 531.64 L 189.54 530.99 L 189.06 530.33 L 189.4 529.67 L 189.37 529.02 L 189.37 529.12 L 190.22 529.02 L 191.07 529.23 L 191.92 528.75 L 192.77 528.9 L 193.61 529.02 L 193.61 527.4 L 193.61 527.21 L 192.77 527.08 L 191.92 527.23 L 191.07 527.33 L 190.22 527.66 L 189.37 527.4 L 189.08 527.39 L 189.4 526.74 L 189.56 526.09 L 189.25 525.43 L 189.06 524.77 L 189.38 524.12 L 189.38 523.91 L 190.23 524.21 L 191.08 523.96 L 191.92 524.37 L 192.77 523.93 L 193.61 524.12 L 193.91 524.12 L 193.73 523.3 L 193.77 522.48 L 193.41 521.67 L 193.49 520.85 L 193.61 520.03 L 193.61 520.3 L 194.29 520.01 L 194.97 520.17 L 195.65 520.33 L 196.33 520.25 L 197.01 520.03 L 197.17 520.03 L 196.83 520.85 L 196.93 521.67 L 196.87 522.48 L 196.83 523.3 L 197.01 524.12 L 198.71 524.12 L 198.73 524.12 L 198.95 523.3 L 198.58 522.48 L 198.48 521.67 L 198.5 520.85 L 198.71 520.03 L 198.71 519.92 L 199.39 520.01 L 200.07 519.8 L 200.75 520.17 L 201.42 519.99 L 202.1 520.03 L 202.13 520.03 L 202.12 520.85 L 202.25 521.67 L 201.85 522.48 L 201.78 523.3 L 202.1 524.12 L 203.81 524.12 L 204.05 524.12 L 203.74 523.3 L 203.62 522.48 L 203.94 521.67 L 204 520.85 L 203.81 520.03 L 203.81 520.21 L 204.49 520.33 L 205.17 520.35 L 205.84 520.17 L 206.52 519.9 L 207.2 520.03 L 207.23 520.03 L 207.1 520.85 L 207.07 521.67 L 207.26 522.48 L 207.07 523.3 L 207.2 524.12 L 208.89 524.12 L 208.58 524.12 L 208.81 523.3 L 208.9 522.48 L 208.83 521.67 L 208.98 520.85 L 208.89 520.03 L 208.89 520.1 L 209.58 520.23 L 210.26 519.87 L 210.94 520.11 L 211.62 520.03 L 212.3 520.03 L 212.35 520.03 L 212.35 520.85 L 212.62 521.67 L 212.35 522.48 L 212.22 523.3 L 212.3 524.12 L 214 524.12 L 214.16 524.12 L 214.13 523.3 L 214.02 522.48 L 213.79 521.67 L 214.1 520.85 L 214 520.03 L 214 519.8 L 214.68 519.76 L 215.36 520.09 L 216.04 520.31 L 216.71 519.85 L 217.39 520.03 L 217.26 520.03 L 217.41 520.85 L 217.69 521.67 L 217.38 522.48 L 217.14 523.3 L 217.39 524.12 L 217.39 524.07 L 218.24 523.8 L 219.09 524 L 219.93 524.41 L 220.78 524.14 L 221.63 524.12 L 221.35 524.12 L 221.92 524.77 L 221.9 525.43 L 221.77 526.08 L 221.95 526.74 L 221.63 527.4 L 221.63 527.4 L 220.78 527.16 L 219.93 527.25 L 219.09 527.11 L 218.24 527.45 L 217.39 527.4 L 217.39 529.02 L 217.39 529.07 L 218.24 529.19 L 219.09 528.91 L 219.93 528.85 L 220.78 529.24 L 221.63 529.02 L 221.4 529.02 L 221.59 529.67 L 221.48 530.33 L 221.72 530.99 L 221.61 531.64 L 221.63 532.3 L 221.63 532.39 L 220.78 532.28 L 219.93 532.15 L 219.09 532.46 L 218.24 532.22 L 217.39 532.3 L 217.39 533.92 L 217.39 534.05 L 218.24 534.25 L 219.09 534.07 L 219.93 533.84 L 220.78 533.68 L 221.63 533.92 L 221.85 533.92 L 221.46 534.57 L 221.85 535.23 L 221.4 535.89 L 221.33 536.54 L 221.63 537.2 L 221.63 536.9 L 220.78 537.43 L 219.93 536.94 L 219.09 537.02 L 218.24 537.06 L 217.39 537.2 L 217.39 538.82 L 217.39 538.59 L 218.24 538.95 L 219.09 538.52 L 219.93 538.9 L 220.78 538.98 L 221.63 538.82 L 221.57 538.82 L 221.85 539.48 L 221.83 540.13 L 221.42 540.79 L 221.65 541.44 L 221.63 542.1 L 221.63 541.87 L 220.78 542.19 L 219.93 542.33 L 219.09 542.39 L 218.24 541.77 L 217.39 542.1 L 217.39 543.72 L 217.39 543.56 L 218.24 543.42 L 219.09 543.66 L 219.93 543.56 L 220.78 543.56 L 221.63 543.72 L 221.83 543.72 L 221.31 544.38 L 221.72 545.03 L 221.3 545.69 L 221.95 546.34 L 221.63 547 L 221.63 547.06 L 220.78 546.78 L 219.93 547.24 L 219.09 547.23 L 218.24 546.8 L 217.39 547 L 217.11 547 L 217.54 547.82 L 217.44 548.63 L 217.2 549.45 L 217.55 550.27 L 217.39 551.08 L 217.39 550.77 L 216.71 551.03 L 216.04 550.85 L 215.36 551.38 L 214.68 550.82 L 214 551.08 L 214.05 551.08 L 213.72 550.27 L 213.76 549.45 L 213.89 548.63 L 213.74 547.82 L 214 547 L 212.3 547 L 212.55 547 L 212.55 547.82 L 212.35 548.63 L 212.03 549.45 L 212.6 550.27 L 212.3 551.08 L 212.3 550.77 L 211.62 551.15 L 210.94 551.18 L 210.26 551.01 L 209.58 550.8 L 208.89 551.08 L 208.8 551.08 L 208.84 550.27 L 208.59 549.45 L 208.98 548.63 L 208.77 547.82 L 208.89 547 L 207.2 547 L 207.23 547 L 207.07 547.82 L 207.37 548.63 L 206.99 549.45 L 206.97 550.27 L 207.2 551.08 L 207.2 551.17 L 206.52 551.36 L 205.84 551.03 L 205.17 551.36 L 204.49 551.12 L 203.81 551.08 L 204.04 551.08 L 203.74 550.27 L 203.54 549.45 L 203.95 548.63 L 203.96 547.82 L 203.81 547 L 202.1 547 L 201.82 547 L 201.96 547.82 L 201.92 548.63 L 201.84 549.45 L 202.43 550.27 L 202.1 551.08 L 202.1 551.38 L 201.42 551.09 L 200.75 550.94 L 200.07 551.03 L 199.39 551.21 L 198.71 551.08 L 198.57 551.08 L 198.49 550.27 L 198.66 549.45 L 198.63 548.63 L 198.49 547.82 L 198.71 547 L 197.01 547 L 196.78 547 L 197.34 547.82 L 196.75 548.63 L 197.32 549.45 L 197.22 550.27 L 197.01 551.08 L 197.01 551.04 L 196.33 551.38 L 195.65 550.99 L 194.97 551.2 L 194.29 550.79 L 193.61 551.08 L 193.28 551.08 L 193.37 550.27 L 193.28 549.45 L 193.79 548.63 L 193.64 547.82 L 193.61 547 L 193.61 547.32 L 192.77 547.07 L 191.92 546.83 L 191.08 546.92 L 190.23 546.89 L 189.38 547 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 566px; margin-left: 206px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="191" y="566.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 312.55 409 L 312.55 409.48 L 323.33 408.03 L 334.11 408.57 L 344.89 409.76 L 355.67 409.65 L 366.45 409 Q 378 409 378 420.55 L 378.58 420.55 L 377.67 430.66 L 378.4 440.77 L 378.11 450.89 L 377.35 461 L 377.12 471.11 L 377.65 481.22 L 378.27 491.33 L 378.48 501.44 L 378.37 511.56 L 377.61 521.67 L 378.32 531.78 L 377.06 541.89 L 377.13 552 L 378.8 562.11 L 377.67 572.23 L 378.73 582.34 L 378 592.45 Q 378 604 366.45 604 L 366.45 603.89 L 355.67 603.57 L 344.89 604.16 L 334.11 603.46 L 323.33 604.31 L 312.55 604 Q 301 604 301 592.45 L 301.8 592.45 L 300.74 582.34 L 301.85 572.23 L 300.46 562.11 L 301.25 552 L 300.28 541.89 L 301.28 531.78 L 301.33 521.67 L 300.82 511.56 L 300.14 501.44 L 301.33 491.33 L 301.98 481.22 L 300.59 471.11 L 300.37 461 L 300.03 450.89 L 301.46 440.77 L 300.09 430.66 L 301 420.55 Q 301 409 312.55 409 L 312.55 409 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <ellipse cx="339" cy="445.5" rx="25.5" ry="25.5" fill="#6d8764" stroke="#3a5431" pointer-events="all">
+     </ellipse>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 49px; height: 1px; padding-top: 446px; margin-left: 315px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS">哨兵</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="315" y="439" width="49" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <ellipse cx="339" cy="504.5" rx="25.5" ry="25.5" fill="#6d8764" stroke="#3a5431" pointer-events="all">
+     </ellipse>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 49px; height: 1px; padding-top: 505px; margin-left: 315px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS">哨兵</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="315" y="496.5" width="49" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <ellipse cx="339" cy="568.5" rx="25.5" ry="25.5" fill="#6d8764" stroke="#3a5431" pointer-events="all">
+     </ellipse>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 49px; height: 1px; padding-top: 569px; margin-left: 315px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS">哨兵</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="315" y="559" width="49" height="24"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 301 506.5 L 270.5 506.5 L 270.5 507.9 L 245.34 507.92" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 240.09 507.93 L 247.09 504.42 L 245.34 507.92 L 247.1 511.42 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <rect x="244" y="471" width="60" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 486px; margin-left: 245px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+           
+           
+           
+           监控状态
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="245" y="479.5" width="58" height="17"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 467.15 325 L 467.15 324.49 L 477.06 325.15 L 486.97 325.02 L 496.88 324.3 L 506.8 325.99 L 516.71 325.9 L 526.62 325.84 L 536.53 325.43 L 546.44 324.03 L 556.35 325.72 L 566.27 324.47 L 576.18 324.54 L 586.09 325.06 L 596 324.37 L 605.91 325.32 L 615.82 324.89 L 625.73 324.36 L 635.65 324.89 L 645.56 325.41 L 655.47 324.1 L 665.38 325.21 L 675.29 325.23 L 685.2 324.32 L 695.12 324.49 L 705.03 324.87 L 714.94 325.88 L 724.85 325 Q 770 325 770 370.15 L 769.26 370.15 L 769.57 380.18 L 769.59 390.22 L 770.15 400.25 L 769.8 410.28 L 769.37 420.32 L 770.55 430.35 L 769.3 440.38 L 769.47 450.42 L 770.16 460.45 L 770.61 470.48 L 770.19 480.52 L 770.37 490.55 L 769.17 500.58 L 769.88 510.62 L 770.02 520.65 L 770.53 530.68 L 770.01 540.72 L 769.07 550.75 L 769.98 560.78 L 770.75 570.82 L 770 580.85 Q 770 626 724.85 626 L 724.85 625.41 L 714.94 626.01 L 705.03 626.82 L 695.12 626.02 L 685.2 626.16 L 675.29 626.14 L 665.38 626.51 L 655.47 625.63 L 645.56 626.15 L 635.65 625.96 L 625.73 626.93 L 615.82 625.13 L 605.91 626.75 L 596 626.86 L 586.09 625.44 L 576.18 626.18 L 566.27 626.48 L 556.35 625.43 L 546.44 626.09 L 536.53 625.02 L 526.62 625.78 L 516.71 626.4 L 506.8 626.09 L 496.88 626.4 L 486.97 625.71 L 477.06 625.13 L 467.15 626 Q 422 626 422 580.85 L 421.47 580.85 L 422.2 570.82 L 421.45 560.78 L 422.82 550.75 L 421.83 540.72 L 422.03 530.68 L 422.79 520.65 L 422.27 510.62 L 421.69 500.58 L 422.67 490.55 L 422.08 480.52 L 422.75 470.48 L 422.13 460.45 L 422.84 450.42 L 421.82 440.38 L 422.56 430.35 L 422.01 420.32 L 422.39 410.28 L 422.95 400.25 L 422.12 390.22 L 422.8 380.18 L 422 370.15 Q 422 325 467.15 325 L 467.15 325 Z Z" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <rect x="539" y="332" width="125" height="30" fill="none" stroke="none" pointer-events="all">
+     </rect>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 123px; height: 1px; padding-top: 347px; margin-left: 540px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">Redis Cluster集群</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="540" y="339" width="123" height="20"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 598 413 L 518.55 468.49" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 514.25 471.49 L 517.98 464.61 L 518.55 468.49 L 521.99 470.35 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path d="M 560.6 369 L 560.6 368.24 L 571.29 369.37 L 581.97 368.07 L 592.66 369.03 L 603.34 369.48 L 614.03 369.44 L 624.71 369.07 L 635.4 369 Q 642 369 642 375.6 L 642.15 375.6 L 641.73 381.76 L 641.73 387.92 L 642.17 394.08 L 642.07 400.24 L 642 406.4 Q 642 413 635.4 413 L 635.4 413.98 L 624.71 412.53 L 614.03 413.74 L 603.34 413.98 L 592.66 412.33 L 581.97 412.78 L 571.29 412.67 L 560.6 413 Q 554 413 554 406.4 L 554.33 406.4 L 553.74 400.24 L 554.18 394.08 L 554.06 387.92 L 553.95 381.76 L 554 375.6 Q 554 369 560.6 369 L 560.6 369 Z Z" fill="#1ba1e2" stroke="#006eaf" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 86px; height: 1px; padding-top: 391px; margin-left: 555px;">
+         <div data-drawio-colors="color: #ffffff; " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(255, 255, 255); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+<font face="Comic Sans MS" style="font-size: 14px;">App</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="555" y="377" width="86" height="32"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="454.5" y="467.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 524px; margin-left: 484px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+<font face="Comic Sans MS">Master</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="463.5" y="524.5" width="41" height="30"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="568.34" y="467.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 524px; margin-left: 598px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+<font face="Comic Sans MS">Master</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="577.5" y="524.5" width="41" height="30"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 706 517 L 706 543 L 706 562.63" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 706 567.88 L 702.5 560.88 L 706 562.63 L 709.5 560.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.33" height="49" x="676.34" y="467.5">
+      <g fill="#ba141a">
+       <use>
+       </use>
+       <path d="M48.628 25.74c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453c-1.83-.75-1.83-1.965 0-2.714l20.316-8.324c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+       <path d="M48.628 17.313c1.83.75 1.83 1.965 0 2.714L28.312 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027c-1.83-.75-1.83-1.965 0-2.714L21.688 8.99c1.83-.75 4.795-.75 6.625 0l20.315 8.324z">
+       </path>
+       <use>
+       </use>
+      </g>
+      <g fill="#1e1e1e">
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+       <use opacity=".25">
+       </use>
+      </g>
+      <path d="M48.628 8.887c1.83.75 1.83 1.965 0 2.714l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6c-1.83-.75-1.83-1.965 0-2.714L21.688.563c1.83-.75 4.795-.75 6.625 0l20.315 8.324z" fill="#ba141a">
+      </path>
+      <path d="M18.74 11.813c-2.32 1.03-6.078 1.03-8.396 0s-2.32-2.703 0-3.735 6.078-1.03 8.396 0 2.32 2.704 0 3.735zm-1.573 2.657l11.898-1.418-3.188 5.292z" fill="#fff">
+      </path>
+      <g fill="#1e1e1e">
+       <path d="M42.926 9.974L35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+       <path d="M35.8 13.138l-7.115-3.165L35.8 6.81z" opacity=".25">
+       </path>
+      </g>
+      <path d="M21.66 2.552l3.495 1.425 4.314-.874-1.966 1.918 3.203 1.555-4.7-.24-2.335 1.836-.945-2.067-4.645-.42 4.126-1.038z" fill="#fff">
+      </path>
+      <defs>
+       <path d="M.01 31.77c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 28.453C.304 28.015-.14 27.42.04 26.85l-.03 4.92z">
+       </path>
+       <path d="M.01 23.344c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0l20.316-8.324c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45L28.313 28.35c-1.83.75-4.795.75-6.625 0L1.372 20.027C.304 19.59-.14 18.993.04 18.423l-.03 4.92z">
+       </path>
+       <path d="M.01 14.918c-.085.532.37 1.076 1.362 1.483l20.316 8.324c1.83.75 4.795.75 6.625 0L48.63 16.4c.993-.407 1.447-.95 1.362-1.483l.005-4.768c.062.522-.394 1.052-1.367 1.45l-20.316 8.324c-1.83.75-4.795.75-6.625 0L1.372 11.6C.304 11.163-.14 10.567.04 9.997l-.03 4.92z">
+       </path>
+      </defs>
+     </svg>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 524px; margin-left: 706px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+<font face="Comic Sans MS">Master</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="685.5" y="524.5" width="41" height="30"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 469.13 602 C 464.57 602 461.16 598.8 461.16 595.51 L 461.47 595.51 L 460.87 590.02 L 461.16 584.53 L 461.35 579.04 L 461.28 573.55 L 461.16 568.06 C 461.16 564.63 464.63 561.5 468.99 561.5 L 468.99 561.47 L 475.06 561.34 L 481.14 561.65 L 487.21 561.24 L 493.28 561.49 L 499.35 561.5 C 503.4 561.5 507.16 564.36 507.16 568.17 L 506.88 568.17 L 506.96 573.62 L 507.28 579.08 L 507.38 584.54 L 507.25 589.99 L 507.16 595.45 C 507.16 598.65 504.01 602 499.3 602 L 499.3 601.95 L 493.27 602.13 L 487.24 601.96 L 481.2 602.22 L 475.17 601.74 L 469.13 602 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 461.16 593.71 C 461.16 596.76 464.21 600.25 469.14 600.25 L 469.14 600.31 L 475.2 599.97 L 481.26 600.45 L 487.32 600.47 L 493.37 600.07 L 499.43 600.25 C 503.83 600.25 507.16 596.95 507.16 593.67 L 507.16 595.45 C 507.16 598.73 503.93 602 499.3 602 L 499.3 601.68 L 493.27 602.03 L 487.24 602.15 L 481.2 601.75 L 475.17 601.91 L 469.13 602 C 464.5 602 461.16 598.78 461.16 595.51 L 461.16 593.71 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="461.16" y="561.5" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 480.68 580.29 L 480.43 580.29 L 480.72 579.56 L 480.58 578.83 L 481.01 578.1 L 480.55 577.37 L 480.68 576.64 L 480.68 576.55 L 481.47 576.39 L 482.26 576.95 L 483.06 576.74 L 483.85 576.86 L 484.65 576.64 C 485.81 576.64 486.88 576.98 486.93 578.35 C 486.98 579.72 486.03 580.29 484.61 580.29 L 484.61 580.51 L 483.82 580.19 L 483.04 580.17 L 482.25 580 L 481.46 580.43 L 480.68 580.29 Z Z M 477.22 587.6 L 477.22 587.68 L 477.91 587.59 L 478.6 587.65 L 479.29 587.76 L 479.99 587.78 L 480.68 587.6 L 480.73 587.6 L 480.67 586.58 L 480.46 585.55 L 480.47 584.53 L 480.75 583.5 L 480.68 582.48 L 480.68 582.77 L 481.38 582.48 L 482.08 582.73 L 482.79 582.38 L 483.49 582.77 L 484.19 582.48 C 485.19 582.48 486.15 582.67 486.54 583.69 C 486.89 584.5 486.83 585.67 486.96 586.49 C 487.02 586.92 487.13 587.34 487.27 587.6 L 487.27 587.77 L 487.95 587.53 L 488.63 587.88 L 489.31 587.52 L 489.98 587.37 L 490.66 587.6 C 490.25 587.11 490.03 586.07 489.92 584.82 C 489.82 583.31 489.53 582.54 488.86 581.9 C 488.58 581.65 488.13 581.34 487.39 581.22 C 488.68 580.79 489.59 580.15 489.96 579.09 C 490.29 578.16 490.18 577.01 489.67 576.24 C 488.85 574.93 487.31 574.44 485.85 574.44 L 485.85 574.77 L 484.12 574.22 L 482.4 574.43 L 480.67 574.52 L 478.94 574.25 L 477.22 574.44 L 476.97 574.44 L 477.14 577.08 L 477.39 579.71 L 477.43 582.34 L 477.18 584.97 L 477.22 587.6 Z Z M 467.67 591.26 L 467.41 591.26 L 467.7 590.67 L 467.76 590.08 L 467.67 589.5 L 468 588.91 L 467.67 588.32 L 467.67 588.13 L 468.54 588.14 L 469.4 588.58 L 470.27 588 L 471.14 588.42 L 472 588.32 L 472 586.87 L 472 586.77 L 471.13 587.15 L 470.27 586.75 L 469.4 586.87 L 468.53 586.7 L 467.66 586.87 L 467.92 586.87 L 467.88 586.29 L 467.69 585.7 L 467.62 585.11 L 467.51 584.52 L 467.67 583.94 L 467.67 583.67 L 468.54 583.79 L 469.4 584.17 L 470.27 584.13 L 471.14 584.27 L 472 583.94 L 472 582.49 L 472 582.19 L 471.13 582.37 L 470.27 582.37 L 469.4 582.77 L 468.53 582.69 L 467.66 582.49 L 467.83 582.49 L 467.78 581.9 L 467.81 581.31 L 467.53 580.73 L 467.35 580.14 L 467.66 579.55 L 467.66 579.32 L 468.53 579.77 L 469.4 579.71 L 470.27 579.55 L 471.13 579.74 L 472 579.55 L 472 578.1 L 472 578.14 L 471.13 578.03 L 470.27 577.81 L 469.4 578.01 L 468.53 577.92 L 467.66 578.1 L 467.78 578.1 L 467.34 577.51 L 467.74 576.93 L 467.77 576.34 L 467.7 575.75 L 467.66 575.17 L 467.66 575.43 L 468.53 575.4 L 469.4 574.99 L 470.27 575.3 L 471.13 575 L 472 575.17 L 472 573.71 L 472 573.8 L 471.13 574.03 L 470.27 574.02 L 469.4 574.02 L 468.53 573.45 L 467.66 573.71 L 467.88 573.71 L 467.53 573.13 L 467.45 572.54 L 467.63 571.95 L 467.56 571.37 L 467.67 570.78 L 467.67 571.09 L 468.54 570.62 L 469.4 570.78 L 470.27 570.79 L 471.14 570.74 L 472 570.78 L 471.9 570.78 L 471.98 570.05 L 471.96 569.32 L 472.06 568.59 L 472.14 567.86 L 472 567.12 L 472 567.05 L 472.69 567.24 L 473.39 567.42 L 474.08 567.08 L 474.78 566.98 L 475.47 567.12 L 475.67 567.12 L 475.52 567.86 L 475.38 568.59 L 475.44 569.32 L 475.4 570.05 L 475.47 570.78 L 477.21 570.78 L 477.11 570.78 L 477.52 570.05 L 477.32 569.32 L 477.46 568.59 L 477.49 567.86 L 477.21 567.12 L 477.21 567.26 L 477.9 566.91 L 478.6 566.85 L 479.29 566.97 L 479.98 567.12 L 480.68 567.12 L 480.86 567.12 L 480.66 567.86 L 480.54 568.59 L 480.55 569.32 L 480.99 570.05 L 480.68 570.78 L 482.42 570.78 L 482.61 570.78 L 482.35 570.05 L 482.31 569.32 L 482.36 568.59 L 482.54 567.86 L 482.42 567.12 L 482.42 566.94 L 483.12 567.12 L 483.81 566.95 L 484.5 567.26 L 485.19 567.09 L 485.88 567.12 L 486.1 567.12 L 485.91 567.86 L 485.98 568.59 L 485.66 569.32 L 485.99 570.05 L 485.88 570.78 L 487.62 570.78 L 487.6 570.78 L 487.7 570.05 L 487.49 569.32 L 487.85 568.59 L 487.75 567.86 L 487.62 567.12 L 487.62 567.36 L 488.32 566.95 L 489.01 567.1 L 489.71 566.97 L 490.41 567.22 L 491.1 567.12 L 491.32 567.12 L 490.85 567.86 L 491.35 568.59 L 491.39 569.32 L 491.25 570.05 L 491.1 570.78 L 492.84 570.78 L 492.74 570.78 L 493.15 570.05 L 493.1 569.32 L 492.82 568.59 L 493.12 567.86 L 492.84 567.12 L 492.84 566.89 L 493.53 567.39 L 494.23 566.97 L 494.92 566.86 L 495.61 567.46 L 496.31 567.12 L 496.63 567.12 L 496.39 567.86 L 496.49 568.59 L 496.59 569.32 L 496.4 570.05 L 496.31 570.78 L 496.31 570.78 L 497.17 570.88 L 498.04 571.06 L 498.9 570.8 L 499.77 570.48 L 500.63 570.78 L 500.78 570.78 L 500.52 571.37 L 500.52 571.95 L 500.46 572.54 L 500.95 573.13 L 500.63 573.71 L 500.63 573.65 L 499.77 573.38 L 498.9 573.72 L 498.04 573.98 L 497.17 573.97 L 496.31 573.71 L 496.31 575.17 L 496.31 574.85 L 497.17 574.91 L 498.04 574.93 L 498.9 574.84 L 499.77 575.11 L 500.63 575.17 L 500.52 575.17 L 500.89 575.75 L 500.64 576.34 L 500.65 576.93 L 500.96 577.51 L 500.63 578.1 L 500.63 578.16 L 499.77 577.84 L 498.9 577.94 L 498.04 578.4 L 497.17 578.03 L 496.31 578.1 L 496.31 579.55 L 496.31 579.33 L 497.17 579.26 L 498.04 579.41 L 498.9 579.6 L 499.77 579.29 L 500.63 579.55 L 500.72 579.55 L 500.88 580.14 L 500.71 580.73 L 500.92 581.31 L 500.8 581.9 L 500.63 582.49 L 500.63 582.41 L 499.77 582.25 L 498.9 582.61 L 498.04 582.54 L 497.17 582.55 L 496.31 582.49 L 496.31 583.94 L 496.31 584.14 L 497.17 583.81 L 498.04 583.9 L 498.9 583.91 L 499.77 584.15 L 500.63 583.94 L 500.42 583.94 L 500.85 584.53 L 500.7 585.11 L 500.35 585.7 L 500.45 586.29 L 500.63 586.87 L 500.63 587.03 L 499.77 587.14 L 498.9 586.61 L 498.04 586.6 L 497.17 586.84 L 496.31 586.87 L 496.31 588.32 L 496.31 588.46 L 497.17 588.23 L 498.04 588.07 L 498.9 588.51 L 499.77 588.54 L 500.63 588.32 L 500.46 588.32 L 500.31 588.91 L 500.66 589.5 L 500.79 590.08 L 500.39 590.67 L 500.63 591.26 L 500.63 591.59 L 499.77 591.06 L 498.9 590.95 L 498.04 590.95 L 497.17 591.37 L 496.31 591.26 L 495.99 591.26 L 496.53 591.99 L 496.37 592.72 L 496.4 593.45 L 496.15 594.18 L 496.31 594.91 L 496.31 594.67 L 495.61 594.9 L 494.92 594.92 L 494.23 594.83 L 493.53 594.92 L 492.84 594.91 L 493.08 594.91 L 492.96 594.18 L 492.75 593.45 L 493.05 592.72 L 492.86 591.99 L 492.84 591.26 L 491.1 591.26 L 490.78 591.26 L 491.12 591.99 L 491.1 592.72 L 491.43 593.45 L 491.3 594.18 L 491.1 594.91 L 491.1 594.9 L 490.41 595.21 L 489.71 594.73 L 489.01 594.9 L 488.32 594.63 L 487.62 594.91 L 487.3 594.91 L 487.54 594.18 L 487.84 593.45 L 487.43 592.72 L 487.84 591.99 L 487.62 591.26 L 485.88 591.26 L 485.78 591.26 L 485.73 591.99 L 485.62 592.72 L 486.15 593.45 L 485.87 594.18 L 485.88 594.91 L 485.88 594.84 L 485.19 595 L 484.5 595.03 L 483.81 595.08 L 483.12 594.94 L 482.42 594.91 L 482.32 594.91 L 482.44 594.18 L 482.21 593.45 L 482.37 592.72 L 482.52 591.99 L 482.42 591.26 L 480.68 591.26 L 480.66 591.26 L 480.58 591.99 L 480.61 592.72 L 480.46 593.45 L 480.68 594.18 L 480.68 594.91 L 480.68 594.67 L 479.98 595.13 L 479.29 594.77 L 478.6 594.78 L 477.9 594.72 L 477.21 594.91 L 476.89 594.91 L 477.09 594.18 L 476.92 593.45 L 477.43 592.72 L 477.54 591.99 L 477.21 591.26 L 475.47 591.26 L 475.34 591.26 L 475.4 591.99 L 475.19 592.72 L 475.21 593.45 L 475.19 594.18 L 475.47 594.91 L 475.47 595.01 L 474.78 594.87 L 474.08 595.19 L 473.39 594.93 L 472.69 594.86 L 472 594.91 L 471.69 594.91 L 471.82 594.18 L 472.29 593.45 L 471.85 592.72 L 472.27 591.99 L 472 591.26 L 472 591.09 L 471.14 591.34 L 470.27 591.59 L 469.4 590.95 L 468.54 591.21 L 467.67 591.26 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 609px; margin-left: 484px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="469" y="609.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 582.98 606 C 578.42 606 575.01 602.8 575.01 599.51 L 575.22 599.51 L 574.78 594.02 L 574.93 588.53 L 574.85 583.04 L 575.3 577.55 L 575.01 572.06 C 575.01 568.63 578.48 565.5 582.84 565.5 L 582.84 565.83 L 588.91 565.26 L 594.99 565.72 L 601.06 565.37 L 607.13 565.44 L 613.2 565.5 C 617.25 565.5 621.01 568.36 621.01 572.17 L 620.73 572.17 L 620.9 577.62 L 621.09 583.08 L 620.99 588.54 L 621.31 593.99 L 621.01 599.45 C 621.01 602.65 617.86 606 613.15 606 L 613.15 606.09 L 607.12 605.7 L 601.09 605.9 L 595.05 606.26 L 589.02 606.18 L 582.98 606 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 575.01 597.71 C 575.01 600.76 578.06 604.25 582.99 604.25 L 582.99 604.5 L 589.05 604.35 L 595.11 604.01 L 601.17 604.49 L 607.22 604.37 L 613.28 604.25 C 617.68 604.25 621.01 600.95 621.01 597.67 L 621.01 599.45 C 621.01 602.73 617.78 606 613.15 606 L 613.15 606.3 L 607.12 606.32 L 601.09 605.71 L 595.05 606.1 L 589.02 605.74 L 582.98 606 C 578.35 606 575.01 602.78 575.01 599.51 L 575.01 597.71 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="575.01" y="565.5" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 594.53 584.29 L 594.82 584.29 L 594.42 583.56 L 594.8 582.83 L 594.82 582.1 L 594.24 581.37 L 594.53 580.64 L 594.53 580.48 L 595.32 580.81 L 596.11 580.94 L 596.91 580.42 L 597.7 580.35 L 598.5 580.64 C 599.66 580.64 600.73 580.98 600.78 582.35 C 600.83 583.72 599.88 584.29 598.46 584.29 L 598.46 584.16 L 597.67 584.17 L 596.89 584.44 L 596.1 584.24 L 595.31 584.34 L 594.53 584.29 Z Z M 591.07 591.6 L 591.07 591.87 L 591.76 591.56 L 592.45 591.3 L 593.14 591.3 L 593.84 591.82 L 594.53 591.6 L 594.34 591.6 L 594.76 590.58 L 594.27 589.55 L 594.83 588.53 L 594.26 587.5 L 594.53 586.48 L 594.53 586.72 L 595.23 586.64 L 595.93 586.69 L 596.64 586.35 L 597.34 586.29 L 598.04 586.48 C 599.04 586.48 600 586.67 600.39 587.69 C 600.74 588.5 600.68 589.67 600.81 590.49 C 600.87 590.92 600.98 591.34 601.12 591.6 L 601.12 591.65 L 601.8 591.48 L 602.48 591.86 L 603.16 591.58 L 603.83 591.41 L 604.51 591.6 C 604.1 591.11 603.88 590.07 603.77 588.82 C 603.67 587.31 603.38 586.54 602.71 585.9 C 602.43 585.65 601.98 585.34 601.24 585.22 C 602.53 584.79 603.44 584.15 603.81 583.09 C 604.14 582.16 604.03 581.01 603.52 580.24 C 602.7 578.93 601.16 578.44 599.7 578.44 L 599.7 578.61 L 597.97 578.28 L 596.25 578.21 L 594.52 578.25 L 592.79 578.51 L 591.07 578.44 L 590.89 578.44 L 591.38 581.08 L 590.92 583.71 L 591.39 586.34 L 591.11 588.97 L 591.07 591.6 Z Z M 581.52 595.26 L 581.48 595.26 L 581.61 594.67 L 581.21 594.08 L 581.84 593.5 L 581.64 592.91 L 581.52 592.32 L 581.52 592 L 582.39 592.29 L 583.25 592.65 L 584.12 592.36 L 584.99 592.17 L 585.85 592.32 L 585.85 590.87 L 585.85 591.18 L 584.98 590.78 L 584.12 590.89 L 583.25 591.17 L 582.38 590.72 L 581.51 590.87 L 581.38 590.87 L 581.36 590.28 L 581.68 589.7 L 581.34 589.11 L 581.58 588.53 L 581.52 587.94 L 581.52 587.68 L 582.39 588.03 L 583.25 587.76 L 584.12 587.68 L 584.99 588.16 L 585.85 587.94 L 585.85 586.49 L 585.85 586.37 L 584.98 586.23 L 584.12 586.32 L 583.25 586.52 L 582.38 586.26 L 581.51 586.49 L 581.23 586.49 L 581.68 585.9 L 581.55 585.31 L 581.45 584.73 L 581.45 584.14 L 581.51 583.55 L 581.51 583.74 L 582.38 583.8 L 583.25 583.38 L 584.12 583.86 L 584.98 583.47 L 585.85 583.55 L 585.85 582.1 L 585.85 582.32 L 584.98 581.91 L 584.12 581.97 L 583.25 582.09 L 582.38 582.05 L 581.51 582.1 L 581.3 582.1 L 581.32 581.51 L 581.33 580.93 L 581.73 580.34 L 581.7 579.75 L 581.51 579.17 L 581.51 579.18 L 582.38 579.2 L 583.25 579.28 L 584.12 578.84 L 584.98 578.96 L 585.85 579.17 L 585.85 577.71 L 585.85 577.71 L 584.98 577.38 L 584.12 577.97 L 583.25 577.74 L 582.38 578 L 581.51 577.71 L 581.24 577.71 L 581.77 577.13 L 581.47 576.54 L 581.4 575.95 L 581.36 575.37 L 581.52 574.78 L 581.52 574.61 L 582.39 574.86 L 583.25 574.53 L 584.12 574.86 L 584.99 574.72 L 585.85 574.78 L 586.03 574.78 L 585.86 574.05 L 585.82 573.32 L 585.96 572.59 L 585.52 571.86 L 585.85 571.12 L 585.85 571.06 L 586.54 571.1 L 587.24 570.88 L 587.93 571.13 L 588.63 571.26 L 589.32 571.12 L 589.46 571.12 L 589.59 571.86 L 589.43 572.59 L 589.65 573.32 L 589.62 574.05 L 589.32 574.78 L 591.06 574.78 L 591.3 574.78 L 590.99 574.05 L 590.76 573.32 L 590.78 572.59 L 590.78 571.86 L 591.06 571.12 L 591.06 570.97 L 591.75 570.86 L 592.45 570.86 L 593.14 570.9 L 593.83 570.83 L 594.53 571.12 L 594.6 571.12 L 594.41 571.86 L 594.45 572.59 L 594.23 573.32 L 594.7 574.05 L 594.53 574.78 L 596.27 574.78 L 596.49 574.78 L 595.98 574.05 L 596.52 573.32 L 596.32 572.59 L 596.45 571.86 L 596.27 571.12 L 596.27 571.01 L 596.97 571.36 L 597.66 571.09 L 598.35 570.8 L 599.04 570.94 L 599.73 571.12 L 599.69 571.12 L 599.42 571.86 L 599.87 572.59 L 599.81 573.32 L 600.03 574.05 L 599.73 574.78 L 601.47 574.78 L 601.25 574.78 L 601.34 574.05 L 601.36 573.32 L 601.65 572.59 L 601.79 571.86 L 601.47 571.12 L 601.47 571.28 L 602.17 571.03 L 602.86 570.87 L 603.56 571.08 L 604.26 571.38 L 604.95 571.12 L 605.23 571.12 L 605.17 571.86 L 604.75 572.59 L 604.72 573.32 L 604.99 574.05 L 604.95 574.78 L 606.69 574.78 L 606.54 574.78 L 606.4 574.05 L 606.66 573.32 L 606.45 572.59 L 606.72 571.86 L 606.69 571.12 L 606.69 570.8 L 607.38 571.35 L 608.08 570.81 L 608.77 570.96 L 609.46 571.39 L 610.16 571.12 L 610.45 571.12 L 609.94 571.86 L 610.29 572.59 L 610.47 573.32 L 610.32 574.05 L 610.16 574.78 L 610.16 574.53 L 611.02 574.78 L 611.89 575.01 L 612.75 574.46 L 613.62 574.72 L 614.48 574.78 L 614.48 574.78 L 614.68 575.37 L 614.62 575.95 L 614.41 576.54 L 614.37 577.13 L 614.48 577.71 L 614.48 577.77 L 613.62 577.79 L 612.75 577.97 L 611.89 577.72 L 611.02 577.88 L 610.16 577.71 L 610.16 579.17 L 610.16 579.33 L 611.02 579.13 L 611.89 579.46 L 612.75 579.02 L 613.62 578.86 L 614.48 579.17 L 614.8 579.17 L 614.27 579.75 L 614.65 580.34 L 614.61 580.93 L 614.19 581.51 L 614.48 582.1 L 614.48 582.14 L 613.62 582.43 L 612.75 581.99 L 611.89 582.06 L 611.02 581.91 L 610.16 582.1 L 610.16 583.55 L 610.16 583.7 L 611.02 583.52 L 611.89 583.25 L 612.75 583.74 L 613.62 583.36 L 614.48 583.55 L 614.52 583.55 L 614.33 584.14 L 614.5 584.73 L 614.67 585.31 L 614.46 585.9 L 614.48 586.49 L 614.48 586.57 L 613.62 586.74 L 612.75 586.49 L 611.89 586.62 L 611.02 586.77 L 610.16 586.49 L 610.16 587.94 L 610.16 587.62 L 611.02 587.91 L 611.89 588.2 L 612.75 588.05 L 613.62 587.99 L 614.48 587.94 L 614.32 587.94 L 614.61 588.53 L 614.56 589.11 L 614.21 589.7 L 614.8 590.29 L 614.48 590.87 L 614.48 590.99 L 613.62 590.84 L 612.75 590.72 L 611.89 591.16 L 611.02 591.17 L 610.16 590.87 L 610.16 592.32 L 610.16 592.03 L 611.02 592.39 L 611.89 592.12 L 612.75 592.36 L 613.62 592.11 L 614.48 592.32 L 614.29 592.32 L 614.52 592.91 L 614.19 593.5 L 614.81 594.08 L 614.27 594.67 L 614.48 595.26 L 614.48 595.57 L 613.62 595.32 L 612.75 594.96 L 611.89 595.46 L 611.02 595.57 L 610.16 595.26 L 610.32 595.26 L 610.05 595.99 L 609.87 596.72 L 610.26 597.45 L 609.87 598.18 L 610.16 598.91 L 610.16 599.15 L 609.46 598.61 L 608.77 599.08 L 608.08 598.61 L 607.38 599.2 L 606.69 598.91 L 607 598.91 L 606.56 598.18 L 607.02 597.45 L 606.97 596.72 L 606.42 595.99 L 606.69 595.26 L 604.95 595.26 L 605.13 595.26 L 605.18 595.99 L 604.64 596.72 L 605.11 597.45 L 604.87 598.18 L 604.95 598.91 L 604.95 599.18 L 604.26 598.75 L 603.56 598.72 L 602.86 598.65 L 602.17 598.83 L 601.47 598.91 L 601.57 598.91 L 601.18 598.18 L 601.75 597.45 L 601.74 596.72 L 601.49 595.99 L 601.47 595.26 L 599.73 595.26 L 600.02 595.26 L 599.83 595.99 L 599.82 596.72 L 599.98 597.45 L 599.46 598.18 L 599.73 598.91 L 599.73 598.74 L 599.04 598.9 L 598.35 598.93 L 597.66 598.98 L 596.97 599.06 L 596.27 598.91 L 596.14 598.91 L 596.56 598.18 L 596.36 597.45 L 596.31 596.72 L 595.96 595.99 L 596.27 595.26 L 594.53 595.26 L 594.38 595.26 L 594.66 595.99 L 594.46 596.72 L 594.84 597.45 L 594.71 598.18 L 594.53 598.91 L 594.53 598.82 L 593.83 598.79 L 593.14 598.61 L 592.45 599.11 L 591.75 599.21 L 591.06 598.91 L 591.12 598.91 L 590.73 598.18 L 591.36 597.45 L 591.35 596.72 L 591.07 595.99 L 591.06 595.26 L 589.32 595.26 L 589.61 595.26 L 589.33 595.99 L 589.49 596.72 L 589.22 597.45 L 589.16 598.18 L 589.32 598.91 L 589.32 599.02 L 588.63 598.65 L 587.93 599.21 L 587.24 598.91 L 586.54 598.8 L 585.85 598.91 L 586.1 598.91 L 585.7 598.18 L 585.69 597.45 L 585.65 596.72 L 585.87 595.99 L 585.85 595.26 L 585.85 595.41 L 584.99 595.08 L 584.12 595.2 L 583.25 595.55 L 582.39 594.93 L 581.52 595.26 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 613px; margin-left: 598px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="583" y="613.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path d="M 690.98 609.5 C 686.42 609.5 683.01 606.3 683.01 603.01 L 683.01 603.01 L 682.7 597.52 L 682.75 592.03 L 683.12 586.54 L 682.87 581.05 L 683.01 575.56 C 683.01 572.13 686.48 569 690.84 569 L 690.84 568.73 L 696.91 568.97 L 702.99 568.83 L 709.06 569.13 L 715.13 568.97 L 721.2 569 C 725.25 569 729.01 571.86 729.01 575.67 L 729.04 575.67 L 729.14 581.12 L 728.8 586.58 L 729 592.04 L 728.74 597.49 L 729.01 602.95 C 729.01 606.15 725.86 609.5 721.15 609.5 L 721.15 609.35 L 715.12 609.36 L 709.09 609.26 L 703.05 609.79 L 697.02 609.81 L 690.98 609.5 Z Z" fill="#2e73b8" stroke="none" pointer-events="all">
+     </path>
+     <path d="M 683.01 601.21 C 683.01 604.26 686.06 607.75 690.99 607.75 L 690.99 607.96 L 697.05 607.65 L 703.11 607.87 L 709.17 607.81 L 715.22 607.85 L 721.28 607.75 C 725.68 607.75 729.01 604.45 729.01 601.17 L 729.01 602.95 C 729.01 606.23 725.78 609.5 721.15 609.5 L 721.15 609.29 L 715.12 609.35 L 709.09 609.63 L 703.05 609.47 L 697.02 609.62 L 690.98 609.5 C 686.35 609.5 683.01 606.28 683.01 603.01 L 683.01 601.21 Z Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all">
+     </path>
+     <rect x="683.01" y="569" width="0" height="0" fill="none" stroke="rgb(0, 0, 0)" pointer-events="all">
+     </rect>
+     <path d="M 702.53 587.79 L 702.57 587.79 L 702.33 587.06 L 702.24 586.33 L 702.39 585.6 L 702.34 584.87 L 702.53 584.14 L 702.53 584.43 L 703.32 583.93 L 704.11 584.2 L 704.91 584.16 L 705.7 583.91 L 706.5 584.14 C 707.66 584.14 708.73 584.48 708.78 585.85 C 708.83 587.22 707.88 587.79 706.46 587.79 L 706.46 587.66 L 705.67 587.7 L 704.89 588.05 L 704.1 587.6 L 703.31 587.85 L 702.53 587.79 Z Z M 699.07 595.1 L 699.07 595.18 L 699.76 595.16 L 700.45 595.37 L 701.14 595.29 L 701.84 594.94 L 702.53 595.1 L 702.22 595.1 L 702.48 594.08 L 702.48 593.05 L 702.72 592.03 L 702.6 591 L 702.53 589.98 L 702.53 590.31 L 703.23 590.08 L 703.93 590.01 L 704.64 590.04 L 705.34 589.69 L 706.04 589.98 C 707.04 589.98 708 590.17 708.39 591.19 C 708.74 592 708.68 593.17 708.81 593.99 C 708.87 594.42 708.98 594.84 709.12 595.1 L 709.12 595.08 L 709.8 595.42 L 710.48 594.8 L 711.16 595.37 L 711.83 595.02 L 712.51 595.1 C 712.1 594.61 711.88 593.57 711.77 592.32 C 711.67 590.81 711.38 590.04 710.71 589.4 C 710.43 589.15 709.98 588.84 709.24 588.72 C 710.53 588.29 711.44 587.65 711.81 586.59 C 712.14 585.66 712.03 584.51 711.52 583.74 C 710.7 582.43 709.16 581.94 707.7 581.94 L 707.7 581.9 L 705.97 582.11 L 704.25 581.66 L 702.52 582.07 L 700.79 582.06 L 699.07 581.94 L 698.8 581.94 L 699.4 584.58 L 699.16 587.21 L 699.1 589.84 L 698.8 592.47 L 699.07 595.1 Z Z M 689.52 598.76 L 689.44 598.76 L 689.49 598.17 L 689.36 597.58 L 689.7 597 L 689.51 596.41 L 689.52 595.82 L 689.52 595.65 L 690.39 596.14 L 691.25 595.87 L 692.12 595.78 L 692.99 595.72 L 693.85 595.82 L 693.85 594.37 L 693.85 594.45 L 692.98 594.35 L 692.12 594.12 L 691.25 594.61 L 690.38 594.43 L 689.51 594.37 L 689.36 594.37 L 689.73 593.79 L 689.52 593.2 L 689.32 592.61 L 689.63 592.03 L 689.52 591.44 L 689.52 591.49 L 690.39 591.71 L 691.25 591.65 L 692.12 591.71 L 692.99 591.39 L 693.85 591.44 L 693.85 589.99 L 693.85 589.75 L 692.98 590.1 L 692.12 590.2 L 691.25 589.92 L 690.38 589.8 L 689.51 589.99 L 689.45 589.99 L 689.33 589.4 L 689.8 588.81 L 689.6 588.23 L 689.82 587.64 L 689.51 587.05 L 689.51 587.35 L 690.38 586.82 L 691.25 587.18 L 692.12 586.79 L 692.98 587.27 L 693.85 587.05 L 693.85 585.6 L 693.85 585.86 L 692.98 585.62 L 692.12 585.7 L 691.25 585.51 L 690.38 585.7 L 689.51 585.6 L 689.18 585.6 L 689.21 585.01 L 689.38 584.43 L 689.65 583.84 L 689.84 583.25 L 689.51 582.67 L 689.51 582.62 L 690.38 582.91 L 691.25 582.97 L 692.12 582.88 L 692.98 582.36 L 693.85 582.67 L 693.85 581.21 L 693.85 581.02 L 692.98 581.54 L 692.12 581.54 L 691.25 581.42 L 690.38 580.96 L 689.51 581.21 L 689.4 581.21 L 689.52 580.63 L 689.5 580.04 L 689.4 579.45 L 689.24 578.87 L 689.52 578.28 L 689.52 578.59 L 690.39 578.6 L 691.25 578.17 L 692.12 578.48 L 692.99 578.51 L 693.85 578.28 L 694.12 578.28 L 694.04 577.55 L 693.96 576.82 L 694.12 576.09 L 694.15 575.36 L 693.85 574.62 L 693.85 574.56 L 694.54 574.36 L 695.24 574.36 L 695.93 574.58 L 696.63 574.79 L 697.32 574.62 L 696.99 574.62 L 697.06 575.36 L 697.13 576.09 L 697.15 576.82 L 697.32 577.55 L 697.32 578.28 L 699.06 578.28 L 699.27 578.28 L 698.81 577.55 L 699.23 576.82 L 699.14 576.09 L 698.74 575.36 L 699.06 574.62 L 699.06 574.82 L 699.75 574.88 L 700.45 574.57 L 701.14 574.58 L 701.83 574.69 L 702.53 574.62 L 702.2 574.62 L 702.49 575.36 L 702.35 576.09 L 702.47 576.82 L 702.43 577.55 L 702.53 578.28 L 704.27 578.28 L 704.24 578.28 L 704.5 577.55 L 704.23 576.82 L 704.16 576.09 L 704.12 575.36 L 704.27 574.62 L 704.27 574.37 L 704.97 574.52 L 705.66 574.4 L 706.35 574.76 L 707.04 574.75 L 707.73 574.62 L 707.99 574.62 L 707.53 575.36 L 707.42 576.09 L 707.57 576.82 L 707.63 577.55 L 707.73 578.28 L 709.47 578.28 L 709.42 578.28 L 709.22 577.55 L 709.55 576.82 L 709.15 576.09 L 709.56 575.36 L 709.47 574.62 L 709.47 574.52 L 710.17 574.68 L 710.86 574.94 L 711.56 574.77 L 712.26 574.72 L 712.95 574.62 L 712.87 574.62 L 713.28 575.36 L 712.83 576.09 L 712.94 576.82 L 712.82 577.55 L 712.95 578.28 L 714.69 578.28 L 714.98 578.28 L 714.45 577.55 L 714.78 576.82 L 714.71 576.09 L 714.42 575.36 L 714.69 574.62 L 714.69 574.66 L 715.38 574.55 L 716.08 574.7 L 716.77 574.72 L 717.46 574.8 L 718.16 574.62 L 717.89 574.62 L 717.94 575.36 L 717.95 576.09 L 718.12 576.82 L 717.94 577.55 L 718.16 578.28 L 718.16 578 L 719.02 578.46 L 719.89 578.31 L 720.75 578.33 L 721.62 578.26 L 722.48 578.28 L 722.54 578.28 L 722.58 578.87 L 722.19 579.45 L 722.43 580.04 L 722.35 580.63 L 722.48 581.21 L 722.48 581.39 L 721.62 581.33 L 720.75 580.97 L 719.89 581.18 L 719.02 581.01 L 718.16 581.21 L 718.16 582.67 L 718.16 582.4 L 719.02 582.38 L 719.89 582.89 L 720.75 582.45 L 721.62 582.75 L 722.48 582.67 L 722.72 582.67 L 722.66 583.25 L 722.58 583.84 L 722.28 584.43 L 722.72 585.01 L 722.48 585.6 L 722.48 585.37 L 721.62 585.55 L 720.75 585.56 L 719.89 585.58 L 719.02 585.43 L 718.16 585.6 L 718.16 587.05 L 718.16 587.23 L 719.02 586.88 L 719.89 586.81 L 720.75 587.34 L 721.62 587.37 L 722.48 587.05 L 722.29 587.05 L 722.51 587.64 L 722.38 588.23 L 722.71 588.81 L 722.74 589.4 L 722.48 589.99 L 722.48 590.26 L 721.62 590.01 L 720.75 590.29 L 719.89 590.14 L 719.02 589.88 L 718.16 589.99 L 718.16 591.44 L 718.16 591.57 L 719.02 591.72 L 719.89 591.13 L 720.75 591.45 L 721.62 591.53 L 722.48 591.44 L 722.19 591.44 L 722.41 592.03 L 722.81 592.61 L 722.4 593.2 L 722.44 593.79 L 722.48 594.37 L 722.48 594.3 L 721.62 594.09 L 720.75 594.28 L 719.89 594.48 L 719.02 594.16 L 718.16 594.37 L 718.16 595.82 L 718.16 595.58 L 719.02 595.56 L 719.89 595.91 L 720.75 596.14 L 721.62 596.08 L 722.48 595.82 L 722.53 595.82 L 722.5 596.41 L 722.77 597 L 722.77 597.58 L 722.71 598.17 L 722.48 598.76 L 722.48 598.97 L 721.62 598.79 L 720.75 599.05 L 719.89 598.89 L 719.02 598.69 L 718.16 598.76 L 717.89 598.76 L 718.38 599.49 L 718.15 600.22 L 718.4 600.95 L 718.29 601.68 L 718.16 602.41 L 718.16 602.71 L 717.46 602.45 L 716.77 602.22 L 716.08 602.2 L 715.38 602.62 L 714.69 602.41 L 714.54 602.41 L 714.87 601.68 L 714.61 600.95 L 714.77 600.22 L 714.76 599.49 L 714.69 598.76 L 712.95 598.76 L 712.65 598.76 L 712.67 599.49 L 712.66 600.22 L 712.76 600.95 L 712.7 601.68 L 712.95 602.41 L 712.95 602.24 L 712.26 602.18 L 711.56 602.62 L 710.86 602.62 L 710.17 602.14 L 709.47 602.41 L 709.24 602.41 L 709.58 601.68 L 709.76 600.95 L 709.46 600.22 L 709.48 599.49 L 709.47 598.76 L 707.73 598.76 L 707.52 598.76 L 707.74 599.49 L 707.99 600.22 L 707.53 600.95 L 707.53 601.68 L 707.73 602.41 L 707.73 602.59 L 707.04 602.31 L 706.35 602.46 L 705.66 602.39 L 704.97 602.62 L 704.27 602.41 L 704.47 602.41 L 704 601.68 L 704.35 600.95 L 704.06 600.22 L 704.58 599.49 L 704.27 598.76 L 702.53 598.76 L 702.29 598.76 L 702.52 599.49 L 702.65 600.22 L 702.69 600.95 L 702.43 601.68 L 702.53 602.41 L 702.53 602.74 L 701.83 602.12 L 701.14 602.35 L 700.45 602.26 L 699.75 602.23 L 699.06 602.41 L 699.05 602.41 L 699.3 601.68 L 699.2 600.95 L 699.04 600.22 L 699.17 599.49 L 699.06 598.76 L 697.32 598.76 L 697.01 598.76 L 697.18 599.49 L 697.57 600.22 L 697.24 600.95 L 697.07 601.68 L 697.32 602.41 L 697.32 602.3 L 696.63 602.57 L 695.93 602.15 L 695.24 602.46 L 694.54 602.74 L 693.85 602.41 L 693.8 602.41 L 693.8 601.68 L 693.57 600.95 L 693.98 600.22 L 693.52 599.49 L 693.85 598.76 L 693.85 598.96 L 692.99 598.85 L 692.12 598.85 L 691.25 598.59 L 690.39 599.06 L 689.52 598.76 Z Z" fill="#ffffff" stroke="none" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <g transform="translate(-0.5 -0.5)">
+      <switch>
+       <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 617px; margin-left: 706px;">
+         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
+          <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: nowrap;">
+<font face="Comic Sans MS">Slave</font>
+          </div>
+         </div>
+        </div>
+       </foreignObject>
+       <image x="691" y="617.5" width="30" height="36"/>
+      </switch>
+     </g>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 484.2 517 L 484.2 539.3 L 484.17 555.13" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 484.16 560.38 L 480.67 553.38 L 484.17 555.13 L 487.67 553.39 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 598 517 L 598 541.3 L 598.01 559.13" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 598.01 564.38 L 594.51 557.38 L 598.01 559.13 L 601.51 557.38 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 598 413 L 598 463.64" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 598 468.89 L 594.5 461.89 L 598 463.64 L 601.5 461.89 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+    <g>
+     <path stroke-dasharray="8" class="ge-export-svg-flow-animation" d="M 598 413 L 701.14 465.13" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke">
+     </path>
+     <path d="M 705.82 467.5 L 698 467.46 L 701.14 465.13 L 701.16 461.21 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all">
+     </path>
+    </g>
+   </g>
+  </svg>
