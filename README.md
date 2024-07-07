@@ -7,8 +7,35 @@
 
 ### 前端笔记
 
-[fineui详解](/前端笔记/fineui详解.md)
+#### 前端框架
 
-[JavaScript学习总结](/前端笔记/JavaScript学习总结.md)
+[fineui详解](/前端笔记/前端框架/fineui详解.md)
+
+#### JavaScript基础学习
+
+[JavaScript学习总结](/前端笔记/JavaScript基础学习/JavaScript学习总结.md)
 
 ### 后端笔记
+
+#### Java基础
+
+#### JVM
+
+#### 多线程
+
+#### Spring
+
+#### Spring MVC
+
+#### Spring Boot
+
+#### Spring Cloud
+
+#### Redis
+
+[Redis 高可用篇](/后端笔记/redis/Redis 高可用篇.md)
+
+#### 代码习惯积累
+
+#### 代码与业务场景
+
