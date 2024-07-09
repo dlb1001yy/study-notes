@@ -31,7 +31,7 @@
 
 #### Spring Boot
 
-- [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/SpringBoot/SpringBoot集成Druid监控慢SQL的详细过程.md)
+- [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.md)
 
 #### Spring Cloud
 
