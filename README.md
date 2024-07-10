@@ -32,12 +32,15 @@
 #### Spring Boot
 
 - [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.md)
+- [SpringBoot简单介绍分库分表](/后端笔记/springboot/SpringBoot简单介绍分库分表.md)
 
 #### Spring Cloud
 
 #### Redis
 
 - [Redis高可用篇](/后端笔记/redis/Redis高可用篇.md)
+
+#### Mysql
 
 #### 代码习惯积累
 
