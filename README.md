@@ -44,7 +44,7 @@
 
 - [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.md)
 - [SpringBoot简单介绍分库分表](/后端笔记/springboot/SpringBoot简单介绍分库分表.md)
-- [如何做到无感刷新token](/后端笔记/SpringBoot/如何做到无感刷新token.md)
+- [如何做到无感刷新token](/后端笔记/springboot/如何做到无感刷新token.md)
 
 #### Spring Cloud
 
