@@ -147,7 +147,7 @@ git reset --soft 1a900ac29eba73ce817bf959f82ffcb0bfa38f75
 
 此时的 HEAD 到了 a，而 b、c 的修改内容都回到了暂存区。
 
-![图片](https://mmbiz.qpic.cn/mmbiz/nDMNE6lrvW68Oia91x5oib039hSqIO3a9ibsn1MHq0uKfvglu53OIricvrxoN0fxSZ1N7pP8SVvqgdFHowItjGgXmQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/45.png)
 
 ## cherry-pick
 
