@@ -63,7 +63,7 @@
 mkdir WebApp
 cd WebApp
 git init 本地初始化
-touch README
+# touch README
 git add README 添加文件
 git commit -m 'first commit'
 git remote add origin git@github.com:daixu/WebApp.git
