@@ -97,4 +97,5 @@
 - [docker常用命令讲解](/工具笔记/docker/docker常用命令讲解.md)
 - [Docker常用软件的安装](/工具笔记/docker/Docker常用软件的安装.md)
 - [Docker可视化界面portainer的安装与使用](/工具笔记/docker/Docker可视化界面portainer的安装与使用.md)
+- [Docker企业级容器镜像仓库HarBor的搭建与配置](/工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.md)
 
