@@ -1,6 +1,6 @@
 ## 一、前言
 
-  在[上一篇文章](https://juejin.cn/post/7154437479955693598)中已经介绍了 [docker](https://link.juejin.cn/?target=https%3A%2F%2Fwww.docker.com%2F) 相关的概念以及 docker 的安装, 下面正式进入的 docker 常用命令的讲解。docker 分为客户端和服务端两部分，docker 为客户端调用的命令， 本文着重介绍客户端的用法。
+  介绍了 [docker](https://link.juejin.cn/?target=https%3A%2F%2Fwww.docker.com%2F) 相关的概念以及 docker 的安装, 下面正式进入的 docker 常用命令的讲解。docker 分为客户端和服务端两部分，docker 为客户端调用的命令， 本文着重介绍客户端的用法。
 
 ## 二、Docker 常用命令讲解
 
@@ -8,8 +8,8 @@
 
 #### 1.1、docker 启动与停止
 
-```arduino
-arduino复制代码//启动docker
+```shell
+//启动docker
 systemctl start docker
 
 //停止docker
@@ -24,39 +24,37 @@ systemctl enable docker
 
 #### 1.2、查看 docker 状态
 
-```lua
-lua
-复制代码systemctl status docker
+```shell
+systemctl status docker
 ```
 
 #### 1.3、查看 docker 版本信息
 
-```
-复制代码docker version
+```shell
+docker version
 ```
 
 #### 1.4、查看 docker 概要信息
 
-```
-复制代码docker info
+```shell
+docker info
 ```
 
 #### 1.5、查看 docker 帮助文档
 
-```bash
-bash
-复制代码docker --help
+```shell
+docker --help
 ```
 
 ### 2、镜像相关命令
 
 #### 2.1、查看本地主机上的镜像
 
-```
-复制代码docker images
+```shell
+docker images
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/a4225c49dc8b4a7ebbaaf0506034fdd4~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a4225c49dc8b4a7ebbaaf0506034fdd4~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 `REPOSITORY`：镜像的仓库源，即镜像名称
 
 `TAG`：镜像版本标签，即版本号
@@ -72,12 +70,11 @@ bash
 
 #### 2.2、查看 docker images 镜像命令的帮助文档
 
-```bash
-bash
-复制代码docker images --help
+```shell
+docker images --help
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/6afd5836eef44a19b7a4d345624b300e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6afd5836eef44a19b7a4d345624b300e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 **docker images 相关命令的主要用法为：** `docker images [OPTIONS] [REPOSITORY[:TAG]]`，即 docker images [docker 镜像命令选项] [镜像名称 [: 版本号]]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker images 镜像命令选项有：
@@ -92,8 +89,8 @@ bash
 
 **docker images 常用命令：**
 
-```arduino
-arduino复制代码//查看镜像
+```shell
+//查看镜像
 docker images
 
 //查看所有镜像(包含中间镜像层)
@@ -108,12 +105,11 @@ docker images -aq
 
 #### 2.3、查找 docker 镜像
 
-```sql
-sql
-复制代码docker search 镜像名称
+```shell
+docker search 镜像名称
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/357f3d9a86854d3aa19c405d626a604e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/357f3d9a86854d3aa19c405d626a604e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 `NAME`：仓库名称
 
 `DESCRIPTION`：镜像描述
@@ -126,12 +122,11 @@ sql
 
 #### 2.4、查看 docker search 镜像命令的帮助文档
 
-```sql
-sql
-复制代码docker search --help
+```shell
+docker search --help
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/c100d3f9d62d443f9aed9a3711bf3d1d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c100d3f9d62d443f9aed9a3711bf3d1d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 **docker search 相关命令的主要用法为：** `docker search [OPTIONS] TERM`，即 docker search [docker 镜像命令选项] 镜像，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker search 镜像命令选项有：
@@ -142,8 +137,8 @@ sql
 
 **docker search 常用命令：**
 
-```scss
-scss复制代码//查询镜像
+```shell
+//查询镜像
 docker search 镜像名称
 
 例如：docker search tomcat  //查询tomcat镜像
@@ -161,17 +156,16 @@ docker search --limit n 镜像名称
 
 #### 2.5、拉取 docker 镜像
 
-```css
-css
-复制代码docker pull 镜像名称[:版本号]
+```shell
+docker pull 镜像名称[:版本号]
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/27c839793e3a49d9aed425af16bf89f8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/27c839793e3a49d9aed425af16bf89f8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 2.5、删除 docker 镜像
 
-```scss
-scss复制代码//删除单个镜像
+```shell
+//删除单个镜像
 docker rmi 镜像ID/镜像名称[:版本号]
 
 //-f:表示强制删除，强制删除单个镜像
@@ -184,27 +178,25 @@ docker rmi [-f] 镜像1ID/镜像1名称[:版本号] 镜像2ID/镜像2名称[:版
 docker rmi [-f] $(docker images -aq)
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/bf0c4d659fe8488cb1815fffb54474db~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bf0c4d659fe8488cb1815fffb54474db~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 2.6、获取 docker 镜像元信息
 
-```css
-css
-复制代码docker inspect 镜像ID/镜像名称[:版本号]
+```shell
+docker inspect 镜像ID/镜像名称[:版本号]
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/215c2042ba5a4f6bafbab9dcf686b08c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/215c2042ba5a4f6bafbab9dcf686b08c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 ### 3、容器相关命令
 
 #### 3.1、查看 docker run 容器命令的帮助文档
 
-```arduino
-arduino
-复制代码docker run --help
+```shell
+docker run --help
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/abaadd314a6b42adb3f54bf61e78faf5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/abaadd314a6b42adb3f54bf61e78faf5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 **docker run 相关命令的主要用法为：** `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`，即 docker run [docker 容器命令选项] 镜像 [命令] [参数]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker run 容器命令选项有：
@@ -222,14 +214,14 @@ arduino
   `rw读写模式`：表示宿主机能对数据卷进行读取和更改，容器也能对其进行读取和更改。
 `ro表示只读`：表示宿主机能对数据卷进行读取和更改，容器只能对其进行读取不能更改。
 
-```
+```shell
 --name`：为创建的容器指定一个名称，格式为：`--name=容器名称
 ```
 
 #### 3.2、创建并运行容器
 
-```ruby
-ruby复制代码//以交互模式运行容器
+```shell
+//以交互模式运行容器
 docker run -it -v 宿主机目录/文件的绝对路径:容器内目录/文件的绝对路径[:rw/ro] -p 主机端口:容器端口 --name=容器名称 镜像ID/镜像名称[:版本号]
 
 //以后台方式运行容器 (推荐)
@@ -237,19 +229,18 @@ docker run -d -v 宿主机目录/文件的绝对路径:容器内目录/文件的
 ```
 
 **注意：这里启动容器时，没有挂载容器数据卷，一般建议挂载容器数据卷，实现数据持久化操作**
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/eb35f1cb72764b08ba77fc8fa626ef67~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/eb35f1cb72764b08ba77fc8fa626ef67~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 **在浏览器中，输入你的 Linux 系统的 ip 地址: 主机 (宿主机) 端口，即可访问**
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/262c8225cd10444e950e3fb549e09bb2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/262c8225cd10444e950e3fb549e09bb2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 3.3、查看 docker ps 容器命令的帮助文档
 
-```bash
-bash
-复制代码docker ps --help
+```shell
+docker ps --help
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/2041e07b386e4bb3a738e7231953637b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2041e07b386e4bb3a738e7231953637b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 **docker ps 相关命令的主要用法为：** `docker ps [OPTIONS]`，即 docker ps [docker 容器命令选项]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker ps 容器命令选项有：
@@ -266,8 +257,8 @@ bash
 
 **docker ps 常用命令：**
 
-```arduino
-arduino复制代码//查看当前运行的容器
+```shell
+//查看当前运行的容器
 docker ps
 
 //查看所有容器 (运行和停止的)
@@ -288,11 +279,11 @@ docker ps -aq
 
 #### 3.4、列出当前所有正在运行的容器
 
-```
-复制代码docker ps
+```shell
+docker ps
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/3393dceb47384a58a0681987582b7af5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3393dceb47384a58a0681987582b7af5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 `CONTAINER ID`：容器 ID
 
 `IMAGE`：镜像
@@ -309,8 +300,8 @@ docker ps -aq
 
 #### 3.5、容器启动与停止
 
-```arduino
-arduino复制代码//启动容器
+```shell
+//启动容器
 docker start 容器ID/容器名称
 
 //重启容器
@@ -325,8 +316,8 @@ docker kill 容器ID/容器名称
 
 #### 3.6、删除容器
 
-```bash
-bash复制代码//删除已停止的容器
+```shell
+//删除已停止的容器
 docker rm 容器ID/容器名称
 
 //-f:表示强制删除，删除正在运行的容器
@@ -336,29 +327,28 @@ docker rm -f 容器ID/容器名称
 docker rm -f $(docker ps -qa)
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/e05dfa2095294c2d99c2113596cd09a5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e05dfa2095294c2d99c2113596cd09a5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 3.7、查看容器内部运行的进程
 
-```css
-css
-复制代码docker top 容器ID/容器名称
+```shell
+docker top 容器ID/容器名称
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/47d6e392cc7f40ba9494066291bf3cc5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/47d6e392cc7f40ba9494066291bf3cc5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 3.8、查看容器内部元信息
 
-```
-复制代码docker inspect 容器ID/容器名称
+```shell
+docker inspect 容器ID/容器名称
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/003f910abc7a4d5596a39f1911134d2a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/003f910abc7a4d5596a39f1911134d2a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 #### 3.9、进入正在运行的容器内并以命令行交互
 
-```bash
-bash复制代码//以exec方式进入到容器
+```shell
+//以exec方式进入到容器
 docker exec -it 容器ID/容器名称 /bin/bash 或 /bin/sh
 
 //以attach方式进入到容器
@@ -377,8 +367,8 @@ exec 与 attach 的区别：
 
 **上面说过，可以使用命令进入到正在运行的容器内，那么该如何退出容器呢？请使用以下命令：**
 
-```less
-less复制代码//退出并停止容器
+```shell
+//退出并停止容器
 exit
 
 //退出但容器不停止
@@ -387,8 +377,8 @@ ctrl + p + q
 
 #### 3.11、文件拷贝
 
-```arduino
-arduino复制代码//从容器内拷贝文件到宿主机
+```shell
+//从容器内拷贝文件到宿主机
 docker cp 容器ID/容器名称:容器内目录/文件的绝对路径 宿主机目录/文件的绝对路径
 
 //从宿主机中拷贝文件到容器内
@@ -397,12 +387,11 @@ docker cp 宿主机目录/文件的绝对路径 容器ID/容器名称:容器内�
 
 #### 3.12、查看 docker logs 容器命令的帮助文档
 
-```bash
-bash
-复制代码docker logs --help
+```shell
+docker logs --help
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/c0b70b94c96f4974a56e3213bcdd9a3f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c0b70b94c96f4974a56e3213bcdd9a3f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 **docker logs 相关命令的主要用法为：** `docker logs [OPTIONS]`CONTAINER，即 docker ps [docker 容器命令选项] 容器，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker logs 容器命令选项有：
@@ -415,8 +404,8 @@ bash
 
 **docker logs 常用命令：**
 
-```scss
-scss复制代码//查看容器日志并显示时间戳
+```shell
+//查看容器日志并显示时间戳
 docker logs -t 容器ID/容器名称
 
 //持续输出容器日志
@@ -428,10 +417,8 @@ docker logs --tail n 容器ID/容器名称
 
 #### 3.13、查看容器日志
 
-```
-复制代码docker logs -f -t 容器ID/容器名称
+```shell
+docker logs -f -t 容器ID/容器名称
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/6a89ba15ad18483ea0443f899da253b8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
-
-> 本文由 [简悦 SimpRead](https://link.juejin.cn/?target=http%3A%2F%2Fksria.com%2Fsimpread%2F) 转码， 原文地址 [blog.csdn.net](https://link.juejin.cn/?target=https%3A%2F%2Fblog.csdn.net%2Fqq_39135287%2Farticle%2Fdetails%2F102955902)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6a89ba15ad18483ea0443f899da253b8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)

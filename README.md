@@ -94,5 +94,7 @@
 - [本地镜像推送到阿里云和下载镜像到本地](/工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.md)
 - [Docker-compose简介与安装](/工具笔记/docker/Docker-compose简介与安装.md)
 - [docker-compose配置文件与常用命令讲解](/工具笔记/docker/docker-compose配置文件与常用命令讲解.md)
-- 
+- [docker常用命令讲解](/工具笔记/docker/docker常用命令讲解.md)
+- [Docker常用软件的安装](/工具笔记/docker/Docker常用软件的安装.md)
+- [Docker可视化界面portainer的安装与使用](/工具笔记/docker/Docker可视化界面portainer的安装与使用.md)
 
