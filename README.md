@@ -48,6 +48,10 @@
 
 #### Spring Cloud
 
+#### MyBatis
+
+- [把MyBatis替换成MyBatis-Plus出事了](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.md)
+
 #### Redis
 
 - [Redis高可用篇](/后端笔记/redis/Redis高可用篇.md)
