@@ -14,7 +14,7 @@
 
 　　先准备一张表 tbl_order ，然后初始化 2 条数据
 
-![img](https://img2024.cnblogs.com/blog/747662/202402/747662-20240222101019744-1964200206.png)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222101019744-1964200206.png)
 
 　　为了简化演示，我就直接用 Mybatis-Plus 搭建一个示例 demo ，以此来模拟下 "小伙" 替换的过程
 
