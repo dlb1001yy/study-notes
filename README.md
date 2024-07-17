@@ -35,6 +35,7 @@
 #### 多线程
 
 - [深度解析CompletableFuture](/后端笔记/多线程/深度解析CompletableFuture.md)
+- [线程池中线程异常后是销毁还是复用](/后端笔记/多线程/线程池中线程异常后是销毁还是复用.md)
 
 #### Spring
 
