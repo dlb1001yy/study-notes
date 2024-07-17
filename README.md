@@ -88,6 +88,7 @@
 - [git不同场景使用的命令](/工具笔记/git/git不同场景使用的命令.md)
 - [git命令收集](/工具笔记/git/git命令收集.md)
 - [git问题收集](/工具笔记/git/git问题收集.md)
+- [你合并代码用merge还是用rebase](/工具笔记/git/你合并代码用merge还是用rebase.md)
 
 #### docker
 
