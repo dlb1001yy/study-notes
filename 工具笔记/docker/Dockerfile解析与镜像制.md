@@ -12,7 +12,7 @@
 
 ### 2、Dockerfile 构建三步骤
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/1426dea8a8f2421190f52ac87aedac73~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1426dea8a8f2421190f52ac87aedac73~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 1. 编写 Dockerfile 文件
 2. 通过 docker build 生成镜像文件
@@ -23,7 +23,7 @@
 DockerHub 上 centos 的 Dockerfile 如下所示：
 
 ```ini
-ini复制代码FROM scratch   ## 所有镜像文件的祖先类
+FROM scratch   ## 所有镜像文件的祖先类
 ADD centos-7-docker.tar.xz /
  
 LABEL org.label-schema.schema-version="1.0" \
@@ -61,14 +61,14 @@ CMD ["/bin/bash"]
 - `Docker容器`则是软件的运行态
 
 Dockerfile 面向开发，Docker 镜像成为交付标准，Docker 容器则涉及部署与运维，三者缺一不可，合力充当 Docker 体系的基石。
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/357b30415ac44e16afbf39dbd02dd6c2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/357b30415ac44e16afbf39dbd02dd6c2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 ### 6、Dockerfile 保留字讲解
 
 `FROM`：基础镜像，当前镜像是基于哪个镜像的，必须为 Dockerfile 的第一个指令
 
 ```css
-css复制代码格式：
+格式：
 　　FROM image
 　　FROM image[:tag]
 示例：
@@ -80,7 +80,7 @@ css复制代码格式：
 `MAINTAINER`：镜像维护者的姓名和邮箱地址 (`已过时，推荐使用LABEL`)
 
 ```css
-css复制代码格式：
+格式：
 　　MAINTAINER name<email>
 示例：
    MAINTAINER Jasper Wu
@@ -90,7 +90,7 @@ css复制代码格式：
 `LABEL`：为镜像指定标签
 
 ```ini
-ini复制代码格式：
+格式：
 　　LABEL key1=value1 key2=value2...  #可以设置多个标签，每个标签为一个"key=value"的键值对，如果key中包含空格，可以使用\来进行转义，也可以通过""来进行标示；另外，反斜线\也可以用于续行
 示例：
    LABEL "maintainer"="Jasper Wu"
@@ -99,7 +99,7 @@ ini复制代码格式：
 `RUN`：容器构建时需要运行的指令
 
 ```css
-css复制代码RUN用于在镜像容器中执行指令，其有以下两种指令执行方式：
+RUN用于在镜像容器中执行指令，其有以下两种指令执行方式：
 
 shell执行
 格式：
@@ -119,7 +119,7 @@ exec执行
 `EXPOSE`：指定当前容器与外界交互的端口
 
 ```bash
-bash复制代码格式：
+格式：
     EXPOSE port [port...]
 示例：
     EXPOSE 80 443
@@ -132,7 +132,7 @@ bash复制代码格式：
 `WORKDIR`：创建容器后终端默认登录进来的工作目录，一个落脚点
 
 ```bash
-bash复制代码格式：
+格式：
     WORKDIR /path/to/workdir
 示例：
     WORKDIR /a  (这时工作目录为/a)
@@ -143,7 +143,7 @@ bash复制代码格式：
 `ENV`：用来在构建镜像过程中设置环境变量
 
 ```bash
-bash复制代码格式：
+格式：
     ENV key value  #key之后的所有内容均会被视为其value的组成部分，因此，一次只能设置一个变量
     ENV key1=value1 key2=value2...  #可以设置多个变量，每个变量为一个"key=value"的键值对，如果key中包含空格，可以使用\来进行转义，也可以通过""来进行标示；另外，反斜线\也可以用于续行
 示例：
@@ -155,7 +155,7 @@ bash复制代码格式：
 `ADD`：将本地文件添加到容器中，会自动处理`url网络资源`和 解压`tar类型文件`(网络压缩资源不会被解压)
 
 ```sql
-sql复制代码格式：
+格式：
     ADD src...dest
     ADD ["src",... "dest"] 用于支持包含空格的路径
 示例：
@@ -169,7 +169,7 @@ sql复制代码格式：
 `VOLUME`：容器数据卷，用于数据保存和持久化工作
 
 ```css
-css复制代码格式：
+格式：
     VOLUME ["/path/to/dir"]
 示例：
     VOLUME ["/data"]
@@ -185,7 +185,7 @@ css复制代码格式：
 `CMD`：指定一个容器启动时要运行的指令。Dockerfile 中可以有多个 CMD 指令，`但只有最后一个生效`，CMD 会被 docker run 之后的参数给替换
 
 ```objectivec
-objectivec复制代码格式：
+格式：
     CMD ["executable","param1","param2"] (执行可执行文件，优先)
     CMD ["param1","param2"] (设置了ENTRYPOINT，则直接调用ENTRYPOINT添加参数)
     CMD command param1 param2 (执行shell内部命令)
@@ -199,7 +199,7 @@ objectivec复制代码格式：
 `ENTRYPOINT`：指定一个容器启动时要运行的指令。ENTRYPOINT 的目的和 CMD 一样，都是在指定容器启动程序及参数，不同点是 docker run 之后的参数会被当做参数传递给 ENTRYPOINT，形成新的命令组合
 
 ```scss
-scss复制代码格式：
+格式：
     ENTRYPOINT ["executable", "param1", "param2"] (可执行文件, 优先)
     ENTRYPOINT command param1 param2 (shell内部命令)
 示例：
@@ -211,7 +211,7 @@ scss复制代码格式：
 `ONBUILD`：当构建一个被继承的 Dockerfile 时，该指令将被运行，即父镜像在被子继承后，父镜像的 onbuild 将会被触发
 
 ```bash
-bash复制代码格式：
+格式：
 　　ONBUILD [INSTRUCTION]
 示例：
 　　ONBUILD RUN /usr/local/bin/python-build --dir /app/src
@@ -222,7 +222,7 @@ bash复制代码格式：
 `USER`：指定容器运行时的用户名或 UID，后续的 RUN 也会使用指定用户。使用 USER 指定用户时，可以使用用户名、UID 或 GID，或是两者的组合。当服务不需要管理员权限时，可以通过该命令指定运行用户。并且可以在之前创建所需要的用户
 
 ```sql
-sql复制代码格式:
+格式:
 　　USER user
 　　USER user:group
 　　USER uid
@@ -238,7 +238,7 @@ sql复制代码格式:
 案例：编写一个 Nginx 的 Dockerfile
 
 ```bash
-bash复制代码# This my first nginx Dockerfile
+# This my first nginx Dockerfile
 # Version 1.0
 
 # Base images 基础镜像
@@ -280,8 +280,7 @@ CMD ["nginx"]
 ### 方式一：通过 Dockerfile 使用 docker build 指令生成镜像
 
 ```bash
-bash
-复制代码docker build -f 宿主机中Dockerfile文件的绝对路径 -t 新镜像名称[:版本号] 宿主机资源文件路径/.
+docker build -f 宿主机中Dockerfile文件的绝对路径 -t 新镜像名称[:版本号] 宿主机资源文件路径/.
 ```
 
 `宿主机资源文件路径`：指的是 Dockerfile 文件中使用 ADD 或者 COPY 指令添加的宿主机资源文件路径，例如：上文 Dockerfile 文件中的`ADD nginx-1.8.0.tar.gz /usr/local/`命令，则`宿主机资源文件路径`指的是`nginx-1.8.0.tar.gz`资源文件在宿主机中的路径
@@ -293,42 +292,38 @@ bash
 ### 方式二：通过使用 docker commit 指令生成镜像
 
 ```ini
-ini
-复制代码docker commit -m="提交的描述信息" -a="作者" 容器ID/容器名称 要创建的目标镜像名[:版本号]
+docker commit -m="提交的描述信息" -a="作者" 容器ID/容器名称 要创建的目标镜像名[:版本号]
 ```
 
 案例：自定义生成一个无文档的 tomcat 镜像
 
 1、从阿里云上下拉一个 tomcat 镜像并运行
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/b1c1da10c6c0404c9584fa11081fb58d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b1c1da10c6c0404c9584fa11081fb58d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 2、浏览器访问 tomcat 和 Documenttation (tomcat 文档页面)
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/c75ba99a927046b39926376c820cdb21~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/9c3cf32703cc4fbc9808d2e5963d725b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c75ba99a927046b39926376c820cdb21~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9c3cf32703cc4fbc9808d2e5963d725b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 3、进入到 tomcat 容器内，并删除 webapps 目录下的 docs 目录，再次访问 Documenttation (tomcat 文档页面)
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/4a50dfc181214e38b9d9f758fc95db28~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4a50dfc181214e38b9d9f758fc95db28~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 可以看到此时访问 Documenttation (tomcat 文档页面)，出现 404
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/02c19a7d45764c8fbadcacabcb3345b9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/02c19a7d45764c8fbadcacabcb3345b9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 4、以此容器，执行 docker commit 指令，生成自定义无文档的 tomcat 镜像
 
 ```ini
-ini
-复制代码docker commit -m="tomcat without docs" -a="lemon_bin" mytomcat new-tomcat
+docker commit -m="tomcat without docs" -a="lemon_bin" mytomcat new-tomcat
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/f6f2ee3f13874c9fbf429b4376d87961~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f6f2ee3f13874c9fbf429b4376d87961~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 5、运行我们自定义的 new-tomcat 镜像，并访问 Documenttation (tomcat 文档页面)
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/aca82af96a554746bbec71970ce523d9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/aca82af96a554746bbec71970ce523d9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 可以看到 Documenttation (tomcat 文档页面) 已经不存在了，自定义无文档的 tomcat 镜像就做好了
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/f595eb7275f54707b3465c717865f34d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f595eb7275f54707b3465c717865f34d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 **慎用 docker commit**
 
     使用 docker commit 命令虽然可以比较直观的帮助理解镜像分层存储的概念，但是实际环境中并不会这样使用。因为使用 docker commit 意味着所有对镜像的操作都是`黑箱操作`，生成的镜像也被称为`黑箱镜像`，换句话说，就是除了制作镜像的人知道执行过什么命令、怎么生成的镜像，别人根本无从得知。而且，即使是这个制作镜像的人，过一段时间后也无法记清具体在操作的。虽然 docker diff 或许可以告诉得到一些线索，但是远远不到可以确保生成一致镜像的地步。这种黑箱镜像的维护工作是非常痛苦的。而且，`镜像所使用的分层存储，除当前层外，之前的每一层都是不会发生改变，换句话说，任何修改的结果仅仅是在当前层进行标记、添加、修改，而不会改动上一层`。如果使用 docker commit 制作镜像，以及后期修改的话，每一次修改都会让镜像更加臃肿一次，所删除的上一层的东西并不会丢失，会一直如影随形的跟着这个镜像，即使根本无法访问到。这会让镜像更加臃肿。
-
-> 本文由 [简悦 SimpRead](https://link.juejin.cn/?target=http%3A%2F%2Fksria.com%2Fsimpread%2F) 转码， 原文地址 [blog.csdn.net](https://link.juejin.cn/?target=https%3A%2F%2Fblog.csdn.net%2Fqq_39135287%2Farticle%2Fdetails%2F102992260)
