@@ -54,7 +54,7 @@
 ## 四、Docker VS VMware
 
   VM 是一个运行在宿主机之上的完整的操作系统，VM 运行自身操作系统会占用较多的 CPU、内存、硬盘资源。Docker 不同于 VM，只包含应用程序以及依赖库，基于 libcontainer 运行在宿主机上，并处于一个隔离的环境中，这使得 Docker 更加轻量高效，启动容器只需几秒钟之内完成。由于 Docker 轻量、资源占用少，使得 Docker 可以轻易的应用到构建标准化的应用中。
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/ae3c6813fedd4d99be330abacf67c111~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ae3c6813fedd4d99be330abacf67c111~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
 ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7599f8b3a7b343d686c81f7d19d2e3f4~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
 
