@@ -136,3 +136,7 @@
 
 - [详解python中常用配置的读取方法](/其他语言笔记/python/详解python中常用配置的读取方法.md)
 - [Python向Excel写入内容的常用方法大全](/其他语言笔记/python/Python向Excel写入内容的常用方法大全.md)
+
+#### shell
+
+- [18个工作中常用Shell脚本](/其他语言笔记/shell/18个工作中常用Shell脚本.md)
