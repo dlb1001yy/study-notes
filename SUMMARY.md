@@ -58,11 +58,8 @@
 
 - MyBatis
 
-  
     - [把MyBatis替换成MyBatis-Plus出事了](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.md)
-    
-    - [把MyBatis替换成MyBatis-Plus出事了(后续补充)](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了(后续补充).md)
-
+    - [把MyBatis替换成MyBatis-Plus出事了后续补充](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.md)
 
 
 - Redis
