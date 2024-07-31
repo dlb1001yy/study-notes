@@ -1,0 +1,1786 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>详解python中常用配置的读取方法 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="Python向Excel写入内容的常用方法大全.html" />
+    
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                <a href="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.4" data-path="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                <a href="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="../../后端笔记/springboot/springboot问题收集.html">
+            
+                <a href="../../后端笔记/springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../../后端笔记/springcloud/API网关详解.html">
+            
+                <a href="../../后端笔记/springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../../后端笔记/redis/Redis高可用篇.html">
+            
+                <a href="../../后端笔记/redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                <a href="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                <a href="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.4" data-path="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                <a href="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                <a href="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                <a href="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../../工具笔记/git/git命令收集.html">
+            
+                <a href="../../工具笔记/git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../../工具笔记/git/git问题收集.html">
+            
+                <a href="../../工具笔记/git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                <a href="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                <a href="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.9" data-path="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                <a href="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter active" data-level="12.1.1" data-path="详解python中常用配置的读取方法.html">
+            
+                <a href="详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >详解python中常用配置的读取方法</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="&#x8BE6;&#x89E3;python&#x4E2D;&#x5E38;&#x7528;&#x914D;&#x7F6E;&#x7684;&#x8BFB;&#x53D6;&#x65B9;&#x6CD5;">&#x8BE6;&#x89E3;python&#x4E2D;&#x5E38;&#x7528;&#x914D;&#x7F6E;&#x7684;&#x8BFB;&#x53D6;&#x65B9;&#x6CD5;</h1>
+<p>&#x5E38;&#x89C1;&#x7684;&#x5E94;&#x7528;&#x914D;&#x7F6E;&#x65B9;&#x5F0F;&#x6709;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x548C;&#x914D;&#x7F6E;&#x6587;&#x4EF6;,&#x5BF9;&#x4E8E;&#x5FAE;&#x670D;&#x52A1;&#x5E94;&#x7528;,&#x8FD8;&#x4F1A;&#x4ECE;&#x914D;&#x7F6E;&#x4E2D;&#x5FC3;&#x52A0;&#x8F7D;&#x914D;&#x7F6E;,&#x672C;&#x6587;&#x4E3B;&#x8981;&#x4ECB;&#x7ECD;&#x4E86;&#x4ECE;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x3001;.env&#x6587;&#x4EF6;&#x3001;.ini&#x6587;&#x4EF6;&#x3001;.yaml&#x6587;&#x4EF6;&#x7B49;&#x6587;&#x4EF6;&#x7684;&#x8BFB;&#x53D6;&#x914D;&#x7F6E;,&#x9700;&#x8981;&#x7684;&#x53EF;&#x4EE5;&#x53C2;&#x8003;&#x4E0B;</p>
+<h2 id="&#x524D;&#x8A00;">&#x524D;&#x8A00;</h2>
+<p>&#x5E38;&#x89C1;&#x7684;&#x5E94;&#x7528;&#x914D;&#x7F6E;&#x65B9;&#x5F0F;&#x6709;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x548C;&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#xFF0C;&#x5BF9;&#x4E8E;&#x5FAE;&#x670D;&#x52A1;&#x5E94;&#x7528;&#xFF0C;&#x8FD8;&#x4F1A;&#x4ECE;&#x914D;&#x7F6E;&#x4E2D;&#x5FC3;&#x52A0;&#x8F7D;&#x914D;&#x7F6E;&#xFF0C;&#x6BD4;&#x5982;nacos&#x3001;etcd&#x7B49;&#xFF0C;&#x6709;&#x7684;&#x5E94;&#x7528;&#x8FD8;&#x4F1A;&#x628A;&#x90E8;&#x5206;&#x914D;&#x7F6E;&#x5199;&#x5728;&#x6570;&#x636E;&#x5E93;&#x4E2D;&#x3002;&#x6B64;&#x5904;&#x4E3B;&#x8981;&#x8BB0;&#x5F55;&#x4ECE;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x3001;<code>.env</code>&#x6587;&#x4EF6;&#x3001;<code>.ini</code>&#x6587;&#x4EF6;&#x3001;<code>.yaml</code>&#x6587;&#x4EF6;&#x3001;<code>.toml</code>&#x6587;&#x4EF6;&#x3001;<code>.json</code>&#x6587;&#x4EF6;&#x8BFB;&#x53D6;&#x914D;&#x7F6E;&#x3002;</p>
+<h2 id="ini&#x6587;&#x4EF6;">ini&#x6587;&#x4EF6;</h2>
+<p><code>ini</code>&#x6587;&#x4EF6;&#x683C;&#x5F0F;&#x4E00;&#x822C;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-ini"><span class="hljs-section">[mysql]</span>
+<span class="hljs-attr">type</span> = <span class="hljs-string">&quot;mysql&quot;</span>
+<span class="hljs-attr">host</span> = <span class="hljs-string">&quot;127.0.0.1&quot;</span>
+<span class="hljs-attr">port</span> = <span class="hljs-number">3306</span>
+<span class="hljs-attr">username</span> = <span class="hljs-string">&quot;root&quot;</span>
+<span class="hljs-attr">password</span> = <span class="hljs-string">&quot;123456&quot;</span>
+<span class="hljs-attr">dbname</span> = <span class="hljs-string">&quot;test&quot;</span>
+<span class="hljs-section">
+[redis]</span>
+<span class="hljs-attr">host</span> = <span class="hljs-string">&quot;127.0.0.1&quot;</span>
+<span class="hljs-attr">port</span> = <span class="hljs-number">6379</span>
+<span class="hljs-attr">password</span> = <span class="hljs-string">&quot;123456&quot;</span>
+<span class="hljs-attr">db</span> = <span class="hljs-string">&quot;5&quot;</span>
+</code></pre>
+<p>&#x4F7F;&#x7528;python&#x6807;&#x51C6;&#x5E93;&#x4E2D;&#x7684;<code>configparser</code>&#x53EF;&#x4EE5;&#x8BFB;&#x53D6;ini&#x6587;&#x4EF6;&#x3002;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> configparser
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_ini</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/app.ini&quot;</span>)</span>:</span>
+    <span class="hljs-string">&quot;&quot;&quot;
+    Read configuration from ini file.
+    :param filename: filename of the ini file
+    &quot;&quot;&quot;</span>
+    config = configparser.ConfigParser()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+    config.read(filename, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>)
+    <span class="hljs-keyword">return</span> config
+</code></pre>
+<p>config&#x7C7B;&#x578B;&#x4E3A;<code>configparser.ConfigParser</code>&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x5982;&#x4E0B;&#x65B9;&#x5F0F;&#x8BFB;&#x53D6;</p>
+<pre><code class="lang-python">config = read_ini(<span class="hljs-string">&quot;conf/app.ini&quot;</span>)
+
+<span class="hljs-keyword">for</span> section <span class="hljs-keyword">in</span> config.sections():
+    <span class="hljs-keyword">for</span> k,v <span class="hljs-keyword">in</span> config.items(section):
+        print(f<span class="hljs-string">&quot;{section}.{k}: {v}&quot;</span>)
+</code></pre>
+<p>&#x8BFB;&#x53D6;&#x8F93;&#x51FA;&#x793A;&#x4F8B;</p>
+<blockquote>
+<p>mysql.type: &quot;mysql&quot;
+mysql.host: &quot;127.0.0.1&quot;
+mysql.port: 3306
+mysql.username: &quot;root&quot;
+mysql.password: &quot;123456&quot;
+mysql.dbname: &quot;test&quot;
+redis.host: &quot;127.0.0.1&quot;
+redis.port: 6379
+redis.password: &quot;123456&quot;
+redis.db: &quot;5&quot;</p>
+</blockquote>
+<h2 id="yaml&#x6587;&#x4EF6;">yaml&#x6587;&#x4EF6;</h2>
+<p>yaml&#x6587;&#x4EF6;&#x5185;&#x5BB9;&#x793A;&#x4F8B;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-python">database:
+  mysql:
+    host: <span class="hljs-string">&quot;127.0.0.1&quot;</span>
+    port: <span class="hljs-number">3306</span>
+    user: <span class="hljs-string">&quot;root&quot;</span>
+    password: <span class="hljs-string">&quot;123456&quot;</span>
+    dbname: <span class="hljs-string">&quot;test&quot;</span>
+  redis:
+    host: 
+      - <span class="hljs-string">&quot;192.168.0.10&quot;</span>
+      - <span class="hljs-string">&quot;192.168.0.11&quot;</span>
+    port: <span class="hljs-number">6379</span>
+    password: <span class="hljs-string">&quot;123456&quot;</span>
+    db: <span class="hljs-string">&quot;5&quot;</span>
+
+log:
+  directory: <span class="hljs-string">&quot;logs&quot;</span>
+  level: <span class="hljs-string">&quot;debug&quot;</span>
+  maxsize: <span class="hljs-number">100</span>
+  maxage: <span class="hljs-number">30</span>
+  maxbackups: <span class="hljs-number">30</span>
+  compress: true
+</code></pre>
+<p>&#x8BFB;&#x53D6;yaml&#x6587;&#x4EF6;&#x9700;&#x8981;&#x5B89;&#x88C5;<code>pyyaml</code></p>
+<pre><code class="lang-python">pip install pyyaml
+</code></pre>
+<p>&#x8BFB;&#x53D6;yaml&#x6587;&#x4EF6;&#x7684;&#x793A;&#x4F8B;&#x4EE3;&#x7801;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> yaml
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_yaml</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/app.yaml&quot;</span>)</span>:</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+    <span class="hljs-keyword">with</span> open(filename, <span class="hljs-string">&quot;r&quot;</span>, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> f:
+        config = yaml.safe_load(f.read())
+        <span class="hljs-keyword">return</span> config
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">&quot;__main__&quot;</span>:
+    config = read_yaml(<span class="hljs-string">&quot;conf/app.yaml&quot;</span>)
+    print(type(config))
+    print(config)
+</code></pre>
+<p>&#x6267;&#x884C;&#x8F93;&#x51FA;&#xFF0C;&#x53EF;&#x4EE5;&#x770B;&#x5230;<code>config</code>&#x662F;&#x4E2A;&#x5B57;&#x5178;&#x7C7B;&#x578B;&#xFF0C;&#x901A;&#x8FC7;key&#x5C31;&#x53EF;&#x4EE5;&#x8BBF;&#x95EE;&#x5230;</p>
+<blockquote>
+<p><class 'dict'="">
+{&apos;database&apos;: {&apos;mysql&apos;: {&apos;host&apos;: &apos;127.0.0.1&apos;, &apos;port&apos;: 3306, &apos;user&apos;: &apos;root&apos;, &apos;password&apos;: &apos;123456&apos;, &apos;dbname&apos;: &apos;test&apos;}, &apos;redis&apos;: {&apos;host&apos;: [&apos;192.168.0.10&apos;, &apos;192.168.0.11&apos;], &apos;port&apos;: 6379, &apos;password&apos;: &apos;123456&apos;, &apos;db&apos;: &apos;5&apos;}}, &apos;log&apos;: {&apos;directory&apos;: &apos;logs&apos;, &apos;level&apos;: &apos;debug&apos;, &apos;maxsize&apos;: 100, &apos;maxage&apos;: 30, &apos;maxbackups&apos;: 30, &apos;compress&apos;: True}}</class></p>
+</blockquote>
+<h2 id="toml&#x6587;&#x4EF6;">toml&#x6587;&#x4EF6;</h2>
+<p>toml&#x6587;&#x4EF6;&#x6BD4;&#x8F83;&#x50CF;yaml&#xFF0C;&#x4F46;&#x662F;&#x4E0D;&#x8981;&#x6C42;&#x7F29;&#x8FDB;&#x683C;&#x5F0F;&#x3002;&#x5982;&#x679C;&#x6BD4;&#x8F83;&#x8BA8;&#x538C;yaml&#x7684;&#x7F29;&#x8FDB;&#x95EE;&#x9898;&#xFF0C;&#x90A3;&#x4E48;&#x53EF;&#x4EE5;&#x8003;&#x8651;&#x4E0B;&#x4F7F;&#x7528;toml&#x3002;&#x4E00;&#x4E2A;&#x7B80;&#x5355;&#x7684;toml&#x6587;&#x4EF6;&#x793A;&#x4F8B;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-toml"><span class="hljs-section">[database]</span>
+<span class="hljs-attr">dbtype</span> = <span class="hljs-string">&quot;mysql&quot;</span>
+<span class="hljs-section">
+[database.mysql]</span>
+<span class="hljs-attr">host</span> = <span class="hljs-string">&quot;127.0.0.1&quot;</span>
+<span class="hljs-attr">port</span> = <span class="hljs-number">3306</span>
+<span class="hljs-attr">user</span> = <span class="hljs-string">&quot;root&quot;</span>
+<span class="hljs-attr">password</span> = <span class="hljs-string">&quot;123456&quot;</span>
+<span class="hljs-attr">dbname</span> = <span class="hljs-string">&quot;test&quot;</span>
+<span class="hljs-section">
+[database.redis]</span>
+<span class="hljs-attr">host</span> = [<span class="hljs-string">&quot;192.168.0.10&quot;</span>, <span class="hljs-string">&quot;192.168.0.11&quot;</span>]
+<span class="hljs-attr">port</span> = <span class="hljs-number">6379</span>
+<span class="hljs-attr">password</span> = <span class="hljs-string">&quot;123456&quot;</span>
+<span class="hljs-attr">db</span> = <span class="hljs-string">&quot;5&quot;</span>
+<span class="hljs-section">
+[log]</span>
+<span class="hljs-attr">directory</span> = <span class="hljs-string">&quot;logs&quot;</span>
+<span class="hljs-attr">level</span> = <span class="hljs-string">&quot;debug&quot;</span>
+</code></pre>
+<p>&#x5982;&#x679C;python&#x7248;&#x672C;&#x9AD8;&#x4E8E;3.11&#xFF0C;&#x5176;&#x6807;&#x51C6;&#x5E93;<code>tomllib</code>&#x5C31;&#x53EF;&#x4EE5;&#x8BFB;&#x53D6;toml&#x6587;&#x4EF6;&#x3002;&#x8BFB;&#x53D6;toml&#x6587;&#x4EF6;&#x7684;&#x7B2C;&#x4E09;&#x65B9;&#x5E93;&#x4E5F;&#x6709;&#x5F88;&#x591A;&#xFF0C;&#x4E2A;&#x4EBA;&#x4E00;&#x822C;&#x4F7F;&#x7528;<code>toml</code></p>
+<pre><code class="lang-python">pip install toml
+</code></pre>
+<p>&#x8BFB;&#x53D6;toml&#x6587;&#x4EF6;&#x7684;&#x793A;&#x4F8B;&#x4EE3;&#x7801;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> tomllib <span class="hljs-comment"># python version &gt;= 3.11</span>
+<span class="hljs-keyword">import</span> toml
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_toml_1</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/app.toml&quot;</span>)</span>:</span>
+    <span class="hljs-string">&quot;&quot;&quot; 
+    Read configuration from toml file using tomllib that is python standard package.
+    Python version &gt;= 3.11
+    &quot;&quot;&quot;</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+    <span class="hljs-keyword">with</span> open(filename, <span class="hljs-string">&quot;rb&quot;</span>) <span class="hljs-keyword">as</span> f:
+        config = tomllib.load(f)
+        <span class="hljs-keyword">return</span> config
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_toml_2</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/app.toml&quot;</span>)</span>:</span>
+    <span class="hljs-string">&quot;&quot;&quot;
+    Read configuration from toml file using toml package.
+    &quot;&quot;&quot;</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+
+    <span class="hljs-keyword">with</span> open(filename, <span class="hljs-string">&quot;r&quot;</span> ,encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> f:
+        config = toml.load(f)
+        <span class="hljs-keyword">return</span> config
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">&quot;__main__&quot;</span>:
+    config = read_toml_1(<span class="hljs-string">&quot;conf/app.yaml&quot;</span>)
+    <span class="hljs-comment"># config = read_toml_2(&quot;conf/app.yaml&quot;)</span>
+    print(type(config))
+    print(config)
+</code></pre>
+<p>&#x6267;&#x884C;&#x8F93;&#x51FA;&#xFF0C;&#x65E0;&#x8BBA;&#x4F7F;&#x7528;<code>tomllib</code>&#x6216;<code>toml</code>&#xFF0C;&#x8FD4;&#x56DE;&#x7684;&#x90FD;&#x662F;dict&#x7C7B;&#x578B;&#xFF0C;&#x90FD;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x4F7F;&#x7528;key&#x8BBF;&#x95EE;&#x3002;</p>
+<blockquote>
+<p><class 'dict'="">
+{&apos;database&apos;: {&apos;mysql&apos;: {&apos;host&apos;: &apos;127.0.0.1&apos;, &apos;port&apos;: 3306, &apos;user&apos;: &apos;root&apos;, &apos;password&apos;: &apos;123456&apos;, &apos;dbname&apos;: &apos;test&apos;}, &apos;redis&apos;: {&apos;host&apos;: [&apos;192.168.0.10&apos;, &apos;192.168.0.11&apos;], &apos;port&apos;: 6379, &apos;password&apos;: &apos;123456&apos;, &apos;db&apos;: &apos;5&apos;}}, &apos;log&apos;: {&apos;directory&apos;: &apos;logs&apos;, &apos;level&apos;: &apos;debug&apos;, &apos;maxsize&apos;: 100, &apos;maxage&apos;: 30, &apos;maxbackups&apos;: 30, &apos;compress&apos;: True}}</class></p>
+</blockquote>
+<h2 id="json&#x6587;&#x4EF6;">json&#x6587;&#x4EF6;</h2>
+<p>&#x4F7F;&#x7528;&#x6807;&#x51C6;&#x5E93;<code>json</code>&#x5373;&#x53EF;&#x8BFB;&#x53D6;json&#x6587;&#x4EF6;&#xFF0C;json&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-json">{
+    <span class="hljs-string">&quot;database&quot;</span>: {
+        <span class="hljs-string">&quot;mysql&quot;</span>: {
+            <span class="hljs-string">&quot;host&quot;</span>: <span class="hljs-string">&quot;127.0.0.1&quot;</span>,
+            <span class="hljs-string">&quot;port&quot;</span>: <span class="hljs-number">3306</span>,
+            <span class="hljs-string">&quot;user&quot;</span>: <span class="hljs-string">&quot;root&quot;</span>,
+            <span class="hljs-string">&quot;password&quot;</span>: <span class="hljs-string">&quot;123456&quot;</span>,
+            <span class="hljs-string">&quot;dbname&quot;</span>: <span class="hljs-string">&quot;test&quot;</span>
+        },
+        <span class="hljs-string">&quot;redis&quot;</span>: {
+            <span class="hljs-string">&quot;host&quot;</span>: [
+                <span class="hljs-string">&quot;192.168.0.10&quot;</span>,
+                <span class="hljs-string">&quot;192.168.0.11&quot;</span>
+            ],
+            <span class="hljs-string">&quot;port&quot;</span>: <span class="hljs-number">6379</span>,
+            <span class="hljs-string">&quot;password&quot;</span>: <span class="hljs-string">&quot;123456&quot;</span>,
+            <span class="hljs-string">&quot;db&quot;</span>: <span class="hljs-string">&quot;5&quot;</span> 
+        }
+    },
+    <span class="hljs-string">&quot;log&quot;</span>: {
+        <span class="hljs-string">&quot;level&quot;</span>: <span class="hljs-string">&quot;debug&quot;</span>,
+        <span class="hljs-string">&quot;dir&quot;</span>: <span class="hljs-string">&quot;logs&quot;</span>
+    }
+}
+</code></pre>
+<p>&#x89E3;&#x6790;&#x7684;&#x793A;&#x4F8B;&#x4EE3;&#x7801;&#x5982;&#x4E0B;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_json</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/app.json&quot;</span>)</span> -&gt; dict:</span>
+    <span class="hljs-string">&quot;&quot;&quot;
+    Read configuration from json file using json package.
+    &quot;&quot;&quot;</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+    <span class="hljs-keyword">with</span> open(filename, <span class="hljs-string">&quot;r&quot;</span>, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> f:
+        config = json.load(f)
+        <span class="hljs-keyword">return</span> config
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">&quot;__main__&quot;</span>:
+    config = read_json(<span class="hljs-string">&quot;conf/app.yaml&quot;</span>)
+    print(type(config))
+    print(config)
+</code></pre>
+<p>&#x6267;&#x884C;&#x8F93;&#x51FA;</p>
+<blockquote>
+<p><class 'dict'="">
+{&apos;database&apos;: {&apos;mysql&apos;: {&apos;host&apos;: &apos;127.0.0.1&apos;, &apos;port&apos;: 3306, &apos;user&apos;: &apos;root&apos;, &apos;password&apos;: &apos;123456&apos;, &apos;dbname&apos;: &apos;test&apos;}, &apos;redis&apos;: {&apos;host&apos;: [&apos;192.168.0.10&apos;, &apos;192.168.0.11&apos;], &apos;port&apos;: 6379, &apos;password&apos;: &apos;123456&apos;, &apos;db&apos;: &apos;5&apos;}}, &apos;log&apos;: {&apos;level&apos;: &apos;debug&apos;, &apos;dir&apos;: &apos;logs&apos;}}</class></p>
+</blockquote>
+<h2 id="env&#x6587;&#x4EF6;">.env&#x6587;&#x4EF6;</h2>
+<p>&#x4ECE;<code>.env</code>&#x6587;&#x4EF6;&#x8BFB;&#x53D6;&#x952E;&#x503C;&#x5BF9;&#x914D;&#x7F6E;&#xFF0C;&#x5E76;&#x5C06;&#x5B83;&#x4EEC;&#x6DFB;&#x52A0;&#x5230;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x4E2D;&#xFF0C;&#x6DFB;&#x52A0;&#x540E;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;<code>os.getenv()</code>&#x83B7;&#x53D6;&#x3002;</p>
+<p>&#x8BFB;&#x53D6;<code>.env</code>&#x6587;&#x4EF6;&#x9700;&#x8981;&#x5B89;&#x88C5;&#x7B2C;&#x4E09;&#x65B9;&#x5E93;</p>
+<pre><code class="lang-python">pip install python-dotenv
+</code></pre>
+<p><code>.env</code>&#x6587;&#x4EF6;&#x793A;&#x4F8B;</p>
+<pre><code class="lang-text">MYSQL_HOST=&quot;127.0.0.1&quot;``MYSQL_PORT=3306``MYSQL_USERNAME=&quot;root&quot;``MYSQL_PASSWORD=&quot;123456&quot;``MYSQL_DATABASE=&quot;test&quot;
+</code></pre>
+<p>&#x793A;&#x4F8B;&#x4EE3;&#x7801;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> os
+<span class="hljs-keyword">import</span> dotenv
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">read_dotenv</span><span class="hljs-params">(filename: str = <span class="hljs-string">&quot;conf/.env&quot;</span>)</span>:</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(filename):
+        <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {filename} not found&quot;</span>)
+    load_dotenv(dotenv_path=filename, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>, override=<span class="hljs-keyword">True</span>)
+    config = dict(os.environ)
+    <span class="hljs-keyword">return</span> config
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">&quot;__main__&quot;</span>:
+    config = read_json(<span class="hljs-string">&quot;conf/app.yaml&quot;</span>)
+    <span class="hljs-keyword">for</span> k,v <span class="hljs-keyword">in</span> config.items():
+        <span class="hljs-keyword">if</span> k.startswith(<span class="hljs-string">&quot;MYSQL_&quot;</span>):
+            print(f<span class="hljs-string">&quot;{k}: {v}&quot;</span>)
+</code></pre>
+<h2 id="&#x8BFB;&#x53D6;&#x73AF;&#x5883;&#x53D8;&#x91CF;">&#x8BFB;&#x53D6;&#x73AF;&#x5883;&#x53D8;&#x91CF;</h2>
+<p>&#x5728;&#x6807;&#x51C6;&#x5E93;<code>os</code>&#x4E2D;&#x6709;&#x4EE5;&#x4E0B;&#x5E38;&#x7528;&#x7684;&#x548C;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#x76F8;&#x5173;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x5177;&#x4F53;&#x53EF;&#x53C2;&#x8003;&#x5B98;&#x65B9;&#x6587;&#x6863;&#xFF1A;<a href="https://docs.python.org/zh-cn/3/library/os.html" target="_blank">https://docs.python.org/zh-cn/3/library/os.html</a></p>
+<pre><code class="lang-python"><span class="hljs-comment"># example</span>
+<span class="hljs-keyword">import</span> os
+config = dict(os.environ)
+<span class="hljs-keyword">for</span> k,v <span class="hljs-keyword">in</span> config.items():
+    print(k,v)
+</code></pre>
+<p><code>os.getenv(key, default=None)</code>&#x3002;&#x5982;&#x679C;&#x73AF;&#x5883;&#x53D8;&#x91CF; key &#x5B58;&#x5728;&#x5219;&#x5C06;&#x5176;&#x503C;&#x4F5C;&#x4E3A;&#x5B57;&#x7B26;&#x4E32;&#x8FD4;&#x56DE;&#xFF0C;&#x5982;&#x679C;&#x4E0D;&#x5B58;&#x5728;&#x5219;&#x8FD4;&#x56DE; default&#x3002;</p>
+<pre><code class="lang-python">os.putenv(key, value)&#x3002;&#x8BBE;&#x7F6E;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#xFF0C;&#x5B98;&#x65B9;&#x6587;&#x6863;&#x63A8;&#x8350;&#x76F4;&#x63A5;&#x4FEE;&#x6539;os.environ&#x3002;&#x4F8B;&#x5982;&#xFF1A;os.putenv(<span class="hljs-string">&quot;MYSQL_HOST&quot;</span>, <span class="hljs-string">&quot;127.0.0.1&quot;</span>)
+os.unsetenv(key)&#x3002;&#x5220;&#x9664;&#x540D;&#x4E3A; key &#x7684;&#x73AF;&#x5883;&#x53D8;&#x91CF;&#xFF0C;&#x5B98;&#x65B9;&#x6587;&#x6863;&#x63A8;&#x8350;&#x76F4;&#x63A5;&#x4FEE;&#x6539;os.environ&#x3002;&#x4F8B;&#x5982;&#xFF1A;os.unsetenv(<span class="hljs-string">&quot;MYSQL_HOST&quot;</span>)
+</code></pre>
+<h2 id="&#x7EFC;&#x5408;&#x793A;&#x4F8B;">&#x7EFC;&#x5408;&#x793A;&#x4F8B;</h2>
+<p>&#x4E00;&#x822C;&#x6765;&#x8BF4;&#x914D;&#x7F6E;&#x89E3;&#x6790;&#x76F8;&#x5173;&#x4EE3;&#x7801;&#x4F1A;&#x653E;&#x5230;&#x5355;&#x72EC;&#x7684;&#x5305;&#x4E2D;&#xFF0C;&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#x4E5F;&#x4F1A;&#x653E;&#x5230;&#x5355;&#x72EC;&#x7684;&#x76EE;&#x5F55;&#xFF0C;&#x8FD9;&#x91CC;&#x7ED9;&#x4E2A;&#x7B80;&#x5355;&#x7684;&#x793A;&#x4F8B;&#x3002;</p>
+<p>&#x76EE;&#x5F55;&#x7ED3;&#x6784;&#x5982;&#x4E0B;&#xFF0C;<code>conf</code>&#x76EE;&#x5F55;&#x5B58;&#x653E;&#x914D;&#x7F6E;&#x6587;&#x4EF6;&#xFF0C;<code>pkg/config.py</code>&#x7528;&#x4E8E;&#x89E3;&#x6790;&#x914D;&#x7F6E;&#xFF0C;<code>main.py</code>&#x4E3A;&#x7A0B;&#x5E8F;&#x5165;&#x53E3;&#x3002;</p>
+<blockquote>
+<p>.
+&#x251C;&#x2500;&#x2500; conf
+&#x2502;  &#x251C;&#x2500;&#x2500; app.ini
+&#x2502;  &#x251C;&#x2500;&#x2500; app.json
+&#x2502;  &#x251C;&#x2500;&#x2500; app.toml
+&#x2502;  &#x2514;&#x2500;&#x2500; app.yaml
+&#x251C;&#x2500;&#x2500; main.py
+&#x2514;&#x2500;&#x2500; pkg
+  &#x251C;&#x2500;&#x2500; config.py
+  &#x2514;&#x2500;&#x2500; <strong>init</strong>.py</p>
+</blockquote>
+<p><code>pkg/__init__.py</code>&#x6587;&#x4EF6;&#x4E3A;&#x7A7A;&#xFF0C;<code>pkg/config.py</code>&#x5185;&#x5BB9;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">import</span> configparser
+<span class="hljs-keyword">import</span> os
+<span class="hljs-keyword">import</span> yaml
+<span class="hljs-keyword">import</span> tomllib
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">import</span> abc
+<span class="hljs-keyword">from</span> dotenv <span class="hljs-keyword">import</span> load_dotenv
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Configer</span><span class="hljs-params">(metaclass=abc.ABCMeta)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, filename: str)</span>:</span>
+        self.filename = filename
+
+<span class="hljs-meta">    @abc.abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        <span class="hljs-keyword">raise</span> NotImplementedError(f<span class="hljs-string">&quot;subclass must implement this method&quot;</span>)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">file_exists</span><span class="hljs-params">(self)</span>:</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> os.path.exists(self.filename):
+            <span class="hljs-keyword">raise</span> FileNotFoundError(f<span class="hljs-string">&quot;File {self.filename} not found&quot;</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">IniParser</span><span class="hljs-params">(Configer)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, filename: str)</span>:</span>
+        super().__init__(filename)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        super().file_exists()
+        config = configparser.ConfigParser()
+        config.read(self.filename, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>)
+        <span class="hljs-keyword">return</span> config
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YamlParser</span><span class="hljs-params">(Configer)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, filename: str)</span>:</span>
+        super().__init__(filename)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        super().file_exists()
+        <span class="hljs-keyword">with</span> open(self.filename, <span class="hljs-string">&quot;r&quot;</span>, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> f:
+            config = yaml.safe_load(f.read())
+            <span class="hljs-keyword">return</span> config
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TomlParser</span><span class="hljs-params">(Configer)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, filename: str)</span>:</span>
+        super().__init__(filename)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        super().file_exists()
+        <span class="hljs-keyword">with</span> open(self.filename, <span class="hljs-string">&quot;rb&quot;</span>) <span class="hljs-keyword">as</span> f:
+            config = tomllib.load(f)
+            <span class="hljs-keyword">return</span> config
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">JsonParser</span><span class="hljs-params">(Configer)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, cfgtype: str, filename: str = None)</span>:</span>
+        super().__init__(cfgtype, filename)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        super().file_exists()
+        <span class="hljs-keyword">with</span> open(self.filename, <span class="hljs-string">&quot;r&quot;</span>, encoding=<span class="hljs-string">&quot;utf-8&quot;</span>) <span class="hljs-keyword">as</span> f:
+            config = json.load(f)
+            <span class="hljs-keyword">return</span> config
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">DotenvParser</span><span class="hljs-params">(Configer)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, filename: str = None)</span>:</span>
+        super().__init__(filename)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load</span><span class="hljs-params">(self)</span>:</span>
+        super().file_exists()
+        load_dotenv(self.filename, override=<span class="hljs-keyword">True</span>)
+        config = dict(os.environ)
+        <span class="hljs-keyword">return</span> config
+</code></pre>
+<p><code>main.py</code>&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-python"><span class="hljs-keyword">from</span> pkg.config <span class="hljs-keyword">import</span> TomlParser
+
+config = TomlParser(<span class="hljs-string">&quot;conf/app.toml&quot;</span>)
+print(config.load())
+</code></pre>
+<p>&#x6267;&#x884C;&#x8F93;&#x51FA;</p>
+<blockquote>
+<p>{&apos;database&apos;: {&apos;dbtype&apos;: &apos;mysql&apos;, &apos;mysql&apos;: {&apos;host&apos;: &apos;127.0.0.1&apos;, &apos;port&apos;: 3306, &apos;user&apos;: &apos;root&apos;, &apos;password&apos;: &apos;123456&apos;, &apos;dbname&apos;: &apos;test&apos;}, &apos;redis&apos;: {&apos;host&apos;: [&apos;192.168.0.10&apos;, &apos;192.168.0.11&apos;], &apos;port&apos;: 6379, &apos;password&apos;: &apos;123456&apos;, &apos;db&apos;: &apos;5&apos;}}, &apos;log&apos;: {&apos;directory&apos;: &apos;logs&apos;, &apos;level&apos;: &apos;debug&apos;}}</p>
+</blockquote>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                
+                <a href="Python向Excel写入内容的常用方法大全.html" class="navigation navigation-next navigation-unique" aria-label="Next page: Python向Excel写入内容的常用方法大全">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"详解python中常用配置的读取方法","level":"12.1.1","depth":2,"next":{"title":"Python向Excel写入内容的常用方法大全","level":"12.1.2","depth":2,"path":"其他语言笔记/python/Python向Excel写入内容的常用方法大全.md","ref":"其他语言笔记/python/Python向Excel写入内容的常用方法大全.md","articles":[]},"previous":{"title":"python","level":"12.1","depth":1,"ref":"","articles":[{"title":"详解python中常用配置的读取方法","level":"12.1.1","depth":2,"path":"其他语言笔记/python/详解python中常用配置的读取方法.md","ref":"其他语言笔记/python/详解python中常用配置的读取方法.md","articles":[]},{"title":"Python向Excel写入内容的常用方法大全","level":"12.1.2","depth":2,"path":"其他语言笔记/python/Python向Excel写入内容的常用方法大全.md","ref":"其他语言笔记/python/Python向Excel写入内容的常用方法大全.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"其他语言笔记/python/详解python中常用配置的读取方法.md","mtime":"2024-07-24T09:22:42.170Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

@@ -1,0 +1,170 @@
+# 目录
+
+* [简介](README.md)
+
+## 前端笔记
+
+- fineui
+  - [fineui详解](前端笔记/前端框架/fineui/fineui详解.md)
+
+- vue
+
+  - [vue2文档学习](/前端笔记/前端框架/vue/vue2文档学习.md)
+
+  - [vue3文档学习](/前端笔记/前端框架/vue/vue3文档学习.md)
+
+
+- TypeScript
+- elementUI
+- JavaScript基础学习
+  - [JavaScript学习总结](/前端笔记/JavaScript基础学习/JavaScript学习总结.md)
+
+## 后端笔记
+
+- Java基础
+
+- JVM
+
+- 多线程
+
+  - [深度解析CompletableFuture](/后端笔记/多线程/深度解析CompletableFuture.md)
+
+  - [线程池中线程异常后是销毁还是复用](/后端笔记/多线程/线程池中线程异常后是销毁还是复用.md)
+
+
+- Spring
+
+- Spring MVC
+
+- Spring Boot
+
+  - [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.md)
+
+  - [SpringBoot简单介绍分库分表](/后端笔记/springboot/SpringBoot简单介绍分库分表.md)
+
+  - [如何做到无感刷新token](/后端笔记/springboot/如何做到无感刷新token.md)
+
+  - [springboot通过接口执行shell脚本](/后端笔记/springboot/springboot通过接口执行shell脚本.md)
+
+  - [SpringBoot多线程事务回滚的实现](/后端笔记/springboot/SpringBoot多线程事务回滚的实现.md)
+
+  - [springboot事务回滚](/后端笔记/springboot/springboot事务回滚.md)
+
+  - [springboot问题收集](/后端笔记/springboot/springboot问题收集.md)
+
+
+- Spring Cloud
+  - [API网关详解](/后端笔记/springcloud/API网关详解.md)
+
+
+- MyBatis
+
+  
+    - [把MyBatis替换成MyBatis-Plus出事了](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.md)
+  
+    - [把MyBatis替换成MyBatis-Plus出事了(后续补充)](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了(后续补充).md)
+  
+
+
+- Redis
+
+  - [Redis高可用篇](/后端笔记/redis/Redis高可用篇.md)
+
+- Mysql
+
+  - [MySQL千万级数据从190秒优化到1秒全过程](/后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.md)
+  - [表设计的18条军规](/后端笔记/mysql/表设计的18条军规.md)
+
+- 代码习惯积累
+
+  - [写代码有这16个好习惯](/后端笔记/代码习惯积累/写代码有这16个好习惯.md)
+  - [CodeReview提升代码质量与团队能力的利器](/后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.md)
+
+- 代码与业务场景
+
+  - [亿级流量和高并发挑战如何实现](/后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.md)
+
+  - [接口不能对外暴露怎么办](/后端笔记/代码与业务场景/接口不能对外暴露怎么办.md)
+
+  - [8种架构模式](/后端笔记/代码与业务场景/8种架构模式.md)
+
+  - [6种最流行的API架构风格](/后端笔记/代码与业务场景/6种最流行的API架构风格.md)
+
+  - [遇到面试官问微服务架构设计到底该如何回答](/后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.md)
+
+
+## 工具笔记
+
+- Typora
+
+  - [Typora实现图片自动上传](/工具笔记/typora/Typora实现图片自动上传.md)
+  - [Typora安装PicGo-Core太慢的解决办法](/工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.md)
+
+- Idea
+
+  - [2023版IDEA安装破解教程](/工具笔记/idea/2023版IDEA安装破解教程.md)
+  - [IDEA突然找不到类了](/工具笔记/idea/IDEA突然找不到类了.md)
+
+- Git
+
+  - [git不同场景使用的命令](/工具笔记/git/git不同场景使用的命令.md)
+  - [git命令收集](/工具笔记/git/git命令收集.md)
+  - [git问题收集](/工具笔记/git/git问题收集.md)
+  - [你合并代码用merge还是用rebase](/工具笔记/git/你合并代码用merge还是用rebase.md)
+
+- docker
+
+  - [本地镜像推送到阿里云和下载镜像到本地](/工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.md)
+
+  - [Docker-compose简介与安装](/工具笔记/docker/Docker-compose简介与安装.md)
+
+  - [docker-compose配置文件与常用命令讲解](/工具笔记/docker/docker-compose配置文件与常用命令讲解.md)
+
+  - [docker常用命令讲解](/工具笔记/docker/docker常用命令讲解.md)
+
+  - [Docker常用软件的安装](/工具笔记/docker/Docker常用软件的安装.md)
+
+  - [Docker可视化界面portainer的安装与使用](/工具笔记/docker/Docker可视化界面portainer的安装与使用.md)
+
+  - [Docker企业级容器镜像仓库HarBor的搭建与配置](/工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.md)
+
+  - [Docker容器数据卷与数据卷容器](/工具笔记/docker/Docker容器数据卷与数据卷容器.md)
+
+  - [Docker数据备份恢复与迁移](/工具笔记/docker/Docker数据备份恢复与迁移.md)
+
+  - [Docker私有仓库的搭建与配置](/工具笔记/docker/Docker私有仓库的搭建与配置.md)
+
+  - [Docker网络模式详解以及容器间的网络通信](/工具笔记/docker/Docker网络模式详解以及容器间的网络通信.md)
+
+  - [Dockerfile解析与镜像制](/工具笔记/docker/Dockerfile解析与镜像制.md)
+
+  - [dokcer简介和安装](/工具笔记/docker/dokcer简介和安装.md)
+
+  - [IDEA集成Docker构建容器镜像、部署项目](/工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.md)
+
+
+## 学习收集
+
+- 在线工具
+
+  - [工具网站收集](/学习收集/在线工具/工具网站收集.md)
+
+  - [jsoncrack本地部署与远程访问](/学习收集/在线工具/jsoncrack本地部署与远程访问.md)
+
+  - [论坛网站](/学习收集/在线工具/论坛网站.md)
+
+
+- 开源项目
+  - [线上开源项目收集](/学习收集/开源项目/线上开源项目收集.md)
+
+
+## 其它语言笔记
+
+- python
+  - [详解python中常用配置的读取方法](/其他语言笔记/python/详解python中常用配置的读取方法.md)
+  - [Python向Excel写入内容的常用方法大全](/其他语言笔记/python/Python向Excel写入内容的常用方法大全.md)
+
+
+
+- shell
+  - [18个工作中常用Shell脚本](/其他语言笔记/shell/18个工作中常用Shell脚本.md)

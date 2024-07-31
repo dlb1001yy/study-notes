@@ -1,0 +1,1803 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>springboot通过接口执行shell脚本 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="SpringBoot多线程事务回滚的实现.html" />
+    
+    
+    <link rel="prev" href="如何做到无感刷新token.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../多线程/深度解析CompletableFuture.html">
+            
+                <a href="../多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../多线程/深度解析CompletableFuture.html">
+            
+                <a href="../多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="SpringBoot简单介绍分库分表.html">
+            
+                <a href="SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="如何做到无感刷新token.html">
+            
+                <a href="如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="5.3.4" data-path="springboot通过接口执行shell脚本.html">
+            
+                <a href="springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="springboot事务回滚.html">
+            
+                <a href="springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="springboot问题收集.html">
+            
+                <a href="springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../springcloud/API网关详解.html">
+            
+                <a href="../springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../redis/Redis高可用篇.html">
+            
+                <a href="../redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../mysql/表设计的18条军规.html">
+            
+                <a href="../mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="../代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="../代码与业务场景/8种架构模式.html">
+            
+                <a href="../代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.4" data-path="../代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="../代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                <a href="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                <a href="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                <a href="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../../工具笔记/git/git命令收集.html">
+            
+                <a href="../../工具笔记/git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../../工具笔记/git/git问题收集.html">
+            
+                <a href="../../工具笔记/git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                <a href="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                <a href="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.9" data-path="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                <a href="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >springboot通过接口执行shell脚本</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="springboot&#x901A;&#x8FC7;&#x63A5;&#x53E3;&#x6267;&#x884C;shell&#x811A;&#x672C;">springboot&#x901A;&#x8FC7;&#x63A5;&#x53E3;&#x6267;&#x884C;shell&#x811A;&#x672C;</h1>
+<p>&#x9996;&#x5148;&#x521B;&#x5EFA;springboot&#x9879;&#x76EE;
+shell&#x811A;&#x672C;
+&#x8FD9;&#x91CC;&#x662F;&#x6267;&#x884C;&#x672C;&#x5730;&#x811A;&#x672C;</p>
+<pre><code class="lang-sh"><span class="hljs-meta">#!/bin/sh</span>
+ <span class="hljs-built_in">echo</span> <span class="hljs-string">&apos;Hello World&#xFF01;&apos;</span>
+</code></pre>
+<p>&#x7136;&#x540E;&#x7F16;&#x5199;&#x6267;&#x884C;shell&#x811A;&#x672C;&#x7684;util&#x7C7B;</p>
+<pre><code class="lang-java"><span class="hljs-keyword">import</span> java.io.BufferedInputStream;
+<span class="hljs-keyword">import</span> java.io.BufferedReader;
+<span class="hljs-keyword">import</span> java.io.InputStreamReader;
+<span class="hljs-keyword">import</span> java.util.ArrayList;
+<span class="hljs-keyword">import</span> java.util.List;
+
+<span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">ShellUtils</span> </span>{
+
+    <span class="hljs-comment">/**
+     * <span class="hljs-doctag">@param</span> pathOrCommand &#x811A;&#x672C;&#x8DEF;&#x5F84;&#x6216;&#x8005;&#x547D;&#x4EE4;
+     * <span class="hljs-doctag">@return</span>
+     */</span>
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> List&lt;String&gt; <span class="hljs-title">exceShell</span><span class="hljs-params">(String pathOrCommand)</span> </span>{
+        List&lt;String&gt; result = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+
+        <span class="hljs-keyword">try</span> {
+            <span class="hljs-comment">// &#x6267;&#x884C;&#x811A;&#x672C;</span>
+            Process ps = Runtime.getRuntime().exec(pathOrCommand);
+            <span class="hljs-keyword">int</span> exitValue = ps.waitFor();
+            <span class="hljs-keyword">if</span> (<span class="hljs-number">0</span> != exitValue) {
+                System.out.println(<span class="hljs-string">&quot;call shell failed. error code is :&quot;</span> + exitValue);
+            }
+
+            <span class="hljs-comment">// &#x53EA;&#x80FD;&#x63A5;&#x6536;&#x811A;&#x672C;echo&#x6253;&#x5370;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x4E14;&#x662F;echo&#x6253;&#x5370;&#x7684;&#x6700;&#x540E;&#x4E00;&#x6B21;&#x6570;&#x636E;</span>
+            BufferedInputStream in = <span class="hljs-keyword">new</span> BufferedInputStream(ps.getInputStream());
+            BufferedReader br = <span class="hljs-keyword">new</span> BufferedReader(<span class="hljs-keyword">new</span> InputStreamReader(in));
+            String line;
+            <span class="hljs-keyword">while</span> ((line = br.readLine()) != <span class="hljs-keyword">null</span>) {
+                System.out.println(<span class="hljs-string">&quot;&#x811A;&#x672C;&#x8FD4;&#x56DE;&#x7684;&#x6570;&#x636E;&#x5982;&#x4E0B;&#xFF1A; &quot;</span> + line);
+                result.add(line);
+            }
+            in.close();
+            br.close();
+
+        } <span class="hljs-keyword">catch</span> (Exception e) {
+            e.printStackTrace();
+        }
+
+        <span class="hljs-keyword">return</span> result;
+    }
+}
+</code></pre>
+<p>&#x6700;&#x540E;&#x5F00;&#x53D1;&#x63A5;&#x53E3;&#x8C03;&#x7528;&#x6B64;&#x7C7B;</p>
+<pre><code class="lang-java"><span class="hljs-meta">@RestController</span>
+<span class="hljs-meta">@RequestMapping</span>(<span class="hljs-string">&quot;/shell/test&quot;</span>)
+<span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">ShellTestController</span> </span>{
+
+    <span class="hljs-meta">@GetMapping</span>(<span class="hljs-string">&quot;/shell&quot;</span>)
+    <span class="hljs-function"><span class="hljs-keyword">public</span> List&lt;String&gt; <span class="hljs-title">shellTest</span><span class="hljs-params">()</span></span>{
+        List&lt;String&gt; list = ShellUtils.exceShell(<span class="hljs-string">&quot;/home/shelltest/test.sh&quot;</span>);
+        <span class="hljs-keyword">return</span> list;
+    }
+}
+</code></pre>
+<p>&#x5982;&#x4F55;&#x6267;&#x884C;&#x8FDC;&#x7A0B;&#x811A;&#x672C;
+&#x5728;&#x8FD9;&#x91CC;&#x6211;&#x8BD5;&#x7528;&#x4E86;&#x4E09;&#x79CD;&#x65B9;&#x5F0F;&#xFF0C;&#x5B9E;&#x73B0;&#x8FDC;&#x7A0B;&#x811A;&#x672C;&#x7684;&#x6267;&#x884C;
+&#x4F46;&#x662F;&#x4F7F;&#x7528;ssh2&#x65F6;</p>
+<pre><code class="lang-java">java.io.IOException: Key exchange was not finished, connection is closed.
+    at ch.ethz.ssh2.transport.KexManager.getOrWaitForConnectionInfo(KexManager.java:<span class="hljs-number">75</span>)
+    at ch.ethz.ssh2.transport.TransportManager.getConnectionInfo(TransportManager.java:<span class="hljs-number">169</span>)
+    at ch.ethz.ssh2.Connection.connect(Connection.java:<span class="hljs-number">759</span>)
+    at ch.ethz.ssh2.Connection.connect(Connection.java:<span class="hljs-number">628</span>)
+    at com.zhou.util.SSHClient.login(SSHClient.java:<span class="hljs-number">39</span>)
+    at com.zhou.util.SSHClient.exec(SSHClient.java:<span class="hljs-number">47</span>)
+    at com.zhou.util.SSHClient.main(SSHClient.java:<span class="hljs-number">76</span>)
+Caused by: java.io.IOException: Cannot negotiate, proposals do not match.
+    at ch.ethz.ssh2.transport.ClientKexManager.handleMessage(ClientKexManager.java:<span class="hljs-number">123</span>)
+    at ch.ethz.ssh2.transport.TransportManager.receiveLoop(TransportManager.java:<span class="hljs-number">572</span>)
+    at ch.ethz.ssh2.transport.TransportManager$<span class="hljs-number">1</span>.run(TransportManager.java:<span class="hljs-number">261</span>)
+    at java.lang.Thread.run(Thread.java:<span class="hljs-number">745</span>)
+</code></pre>
+<p>&#x4F1A;&#x629B;&#x51FA;&#x4E0A;&#x8FF0;&#x7684;&#x5F02;&#x5E38;&#xFF0C;&#x5927;&#x4F53;&#x7684;&#x610F;&#x601D;&#x5C31;&#x662F;&#x5BC6;&#x94A5;&#x4EA4;&#x6362;&#x7B97;&#x6CD5;&#x4E0D;&#x5339;&#x914D;&#xFF0C;&#x5BFC;&#x81F4;&#x8FDE;&#x63A5;&#x5931;&#x8D25;&#x3002;
+&#x4F46;&#x662F;&#x8001;&#x7248;&#x672C;&#x7684;centos&#x7CFB;&#x7EDF;&#x8FD8;&#x662F;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x7684;
+<img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9ac01223f4464b45a7bc838ed1fdfbd6.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;">
+&#x6B64;&#x7248;&#x672C;&#x4F7F;&#x7528;&#x6CA1;&#x6709;&#x95EE;&#x9898; &#xFF0C;&#x4E0B;&#x9762;&#x662F;&#x4EE3;&#x7801;
+&#x5F15;&#x5165;&#x7684;maven</p>
+<pre><code class="lang-xml"><span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>ch.ethz.ganymed<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>ganymed-ssh2<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">version</span>&gt;</span>262<span class="hljs-tag">&lt;/<span class="hljs-name">version</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span>
+</code></pre>
+<pre><code class="lang-java"><span class="hljs-keyword">package</span> com.zhou.util;
+
+<span class="hljs-keyword">import</span> ch.ethz.ssh2.ChannelCondition;
+<span class="hljs-keyword">import</span> ch.ethz.ssh2.Connection;
+<span class="hljs-keyword">import</span> ch.ethz.ssh2.Session;
+
+<span class="hljs-keyword">import</span> java.io.BufferedInputStream;
+<span class="hljs-keyword">import</span> java.io.BufferedReader;
+<span class="hljs-keyword">import</span> java.io.IOException;
+<span class="hljs-keyword">import</span> java.io.InputStreamReader;
+<span class="hljs-keyword">import</span> java.nio.charset.Charset;
+<span class="hljs-keyword">import</span> java.util.ArrayList;
+<span class="hljs-keyword">import</span> java.util.List;
+
+<span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">SSHClient</span> </span>{
+    <span class="hljs-keyword">private</span> String ip;
+    <span class="hljs-keyword">private</span> String username;
+    <span class="hljs-keyword">private</span> String password;
+
+    <span class="hljs-keyword">private</span> String charset = Charset.defaultCharset().toString();
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-keyword">int</span> TIME_OUT = <span class="hljs-number">1000</span> * <span class="hljs-number">5</span> * <span class="hljs-number">60</span>;
+
+    <span class="hljs-keyword">private</span> Connection conn;
+
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-title">SSHClient</span><span class="hljs-params">(String ip, String username, String password)</span> </span>{
+        <span class="hljs-keyword">this</span>.ip = ip;
+        <span class="hljs-keyword">this</span>.username = username;
+        <span class="hljs-keyword">this</span>.password = password;
+    }
+
+    <span class="hljs-comment">/**
+     * &#x767B;&#x5F55;&#x6307;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;
+     * <span class="hljs-doctag">@return</span>
+     * <span class="hljs-doctag">@throws</span> IOException
+     */</span>
+    <span class="hljs-function"><span class="hljs-keyword">private</span> <span class="hljs-keyword">boolean</span> <span class="hljs-title">login</span><span class="hljs-params">()</span> <span class="hljs-keyword">throws</span> IOException </span>{
+        conn = <span class="hljs-keyword">new</span> Connection(ip);
+        conn.connect();
+        <span class="hljs-keyword">return</span> conn.authenticateWithPassword(username, password);
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">public</span> List&lt;String&gt; <span class="hljs-title">exec</span><span class="hljs-params">(String shell)</span> <span class="hljs-keyword">throws</span> Exception </span>{
+        List&lt;String&gt; result = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <span class="hljs-keyword">int</span> ret = -<span class="hljs-number">1</span>;
+        <span class="hljs-keyword">try</span> {
+            <span class="hljs-keyword">if</span> (login()) {
+                Session session = conn.openSession();
+                session.execCommand(shell);
+                session.waitForCondition(ChannelCondition.EXIT_STATUS, TIME_OUT);
+                ret = session.getExitStatus();
+                <span class="hljs-comment">// &#x53EA;&#x80FD;&#x63A5;&#x6536;&#x811A;&#x672C;echo&#x6253;&#x5370;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x4E14;&#x662F;echo&#x6253;&#x5370;&#x7684;&#x6700;&#x540E;&#x4E00;&#x6B21;&#x6570;&#x636E;</span>
+                BufferedInputStream in = <span class="hljs-keyword">new</span> BufferedInputStream(session.getStdout());
+                BufferedReader br = <span class="hljs-keyword">new</span> BufferedReader(<span class="hljs-keyword">new</span> InputStreamReader(in));
+                String line;
+                <span class="hljs-keyword">while</span> ((line = br.readLine()) != <span class="hljs-keyword">null</span>) {
+                    System.out.println(<span class="hljs-string">&quot;&#x811A;&#x672C;&#x8FD4;&#x56DE;&#x7684;&#x6570;&#x636E;&#x5982;&#x4E0B;&#xFF1A; &quot;</span> + line);
+                    result.add(line);
+                }
+                in.close();
+                br.close();
+            } <span class="hljs-keyword">else</span> {
+                <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> Exception(<span class="hljs-string">&quot;&#x767B;&#x5F55;&#x8FDC;&#x7A0B;&#x673A;&#x5668;&#x5931;&#x8D25;&quot;</span> + ip); <span class="hljs-comment">// &#x81EA;&#x5B9A;&#x4E49;&#x5F02;&#x5E38;&#x7C7B; &#x5B9E;&#x73B0;&#x7565;</span>
+            }
+        } <span class="hljs-keyword">finally</span> {
+            <span class="hljs-keyword">if</span> (conn != <span class="hljs-keyword">null</span>) {
+                conn.close();
+            }
+        }
+        <span class="hljs-keyword">return</span> result;
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title">main</span><span class="hljs-params">(String[] args)</span> </span>{
+        <span class="hljs-keyword">try</span> {
+            SSHClient sshClient = <span class="hljs-keyword">new</span> SSHClient(<span class="hljs-string">&quot;192.168.0.1&quot;</span>, <span class="hljs-string">&quot;root&quot;</span>, <span class="hljs-string">&quot;123456&quot;</span>);
+            List&lt;String&gt; exec = sshClient.exec(<span class="hljs-string">&quot;/home/shell/run_all.sh&quot;</span>);
+            <span class="hljs-keyword">for</span> (String s : exec) {
+                System.out.println(s);
+            }
+        } <span class="hljs-keyword">catch</span> (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+}
+</code></pre>
+<p>&#x4F7F;&#x7528;sshd&#x53EF;&#x4EE5;&#x6B63;&#x5E38;&#x8FDB;&#x884C;&#x8FDC;&#x7A0B;&#x6267;&#x884C;shell&#x6587;&#x4EF6;
+maven&#x4EE3;&#x7801;</p>
+<pre><code class="lang-xml"><span class="hljs-comment">&lt;!--        ssh-core start--&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>org.apache.sshd<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>sshd-core<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">version</span>&gt;</span>2.9.2<span class="hljs-tag">&lt;/<span class="hljs-name">version</span>&gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>net.i2p.crypto<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>eddsa<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">version</span>&gt;</span>0.3.0<span class="hljs-tag">&lt;/<span class="hljs-name">version</span>&gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span>
+<span class="hljs-comment">&lt;!--        ssh-core end--&gt;</span>
+</code></pre>
+<pre><code class="lang-java"><span class="hljs-keyword">package</span> com.zhou.util.sshcore;
+
+<span class="hljs-keyword">import</span> org.apache.sshd.client.SshClient;
+<span class="hljs-keyword">import</span> org.apache.sshd.client.channel.ChannelExec;
+<span class="hljs-keyword">import</span> org.apache.sshd.client.channel.ClientChannelEvent;
+<span class="hljs-keyword">import</span> org.apache.sshd.client.future.ConnectFuture;
+<span class="hljs-keyword">import</span> org.apache.sshd.client.session.ClientSession;
+
+<span class="hljs-keyword">import</span> java.io.ByteArrayOutputStream;
+<span class="hljs-keyword">import</span> java.util.EnumSet;
+<span class="hljs-keyword">import</span> java.util.Set;
+<span class="hljs-keyword">import</span> java.util.concurrent.TimeUnit;
+
+<span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">SshSelfDemo</span> </span>{
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> String <span class="hljs-title">runCommand</span><span class="hljs-params">(String hostName,String userName,String pwd,<span class="hljs-keyword">int</span> port,String cmd, <span class="hljs-keyword">long</span> timeout)</span>
+            <span class="hljs-keyword">throws</span> Exception </span>{
+        SshClient client = SshClient.setUpDefaultClient();
+
+        <span class="hljs-keyword">try</span> {
+            <span class="hljs-comment">// Open the client</span>
+            client.start();
+            <span class="hljs-comment">// Connect to the server</span>
+            ConnectFuture cf = client.connect(userName, hostName, port);
+            ClientSession session = cf.verify().getSession();
+            session.addPasswordIdentity(pwd);
+            session.auth().verify();
+            <span class="hljs-comment">// Create the exec and channel its output/error streams</span>
+            ChannelExec ce = session.createExecChannel(cmd);
+            ByteArrayOutputStream out = <span class="hljs-keyword">new</span> ByteArrayOutputStream();
+            ByteArrayOutputStream err = <span class="hljs-keyword">new</span> ByteArrayOutputStream();
+            ce.setOut(out);
+            ce.setErr(err);
+<span class="hljs-comment">//       Execute and wait</span>
+            ce.open();
+            Set&lt;ClientChannelEvent&gt; events =
+                    ce.waitFor(EnumSet.of(ClientChannelEvent.CLOSED), TimeUnit.SECONDS.toMillis(timeout));
+            session.close(<span class="hljs-keyword">false</span>);
+            <span class="hljs-keyword">return</span> out.toString();
+
+        } <span class="hljs-keyword">finally</span> {
+            client.stop();
+        }
+
+    }
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title">main</span><span class="hljs-params">(String[] args)</span> <span class="hljs-keyword">throws</span> Exception</span>{
+        String hostName = <span class="hljs-string">&quot;192.168.0.1&quot;</span>;
+        String userName = <span class="hljs-string">&quot;root&quot;</span>;
+        String pwd = <span class="hljs-string">&quot;123456&quot;</span>;
+        <span class="hljs-keyword">int</span> port = <span class="hljs-number">22</span>;
+        SshConnection  conn  = <span class="hljs-keyword">new</span> SshConnection(userName,pwd,hostName);
+<span class="hljs-comment">//    &amp;&amp;-&#x8868;&#x793A;&#x524D;&#x9762;&#x547D;&#x4EE4;&#x6267;&#x884C;&#x6210;&#x529F;&#x5728;&#x6267;&#x884C;&#x540E;&#x9762;&#x547D;&#x4EE4;; ||&#x8868;&#x793A;&#x524D;&#x9762;&#x547D;&#x4EE4;&#x6267;&#x884C;&#x5931;&#x8D25;&#x4E86;&#x5728;&#x6267;&#x884C;&#x540E;&#x9762;&#x547D;&#x4EE4;; &quot;;&quot;&#x8868;&#x793A;&#x4E00;&#x6B21;&#x6267;&#x884C;&#x4E24;&#x6761;&#x547D;&#x4EE4;</span>
+        String cmd = <span class="hljs-string">&quot;/home/shell/run_all.sh&quot;</span>;
+        String result = runCommand(hostName,userName,pwd,port,cmd,<span class="hljs-number">15</span>);
+        System.out.println(<span class="hljs-string">&quot;===&#x8FD4;&#x56DE;&#x7ED3;&#x679C;===&gt;&quot;</span>+result);
+
+
+<span class="hljs-comment">//    runCommandForInteractive(conn,15);</span>
+    }
+}
+</code></pre>
+<p>&#x4F7F;&#x7528;jsch&#x4E5F;&#x53EF;&#x4EE5;&#x6B63;&#x5E38;&#x6267;&#x884C;shell&#x6587;&#x4EF6;
+maven&#x4F9D;&#x8D56;</p>
+<pre><code class="lang-xml"><span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>com.jcraft<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>jsch<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">version</span>&gt;</span>0.1.54<span class="hljs-tag">&lt;/<span class="hljs-name">version</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span>
+</code></pre>
+<p>&#x4EE3;&#x7801;</p>
+<pre><code class="lang-java"><span class="hljs-keyword">package</span> com.zhou.util.sshcore;
+
+<span class="hljs-keyword">import</span> com.jcraft.jsch.Channel;
+<span class="hljs-keyword">import</span> com.jcraft.jsch.ChannelExec;
+<span class="hljs-keyword">import</span> com.jcraft.jsch.JSch;
+<span class="hljs-keyword">import</span> com.jcraft.jsch.Session;
+<span class="hljs-keyword">import</span> org.slf4j.Logger;
+<span class="hljs-keyword">import</span> org.slf4j.LoggerFactory;
+
+<span class="hljs-keyword">import</span> java.io.InputStream;
+<span class="hljs-keyword">import</span> java.util.Properties;
+
+<span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">JSchExecShellUtil</span> </span>{
+
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> Logger logger = LoggerFactory.getLogger(JSchExecShellUtil.class);
+
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> String <span class="hljs-title">execShell</span><span class="hljs-params">(String hostName,String userName,String pwd,<span class="hljs-keyword">int</span> port,String command, <span class="hljs-keyword">int</span> timeout)</span></span>{
+        <span class="hljs-comment">// &#x521B;&#x5EFA;JSch&#x5BF9;&#x8C61;</span>
+        JSch jSch = <span class="hljs-keyword">new</span> JSch();
+        Session jSchSession = <span class="hljs-keyword">null</span>;
+        Channel jschChannel = <span class="hljs-keyword">null</span>;
+        <span class="hljs-comment">// &#x5B58;&#x653E;&#x6267;&#x884C;&#x547D;&#x4EE4;&#x7ED3;&#x679C;</span>
+        StringBuffer result = <span class="hljs-keyword">new</span> StringBuffer();
+        <span class="hljs-keyword">int</span> exitStatus = <span class="hljs-number">0</span>;
+        <span class="hljs-keyword">try</span> {
+            <span class="hljs-comment">// &#x6839;&#x636E;&#x4E3B;&#x673A;&#x8D26;&#x53F7;&#x3001;ip&#x3001;&#x7AEF;&#x53E3;&#x83B7;&#x53D6;&#x4E00;&#x4E2A;Session&#x5BF9;&#x8C61;</span>
+            jSchSession = jSch.getSession(userName, hostName, port);
+            <span class="hljs-comment">// &#x5B58;&#x653E;&#x4E3B;&#x673A;&#x5BC6;&#x7801;</span>
+            jSchSession.setPassword(pwd);
+
+            <span class="hljs-comment">// &#x53BB;&#x6389;&#x9996;&#x6B21;&#x8FDE;&#x63A5;&#x786E;&#x8BA4;</span>
+            Properties config = <span class="hljs-keyword">new</span> Properties();
+            config.put(<span class="hljs-string">&quot;StrictHostKeyChecking&quot;</span>, <span class="hljs-string">&quot;no&quot;</span>);
+            jSchSession.setConfig(config);
+
+            <span class="hljs-comment">// &#x8D85;&#x65F6;&#x8FDE;&#x63A5;&#x65F6;&#x95F4;&#x4E3A;3&#x79D2;</span>
+            jSchSession.setTimeout(timeout);
+            <span class="hljs-comment">// &#x8FDB;&#x884C;&#x8FDE;&#x63A5;</span>
+            jSchSession.connect();
+            jschChannel = jSchSession.openChannel(<span class="hljs-string">&quot;exec&quot;</span>);
+            ((ChannelExec) jschChannel).setCommand(command);
+
+            jschChannel.setInputStream(<span class="hljs-keyword">null</span>);
+            <span class="hljs-comment">// &#x9519;&#x8BEF;&#x4FE1;&#x606F;&#x8F93;&#x51FA;&#x6D41;&#xFF0C;&#x7528;&#x4E8E;&#x8F93;&#x51FA;&#x9519;&#x8BEF;&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x5F53;exitstatus&lt;0&#x7684;&#x65F6;&#x5019;</span>
+            ((ChannelExec)jschChannel).setErrStream(System.err);
+
+            <span class="hljs-comment">// &#x6267;&#x884C;&#x547D;&#x4EE4;&#xFF0C;&#x7B49;&#x5F85;&#x6267;&#x884C;&#x7ED3;&#x679C;</span>
+            jschChannel.connect();
+
+            <span class="hljs-comment">// &#x83B7;&#x53D6;&#x547D;&#x4EE4;&#x6267;&#x884C;&#x7ED3;&#x679C;</span>
+            InputStream in = jschChannel.getInputStream();
+            <span class="hljs-comment">/**
+             * &#x901A;&#x8FC7;channel&#x83B7;&#x53D6;&#x4FE1;&#x606F;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x91C7;&#x7528;&#x5B98;&#x65B9;Demo&#x4EE3;&#x7801;
+             */</span>
+            <span class="hljs-keyword">byte</span>[] tmp=<span class="hljs-keyword">new</span> <span class="hljs-keyword">byte</span>[<span class="hljs-number">1024</span>];
+            <span class="hljs-keyword">while</span>(<span class="hljs-keyword">true</span>){
+                <span class="hljs-keyword">while</span>(in.available() &gt; <span class="hljs-number">0</span>){
+                    <span class="hljs-keyword">int</span> i = in.read(tmp, <span class="hljs-number">0</span>, <span class="hljs-number">1024</span>);
+                    <span class="hljs-keyword">if</span> (i &lt; <span class="hljs-number">0</span>) {
+                        <span class="hljs-keyword">break</span>;
+                    }
+                    result.append(<span class="hljs-keyword">new</span> String(tmp, <span class="hljs-number">0</span>, i));
+                }
+                <span class="hljs-comment">// &#x4ECE;channel&#x83B7;&#x53D6;&#x5168;&#x90E8;&#x4FE1;&#x606F;&#x4E4B;&#x540E;&#xFF0C;channel&#x4F1A;&#x81EA;&#x52A8;&#x5173;&#x95ED;</span>
+                <span class="hljs-keyword">if</span>(jschChannel.isClosed()){
+                    <span class="hljs-keyword">if</span> (in.available() &gt; <span class="hljs-number">0</span>) {
+                        <span class="hljs-keyword">continue</span>;
+                    }
+                    exitStatus = jschChannel.getExitStatus();
+                    <span class="hljs-keyword">break</span>;
+                }
+                <span class="hljs-keyword">try</span>{Thread.sleep(<span class="hljs-number">1000</span>);}<span class="hljs-keyword">catch</span>(Exception ee){}
+            }
+
+        } <span class="hljs-keyword">catch</span> (Exception e) {
+            logger.warn(e.getMessage());
+        } <span class="hljs-keyword">finally</span> {
+            <span class="hljs-comment">// &#x5173;&#x95ED;sftpChannel</span>
+            <span class="hljs-keyword">if</span> (jschChannel != <span class="hljs-keyword">null</span> &amp;&amp; jschChannel.isConnected()) {
+                jschChannel.disconnect();
+            }
+
+            <span class="hljs-comment">// &#x5173;&#x95ED;jschSesson&#x6D41;</span>
+            <span class="hljs-keyword">if</span> (jSchSession != <span class="hljs-keyword">null</span> &amp;&amp; jSchSession.isConnected()) {
+                jSchSession.disconnect();
+            }
+
+        }
+        logger.info(<span class="hljs-string">&quot;&#x83B7;&#x53D6;&#x6267;&#x884C;&#x547D;&#x4EE4;&#x7684;&#x7ED3;&#x679C;&#x7ED3;&#x679C;&#xFF1A;&quot;</span>+result);
+        logger.info(<span class="hljs-string">&quot;&#x9000;&#x51FA;&#x7801;&#x4E3A;&#xFF1A;&quot;</span>+exitStatus);
+        <span class="hljs-keyword">return</span> result.toString();
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title">main</span><span class="hljs-params">(String[] args)</span> </span>{
+        String username = <span class="hljs-string">&quot;root&quot;</span>;
+        String password = <span class="hljs-string">&quot;123456&quot;</span>;
+        String host = <span class="hljs-string">&quot;192.168.0.1&quot;</span>;
+        <span class="hljs-keyword">int</span> port = <span class="hljs-number">22</span>;
+        String commond = <span class="hljs-string">&quot;/home/shell/run_all.sh&quot;</span>;
+        execShell(host,username,password, port, commond, <span class="hljs-number">1000</span>);
+    }
+}
+</code></pre>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="如何做到无感刷新token.html" class="navigation navigation-prev " aria-label="Previous page: 如何做到无感刷新token">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="SpringBoot多线程事务回滚的实现.html" class="navigation navigation-next " aria-label="Next page: SpringBoot多线程事务回滚的实现">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"springboot通过接口执行shell脚本","level":"5.3.4","depth":2,"next":{"title":"SpringBoot多线程事务回滚的实现","level":"5.3.5","depth":2,"path":"后端笔记/springboot/SpringBoot多线程事务回滚的实现.md","ref":"后端笔记/springboot/SpringBoot多线程事务回滚的实现.md","articles":[]},"previous":{"title":"如何做到无感刷新token","level":"5.3.3","depth":2,"path":"后端笔记/springboot/如何做到无感刷新token.md","ref":"后端笔记/springboot/如何做到无感刷新token.md","articles":[]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"后端笔记/springboot/springboot通过接口执行shell脚本.md","mtime":"2024-07-10T10:01:54.442Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

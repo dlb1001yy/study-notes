@@ -1,0 +1,1597 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>深度解析CompletableFuture · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="深度解析CompletableFuture.html" />
+    
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="4.3" data-path="深度解析CompletableFuture.html">
+            
+                <a href="深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter active" data-level="4.3.1" data-path="深度解析CompletableFuture.html">
+            
+                <a href="深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="../springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="../springboot/如何做到无感刷新token.html">
+            
+                <a href="../springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.4" data-path="../springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="../springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="../springboot/springboot事务回滚.html">
+            
+                <a href="../springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="../springboot/springboot问题收集.html">
+            
+                <a href="../springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../springcloud/API网关详解.html">
+            
+                <a href="../springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../redis/Redis高可用篇.html">
+            
+                <a href="../redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../mysql/表设计的18条军规.html">
+            
+                <a href="../mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="../代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="../代码与业务场景/8种架构模式.html">
+            
+                <a href="../代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.4" data-path="../代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="../代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                <a href="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                <a href="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                <a href="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../../工具笔记/git/git命令收集.html">
+            
+                <a href="../../工具笔记/git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../../工具笔记/git/git问题收集.html">
+            
+                <a href="../../工具笔记/git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                <a href="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                <a href="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.9" data-path="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                <a href="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >深度解析CompletableFuture</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="&#x6DF1;&#x5EA6;&#x89E3;&#x6790;completablefuture">&#x6DF1;&#x5EA6;&#x89E3;&#x6790;CompletableFuture</h1>
+<h2 id="&#x76EE;&#x5F55;">&#x76EE;&#x5F55;</h2>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f7246b600c33874428b6dad5e3d9ccf4d62aa008.jpeg" alt="img"></p>
+<h2 id="&#x6982;&#x8FF0;">&#x6982;&#x8FF0;</h2>
+<h3 id="&#x4ECB;&#x7ECD;">&#x4ECB;&#x7ECD;</h3>
+<p>&#x4E0A;&#x6587;&#x6211;&#x4EEC;&#x53EF;&#x77E5;&#xFF1A;<code>CompletableFuture</code> &#x662F; Java 8 &#x5F15;&#x5165;&#x7528;&#x4E8E;&#x652F;&#x6301;&#x5F02;&#x6B65;&#x7F16;&#x7A0B;&#x548C;&#x975E;&#x963B;&#x585E;&#x64CD;&#x4F5C;&#x7684;&#x7C7B;&#x3002;&#x5BF9;&#x4E8E;&#x6CA1;&#x6709;&#x4F7F;&#x7528;&#x8FC7;<code>CompletableFuture</code>&#x901A;&#x8FC7;&#x5B83;&#x8FD9;&#x4E48;&#x957F;&#x7684;&#x540D;&#x5B57;&#x5C31;&#x611F;&#x89C9;&#x5230;&#x4E00;&#x5934;&#x96FE;&#x6C34;&#xFF0C;&#x90A3;&#x4E48;&#x73B0;&#x5728;&#x6211;&#x4EEC;&#x6765;&#x4E00;&#x8D77;&#x89E3;&#x8BFB;&#x4E00;&#x4E0B;&#x5B83;&#x7684;&#x540D;&#x5B57;&#x3002;</p>
+<ul>
+<li>Completable&#xFF1A;&#x53EF;&#x5B8C;&#x6210;</li>
+<li>Future&#xFF1A;&#x672A;&#x6765;/&#x5C06;&#x6765;</li>
+</ul>
+<p>&#x8FD9;&#x4E24;&#x4E2A;&#x5355;&#x8BCD;&#x4F53;&#x73B0;&#x4E86;&#x5B83;&#x8BBE;&#x8BA1;&#x7684;&#x76EE;&#x7684;&#xFF1A;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x53EF;&#x5B8C;&#x6210;&#x7684;&#x5F02;&#x6B65;&#x8BA1;&#x7B97;&#x3002;</p>
+<h3 id="&#x8EAB;&#x4E16;">&#x8EAB;&#x4E16;</h3>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/267f9e2f07082838944f2143094fbc0c4d08f10f.jpeg" alt="img"></p>
+<p>&#x63A5;&#x4E0B;&#x6765;&#x6211;&#x5C06;&#x8BE6;&#x7EC6;&#x4ECB;&#x7ECD;<code>CompletableFuture</code>&#x7684;&#x5B9E;&#x73B0;&#x3002;</p>
+<h2 id="future&#x63A5;&#x53E3;"><code>Future</code>&#x63A5;&#x53E3;</h2>
+<p><code>CompletableFuture</code>&#x5B9E;&#x73B0;&#x81EA;JDK 5&#x51FA;&#x73B0;&#x7684;<code>Future</code>&#x63A5;&#x53E3;&#xFF0C;&#x8BE5;&#x63A5;&#x53E3;&#x5C5E;&#x4E8E;<code>java.util.concurrent</code>&#x5305;&#xFF0C;&#x8FD9;&#x4E2A;&#x5305;&#x63D0;&#x4F9B;&#x4E86;&#x7528;&#x4E8E;&#x5E76;&#x53D1;&#x7F16;&#x7A0B;&#x7684;&#x4E00;&#x4E9B;&#x57FA;&#x7840;&#x8BBE;&#x65BD;&#xFF0C;&#x5176;&#x4E2D;&#x5C31;&#x5305;&#x62EC; <code>Future</code> &#x63A5;&#x53E3;&#x3002;<code>Future</code>&#x63A5;&#x53E3;&#x7684;&#x76EE;&#x7684;&#x662F;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x8BA1;&#x7B97;&#x7684;&#x7ED3;&#x679C;&#xFF0C;&#x5B83;&#x5141;&#x8BB8;&#x4F60;&#x63D0;&#x4EA4;&#x4E00;&#x4E2A;&#x4EFB;&#x52A1;&#x7ED9;&#x4E00;&#x4E2A; Executor&#xFF08;&#x6267;&#x884C;&#x5668;&#xFF09;&#xFF0C;&#x5E76;&#x5728;&#x7A0D;&#x540E;&#x83B7;&#x53D6;&#x4EFB;&#x52A1;&#x7684;&#x7ED3;&#x679C;&#x3002;&#x5C3D;&#x7BA1; Future &#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x673A;&#x5236;&#x6765;&#x68C0;&#x67E5;&#x4EFB;&#x52A1;&#x662F;&#x5426;&#x5B8C;&#x6210;&#x3001;&#x7B49;&#x5F85;&#x4EFB;&#x52A1;&#x5B8C;&#x6210;&#xFF0C;&#x5E76;&#x83B7;&#x53D6;&#x5176;&#x7ED3;&#x679C;&#xFF0C;&#x4F46;&#x5B83;&#x7684;&#x8BBE;&#x8BA1;&#x4E5F;&#x6709;&#x4E00;&#x4E9B;&#x5C40;&#x9650;&#x6027;&#xFF0C;&#x6BD4;&#x5982;&#x65E0;&#x6CD5;&#x53D6;&#x6D88;&#x4EFB;&#x52A1;&#x3001;&#x65E0;&#x6CD5;&#x7EC4;&#x5408;&#x591A;&#x4E2A;&#x4EFB;&#x52A1;&#x7684;&#x7ED3;&#x679C;&#x7B49;&#x3002;</p>
+<p><code>Future</code>&#x63A5;&#x53E3;&#x4E3A;<code>CompletableFuture</code>&#x63D0;&#x4F9B;&#x4E86;&#x4EE5;&#x4E0B;&#x529F;&#x80FD;&#xFF1A;</p>
+<ol>
+<li><strong>&#x5F02;&#x6B65;&#x4EFB;&#x52A1;&#x7684;&#x63D0;&#x4EA4;</strong>&#xFF1A;&#x901A;&#x8FC7;<code>Future</code>&#x7684;&#x63A5;&#x53E3;&#xFF0C;&#x53EF;&#x4EE5;&#x63D0;&#x4EA4;&#x5F02;&#x6B65;&#x4EFB;&#x52A1;&#xFF0C;&#x5E76;&#x5728;&#x7A0D;&#x540E;&#x83B7;&#x53D6;&#x4EFB;&#x52A1;&#x7684;&#x7ED3;&#x679C;&#xFF0C;&#x8FD9;&#x662F; Future &#x63A5;&#x53E3;&#x6700;&#x57FA;&#x672C;&#x7684;&#x529F;&#x80FD;&#x4E4B;&#x4E00;&#x3002;</li>
+</ol>
+<pre><code class="lang-java">CompletableFuture&lt;String&gt; future = CompletableFuture.supplyAsync(() -&gt; <span class="hljs-string">&quot;Hello&quot;</span>);
+</code></pre>
+<ol>
+<li><strong>&#x68C0;&#x67E5;&#x4EFB;&#x52A1;&#x5B8C;&#x6210;&#x72B6;&#x6001;</strong>&#xFF1A; &#x4F7F;&#x7528; isDone &#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x68C0;&#x67E5;&#x4EFB;&#x52A1;&#x662F;&#x5426;&#x5DF2;&#x7ECF;&#x5B8C;&#x6210;&#x3002;</li>
+</ol>
+<pre><code class="lang-java"><span class="hljs-keyword">boolean</span> isDone = future.isDone();
+</code></pre>
+<ol>
+<li><strong>&#x7B49;&#x5F85;&#x4EFB;</strong> <strong>&#x52A1;&#x5B8C;&#x6210;&#xFF1A;</strong> &#x901A;&#x8FC7;get&#x65B9;&#x6CD5;&#xFF0C;&#x963B;&#x585E;&#x5F53;&#x524D;&#x7EBF;&#x7A0B;&#xFF0C;&#x76F4;&#x5230;&#x5F02;&#x6B65;&#x4EFB;&#x52A1;&#x5B8C;&#x6210;&#x5E76;&#x83B7;&#x53D6;&#x5176;&#x7ED3;&#x679C;&#x3002;</li>
+</ol>
+<pre><code class="lang-java">System.out.println(<span class="hljs-string">&quot;main Thread&quot;</span>); 
+<span class="hljs-comment">//&#x5F00;&#x542F;&#x5F02;&#x6B65;&#x7EBF;&#x7A0B; </span>
+CompletableFuture&lt;String&gt; future = CompletableFuture.supplyAsync(() -&gt; <span class="hljs-string">&quot;Hello&quot;</span>); 
+<span class="hljs-comment">//&#x963B;&#x585E;&#x5F02;&#x6B65;&#x7EBF;&#x7A0B;&#x6267;&#x884C;&#x5B8C;&#x6210; </span>
+String result = future.get();
+</code></pre>
+<ol>
+<li><strong>&#x53D6;&#x6D88;&#x4EFB;&#x52A1;&#xFF1A;</strong> &#x901A;&#x8FC7; <code>cancel</code> &#x65B9;&#x6CD5;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x5C1D;&#x8BD5;&#x53D6;&#x6D88;&#x5F02;&#x6B65;&#x4EFB;&#x52A1;&#x7684;&#x6267;&#x884C;&#x3002;&#x8FD9;&#x662F; <code>Future</code> &#x63A5;&#x53E3;&#x7684;&#x4E00;&#x9879;&#x529F;&#x80FD;&#xFF0C;&#x4F46;&#x5728;&#x5B9E;&#x9645;&#x4F7F;&#x7528;&#x4E2D;&#xFF0C;&#x7531;&#x4E8E;&#x9650;&#x5236;&#x548C;&#x4E0D;&#x786E;&#x5B9A;&#x6027;&#xFF0C;&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x5E76;&#x4E0D;&#x603B;&#x662F;&#x80FD;&#x591F;&#x6210;&#x529F;&#x53D6;&#x6D88;&#x4EFB;&#x52A1;&#x3002;</li>
+</ol>
+<pre><code class="lang-java"><span class="hljs-keyword">boolean</span> canceled = future.cancel(<span class="hljs-keyword">true</span>);
+</code></pre>
+<h2 id="completionstage&#x63A5;&#x53E3;">CompletionStage&#x63A5;&#x53E3;</h2>
+<p><code>CompletableFuture</code>&#x540C;&#x65F6;&#x4E5F;&#x5B9E;&#x73B0;&#x81EA;<code>CompletionStage</code>&#x63A5;&#x53E3;&#xFF0C;<code>CompletionStage</code> &#x63A5;&#x53E3;&#x662F; Java 8 &#x4E2D;&#x5F15;&#x5165;&#x7684;&#xFF0C;&#x5728;<code>CompletableFuture</code>&#x4E2D;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x4E00;&#x4E2A;&#x6B65;&#x9AA4;&#xFF0C;&#x8FD9;&#x4E2A;&#x6B65;&#x9AA4;&#x53EF;&#x80FD;&#x662F;&#x7531;&#x53E6;&#x5916;&#x4E00;&#x4E2A;CompletionStage&#x89E6;&#x53D1;&#x7684;&#xFF0C;&#x968F;&#x5F53;&#x524D;&#x6B65;&#x9AA4;&#x7684;&#x5B8C;&#x6210;&#xFF0C;&#x53EF;&#x4EE5;&#x89E6;&#x53D1;&#x5176;&#x4ED6;CompletionStage&#x7684;&#x6267;&#x884C;&#x3002;<code>CompletableFuture</code> &#x7C7B;&#x5B9E;&#x73B0;&#x4E86; <code>CompletionStage</code> &#x63A5;&#x53E3;&#xFF0C;&#x56E0;&#x6B64;&#x7EE7;&#x627F;&#x4E86;&#x8FD9;&#x4E9B;&#x529F;&#x80FD;&#x3002;&#x4EE5;&#x4E0B;&#x662F; <code>CompletionStage</code> &#x4E3A; <code>CompletableFuture</code> &#x63D0;&#x4F9B;&#x7684;&#x4E00;&#x4E9B;&#x5173;&#x952E;&#x529F;&#x80FD;&#xFF1A;</p>
+<p><strong>1&#x3001;&#x94FE;&#x5F0F;&#x64CD;&#x4F5C;</strong>&#xFF1A;CompletionStage &#x5B9A;&#x4E49;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x65B9;&#x6CD5;&#xFF0C;&#x5982; thenApply, thenAccept, thenRun&#xFF0C;&#x5141;&#x8BB8;&#x4F60;&#x5728;&#x4E00;&#x4E2A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x5B8C;&#x6210;&#x540E;&#xFF0C;&#x57FA;&#x4E8E;&#x5176;&#x7ED3;&#x679C;&#x8FDB;&#x884C;&#x8FDB;&#x4E00;&#x6B65;&#x7684;&#x64CD;&#x4F5C;&#x3002;</p>
+<pre><code class="lang-java">CompletableFuture&lt;String&gt; future = CompletableFuture.supplyAsync(() -&gt; <span class="hljs-string">&quot;Hello&quot;</span>);  
+CompletableFuture&lt;Integer&gt; lengthFuture = future.thenApply(String::length);
+</code></pre>
+<p><strong>2&#x3001;&#x7EC4;&#x5408;&#x591A;&#x4E2A;&#x9636;&#x6BB5;</strong>&#xFF1A;<code>CompletionStage</code> &#x63D0;&#x4F9B;&#x4E86; <code>thenCombine</code>, <code>thenCompose</code>, <code>thenAcceptBoth</code> &#x7B49;&#x65B9;&#x6CD5;&#xFF0C;&#x7528;&#x4E8E;&#x7EC4;&#x5408;&#x591A;&#x4E2A;&#x9636;&#x6BB5;&#x7684;&#x7ED3;&#x679C;&#xFF0C;&#x5F62;&#x6210;&#x65B0;&#x7684; <code>CompletionStage</code>&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b17eca8065380cd78b751cc10e92b83958828192.jpeg" alt="img"></p>
+<p><strong>3&#x3001;&#x5F02;&#x5E38;&#x5904;&#x7406;</strong>&#xFF1A;<code>CompletionStage</code> &#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x7CFB;&#x5217;&#x5904;&#x7406;&#x5F02;&#x5E38;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x5982; <code>exceptionally</code>, <code>handle</code>&#xFF0C;&#x7528;&#x4E8E;&#x5728;&#x5F02;&#x6B65;&#x8BA1;&#x7B97;&#x8FC7;&#x7A0B;&#x4E2D;&#x5904;&#x7406;&#x5F02;&#x5E38;&#x60C5;&#x51B5;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/faf2b2119313b07edaadf720a301842e96dd8ced.jpeg" alt="img"></p>
+<p><strong>4&#x3001;&#x987A;&#x5E8F;&#x6267;&#x884C;</strong>&#xFF1A;<code>thenApply</code>, <code>thenAccept</code>, <code>thenRun</code> &#x7B49;&#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x5728;&#x4E0A;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x5B8C;&#x6210;&#x540E;&#x6267;&#x884C;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#xFF0C;&#x5F62;&#x6210;&#x987A;&#x5E8F;&#x6267;&#x884C;&#x7684;&#x94FE;&#x5F0F;&#x64CD;&#x4F5C;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c995d143ad4bd11376c6a68cf579b1024afb0563.jpeg" alt="img"></p>
+<h2 id="completablefuture-tryfire">CompletableFuture-tryFire</h2>
+<p><code>tryFire</code> &#x65B9;&#x6CD5;&#x662F; <code>CompletableFuture</code> &#x5185;&#x90E8;&#x7684;&#x4E00;&#x4E2A;&#x5173;&#x952E;&#x65B9;&#x6CD5;&#xFF0C;&#x7528;&#x4E8E;&#x5C1D;&#x8BD5;&#x89E6;&#x53D1;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x3002;&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x7684;&#x4E3B;&#x8981;&#x4F5C;&#x7528;&#x662F;&#x5728;&#x5408;&#x9002;&#x7684;&#x65F6;&#x673A;&#x6267;&#x884C;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684;&#x540E;&#x7EED;&#x9636;&#x6BB5;&#xFF0C;&#x5C06;&#x8BA1;&#x7B97;&#x7ED3;&#x679C;&#x4F20;&#x9012;&#x7ED9;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x3002;</p>
+<p>&#x4E3A;&#x4EC0;&#x4E48;&#x5148;&#x4ECB;&#x7ECD;&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x5462;&#xFF1F;&#x56E0;&#x4E3A;&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x7684;&#x5927;&#x90E8;&#x5206;API&#x90FD;&#x662F;&#x57FA;&#x4E8E;&#x8BE5;&#x65B9;&#x6CD5;&#x7684;&#x57FA;&#x7840;&#x4E0A;&#x5B9E;&#x73B0;&#x7684;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4610b912c8fcc3cebbcb72803d93c385d53f2059.jpeg" alt="img"></p>
+<p><strong>1&#x3001;&#x89E6;&#x53D1;&#x65B9;&#x5F0F;&#xFF08;</strong> <strong>mode</strong> <strong>&#xFF09;&#xFF1A;</strong></p>
+<ul>
+<li><strong>tryFire</strong> &#x65B9;&#x6CD5;&#x63A5;&#x6536;&#x4E00;&#x4E2A; <strong>mode</strong> &#x53C2;&#x6570;&#xFF0C;&#x8868;&#x793A;&#x89E6;&#x53D1;&#x7684;&#x65B9;&#x5F0F;&#x3002;&#x5E38;&#x89C1;&#x7684;&#x89E6;&#x53D1;&#x65B9;&#x5F0F;&#x5305;&#x62EC;&#x540C;&#x6B65;&#x89E6;&#x53D1;&#xFF08;<strong>SYNC</strong>&#xFF09;&#x3001;&#x5F02;&#x6B65;&#x89E6;&#x53D1;&#xFF08;<strong>ASYNC</strong>&#xFF09;&#x4EE5;&#x53CA;&#x5D4C;&#x5957;&#x89E6;&#x53D1;&#xFF08;<strong>NESTED</strong>&#xFF09;&#x3002;</li>
+</ul>
+<p><strong>2&#x3001;&#x89E6;&#x53D1;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#xFF1A;</strong></p>
+<ul>
+<li>&#x5728; <strong>tryFire</strong> &#x65B9;&#x6CD5;&#x4E2D;&#xFF0C;&#x901A;&#x8FC7; <strong>next</strong> &#x5B57;&#x6BB5;&#x83B7;&#x53D6;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x7684;&#x5F15;&#x7528;&#xFF0C;&#x7136;&#x540E;&#x8C03;&#x7528;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x7684; <strong>tryFire</strong> &#x65B9;&#x6CD5;&#xFF0C;&#x5C06;&#x5F53;&#x524D;&#x9636;&#x6BB5;&#x7684;&#x8BA1;&#x7B97;&#x7ED3;&#x679C;&#x4F20;&#x9012;&#x7ED9;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x3002;</li>
+</ul>
+<p><strong>3&#x3001;&#x9012;&#x5F52;&#x89E6;&#x53D1;&#xFF1A;</strong></p>
+<ul>
+<li><strong>tryFire</strong> &#x65B9;&#x6CD5;&#x53EF;&#x80FD;&#x4F1A;&#x9012;&#x5F52;&#x8C03;&#x7528;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x7684; <strong>tryFire</strong> &#x65B9;&#x6CD5;&#xFF0C;&#x4EE5;&#x786E;&#x4FDD;&#x6574;&#x4E2A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684;&#x9636;&#x6BB5;&#x80FD;&#x591F;&#x4F9D;&#x6B21;&#x89E6;&#x53D1;&#x3002;&#x8FD9;&#x4E2A;&#x9012;&#x5F52;&#x8C03;&#x7528;&#x4FDD;&#x8BC1;&#x4E86;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x7684;&#x4E32;&#x8054;&#x6267;&#x884C;&#x3002;</li>
+</ul>
+<p><strong>4&#x3001;&#x89E6;&#x53D1;&#x903B;&#x8F91;&#x7684;&#x6761;&#x4EF6;&#x5224;&#x65AD;&#xFF1A;</strong></p>
+<ul>
+<li><strong>tryFire</strong> &#x65B9;&#x6CD5;&#x4E2D;&#x901A;&#x5E38;&#x8FD8;&#x5305;&#x542B;&#x4E00;&#x4E9B;&#x6761;&#x4EF6;&#x5224;&#x65AD;&#xFF0C;&#x7528;&#x4E8E;&#x786E;&#x5B9A;&#x662F;&#x5426;&#x5E94;&#x8BE5;&#x89E6;&#x53D1;&#x540E;&#x7EED;&#x7684;&#x64CD;&#x4F5C;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x53EF;&#x80FD;&#x4F1A;&#x68C0;&#x67E5;&#x5F53;&#x524D;&#x9636;&#x6BB5;&#x7684;&#x72B6;&#x6001;&#xFF0C;&#x5982;&#x679C;&#x6EE1;&#x8DB3;&#x89E6;&#x53D1;&#x6761;&#x4EF6;&#xFF0C;&#x5219;&#x7EE7;&#x7EED;&#x89E6;&#x53D1;&#x3002;</li>
+</ul>
+<p>&#x603B;&#x4F53;&#x800C;&#x8A00;&#xFF0C;tryFire &#x65B9;&#x6CD5;&#x662F; <code>CompletableFuture</code> &#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x89E6;&#x53D1;&#x540E;&#x7EED;&#x9636;&#x6BB5;&#x7684;&#x6838;&#x5FC3;&#x65B9;&#x6CD5;&#x3002;&#x901A;&#x8FC7;&#x9012;&#x5F52;&#x8C03;&#x7528;&#xFF0C;&#x5B83;&#x5B9E;&#x73B0;&#x4E86;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x7684;&#x987A;&#x5E8F;&#x6267;&#x884C;&#xFF0C;&#x786E;&#x4FDD;&#x4E86;&#x5404;&#x4E2A;&#x9636;&#x6BB5;&#x6309;&#x7167;&#x671F;&#x671B;&#x7684;&#x987A;&#x5E8F;&#x6267;&#x884C;&#xFF0C;&#x5E76;&#x5C06;&#x8BA1;&#x7B97;&#x7ED3;&#x679C;&#x4F20;&#x9012;&#x7ED9;&#x4E0B;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x3002;</p>
+<h2 id="completablefuture&#x7ED3;&#x6784;">CompletableFuture&#x7ED3;&#x6784;</h2>
+<h3 id="&#x5B57;&#x6BB5;&#x548C;&#x5E38;&#x91CF;&#x5B9A;&#x4E49;">&#x5B57;&#x6BB5;&#x548C;&#x5E38;&#x91CF;&#x5B9A;&#x4E49;</h3>
+<h4 id="&#x5B57;&#x6BB5;&#x5B9A;&#x4E49;">&#x5B57;&#x6BB5;&#x5B9A;&#x4E49;</h4>
+<ul>
+<li>result&#xFF1A;&#x5B58;&#x50A8;&#x5F02;&#x6B65;&#x8BA1;&#x7B97;&#x7684;&#x7ED3;&#x679C;</li>
+<li>stack&#xFF1A;&#x5B58;&#x50A8;&#x89C2;&#x5BDF;&#x8005;&#x94FE;</li>
+<li>NEXT&#xFF1A;&#x5F02;&#x6B65;&#x8C03;&#x7528;&#x94FE;&#x4E2D;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#x7684;&#x7BA1;&#x7406;</li>
+</ul>
+<h4 id="&#x5E38;&#x91CF;&#x5B9A;&#x4E49;">&#x5E38;&#x91CF;&#x5B9A;&#x4E49;</h4>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a08b87d6277f9e2f38543c14b0e6fc29b999f3a8.jpeg@f_auto" alt="img"></p>
+<p>&#x8FD9;&#x4E09;&#x4E2A;&#x53D8;&#x91CF;&#x7528;&#x4E8E;<code>Completion</code>&#x7C7B;&#x4E2D;<code>tryFire</code>&#x65B9;&#x6CD5;&#x7684;&#x6807;&#x5FD7;&#xFF0C;&#x8868;&#x793A;&#x4E0D;&#x540C;&#x7684;&#x89E6;&#x53D1;&#x6A21;&#x5F0F;&#x3002;</p>
+<ul>
+<li><strong>SYNC</strong>:&#x8868;&#x793A;&#x540C;&#x6B65;&#x89E6;&#x53D1;&#xFF08;&#x9ED8;&#x8BA4;&#x89E6;&#x53D1;&#x65B9;&#x5F0F;&#xFF09;&#xFF0C;&#x5373;&#x5F53;&#x524D;&#x8BA1;&#x7B97;&#x5B8C;&#x6210;&#x540E;&#x76F4;&#x63A5;&#x6267;&#x884C;&#x540E;&#x7EED;&#x7684;&#x64CD;&#x4F5C;&#x3002;&#x9002;&#x7528;&#x4E8E;&#x5F53;&#x524D;&#x8BA1;&#x7B97;&#x7684;&#x7ED3;&#x679C;&#x5DF2;&#x7ECF;&#x51C6;&#x5907;&#x597D;&#x5E76;&#x4E14;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x8FDB;&#x884C;&#x4E0B;&#x4E00;&#x6B65;&#x64CD;&#x4F5C;&#x7684;&#x60C5;&#x51B5;&#x3002;</li>
+<li><strong>AYSNC</strong>:&#x8868;&#x793A;&#x5F02;&#x6B65;&#x89E6;&#x53D1;&#xFF0C;&#x5F53;&#x524D;&#x8BA1;&#x7B97;&#x5B8C;&#x6210;&#x540E;&#x5C06;&#x540E;&#x7EED;&#x7684;&#x64CD;&#x4F5C;&#x63D0;&#x4EA4;&#x5230;&#x5F02;&#x6B65;&#x7EBF;&#x7A0B;&#x6C60;&#x4E2D;&#x6267;&#x884C;&#x3002;&#x5373;&#x5F53;&#x524D;&#x8BA1;&#x7B97;&#x5B8C;&#x6210;&#x540E;&#x5C06;&#x540E;&#x7EED;&#x7684;&#x64CD;&#x4F5C;&#x63D0;&#x4EA4;&#x5230;&#x5F02;&#x6B65;&#x7EBF;&#x7A0B;&#x6C60;&#x4E2D;&#x6267;&#x884C;&#x3002;&#x9002;&#x7528;&#x4E8E;&#x9700;&#x8981;&#x5728;&#x4E0D;&#x540C;&#x7EBF;&#x7A0B;&#x4E0A;&#x6267;&#x884C;&#x540E;&#x7EED;&#x64CD;&#x4F5C;&#x7684;&#x60C5;&#x51B5;&#x3002;</li>
+<li><strong>NESTED</strong>:&#x5D4C;&#x5957;&#x89E6;&#x53D1;&#xFF0C;&#x901A;&#x5E38;&#x8868;&#x793A;&#x5F53;&#x524D;&#x9636;&#x6BB5;&#x7684;&#x89E6;&#x53D1;&#x662F;&#x7531;&#x53E6;&#x4E00;&#x4E2A;&#x9636;&#x6BB5;&#x89E6;&#x53D1;&#x7684;&#xFF0C;&#x56E0;&#x6B64;&#x65E0;&#x9700;&#x518D;&#x6B21;&#x89E6;&#x53D1;&#x540E;&#x7EED;&#x64CD;&#x4F5C;&#x3002;&#x5728;&#x67D0;&#x4E9B;&#x60C5;&#x51B5;&#x4E0B;&#xFF0C;&#x53EF;&#x80FD;&#x4F1A;&#x907F;&#x514D;&#x91CD;&#x590D;&#x89E6;&#x53D1;&#x3002;</li>
+</ul>
+<h3 id="&#x5185;&#x90E8;&#x7C7B;&#x5B9A;&#x4E49;">&#x5185;&#x90E8;&#x7C7B;&#x5B9A;&#x4E49;</h3>
+<p><code>CompletableFuture</code> &#x7C7B;&#x5305;&#x542B;&#x591A;&#x4E2A;&#x5185;&#x90E8;&#x7C7B;&#xFF0C;&#x8FD9;&#x4E9B;&#x5185;&#x90E8;&#x7C7B;&#x7528;&#x4E8E;&#x4E3A;<code>CompletableFuture</code>&#x63D0;&#x4F9B;&#x4E0D;&#x540C;&#x7684;API&#x800C;&#x8BBE;&#x8BA1;&#x7684;&#xFF0C;&#x7528;&#x4E8E;&#x5F02;&#x6B65;&#x7F16;&#x7A0B;&#x4E2D;&#x7684;&#x4E0D;&#x540C;&#x9636;&#x6BB5;&#x548C;&#x64CD;&#x4F5C;&#x3002;</p>
+<p>&#x5E38;&#x7528;&#x5185;&#x90E8;&#x7C7B;&#x5217;&#x4E3E;&#xFF1A;</p>
+<p><strong>1&#x3001;UniCompletion</strong>&#x3001;<strong>BiCompletion</strong>&#xFF1A;</p>
+<ul>
+<li><code>UniCompletion</code> &#x548C; <code>BiCompletion</code> &#x662F;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684;&#x5355;&#x4E00;&#x9636;&#x6BB5;&#x548C;&#x4E8C;&#x5143;&#x9636;&#x6BB5;&#x7684;&#x57FA;&#x7840;&#x62BD;&#x8C61;&#x7C7B;&#x3002;&#x5B83;&#x4EEC;&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x4E9B;&#x901A;&#x7528;&#x7684;&#x65B9;&#x6CD5;&#x548C;&#x5B57;&#x6BB5;&#xFF0C;&#x7528;&#x4E8E;&#x5904;&#x7406;&#x9636;&#x6BB5;&#x4E4B;&#x95F4;&#x7684;&#x5173;&#x7CFB;&#xFF0C;&#x5C24;&#x5176;&#x662F;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#x7684;&#x6784;&#x5EFA;&#x548C;&#x89E6;&#x53D1;&#x3002;</li>
+</ul>
+<p><strong>2&#x3001;UniApply</strong>&#x3001;<strong>UniAccept</strong>&#x3001;<strong>UniRun</strong>&#xFF1A;</p>
+<ul>
+<li><code>UniApply</code>&#x3001;<code>UniAccept</code> &#x548C; <code>UniRun</code> &#x662F; <code>UniCompletion</code> &#x7684;&#x5177;&#x4F53;&#x5B50;&#x7C7B;&#xFF0C;&#x5206;&#x522B;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684; <code>thenApply</code>&#x3001;<code>thenAccept</code> &#x548C; <code>thenRun</code> &#x9636;&#x6BB5;&#x3002;&#x5B83;&#x4EEC;&#x5B9E;&#x73B0;&#x4E86;&#x5177;&#x4F53;&#x7684; tryFire &#x65B9;&#x6CD5;&#xFF0C;&#x7528;&#x4E8E;&#x89E6;&#x53D1;&#x9636;&#x6BB5;&#x7684;&#x6267;&#x884C;&#x3002;</li>
+</ul>
+<p><strong>3&#x3001;BiApply</strong>&#x3001;<strong>BiAccept</strong>&#x3001;<strong>BiRun</strong>&#xFF1A;</p>
+<ul>
+<li><code>BiApply</code>&#x3001;<code>BiAccept</code> &#x548C; <code>BiRun</code> &#x662F; <code>BiCompletion</code> &#x7684;&#x5177;&#x4F53;&#x5B50;&#x7C7B;&#xFF0C;&#x5206;&#x522B;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684; <code>thenCombine</code>&#x3001;<code>thenAcceptBoth</code> &#x548C; <code>runAfterBoth</code> &#x9636;&#x6BB5;&#x3002;&#x5B83;&#x4EEC;&#x540C;&#x6837;&#x5B9E;&#x73B0;&#x4E86;&#x5177;&#x4F53;&#x7684; tryFire &#x65B9;&#x6CD5;&#x3002;</li>
+</ul>
+<p><strong>4&#x3001;OrApply</strong>&#x3001;<strong>OrAccept</strong>&#x3001;<strong>OrRun</strong>&#xFF1A;</p>
+<ul>
+<li><code>OrApply</code>&#x3001;<code>OrAccept</code> &#x548C; <code>OrRun</code> &#x662F; <code>BiCompletion</code> &#x7684;&#x53E6;&#x4E00;&#x7EC4;&#x5177;&#x4F53;&#x5B50;&#x7C7B;&#xFF0C;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x94FE;&#x4E2D;&#x7684; <code>applyToEither</code>&#x3001;<code>acceptEither</code> &#x548C; <code>runAfterEither</code> &#x9636;&#x6BB5;&#x3002;&#x540C;&#x6837;&#xFF0C;&#x5B83;&#x4EEC;&#x5B9E;&#x73B0;&#x4E86;&#x5177;&#x4F53;&#x7684; tryFire &#x65B9;&#x6CD5;&#x3002;</li>
+</ul>
+<p><strong>5&#x3001;Async</strong>&#xFF1A;</p>
+<ul>
+<li><code>Async</code> &#x662F; <code>CompletableFuture</code> &#x5185;&#x90E8;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x7684;&#x6807;&#x5FD7;&#x7C7B;&#xFF0C;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x67D0;&#x4E2A;&#x9636;&#x6BB5;&#x9700;&#x8981;&#x5F02;&#x6B65;&#x6267;&#x884C;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x5728;&#x8C03;&#x7528; <code>supplyAsync</code>&#x3001;<code>runAsync</code> &#x7B49;&#x65B9;&#x6CD5;&#x65F6;&#xFF0C;&#x4F1A;&#x751F;&#x6210;&#x4E00;&#x4E2A;&#x5E26;&#x6709; Async &#x6807;&#x5FD7;&#x7684;&#x9636;&#x6BB5;&#x3002;</li>
+</ul>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/80cb39dbb6fd526630093ab61fce8226d5073651.jpeg" alt="img"></p>
+<h2 id="&#x5F02;&#x6B65;&#x7F16;&#x7A0B;&#x6A21;&#x578B;">&#x5F02;&#x6B65;&#x7F16;&#x7A0B;&#x6A21;&#x578B;</h2>
+<h3 id="&#x72B6;&#x6001;&#x8F6C;&#x6362;">&#x72B6;&#x6001;&#x8F6C;&#x6362;</h3>
+<pre><code class="lang-java"><span class="hljs-keyword">volatile</span> Object result;       
+<span class="hljs-comment">// Either the result or boxed AltResult volatile Completion stack;    </span>
+<span class="hljs-comment">// Top of Treiber stack of dependent actions</span>
+</code></pre>
+<p>&#x5728;<code>CompletableFuture</code>&#x4E2D;&#x5B9A;&#x4E49;&#x4E86;&#x4E24;&#x4E2A;&#x5C5E;&#x6027;&#xFF1A;result&#x3001;stack&#xFF0C;result&#x7528;&#x4E8E;&#x8868;&#x793A;&#x6267;&#x884C;&#x7684;&#x7ED3;&#x679C;&#x6216;&#x5F02;&#x5E38;&#xFF0C;stack&#x7528;&#x4E8E;&#x8868;&#x793A;&#x6267;&#x884C;&#x5B8C;&#x5F53;&#x524D;&#x4EFB;&#x52A1;&#x540E;&#x89E6;&#x53D1;&#x7684;&#x5176;&#x4ED6;&#x6B65;&#x9AA4;&#x3002;</p>
+<p>CompletableFuture&#x4E2D;&#x5305;&#x542B;&#x4E24;&#x4E2A;&#x5B57;&#x6BB5;&#xFF1A;<strong>result</strong>&#x548C;<strong>stack</strong>&#x3002;result&#x7528;&#x4E8E;&#x5B58;&#x50A8;&#x5F53;&#x524D;CF&#x7684;&#x7ED3;&#x679C;&#xFF0C;stack&#xFF08;Completion&#xFF09;&#x8868;&#x793A;&#x5F53;&#x524D;CF&#x5B8C;&#x6210;&#x540E;&#x9700;&#x8981;&#x89E6;&#x53D1;&#x7684;&#x4F9D;&#x8D56;&#x52A8;&#x4F5C;&#xFF08;Dependency Actions&#xFF09;&#xFF0C;&#x53BB;&#x89E6;&#x53D1;&#x4F9D;&#x8D56;&#x5B83;&#x7684;CF&#x7684;&#x8BA1;&#x7B97;&#xFF0C;&#x4F9D;&#x8D56;&#x52A8;&#x4F5C;&#x53EF;&#x4EE5;&#x6709;&#x591A;&#x4E2A;&#xFF08;&#x8868;&#x793A;&#x6709;&#x591A;&#x4E2A;&#x4F9D;&#x8D56;&#x5B83;&#x7684;CF&#xFF09;&#xFF0C;&#x4EE5;&#x6808;&#xFF08;Treiber stack&#xFF09;&#x7684;&#x5F62;&#x5F0F;&#x5B58;&#x50A8;&#xFF0C;stack&#x8868;&#x793A;&#x6808;&#x9876;&#x5143;&#x7D20;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0b46f21fbe096b634915af8fa2e59249e9f8acc1.jpeg" alt="img"></p>
+<p>&#x56FE;10 CF&#x57FA;&#x672C;&#x7ED3;&#x6784;</p>
+<p>&#x8FD9;&#x79CD;&#x65B9;&#x5F0F;&#x7C7B;&#x4F3C;&#x201C;&#x89C2;&#x5BDF;&#x8005;&#x6A21;&#x5F0F;&#x201D;&#xFF0C;&#x4F9D;&#x8D56;&#x52A8;&#x4F5C;&#xFF08;Dependency Action&#xFF09;&#x90FD;&#x5C01;&#x88C5;&#x5728;&#x4E00;&#x4E2A;&#x5355;&#x72EC;Completion&#x5B50;&#x7C7B;&#x4E2D;&#x3002;&#x4E0B;&#x9762;&#x662F;Completion&#x7C7B;&#x5173;&#x7CFB;&#x7ED3;&#x6784;&#x56FE;&#x3002;CompletableFuture&#x4E2D;&#x7684;&#x6BCF;&#x4E2A;&#x65B9;&#x6CD5;&#x90FD;&#x5BF9;&#x5E94;&#x4E86;&#x56FE;&#x4E2D;&#x7684;&#x4E00;&#x4E2A;Completion&#x7684;&#x5B50;&#x7C7B;&#xFF0C;Completion&#x672C;&#x8EAB;&#x662F;<strong>&#x89C2;&#x5BDF;&#x8005;</strong>&#x7684;&#x57FA;&#x7C7B;&#x3002;</p>
+<ul>
+<li>UniCompletion&#x7EE7;&#x627F;&#x4E86;Completion&#xFF0C;&#x662F;&#x4E00;&#x5143;&#x4F9D;&#x8D56;&#x7684;&#x57FA;&#x7C7B;&#xFF0C;&#x4F8B;&#x5982;thenApply&#x7684;&#x5B9E;&#x73B0;&#x7C7B;UniApply&#x5C31;&#x7EE7;&#x627F;&#x81EA;UniCompletion&#x3002;</li>
+<li>BiCompletion&#x7EE7;&#x627F;&#x4E86;UniCompletion&#xFF0C;&#x662F;&#x4E8C;&#x5143;&#x4F9D;&#x8D56;&#x7684;&#x57FA;&#x7C7B;&#xFF0C;&#x540C;&#x65F6;&#x4E5F;&#x662F;&#x591A;&#x5143;&#x4F9D;&#x8D56;&#x7684;&#x57FA;&#x7C7B;&#x3002;&#x4F8B;&#x5982;thenCombine&#x7684;&#x5B9E;&#x73B0;&#x7C7B;BiRelay&#x5C31;&#x7EE7;&#x627F;&#x81EA;BiCompletion&#x3002;</li>
+</ul>
+<p>&#x5F15;&#x7528;&#x81EA;&#x7F8E;&#x56E2;&#x6280;&#x672F;&#x3002;</p>
+<p>&#x5728; <code>CompletableFuture</code> &#x4E2D;&#xFF0C;<code>Completion</code> &#x5BF9;&#x8C61;&#x8868;&#x793A;&#x5F53;&#x524D;&#x7684;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#xFF0C;&#x5B83;&#x662F;&#x88AB;&#x89C2;&#x5BDF;&#x8005;&#x3002;stack &#x4E2D;&#x5B58;&#x50A8;&#x7684;&#x662F;&#x540E;&#x7EED;&#x7684;&#x6B65;&#x9AA4;&#x5BF9;&#x8C61;&#xFF0C;&#x8FD9;&#x4E9B;&#x5BF9;&#x8C61;&#x5145;&#x5F53;&#x89C2;&#x5BDF;&#x8005;&#x7684;&#x89D2;&#x8272;&#x3002;&#x5F53;&#x5F53;&#x524D;&#x7684;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x6267;&#x884C;&#x5B8C;&#x6210;&#x540E;&#xFF0C;&#x4F1A;&#x901A;&#x77E5; stack &#x4E2D;&#x7684;&#x89C2;&#x5BDF;&#x8005;&#x83B7;&#x53D6;&#x6267;&#x884C;&#x7ED3;&#x679C;&#x3002;</p>
+<p>&#x8FD9;&#x79CD;&#x8BBE;&#x8BA1;&#x5141;&#x8BB8;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x7684;&#x4E32;&#x8054;&#xFF0C;&#x6BCF;&#x4E2A;&#x6B65;&#x9AA4;&#x90FD;&#x5BF9;&#x5E94;&#x4E00;&#x4E2A; <code>Completion</code> &#x5BF9;&#x8C61;&#xFF0C;&#x5F62;&#x6210;&#x4E86;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#x3002;&#x5F53;&#x4E00;&#x4E2A;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x5B8C;&#x6210;&#x65F6;&#xFF0C;&#x5B83;&#x4F1A;&#x9010;&#x4E00;&#x89E6;&#x53D1; stack &#x4E2D;&#x7684;&#x89C2;&#x5BDF;&#x8005;&#x5BF9;&#x8C61;&#x6267;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x56DE;&#x8C03;&#x51FD;&#x6570;&#xFF0C;&#x5B9E;&#x73B0;&#x4E86;&#x94FE;&#x5F0F;&#x7684;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x3002;&#x8FD9;&#x4E2A;&#x673A;&#x5236;&#x662F; <code>CompletableFuture</code> &#x5F3A;&#x5927;&#x5F02;&#x6B65;&#x7F16;&#x7A0B;&#x6A21;&#x578B;&#x7684;&#x6838;&#x5FC3;&#x4E4B;&#x4E00;&#x3002;</p>
+<p>&#x4E3A;&#x5370;&#x8BC1;&#x4EE5;&#x4E0A;&#x7ED3;&#x8BBA;&#xFF0C;&#x6211;&#x4EEC;&#x6765;&#x770B;&#x4E2A;&#x4F8B;&#x5B50;&#xFF0C;&#x8FFD;&#x8E2A;&#x4E0B;&#x6E90;&#x7801;&#xFF1A;</p>
+<p>&#x4F8B;&#x5B50;&#xFF1A;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/18d8bc3eb13533fa5229bd5e0705e81240345b02.jpeg" alt="img"></p>
+<p>&#x4EE5;JDK 11&#x4E3A;&#x4F8B;</p>
+<p>&#x6E90;&#x7801;&#xFF1A;</p>
+<p>&#x5728;<code>CompletableFuture</code>&#x7684;<code>thenAccept</code>&#x65B9;&#x6CD5;&#x4E2D;&#x76F4;&#x63A5;&#x8C03;&#x7528;&#x4E86;<code>uniAcceptStage</code>&#x65B9;&#x6CD5;&#xFF0C;&#x8BE5;&#x65B9;&#x6CD5;&#x5165;&#x53C2;&#x662F;&#x7EBF;&#x7A0B;&#x6C60;&#x5BF9;&#x8C61;&#x548C;JDK 8&#x51FA;&#x73B0;&#x7684;&#x51FD;&#x6570;&#x5F0F;&#x63A5;&#x53E3;Consumer&#xFF0C;&#x5373;&#x4E0A;&#x6587;&#x4E2D;&#x7684;<code>result -&gt; {System.out.println(&quot;Result: &quot; + result);})</code>&#xFF0C;&#x8FD9;&#x6BB5;&#x4EE3;&#x7801;&#x7684;&#x4F5C;&#x7528;&#x662F;&#x83B7;&#x53D6;&#x5230;&#x4E0A;&#x4E00;&#x9636;&#x6BB5;&#x7684;&#x8BA1;&#x7B97;&#x7ED3;&#x679C;&#x540E;&#xFF0C;&#x5C06;&#x8BA1;&#x7B97;&#x7ED3;&#x679C;&#x4F20;&#x9012;&#x7ED9;&#x6D88;&#x8D39;&#x8005;&#x64CD;&#x4F5C;f&#xFF0C;&#x5728;<code>thenAccept</code>&#x65B9;&#x6CD5;&#x4E2D;&#x5C06;f&#x8F6C;&#x6362;&#x6210;&#x4E00;&#x4E2A;&#x65B0;&#x7684;<code>CompletableFuture</code>&#xFF0C;&#x5C06;uniAccept&#x63A8;&#x5165;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#x4E2D;&#xFF0C;&#x6765;&#x8868;&#x793A;&#x4E00;&#x4E2A;&#x65B0;&#x7684;<code>thenAccept</code>&#x9636;&#x6BB5;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b7fd5266d01609240f52e1e47bd120f7e7cd3439.jpeg" alt="img"></p>
+<p>&#x4EE5;&#x4E0B;&#x4EE3;&#x7801;&#x662F;&#x5C06;&#x7ED9;&#x5B9A;&#x7684;<code>Completion</code>&#x5BF9;&#x8C61;&#x63A8;&#x5165;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#xFF1A;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0ff41bd5ad6eddc434382c75890da3f050663340.jpeg" alt="img"></p>
+<p><strong>&#x524D;&#x63D0;&#xFF1A;&#x5224;&#x65AD;&#x89C2;&#x5BDF;&#x8005;&#x94FE;&#x662F;&#x5426;&#x88AB;&#x5176;&#x4ED6;&#x7EBF;&#x7A0B;&#x4FEE;&#x6539;&#x662F;&#x901A;&#x8FC7;&#x88AB;&#x4FDD;&#x6301;&#x7EBF;&#x7A0B;&#x53EF;&#x89C1;&#x6027;&#x7684;&#x7C7B;&#x3001;&#x5173;&#x952E;&#x5B57;&#x4FEE;&#x9970;&#x7684;&#x3002;JDK 8&#x4F7F;&#x7528;&#x7684;&#x662F;</strong><code>volatile</code><strong>&#x5173;&#x952E;&#x5B57;&#x5B9E;&#x73B0;&#x7B80;&#x5355;&#x7684;&#x53D8;&#x91CF;&#x7684;&#x539F;&#x5B50;&#x6027;&#x548C;&#x7EBF;&#x7A0B;&#x53EF;&#x89C1;&#x6027;&#x3002;&#x5728;JDK 11&#x4E2D;&#x7684;</strong><code>CompletableFuture</code><strong>&#x4F7F;&#x7528;&#x7684;&#x662F;</strong><code>VarHandle</code><strong>&#x7C7B;&#x578B;&#x5B9A;&#x4E49;&#x3002;</strong></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9d82d158ccbf6c81b24dadad13e8a43832fa4064.jpeg" alt="img"></p>
+<h2 id="completablefuture&#x7EBF;&#x7A0B;&#x6C60;">CompletableFuture&#x7EBF;&#x7A0B;&#x6C60;</h2>
+<p><code>CompletableFuture</code> &#x7C7B;&#x5728;&#x6267;&#x884C;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#x65F6;&#xFF0C;&#x9ED8;&#x8BA4;&#x4F7F;&#x7528; <code>ForkJoinPool.commonPool()</code> &#x4F5C;&#x4E3A;&#x7EBF;&#x7A0B;&#x6C60;&#x3002;&#x8FD9;&#x662F;&#x4E00;&#x4E2A;&#x5171;&#x4EAB;&#x7684;&#x7EBF;&#x7A0B;&#x6C60;&#xFF0C;&#x901A;&#x5E38;&#x662F;&#x4E00;&#x4E2A;&#x5B88;&#x62A4;&#x7EBF;&#x7A0B;&#x6C60;&#xFF0C;&#x9002;&#x7528;&#x4E8E;&#x6267;&#x884C;&#x5F02;&#x6B65;&#x4EFB;&#x52A1;&#x3002;&#x8BE5;&#x7EBF;&#x7A0B;&#x6C60;&#x7684;&#x7279;&#x6027;&#x5305;&#x62EC;&#x81EA;&#x52A8;&#x7BA1;&#x7406;&#x7EBF;&#x7A0B;&#x6570;&#x91CF;&#x3001;&#x652F;&#x6301;&#x5DE5;&#x4F5C;&#x7A83;&#x53D6;&#xFF08;work-stealing&#xFF09;&#x7B49;&#x3002;</p>
+<p>&#x5982;&#x679C;&#x4F60;&#x60F3;&#x8981;&#x4F7F;&#x7528;&#x81EA;&#x5B9A;&#x4E49;&#x7684;&#x7EBF;&#x7A0B;&#x6C60;&#xFF0C;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x4F20;&#x9012; Executor &#x5BF9;&#x8C61;&#x4F5C;&#x4E3A;&#x53C2;&#x6570;&#x6765;&#x521B;&#x5EFA; <code>CompletableFuture</code> &#x5B9E;&#x4F8B;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3ac79f3df8dcd10003d58b72dd5d521db8122f7f.jpeg" alt="img"></p>
+<h3 id="&#x9ED8;&#x8BA4;&#x7EBF;&#x7A0B;&#x6C60;">&#x9ED8;&#x8BA4;&#x7EBF;&#x7A0B;&#x6C60;</h3>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/37d12f2eb9389b504d966b4b2ae3f0d0e6116ea5.jpeg" alt="img"></p>
+<p>&#x4EE5;&#x4E0A;&#x662F;&#x4F7F;&#x7528;&#x9ED8;&#x8BA4;&#x7EBF;&#x7A0B;&#x6C60;&#x7684;&#x76F8;&#x5173;&#x4EE3;&#x7801;&#x903B;&#x8F91;&#xFF0C;&#x6211;&#x4EEC;&#x6765;&#x770B;&#x4E00;&#x4E0B;&#x6E90;&#x7801;&#xFF1A;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cb8065380cd7912330ff5f3d1de24c8fb3b78044.jpeg" alt="img"></p>
+<p>public Executor defaultExecutor() { return ASYNC_POOL;}</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1b4c510fd9f9d72a9df9ab6b7bfc3d39359bbb0f.jpeg" alt="img"></p>
+<p><code>ASYNC_POOL</code>&#x4E2D;&#x4F7F;&#x7528;&#x4E86;&#x9ED8;&#x8BA4;&#x7684;ForkJoinPool&#x53BB;&#x5F00;&#x542F;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x6C60;&#x3002;</p>
+<h3 id="&#x81EA;&#x5B9A;&#x4E49;&#x7EBF;&#x7A0B;&#x6C60;">&#x81EA;&#x5B9A;&#x4E49;&#x7EBF;&#x7A0B;&#x6C60;</h3>
+<p>&#x5728;<code>CompletableFuture</code>&#x4E2D;&#x63D0;&#x4F9B;&#x4E86;&#x4F7F;&#x7528;&#x81EA;&#x5B9A;&#x4E49;&#x7EBF;&#x7A0B;&#x6C60;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x65B9;&#x6CD5;&#x4E2D;&#x9700;&#x8981;&#x4F20;&#x5165;&#x4E00;&#x4E2A;&#x7EBF;&#x7A0B;&#x6C60;&#x7684;&#x63A5;&#x53E3;&#x5BF9;&#x8C61;&#xFF0C;&#x90A3;&#x4E48;&#x6211;&#x4EEC;&#x5C31;&#x53EF;&#x4EE5;&#x4F20;&#x5165;&#x4EFB;&#x4F55;&#x4E00;&#x4E2A;&#x5B9E;&#x73B0;&#x81EA;<code>Executor</code>&#x63A5;&#x53E3;&#x7684;&#x7EBF;&#x7A0B;&#x6C60;&#x3002;</p>
+<p>&#x4EE5;&#x4E0B;&#x662F;&#x57FA;&#x4E8E;Spring Framework&#x4E2D;&#x7684;&#x7EBF;&#x7A0B;&#x6C60;&#x5B9E;&#x73B0;&#x7684;&#x5F02;&#x6B65;&#x64CD;&#x4F5C;&#xFF1A;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8326cffc1e178a822b06e09047d56680a977e828.jpeg" alt="img"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d043ad4bd11373f0c86585f514d95ef6faed0461.jpeg" alt="img"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0d338744ebf81a4c2d4cd25967fc7554242da603.jpeg" alt="img"></p>
+<h3 id="&#x5E76;&#x53D1;&#x63A7;&#x5236;">&#x5E76;&#x53D1;&#x63A7;&#x5236;</h3>
+<p><code>CompletableFuture</code> &#x9ED8;&#x8BA4;&#x4F7F;&#x7528;&#x5171;&#x4EAB;&#x7EBF;&#x7A0B;&#x6C60;&#xFF1A; <code>ForkJoinPool.commonPool()</code> &#x4F5C;&#x4E3A;&#x7EBF;&#x7A0B;&#x6C60;&#xFF0C;&#x901A;&#x8FC7;&#x5DE5;&#x4F5C;&#x7A83;&#x53D6;&#x7B97;&#x6CD5;&#x63D0;&#x9AD8;&#x4E86;&#x4EFB;&#x52A1;&#x7684;&#x5E76;&#x884C;&#x5EA6;&#xFF0C;&#x540C;&#x65F6;&#x4F7F;&#x7528;<code>VarHandle</code>&#x3001;<code>volatile</code>&#x6765;&#x4FDD;&#x8BC1;&#x7EBF;&#x7A0B;&#x95F4;&#x7684;&#x53EF;&#x89C1;&#x6027;&#x548C;&#x539F;&#x5B50;&#x64CD;&#x4F5C;&#xFF0C;&#x4EE5;&#x4E0A;&#x4FDD;&#x8BC1;&#x4E86;&#x7EBF;&#x7A0B;&#x5B89;&#x5168;&#x548C;&#x9AD8;&#x53EF;&#x7528;&#x3002;</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                
+                <a href="深度解析CompletableFuture.html" class="navigation navigation-next navigation-unique" aria-label="Next page: 深度解析CompletableFuture">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"深度解析CompletableFuture","level":"4.3","depth":1,"next":{"title":"深度解析CompletableFuture","level":"4.3.1","depth":2,"path":"后端笔记/多线程/深度解析CompletableFuture.md","ref":"后端笔记/多线程/深度解析CompletableFuture.md","articles":[]},"previous":{"title":"JVM","level":"4.2","depth":1,"ref":"","articles":[]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"后端笔记/多线程/深度解析CompletableFuture.md","mtime":"2024-07-09T09:35:47.698Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

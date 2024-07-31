@@ -1,0 +1,1699 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>6种最流行的API架构风格 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="遇到面试官问微服务架构设计到底该如何回答.html" />
+    
+    
+    <link rel="prev" href="8种架构模式.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../多线程/深度解析CompletableFuture.html">
+            
+                <a href="../多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../多线程/深度解析CompletableFuture.html">
+            
+                <a href="../多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="../springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="../springboot/如何做到无感刷新token.html">
+            
+                <a href="../springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.4" data-path="../springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="../springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="../springboot/springboot事务回滚.html">
+            
+                <a href="../springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="../springboot/springboot问题收集.html">
+            
+                <a href="../springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../springcloud/API网关详解.html">
+            
+                <a href="../springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../redis/Redis高可用篇.html">
+            
+                <a href="../redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../mysql/表设计的18条军规.html">
+            
+                <a href="../mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="亿级流量和高并发挑战如何实现.html">
+            
+                <a href="亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="亿级流量和高并发挑战如何实现.html">
+            
+                <a href="亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="接口不能对外暴露怎么办.html">
+            
+                <a href="接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="8种架构模式.html">
+            
+                <a href="8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="8.4.4" data-path="6种最流行的API架构风格.html">
+            
+                <a href="6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                <a href="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                <a href="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                <a href="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../../工具笔记/git/git命令收集.html">
+            
+                <a href="../../工具笔记/git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../../工具笔记/git/git问题收集.html">
+            
+                <a href="../../工具笔记/git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                <a href="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                <a href="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.9" data-path="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                <a href="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >6种最流行的API架构风格</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="6&#x79CD;&#x6700;&#x6D41;&#x884C;&#x7684;api&#x67B6;&#x6784;&#x98CE;&#x683C;">6&#x79CD;&#x6700;&#x6D41;&#x884C;&#x7684;API&#x67B6;&#x6784;&#x98CE;&#x683C;</h1>
+<p>&#x4F5C;&#x4E3A;&#x4E00;&#x540D; Java&#x7A0B;&#x5E8F;&#x5458;&#xFF0C;&#x7F16;&#x5199;&#x4E1A;&#x52A1; API&#x662F;&#x975E;&#x5E38;&#x65E5;&#x5E38;&#x7684;&#x5F00;&#x53D1;&#x5DE5;&#x4F5C;&#xFF0C;&#x90A3;&#x4E48;&#xFF0C;&#x5982;&#x4F55;&#x9009;&#x62E9;&#x5408;&#x9002;&#x7684; API&#x6846;&#x67B6;&#xFF1F;&#x4ECA;&#x5929;&#x6211;&#x4EEC;&#x5C31;&#x6765;&#x4E00;&#x8D77;&#x804A;&#x804A;&#x5F53;&#x4E0B;&#x6700;&#x6D41;&#x884C;&#x7684; 6&#x79CD;API&#x67B6;&#x6784;&#x98CE;&#x683C;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/97e9dac769e5481296a3a959d25f42cf~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h2 id="&#x4E00;&#x3001;soap">&#x4E00;&#x3001;SOAP</h2>
+<h3 id="&#x5B9A;&#x4E49;">&#x5B9A;&#x4E49;</h3>
+<p>SOAP&#xFF0C;Simple Object Access Protocol&#xFF0C;&#x4E2D;&#x6587;&#x7FFB;&#x8BD1;&#x4E3A;&#xFF1A;&#x7B80;&#x5355;&#x5BF9;&#x8C61;&#x8BBF;&#x95EE;&#x534F;&#x8BAE;&#x3002;&#x5B83;&#x662F;&#x4E00;&#x79CD;&#x57FA;&#x4E8E; XML&#x7528;&#x4E8E;&#x5728;&#x7F51;&#x7EDC;&#x4E0A;&#x8FDB;&#x884C;&#x4EA4;&#x4E92;&#x7684;&#x901A;&#x4FE1;&#x534F;&#x8BAE;&#xFF0C;&#x65E8;&#x5728;&#x652F;&#x6301;&#x5206;&#x5E03;&#x5F0F;&#x8BA1;&#x7B97;&#x73AF;&#x5883;&#x4E2D;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E4B;&#x95F4;&#x7684;&#x901A;&#x4FE1;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2ee823913c7f458baa1e5ae2f30fa2cd~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<p>SOAP&#x7684;&#x5DE5;&#x4F5C;&#x539F;&#x7406;&#x5982;&#x4E0B;&#xFF1A;</p>
+<ol>
+<li>XML&#x683C;&#x5F0F;&#xFF1A;SOAP&#x4F7F;&#x7528; XML&#x4F5C;&#x4E3A;&#x6D88;&#x606F;&#x683C;&#x5F0F;&#xFF0C;&#x5C06;&#x4F20;&#x8F93;&#x7684;&#x6570;&#x636E;&#x5C01;&#x88C5;&#x5728; XML&#x7ED3;&#x6784;&#x4E2D;&#xFF0C;&#x4EE5;&#x4FBF;&#x5728;&#x7F51;&#x7EDC;&#x4E0A;&#x4F20;&#x8F93;&#x3002;XML&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x901A;&#x7528;&#x7684;&#x3001;&#x53EF;&#x6269;&#x5C55;&#x7684;&#x6570;&#x636E;&#x683C;&#x5F0F;&#xFF0C;&#x6613;&#x4E8E;&#x89E3;&#x6790;&#x548C;&#x5904;&#x7406;&#x3002;</li>
+<li>&#x6D88;&#x606F;&#x7ED3;&#x6784;&#xFF1A;SOAP&#x6D88;&#x606F;&#x7531;&#x4E00;&#x4E2A;envelope&#xFF08;&#x4FE1;&#x5C01;&#xFF09;&#x5143;&#x7D20;&#x7EC4;&#x6210;&#xFF0C;&#x5176;&#x4E2D;&#x5305;&#x542B;&#x4E00;&#x4E2A;header&#xFF08;&#x5934;&#xFF09;&#x5143;&#x7D20;&#x548C;&#x4E00;&#x4E2A;body&#xFF08;&#x6B63;&#x6587;&#xFF09;&#x5143;&#x7D20;&#x3002;header&#x53EF;&#x7528;&#x4E8E;&#x643A;&#x5E26;&#x4E0E;&#x6D88;&#x606F;&#x5904;&#x7406;&#x76F8;&#x5173;&#x7684;&#x5143;&#x6570;&#x636E;&#xFF0C;&#x800C;body&#x5219;&#x5305;&#x542B;&#x5B9E;&#x9645;&#x7684;&#x6570;&#x636E;&#x5185;&#x5BB9;&#x3002;</li>
+<li>&#x534F;&#x8BAE;&#x7ED1;&#x5B9A;&#xFF1A;SOAP&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x4E0D;&#x540C;&#x7684;&#x534F;&#x8BAE;&#x8FDB;&#x884C;&#x4F20;&#x8F93;&#xFF0C;&#x5982;HTTP&#x3001;SMTP&#x7B49;&#x3002;&#x534F;&#x8BAE;&#x7ED1;&#x5B9A;&#x6307;&#x5B9A;&#x4E86;&#x5728;&#x4F7F;&#x7528;&#x7279;&#x5B9A;&#x534F;&#x8BAE;&#x65F6;&#x5982;&#x4F55;&#x6253;&#x5305;&#x3001;&#x7F16;&#x7801;&#x548C;&#x4F20;&#x8F93;SOAP&#x6D88;&#x606F;&#x3002;</li>
+<li>&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#xFF1A;SOAP&#x652F;&#x6301;&#x4E0D;&#x540C;&#x7684;&#x4EA4;&#x4E92;&#x6A21;&#x5F0F;&#xFF0C;&#x5305;&#x62EC;&#x8BF7;&#x6C42;/&#x54CD;&#x5E94;&#x6A21;&#x5F0F;&#x3001;&#x5355;&#x5411;&#x6A21;&#x5F0F;&#x548C;&#x5F02;&#x6B65;&#x6A21;&#x5F0F;&#x3002;&#x5728;&#x8BF7;&#x6C42;/&#x54CD;&#x5E94;&#x6A21;&#x5F0F;&#x4E0B;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x9001;&#x4E00;&#x4E2A;SOAP&#x8BF7;&#x6C42;&#x6D88;&#x606F;&#x7ED9;&#x670D;&#x52A1;&#x7AEF;&#xFF0C;&#x670D;&#x52A1;&#x7AEF;&#x5904;&#x7406;&#x8BF7;&#x6C42;&#x5E76;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;SOAP&#x54CD;&#x5E94;&#x6D88;&#x606F;&#x3002;&#x5355;&#x5411;&#x6A21;&#x5F0F;&#x53EA;&#x6D89;&#x53CA;&#x5355;&#x5411;&#x6D88;&#x606F;&#x4F20;&#x9012;&#xFF0C;&#x800C;&#x5F02;&#x6B65;&#x6A21;&#x5F0F;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x7AEF;&#x5728;&#x4E0D;&#x540C;&#x7684;&#x65F6;&#x95F4;&#x5904;&#x7406;&#x6D88;&#x606F;&#x3002;</li>
+<li>&#x670D;&#x52A1;&#x63CF;&#x8FF0;&#xFF1A;SOAP&#x4F7F;&#x7528;WSDL&#xFF08;Web Services Description Language&#xFF09;&#x6765;&#x63CF;&#x8FF0;&#x63D0;&#x4F9B;&#x7684;&#x670D;&#x52A1;&#x3002;WSDL&#x5B9A;&#x4E49;&#x4E86;&#x670D;&#x52A1;&#x7684;&#x63A5;&#x53E3;&#x3001;&#x6D88;&#x606F;&#x683C;&#x5F0F;&#x3001;&#x534F;&#x8BAE;&#x7ED1;&#x5B9A;&#x7B49;&#x4FE1;&#x606F;&#xFF0C;&#x4F7F;&#x5F97;&#x5BA2;&#x6237;&#x7AEF;&#x80FD;&#x591F;&#x4E86;&#x89E3;&#x548C;&#x4F7F;&#x7528;&#x670D;&#x52A1;&#x3002;</li>
+<li>&#x6D88;&#x606F;&#x4EA4;&#x6362;&#xFF1A;&#x5BA2;&#x6237;&#x7AEF;&#x901A;&#x8FC7;&#x6784;&#x5EFA;&#x4E00;&#x4E2A;&#x7B26;&#x5408;SOAP&#x534F;&#x8BAE;&#x7684;XML&#x6D88;&#x606F;&#xFF0C;&#x5E76;&#x5C06;&#x5176;&#x53D1;&#x9001;&#x5230;&#x670D;&#x52A1;&#x7AEF;&#x7684;URL&#x4E0A;&#x3002;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x6536;&#x5230;&#x6D88;&#x606F;&#x540E;&#x89E3;&#x6790;&#x3001;&#x5904;&#x7406;&#x5E76;&#x751F;&#x6210;&#x76F8;&#x5E94;&#x7684;&#x54CD;&#x5E94;&#x6D88;&#x606F;&#x3002;&#x6D88;&#x606F;&#x7684;&#x4EA4;&#x6362;&#x662F;&#x57FA;&#x4E8E;&#x534F;&#x8BAE;&#x89C4;&#x8303;&#x548C;&#x7EA6;&#x5B9A;&#x7684;&#x3002;</li>
+</ol>
+<p>SOAP&#x7684;&#x8BBE;&#x8BA1;&#x76EE;&#x6807;&#x662F;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x6807;&#x51C6;&#x5316;&#x7684;&#x3001;&#x53EF;&#x4E92;&#x64CD;&#x4F5C;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x4F7F;&#x5F97;&#x4E0D;&#x540C;&#x5E73;&#x53F0;&#x4E0A;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x80FD;&#x591F;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x548C;&#x4EA4;&#x4E92;&#x3002;&#x5B83;&#x88AB;&#x5E7F;&#x6CDB;&#x7528;&#x4E8E;Web&#x670D;&#x52A1;&#x4E2D;&#xFF0C;&#x4F5C;&#x4E3A;&#x4E00;&#x79CD;&#x7528;&#x4E8E;&#x8DE8;&#x7F51;&#x7EDC;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x7684;&#x534F;&#x8BAE;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<p>SOAP &#x5728;&#x65E9;&#x671F;&#x7684; Web&#x670D;&#x52A1;&#x9886;&#x57DF;&#x4E2D;&#x5E7F;&#x6CDB;&#x5E94;&#x7528;&#xFF0C;&#x73B0;&#x5982;&#x4ECA;&#xFF0C;SOAP&#x5728;&#x4E00;&#x4E9B;&#x60C5;&#x51B5;&#x4E0B;&#x5DF2;&#x88AB; RESTful API &#x548C;&#x5176;&#x4ED6;&#x8F7B;&#x91CF;&#x7EA7;&#x534F;&#x8BAE;&#x6240;&#x53D6;&#x4EE3;&#xFF0C;&#x4E0D;&#x8FC7; SOAP &#x4ECD;&#x7136;&#x6709;&#x4E00;&#x4E9B;&#x9002;&#x5408;&#x7684;&#x4F7F;&#x7528;&#x573A;&#x666F;&#xFF1A;</p>
+<ol>
+<li>&#x4F01;&#x4E1A;&#x7EA7;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x96C6;&#x6210;&#xFF1A;SOAP&#x5728;&#x4F01;&#x4E1A;&#x73AF;&#x5883;&#x4E2D;&#x7684;&#x5E94;&#x7528;&#x975E;&#x5E38;&#x5E7F;&#x6CDB;&#xFF0C;&#x7279;&#x522B;&#x9002;&#x7528;&#x4E8E;&#x4E0D;&#x540C;&#x5E73;&#x53F0;&#x548C;&#x6280;&#x672F;&#x6808;&#x4E4B;&#x95F4;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x96C6;&#x6210;&#x3002;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x5F3A;&#x5927;&#x7684;&#x5DE5;&#x5177;&#x548C;&#x6807;&#x51C6;&#xFF0C;&#x4F7F;&#x5F97;&#x4E0D;&#x540C;&#x7CFB;&#x7EDF;&#x4E4B;&#x95F4;&#x7684;&#x901A;&#x4FE1;&#x53D8;&#x5F97;&#x53EF;&#x9760;&#x4E14;&#x53EF;&#x4E92;&#x64CD;&#x4F5C;&#x3002;</li>
+<li>&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#xFF1A;&#x5F53;&#x6784;&#x5EFA;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x65F6;&#xFF0C;SOAP&#x53EF;&#x4EE5;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x8DE8;&#x7F51;&#x7EDC;&#x7684;&#x901A;&#x4FE1;&#x65B9;&#x5F0F;&#x3002;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x7ED3;&#x6784;&#x5316;&#x7684;&#x6D88;&#x606F;&#x683C;&#x5F0F;&#x548C;&#x5F3A;&#x5927;&#x7684;&#x7C7B;&#x578B;&#x7CFB;&#x7EDF;&#xFF0C;&#x4F7F;&#x5F97;&#x5728;&#x5206;&#x5E03;&#x5F0F;&#x73AF;&#x5883;&#x4E2D;&#x7684;&#x670D;&#x52A1;&#x4E4B;&#x95F4;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x66F4;&#x52A0;&#x53EF;&#x9760;&#x548C;&#x51C6;&#x786E;&#x3002;</li>
+<li>&#x5B89;&#x5168;&#x6027;&#x8981;&#x6C42;&#x9AD8;&#x7684;&#x573A;&#x666F;&#xFF1A;SOAP&#x652F;&#x6301;&#x901A;&#x8FC7;&#x4F7F;&#x7528;WS-Security&#x534F;&#x8BAE;&#x6765;&#x63D0;&#x4F9B;&#x6D88;&#x606F;&#x7EA7;&#x522B;&#x7684;&#x5B89;&#x5168;&#x6027;&#x3002;&#x5B83;&#x53EF;&#x4EE5;&#x63D0;&#x4F9B;&#x6D88;&#x606F;&#x7684;&#x52A0;&#x5BC6;&#x3001;&#x6570;&#x5B57;&#x7B7E;&#x540D;&#x3001;&#x8EAB;&#x4EFD;&#x9A8C;&#x8BC1;&#x548C;&#x6388;&#x6743;&#x7B49;&#x5B89;&#x5168;&#x529F;&#x80FD;&#xFF0C;&#x4F7F;&#x5F97;&#x5728;&#x5B89;&#x5168;&#x6027;&#x8981;&#x6C42;&#x9AD8;&#x7684;&#x573A;&#x666F;&#x4E0B;&#xFF0C;&#x5982;&#x91D1;&#x878D;&#x3001;&#x533B;&#x7597;&#x7B49;&#x9886;&#x57DF;&#xFF0C;&#x4F7F;&#x7528;SOAP&#x66F4;&#x5177;&#x4F18;&#x52BF;&#x3002;</li>
+<li>&#x5F3A;&#x7C7B;&#x578B;&#x6570;&#x636E;&#x4F20;&#x8F93;&#xFF1A;SOAP&#x4F7F;&#x7528; XML&#x4F5C;&#x4E3A;&#x6D88;&#x606F;&#x683C;&#x5F0F;&#xFF0C;XML&#x5177;&#x6709;&#x81EA;&#x6211;&#x63CF;&#x8FF0;&#x548C;&#x53EF;&#x6269;&#x5C55;&#x7684;&#x7279;&#x6027;&#xFF0C;&#x56E0;&#x6B64;&#x9002;&#x5408;&#x5728;&#x9700;&#x8981;&#x4F20;&#x8F93;&#x590D;&#x6742;&#x7ED3;&#x6784;&#x5316;&#x6570;&#x636E;&#x7684;&#x573A;&#x666F;&#x4E2D;&#x4F7F;&#x7528;&#x3002;&#x901A;&#x8FC7;&#x4F7F;&#x7528; XML Schema&#x6765;&#x5B9A;&#x4E49;&#x6D88;&#x606F;&#x7ED3;&#x6784;&#xFF0C;SOAP&#x53EF;&#x4EE5;&#x63D0;&#x4F9B;&#x5F3A;&#x7C7B;&#x578B;&#x7684;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x3002;</li>
+<li>&#x65E2;&#x6709;&#x7684;Web&#x670D;&#x52A1;&#xFF1A;&#x5728;&#x4E00;&#x4E9B;&#x65E9;&#x671F;&#x7684;Web&#x670D;&#x52A1;&#x4E2D;&#xFF0C;&#x7279;&#x522B;&#x662F;&#x90A3;&#x4E9B;&#x4F7F;&#x7528; SOAP&#x548C; WSDL&#x8FDB;&#x884C;&#x63CF;&#x8FF0;&#x7684;&#x670D;&#x52A1;&#xFF0C;&#x4ECD;&#x7136;&#x5728;&#x751F;&#x4EA7;&#x73AF;&#x5883;&#x4E2D;&#x8FD0;&#x884C;&#x3002;&#x5728;&#x8FD9;&#x4E9B;&#x60C5;&#x51B5;&#x4E0B;&#xFF0C;&#x4F7F;&#x7528; SOAP&#x662F;&#x4E3A;&#x4E86;&#x4E0E;&#x73B0;&#x6709;&#x7684;&#x670D;&#x52A1;&#x8FDB;&#x884C;&#x517C;&#x5BB9;&#x548C;&#x4E92;&#x64CD;&#x4F5C;&#x3002;</li>
+</ol>
+<p>&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;SOAP &#x76F8;&#x5BF9;&#x4E8E; RESTful API&#x6765;&#x8BF4;&#xFF0C;&#x66F4;&#x52A0;&#x91CD;&#x91CF;&#x7EA7;&#xFF0C;&#x4F7F;&#x7528;&#x8D77;&#x6765;&#x53EF;&#x80FD;&#x66F4;&#x590D;&#x6742;&#x3002;&#x5728;&#x73B0;&#x4EE3;&#x7684; Web&#x5F00;&#x53D1;&#x4E2D;&#xFF0C;RESTful API&#x901A;&#x5E38;&#x66F4;&#x53D7;&#x6B22;&#x8FCE;&#xFF0C;&#x56E0;&#x4E3A;&#x5B83;&#x4EEC;&#x66F4;&#x7B80;&#x6D01;&#x3001;&#x8F7B;&#x91CF;&#x7EA7;&#x548C;&#x6613;&#x4E8E;&#x4F7F;&#x7528;&#x3002;&#x7136;&#x800C;&#xFF0C;&#x5728;&#x7279;&#x5B9A;&#x7684;&#x573A;&#x666F;&#x4E0B;&#xFF0C;&#x5982;&#x4F01;&#x4E1A;&#x7EA7;&#x96C6;&#x6210;&#x548C;&#x5B89;&#x5168;&#x6027;&#x8981;&#x6C42;&#x9AD8;&#x7684;&#x7CFB;&#x7EDF;&#xFF0C;SOAP&#x4ECD;&#x7136;&#x662F;&#x4E00;&#x79CD;&#x6709;&#x4EF7;&#x503C;&#x7684;&#x9009;&#x62E9;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<ol>
+<li>&#x5B9A;&#x4E49; SOAP &#x6D88;&#x606F;&#x7ED3;&#x6784;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/84cb8ff6c23b4c588becf9b2efd92720~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x5B9A;&#x4E49;&#x5BA2;&#x6237;&#x7AEF;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bb5cd1cab05c45f1a9d9d2456ba9317c~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x5B9A;&#x4E49;&#x670D;&#x52A1;&#x7AEF;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/644bf222826a42a5a11b30200a14f9fc~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<p>&#x793A;&#x4F8B;&#x6F14;&#x793A;&#x4E86;&#x5982;&#x4F55;&#x53D1;&#x9001; SOAP &#x8BF7;&#x6C42;&#x6D88;&#x606F;&#x5E76;&#x5728;&#x670D;&#x52A1;&#x5668;&#x7AEF;&#x5904;&#x7406;&#x8BF7;&#x6C42;&#x5E76;&#x8FD4;&#x56DE;&#x54CD;&#x5E94;&#x6D88;&#x606F;&#x3002;&#x5177;&#x4F53;&#x5B9E;&#x73B0;&#x53EF;&#x80FD;&#x56E0;&#x7F16;&#x7A0B;&#x8BED;&#x8A00;&#x3001;&#x5E73;&#x53F0;&#x548C;&#x4F7F;&#x7528;&#x7684; SOAP &#x5E93;&#x800C;&#x6709;&#x6240;&#x4E0D;&#x540C;&#x3002;&#x5728;&#x5B9E;&#x9645;&#x5E94;&#x7528;&#x4E2D;&#xFF0C;&#x8FD8;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; WSDL&#xFF08;Web Services Description Language&#xFF09;&#x6765;&#x5B9A;&#x4E49; SOAP &#x6D88;&#x606F;&#x7684;&#x7ED3;&#x6784;&#x548C;&#x670D;&#x52A1;&#x63A5;&#x53E3;&#x3002;</p>
+<h2 id="&#x4E8C;&#x3001;restful">&#x4E8C;&#x3001;RESTful</h2>
+<h3 id="&#x5B9A;&#x4E49;">&#x5B9A;&#x4E49;</h3>
+<p>RESTful&#xFF0C;Representational State Transfer&#xFF0C;&#x4E2D;&#x6587;&#x7FFB;&#x8BD1;&#x4E3A;&#xFF1A;&#x4EE3;&#x8868;&#x6027;&#x72B6;&#x6001;&#x8F6C;&#x79FB;&#x3002;&#x5B83;&#x662F;&#x4E00;&#x79CD;&#x57FA;&#x4E8E;&#x73B0;&#x6709; Web&#x6807;&#x51C6;&#x548C; HTTP&#x534F;&#x8BAE;&#x7684;&#x8BBE;&#x8BA1;&#x548C;&#x6784;&#x5EFA;&#x7F51;&#x7EDC;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x7684;&#x67B6;&#x6784;&#x98CE;&#x683C;&#xFF0C;&#x65E8;&#x5728;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x7B80;&#x6D01;&#x3001;&#x53EF;&#x6269;&#x5C55;&#x3001;&#x53EF;&#x9760;&#x548C;&#x53EF;&#x4E92;&#x64CD;&#x4F5C;&#x7684;&#x65B9;&#x5F0F;&#x6765;&#x8FDB;&#x884C;&#x7F51;&#x7EDC;&#x901A;&#x4FE1;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f55daa8cdb744c9d841ba74dea786b50~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<p>RESTful&#x7684;&#x539F;&#x7406;&#x5982;&#x4E0B;&#xFF1A;</p>
+<ol>
+<li>&#x8D44;&#x6E90;&#xFF08;Resources&#xFF09;&#xFF1A;RESTful&#x67B6;&#x6784;&#x5C06;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x7684;&#x529F;&#x80FD;&#x548C;&#x6570;&#x636E;&#x62BD;&#x8C61;&#x4E3A;&#x8D44;&#x6E90;&#x3002;&#x8D44;&#x6E90;&#x53EF;&#x4EE5;&#x662F;&#x4EFB;&#x4F55;&#x4E8B;&#x7269;&#xFF0C;&#x5982;&#x7528;&#x6237;&#x3001;&#x4EA7;&#x54C1;&#x3001;&#x8BA2;&#x5355;&#x7B49;&#x3002;&#x6BCF;&#x4E2A;&#x8D44;&#x6E90;&#x901A;&#x8FC7;&#x552F;&#x4E00;&#x7684;&#x6807;&#x8BC6;&#x7B26;&#xFF08;URI&#xFF09;&#x8FDB;&#x884C;&#x8BBF;&#x95EE;&#x548C;&#x64CD;&#x4F5C;&#x3002;</li>
+<li>&#x7EDF;&#x4E00;&#x63A5;&#x53E3;&#xFF08;Uniform Interface&#xFF09;&#xFF1A;RESTful&#x4F7F;&#x7528;&#x7EDF;&#x4E00;&#x7684;&#x63A5;&#x53E3;&#x8FDB;&#x884C;&#x8D44;&#x6E90;&#x7684;&#x64CD;&#x4F5C;&#x3002;&#x8FD9;&#x4E2A;&#x63A5;&#x53E3;&#x901A;&#x5E38;&#x5305;&#x62EC;HTTP&#x52A8;&#x8BCD;&#xFF08;GET&#x3001;POST&#x3001;PUT&#x3001;DELETE&#x7B49;&#xFF09;&#x548C;&#x8D44;&#x6E90;&#x7684;URI&#x3002;&#x901A;&#x8FC7;&#x4E0D;&#x540C;&#x7684;HTTP&#x52A8;&#x8BCD;&#x548C;URI&#x7684;&#x7EC4;&#x5408;&#xFF0C;&#x53EF;&#x4EE5;&#x5BF9;&#x8D44;&#x6E90;&#x8FDB;&#x884C;&#x4E0D;&#x540C;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x5982;&#x83B7;&#x53D6;&#x8D44;&#x6E90;&#x3001;&#x521B;&#x5EFA;&#x8D44;&#x6E90;&#x3001;&#x66F4;&#x65B0;&#x8D44;&#x6E90;&#x548C;&#x5220;&#x9664;&#x8D44;&#x6E90;&#x7B49;&#x3002;</li>
+<li>&#x72B6;&#x6001;&#x8F6C;&#x79FB;&#xFF08;State Transfer&#xFF09;&#xFF1A;RESTful&#x5F3A;&#x8C03;&#x8D44;&#x6E90;&#x7684;&#x72B6;&#x6001;&#x8F6C;&#x79FB;&#xFF0C;&#x5373;&#x5BA2;&#x6237;&#x7AEF;&#x901A;&#x8FC7;&#x8BF7;&#x6C42;&#x5BF9;&#x8D44;&#x6E90;&#x8FDB;&#x884C;&#x72B6;&#x6001;&#x7684;&#x6539;&#x53D8;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x9001;&#x7684;&#x8BF7;&#x6C42;&#x5E94;&#x5305;&#x542B;&#x8DB3;&#x591F;&#x7684;&#x4FE1;&#x606F;&#x6765;&#x63CF;&#x8FF0;&#x6240;&#x9700;&#x7684;&#x64CD;&#x4F5C;&#xFF0C;&#x5E76;&#x4E14;&#x670D;&#x52A1;&#x7AEF;&#x7684;&#x54CD;&#x5E94;&#x5E94;&#x5305;&#x542B;&#x8DB3;&#x591F;&#x7684;&#x4FE1;&#x606F;&#x6765;&#x53CD;&#x6620;&#x8D44;&#x6E90;&#x7684;&#x72B6;&#x6001;&#x53D8;&#x5316;&#x3002;</li>
+<li>&#x65E0;&#x72B6;&#x6001;&#xFF08;Stateless&#xFF09;&#xFF1A;RESTful&#x662F;&#x65E0;&#x72B6;&#x6001;&#x7684;&#xFF0C;&#x610F;&#x5473;&#x7740;&#x6BCF;&#x4E2A;&#x8BF7;&#x6C42;&#x90FD;&#x662F;&#x72EC;&#x7ACB;&#x7684;&#xFF0C;&#x670D;&#x52A1;&#x7AEF;&#x4E0D;&#x4F1A;&#x5B58;&#x50A8;&#x5BA2;&#x6237;&#x7AEF;&#x7684;&#x72B6;&#x6001;&#x4FE1;&#x606F;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x5728;&#x6BCF;&#x4E2A;&#x8BF7;&#x6C42;&#x4E2D;&#x5305;&#x542B;&#x6240;&#x6709;&#x5FC5;&#x8981;&#x7684;&#x4FE1;&#x606F;&#xFF0C;&#x800C;&#x670D;&#x52A1;&#x7AEF;&#x4EC5;&#x4F9D;&#x8D56;&#x4E8E;&#x8BF7;&#x6C42;&#x672C;&#x8EAB;&#x6765;&#x5904;&#x7406;&#x548C;&#x54CD;&#x5E94;&#x3002;</li>
+<li>&#x53EF;&#x7F13;&#x5B58;&#xFF08;Cacheable&#xFF09;&#xFF1A;RESTful&#x652F;&#x6301;&#x7F13;&#x5B58;&#x673A;&#x5236;&#xFF0C;&#x4EE5;&#x63D0;&#x9AD8;&#x6027;&#x80FD;&#x548C;&#x51CF;&#x5C11;&#x7F51;&#x7EDC;&#x6D41;&#x91CF;&#x3002;&#x670D;&#x52A1;&#x7AEF;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x5728;&#x54CD;&#x5E94;&#x4E2D;&#x6DFB;&#x52A0;&#x9002;&#x5F53;&#x7684;&#x7F13;&#x5B58;&#x6807;&#x8BC6;&#xFF08;&#x5982;ETag&#x3001;Last-Modified&#x7B49;&#xFF09;&#x6765;&#x6307;&#x793A;&#x5BA2;&#x6237;&#x7AEF;&#x5BF9;&#x8D44;&#x6E90;&#x7684;&#x7F13;&#x5B58;&#x3002;</li>
+<li>&#x5206;&#x5C42;&#x7CFB;&#x7EDF;&#xFF08;Layered System&#xFF09;&#xFF1A;RESTful&#x652F;&#x6301;&#x7CFB;&#x7EDF;&#x7684;&#x5206;&#x5C42;&#x7ED3;&#x6784;&#xFF0C;&#x5141;&#x8BB8;&#x901A;&#x8FC7;&#x4E2D;&#x95F4;&#x5C42;&#x6765;&#x5B9E;&#x73B0;&#x8D1F;&#x8F7D;&#x5747;&#x8861;&#x3001;&#x5B89;&#x5168;&#x6027;&#x3001;&#x7F13;&#x5B58;&#x7B49;&#x529F;&#x80FD;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x65E0;&#x9700;&#x77E5;&#x9053;&#x548C;&#x5173;&#x5FC3;&#x7CFB;&#x7EDF;&#x5185;&#x90E8;&#x7684;&#x5C42;&#x6B21;&#x7ED3;&#x6784;&#xFF0C;&#x53EA;&#x9700;&#x901A;&#x8FC7;&#x7EDF;&#x4E00;&#x63A5;&#x53E3;&#x4E0E;&#x8D44;&#x6E90;&#x8FDB;&#x884C;&#x4EA4;&#x4E92;&#x3002;</li>
+</ol>
+<p>RESTful&#x67B6;&#x6784;&#x7684;&#x8BBE;&#x8BA1;&#x76EE;&#x6807;&#x662F;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x7B80;&#x5355;&#x3001;&#x7075;&#x6D3B;&#x3001;&#x53EF;&#x6269;&#x5C55;&#x548C;&#x53EF;&#x91CD;&#x7528;&#x7684;&#x65B9;&#x5F0F;&#x6765;&#x6784;&#x5EFA;&#x7F51;&#x7EDC;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x3002;&#x5B83;&#x5177;&#x6709;&#x4E0E;HTTP&#x534F;&#x8BAE;&#x7684;&#x5929;&#x7136;&#x96C6;&#x6210;&#x548C;&#x57FA;&#x4E8E;&#x6807;&#x51C6;&#x5316;&#x63A5;&#x53E3;&#x7684;&#x4F18;&#x52BF;&#xFF0C;&#x56E0;&#x6B64;&#x6210;&#x4E3A;&#x4E86;Web&#x670D;&#x52A1;&#x548C;API&#x8BBE;&#x8BA1;&#x7684;&#x5E38;&#x7528;&#x67B6;&#x6784;&#x98CE;&#x683C;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<p>RESTful &#x7684;&#x4F7F;&#x7528;&#x573A;&#x666F;&#x5305;&#x62EC;&#x4EE5;&#x4E0B;&#x51E0;&#x4E2A;&#x65B9;&#x9762;&#xFF1A;</p>
+<ol>
+<li>Web&#x670D;&#x52A1;&#xFF1A;RESTful&#x662F;&#x8BBE;&#x8BA1;&#x548C;&#x5B9E;&#x73B0;Web&#x670D;&#x52A1;&#x7684;&#x4E00;&#x79CD;&#x5E38;&#x7528;&#x65B9;&#x5F0F;&#x3002;&#x5B83;&#x5229;&#x7528;HTTP&#x534F;&#x8BAE;&#x7684;GET&#x3001;POST&#x3001;PUT&#x3001;DELETE&#x7B49;&#x65B9;&#x6CD5;&#x6765;&#x8FDB;&#x884C;&#x8D44;&#x6E90;&#x7684;&#x521B;&#x5EFA;&#x3001;&#x8BFB;&#x53D6;&#x3001;&#x66F4;&#x65B0;&#x548C;&#x5220;&#x9664;&#x64CD;&#x4F5C;&#xFF0C;&#x4F7F;&#x5F97;&#x4E0D;&#x540C;&#x5E73;&#x53F0;&#x548C;&#x6280;&#x672F;&#x6808;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x80FD;&#x591F;&#x8FDB;&#x884C;&#x4E92;&#x64CD;&#x4F5C;&#x3002;</li>
+<li>API&#x5F00;&#x53D1;&#xFF1A;RESTful&#x67B6;&#x6784;&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x6784;&#x5EFA;API&#xFF08;Application Programming Interface&#xFF09;&#x7684;&#x65B9;&#x5F0F;&#x3002;&#x901A;&#x8FC7;&#x5B9A;&#x4E49;&#x6E05;&#x6670;&#x7684;&#x8D44;&#x6E90;&#x8DEF;&#x5F84;&#xFF08;URL&#xFF09;&#x548C;&#x4F7F;&#x7528;HTTP&#x65B9;&#x6CD5;&#x6765;&#x8868;&#x793A;&#x64CD;&#x4F5C;&#xFF0C;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x53EF;&#x4EE5;&#x8BBE;&#x8BA1;&#x51FA;&#x6613;&#x4E8E;&#x7406;&#x89E3;&#x548C;&#x4F7F;&#x7528;&#x7684;API&#x63A5;&#x53E3;&#xFF0C;&#x4F7F;&#x5F97;&#x5BA2;&#x6237;&#x7AEF;&#x80FD;&#x591F;&#x65B9;&#x4FBF;&#x5730;&#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x8FDB;&#x884C;&#x4EA4;&#x4E92;&#x3002;</li>
+<li>&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#xFF1A;RESTful&#x662F;&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x8FDB;&#x884C;&#x6570;&#x636E;&#x4EA4;&#x6362;&#x7684;&#x4E00;&#x79CD;&#x5E38;&#x89C1;&#x65B9;&#x5F0F;&#x3002;&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;RESTful API&#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#xFF0C;&#x83B7;&#x53D6;&#x6570;&#x636E;&#x3001;&#x63D0;&#x4EA4;&#x8868;&#x5355;&#x3001;&#x4E0A;&#x4F20;&#x6587;&#x4EF6;&#x7B49;&#x64CD;&#x4F5C;&#xFF0C;&#x4EE5;&#x5B9E;&#x73B0;&#x4E0E;&#x670D;&#x52A1;&#x7AEF;&#x7684;&#x6570;&#x636E;&#x4EA4;&#x4E92;&#x3002;</li>
+<li>&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#xFF1A;RESTful API&#x5728;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x4E2D;&#x626E;&#x6F14;&#x4E86;&#x91CD;&#x8981;&#x89D2;&#x8272;&#x3002;&#x4E0D;&#x540C;&#x7684;&#x5FAE;&#x670D;&#x52A1;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;RESTful&#x63A5;&#x53E3;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x548C;&#x534F;&#x4F5C;&#xFF0C;&#x6BCF;&#x4E2A;&#x5FAE;&#x670D;&#x52A1;&#x63D0;&#x4F9B;&#x7279;&#x5B9A;&#x7684;&#x529F;&#x80FD;&#xFF0C;&#x5E76;&#x901A;&#x8FC7;HTTP&#x8BF7;&#x6C42;&#x548C;&#x54CD;&#x5E94;&#x8FDB;&#x884C;&#x4EA4;&#x4E92;&#xFF0C;&#x4ECE;&#x800C;&#x5B9E;&#x73B0;&#x7CFB;&#x7EDF;&#x7684;&#x6A21;&#x5757;&#x5316;&#x548C;&#x89E3;&#x8026;&#x3002;</li>
+<li>&#x8D44;&#x6E90;&#x7BA1;&#x7406;&#x7CFB;&#x7EDF;&#xFF1A;RESTful&#x67B6;&#x6784;&#x9002;&#x7528;&#x4E8E;&#x6784;&#x5EFA;&#x8D44;&#x6E90;&#x7BA1;&#x7406;&#x7CFB;&#x7EDF;&#xFF0C;&#x4F8B;&#x5982;&#x535A;&#x5BA2;&#x7CFB;&#x7EDF;&#x3001;&#x7535;&#x5B50;&#x5546;&#x52A1;&#x5E73;&#x53F0;&#x7B49;&#x3002;&#x6BCF;&#x4E2A;&#x8D44;&#x6E90;&#xFF08;&#x4F8B;&#x5982;&#x535A;&#x5BA2;&#x6587;&#x7AE0;&#x3001;&#x5546;&#x54C1;&#xFF09;&#x90FD;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x552F;&#x4E00;&#x7684;URL&#x8FDB;&#x884C;&#x8BBF;&#x95EE;&#x548C;&#x64CD;&#x4F5C;&#xFF0C;&#x4F7F;&#x7528;HTTP&#x65B9;&#x6CD5;&#x6765;&#x8FDB;&#x884C;&#x6570;&#x636E;&#x7684;&#x589E;&#x5220;&#x6539;&#x67E5;&#x64CD;&#x4F5C;&#xFF0C;&#x5B9E;&#x73B0;&#x4E86;&#x5BF9;&#x8D44;&#x6E90;&#x7684;&#x7EDF;&#x4E00;&#x7BA1;&#x7406;&#x3002;</li>
+</ol>
+<p>&#x603B;&#x4E4B;&#xFF0C;RESTful&#x9002;&#x7528;&#x4E8E;&#x4EFB;&#x4F55;&#x9700;&#x8981;&#x901A;&#x8FC7;&#x7F51;&#x7EDC;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x548C;&#x4EA4;&#x4E92;&#x7684;&#x573A;&#x666F;&#xFF0C;&#x5C24;&#x5176;&#x9002;&#x5408;&#x6784;&#x5EFA;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x3001;&#x8DE8;&#x5E73;&#x53F0;&#x5E94;&#x7528;&#x548C;API&#x670D;&#x52A1;&#x3002;&#x5B83;&#x7684;&#x7B80;&#x5355;&#x6027;&#x3001;&#x53EF;&#x6269;&#x5C55;&#x6027;&#x548C;&#x4E0E;HTTP&#x534F;&#x8BAE;&#x7684;&#x517C;&#x5BB9;&#x6027;&#x4F7F;&#x5F97;&#x5B83;&#x6210;&#x4E3A;&#x4E00;&#x79CD;&#x5E7F;&#x6CDB;&#x5E94;&#x7528;&#x7684;&#x67B6;&#x6784;&#x98CE;&#x683C;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<ol>
+<li>&#x521B;&#x5EFA; Java API</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9175f065ec2b40238348a67362b63bd8~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a479e1ae553f4e0b8da847f7a61ceb5a~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x8BBF;&#x95EE;API</li>
+</ol>
+<p>&#x4F7F;&#x7528;&#x5DE5;&#x5177;&#xFF08;&#x5982; cURL&#x3001;Postman &#x6216;&#x6D4F;&#x89C8;&#x5668;&#x63D2;&#x4EF6;&#xFF09;&#x53D1;&#x9001; HTTP &#x8BF7;&#x6C42;&#x6765;&#x6D4B;&#x8BD5; RESTful API&#xFF0C;&#x901A;&#x8FC7;&#x5411; <a href="https://link.juejin.cn/?target=http%3A%2F%2Flocalhost%3A8080%2Fusers%2F%7Bid%7D" target="_blank">http://localhost:8080/users/{id}</a> &#x53D1;&#x9001; GET &#x8BF7;&#x6C42;&#x6765;&#x83B7;&#x53D6;&#x7528;&#x6237;&#x4FE1;&#x606F;&#x3002;</p>
+<p>&#x8FD9;&#x79CD;&#x65B9;&#x5F0F;&#x662F;&#x5728;&#x65E5;&#x5E38;&#x5F00;&#x53D1;&#x4E2D;&#x6700;&#x5E38;&#x89C1;&#x7684;&#x4E00;&#x79CD;&#xFF0C;&#x6BD4;&#x5982;&#xFF1A;springboot&#xFF0C;springcloud&#xFF0C;springMVC&#x5DE5;&#x7A0B;&#xFF0C;&#x90FD;&#x662F;&#x57FA;&#x4E8E;&#x8BE5;&#x65B9;&#x5F0F;&#x3002;</p>
+<h2 id="&#x4E09;&#x3001;graphql">&#x4E09;&#x3001;GraphQL</h2>
+<h3 id="&#x5B9A;&#x4E49;">&#x5B9A;&#x4E49;</h3>
+<p>GraphQL &#x4E0D;&#x4EC5;&#x662F;&#x4E00;&#x79CD;&#x67B6;&#x6784;&#x98CE;&#x683C;&#xFF0C;&#x540C;&#x65F6;&#x4E5F;&#x662F;&#x4E00;&#x79CD;&#x7528;&#x4E8E;&#x6784;&#x5EFA;&#x548C;&#x67E5;&#x8BE2; API&#x7684;&#x67E5;&#x8BE2;&#x8BED;&#x8A00;&#xFF0C;&#x7531;Facebook&#x5F00;&#x53D1;&#x5E76;&#x5728;2015&#x5E74;&#x5F00;&#x6E90;&#x53D1;&#x5E03;&#xFF0C;&#x65E8;&#x5728;&#x89E3;&#x51B3;&#x4F20;&#x7EDF; RESTful API&#x4E2D;&#x7684;&#x4E00;&#x4E9B;&#x9650;&#x5236;&#x548C;&#x6311;&#x6218;&#x3002;&#x5176;&#x6838;&#x5FC3;&#x601D;&#x60F3;&#x662F;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x5411;&#x670D;&#x52A1;&#x5668;&#x53D1;&#x9001;&#x4E00;&#x4E2A;&#x63CF;&#x8FF0;&#x6240;&#x9700;&#x6570;&#x636E;&#x7ED3;&#x6784;&#x7684;&#x67E5;&#x8BE2;&#xFF0C;&#x670D;&#x52A1;&#x5668;&#x5C06;&#x8FD4;&#x56DE;&#x4E0E;&#x67E5;&#x8BE2;&#x5BF9;&#x5E94;&#x7684;&#x6570;&#x636E;&#x3002;&#x8FD9;&#x610F;&#x5473;&#x7740;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x7CBE;&#x786E;&#x5730;&#x6307;&#x5B9A;&#x9700;&#x8981;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x907F;&#x514D;&#x4E86;&#x5728;&#x4F20;&#x7EDF; RESTful API &#x4E2D;&#x53EF;&#x80FD;&#x51FA;&#x73B0;&#x7684;&#x8FC7;&#x5EA6;&#x83B7;&#x53D6;&#x6216;&#x4E0D;&#x8DB3;&#x83B7;&#x53D6;&#x7684;&#x95EE;&#x9898;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3572c02d26b149b8b4b31e48bf630a50~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<p>GraphQL&#x7684;&#x539F;&#x7406;&#x5982;&#x4E0B;&#xFF1A;</p>
+<ol>
+<li>&#x7C7B;&#x578B;&#x7CFB;&#x7EDF;&#xFF08;Type System&#xFF09;&#xFF1A;GraphQL&#x4F7F;&#x7528;&#x7C7B;&#x578B;&#x7CFB;&#x7EDF;&#x6765;&#x63CF;&#x8FF0;API&#x7684;&#x6570;&#x636E;&#x6A21;&#x578B;&#x3002;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x5B9A;&#x4E49;&#x6570;&#x636E;&#x6A21;&#x578B;&#x4E2D;&#x7684;&#x5BF9;&#x8C61;&#x7C7B;&#x578B;&#x3001;&#x5B57;&#x6BB5;&#x548C;&#x5173;&#x7CFB;&#xFF0C;&#x5E76;&#x6307;&#x5B9A;&#x6BCF;&#x4E2A;&#x5B57;&#x6BB5;&#x7684;&#x7C7B;&#x578B;&#x3002;&#x8FD9;&#x6837;&#x5BA2;&#x6237;&#x7AEF;&#x5C31;&#x53EF;&#x4EE5;&#x51C6;&#x786E;&#x5730;&#x8BF7;&#x6C42;&#x6240;&#x9700;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x4E14;&#x670D;&#x52A1;&#x5668;&#x53EF;&#x4EE5;&#x6821;&#x9A8C;&#x548C;&#x6267;&#x884C;&#x8FD9;&#x4E9B;&#x8BF7;&#x6C42;&#x3002;</li>
+<li>&#x67E5;&#x8BE2;&#x8BED;&#x8A00;&#xFF08;Query Language&#xFF09;&#xFF1A;GraphQL&#x5B9A;&#x4E49;&#x4E86;&#x4E00;&#x79CD;&#x7075;&#x6D3B;&#x4E14;&#x8868;&#x8FBE;&#x529B;&#x5F3A;&#x7684;&#x67E5;&#x8BE2;&#x8BED;&#x8A00;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x8BE5;&#x8BED;&#x8A00;&#x6765;&#x63CF;&#x8FF0;&#x5BF9;API&#x7684;&#x6570;&#x636E;&#x9700;&#x6C42;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x6307;&#x5B9A;&#x6240;&#x9700;&#x7684;&#x5B57;&#x6BB5;&#x3001;&#x5173;&#x8054;&#x5173;&#x7CFB;&#x548C;&#x6570;&#x636E;&#x53D8;&#x6362;&#x64CD;&#x4F5C;&#xFF0C;&#x4EE5;&#x7CBE;&#x786E;&#x5730;&#x83B7;&#x53D6;&#x9700;&#x8981;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x907F;&#x514D;&#x8FC7;&#x5EA6;&#x83B7;&#x53D6;&#x6216;&#x7F3A;&#x5C11;&#x6570;&#x636E;&#x7684;&#x95EE;&#x9898;&#x3002;</li>
+<li>&#x5355;&#x4E00;&#x5165;&#x53E3;&#xFF08;Single Endpoint&#xFF09;&#xFF1A;&#x4E0E;&#x4F20;&#x7EDF;RESTful API&#x4E0D;&#x540C;&#xFF0C;GraphQL&#x53EA;&#x9700;&#x8981;&#x4E00;&#x4E2A;&#x5165;&#x53E3;&#x70B9;&#xFF08;&#x901A;&#x5E38;&#x662F;/graphql&#x7AEF;&#x70B9;&#xFF09;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x9001;&#x6240;&#x6709;&#x7684;&#x8BF7;&#x6C42;&#x90FD;&#x5230;&#x8FD9;&#x4E2A;&#x7AEF;&#x70B9;&#x3002;&#x8FD9;&#x6837;&#x7B80;&#x5316;&#x4E86;API&#x7684;&#x7EF4;&#x62A4;&#x548C;&#x7BA1;&#x7406;&#xFF0C;&#x5E76;&#x51CF;&#x5C11;&#x4E86;&#x7F51;&#x7EDC;&#x8BF7;&#x6C42;&#x7684;&#x6570;&#x91CF;&#x3002;</li>
+<li>&#x89E3;&#x6790;&#x548C;&#x6267;&#x884C;&#xFF08;Parsing and Execution&#xFF09;&#xFF1A;&#x5F53;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x9001;GraphQL&#x67E5;&#x8BE2;&#x5230;&#x670D;&#x52A1;&#x5668;&#x65F6;&#xFF0C;&#x670D;&#x52A1;&#x5668;&#x9996;&#x5148;&#x4F1A;&#x89E3;&#x6790;&#x67E5;&#x8BE2;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;&#x786E;&#x5B9A;&#x6240;&#x9700;&#x7684;&#x5B57;&#x6BB5;&#x548C;&#x5173;&#x7CFB;&#x3002;&#x7136;&#x540E;&#xFF0C;&#x670D;&#x52A1;&#x5668;&#x4F1A;&#x6267;&#x884C;&#x67E5;&#x8BE2;&#xFF0C;&#x83B7;&#x53D6;&#x76F8;&#x5E94;&#x7684;&#x6570;&#x636E;&#x5E76;&#x6784;&#x5EFA;&#x54CD;&#x5E94;&#x3002;&#x8FD9;&#x4E2A;&#x8FC7;&#x7A0B;&#x6D89;&#x53CA;&#x5230;&#x67E5;&#x8BE2;&#x7684;&#x9A8C;&#x8BC1;&#x3001;&#x5B57;&#x6BB5;&#x7684;&#x89E3;&#x6790;&#x548C;&#x6267;&#x884C;&#x4EE5;&#x53CA;&#x6570;&#x636E;&#x7684;&#x7EC4;&#x88C5;&#x3002;</li>
+<li>&#x5F3A;&#x5927;&#x7684;&#x5173;&#x8054;&#x67E5;&#x8BE2;&#xFF08;Powerful Relationship Queries&#xFF09;&#xFF1A;GraphQL&#x5177;&#x6709;&#x5F3A;&#x5927;&#x7684;&#x5173;&#x8054;&#x67E5;&#x8BE2;&#x529F;&#x80FD;&#xFF0C;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x5728;&#x4E00;&#x4E2A;&#x8BF7;&#x6C42;&#x4E2D;&#x83B7;&#x53D6;&#x591A;&#x4E2A;&#x5173;&#x8054;&#x5BF9;&#x8C61;&#x7684;&#x6570;&#x636E;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x6307;&#x5B9A;&#x5173;&#x8054;&#x5B57;&#x6BB5;&#x6765;&#x8BF7;&#x6C42;&#x76F8;&#x5173;&#x8054;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x800C;&#x65E0;&#x9700;&#x8FDB;&#x884C;&#x591A;&#x6B21;&#x5F80;&#x8FD4;&#x8BF7;&#x6C42;&#x3002;</li>
+<li>&#x53EF;&#x9009;&#x53C2;&#x6570;&#x548C;&#x522B;&#x540D;&#xFF08;Optional Parameters and Aliases&#xFF09;&#xFF1A;GraphQL&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x5728;&#x67E5;&#x8BE2;&#x4E2D;&#x4F7F;&#x7528;&#x53EF;&#x9009;&#x53C2;&#x6570;&#xFF0C;&#x4EE5;&#x6307;&#x5B9A;&#x6761;&#x4EF6;&#x6216;&#x7B5B;&#x9009;&#x7ED3;&#x679C;&#x3002;&#x53E6;&#x5916;&#xFF0C;&#x522B;&#x540D;&#x673A;&#x5236;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x7ED9;&#x5B57;&#x6BB5;&#x8D77;&#x522B;&#x540D;&#xFF0C;&#x4EE5;&#x4FBF;&#x5728;&#x54CD;&#x5E94;&#x4E2D;&#x533A;&#x5206;&#x76F8;&#x540C;&#x7C7B;&#x578B;&#x7684;&#x5B57;&#x6BB5;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x8BA2;&#x9605;&#xFF08;Real-time Subscriptions&#xFF09;&#xFF1A;GraphQL&#x652F;&#x6301;&#x5B9E;&#x65F6;&#x8BA2;&#x9605;&#x529F;&#x80FD;&#xFF0C;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x901A;&#x8FC7;WebSocket&#x7B49;&#x6301;&#x4E45;&#x8FDE;&#x63A5;&#x65B9;&#x5F0F;&#x63A5;&#x6536;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x66F4;&#x65B0;&#x3002;&#x8FD9;&#x4F7F;&#x5F97;&#x6784;&#x5EFA;&#x5B9E;&#x65F6;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#xFF08;&#x5982;&#x804A;&#x5929;&#x3001;&#x901A;&#x77E5;&#x7B49;&#xFF09;&#x53D8;&#x5F97;&#x66F4;&#x52A0;&#x7B80;&#x5355;&#x548C;&#x9AD8;&#x6548;&#x3002;</li>
+</ol>
+<p>GraphQL&#x7684;&#x8BBE;&#x8BA1;&#x76EE;&#x6807;&#x662F;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x7075;&#x6D3B;&#x3001;&#x9AD8;&#x6548;&#x548C;&#x53EF;&#x6269;&#x5C55;&#x7684;&#x65B9;&#x5F0F;&#x6765;&#x67E5;&#x8BE2;&#x548C;&#x83B7;&#x53D6;&#x6570;&#x636E;&#xFF0C;&#x540C;&#x65F6;&#x51CF;&#x5C11;&#x7F51;&#x7EDC;&#x8BF7;&#x6C42;&#x7684;&#x6570;&#x91CF;&#x548C;&#x6570;&#x636E;&#x7684;&#x8FC7;&#x5EA6;&#x83B7;&#x53D6;&#x3002;&#x5B83;&#x7684;&#x8BED;&#x6CD5;&#x548C;&#x7C7B;&#x578B;&#x7CFB;&#x7EDF;&#x63D0;&#x4F9B;&#x4E86;&#x5F3A;&#x5927;&#x7684;&#x5DE5;&#x5177;&#xFF0C;&#x4F7F;&#x5F97;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x80FD;&#x591F;&#x66F4;&#x597D;&#x5730;&#x7406;&#x89E3;&#x548C;&#x64CD;&#x4F5C;API&#xFF0C;&#x800C;&#x4E0D;&#x4EC5;&#x4EC5;&#x662F;&#x4F20;&#x8F93;&#x6570;&#x636E;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<p>GraphQL &#x7684;&#x4E00;&#x4E9B;&#x4F7F;&#x7528;&#x573A;&#x666F;&#xFF1A;</p>
+<ol>
+<li>&#x5BA2;&#x6237;&#x7AEF;&#x9A71;&#x52A8;&#x7684;&#x6570;&#x636E;&#x83B7;&#x53D6;&#xFF1A;GraphQL &#x4F7F;&#x5BA2;&#x6237;&#x7AEF;&#x80FD;&#x591F;&#x7CBE;&#x786E;&#x5730;&#x6307;&#x5B9A;&#x9700;&#x8981;&#x83B7;&#x53D6;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x7531;&#x670D;&#x52A1;&#x7AEF;&#x8FD4;&#x56DE;&#x56FA;&#x5B9A;&#x7684;&#x6570;&#x636E;&#x7ED3;&#x6784;&#x3002;&#x8FD9;&#x79CD;&#x7075;&#x6D3B;&#x6027;&#x4F7F;&#x5F97;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x5355;&#x4E2A;&#x8BF7;&#x6C42;&#x83B7;&#x53D6;&#x591A;&#x4E2A;&#x8D44;&#x6E90;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x51CF;&#x5C11;&#x4E86;&#x7F51;&#x7EDC;&#x4F20;&#x8F93;&#x548C;&#x6570;&#x636E;&#x5904;&#x7406;&#x7684;&#x5F00;&#x9500;&#x3002;</li>
+<li>&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x5F00;&#x53D1;&#xFF1A;&#x5BF9;&#x4E8E;&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#xFF0C;&#x7F51;&#x7EDC;&#x5E26;&#x5BBD;&#x548C;&#x8BBE;&#x5907;&#x8D44;&#x6E90;&#x90FD;&#x662F;&#x6709;&#x9650;&#x7684;&#x3002;GraphQL &#x7684;&#x80FD;&#x529B;&#x5C06;&#x6570;&#x636E;&#x8BF7;&#x6C42;&#x548C;&#x54CD;&#x5E94;&#x7CBE;&#x786E;&#x5339;&#x914D;&#xFF0C;&#x53EF;&#x4EE5;&#x5927;&#x5927;&#x51CF;&#x5C11;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x91CF;&#xFF0C;&#x63D0;&#x9AD8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x7684;&#x6027;&#x80FD;&#x548C;&#x54CD;&#x5E94;&#x901F;&#x5EA6;&#x3002;</li>
+<li>&#x524D;&#x7AEF;&#x5F00;&#x53D1;&#x548C;&#x5355;&#x9875;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#xFF08;SPA&#xFF09;&#xFF1A;GraphQL &#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x5728;&#x524D;&#x7AEF;&#x5F00;&#x53D1;&#x4E2D;&#x81EA;&#x5B9A;&#x4E49;&#x6570;&#x636E;&#x83B7;&#x53D6;&#x548C;&#x7BA1;&#x7406;&#x7684;&#x65B9;&#x5F0F;&#x3002;&#x524D;&#x7AEF;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x53EF;&#x4EE5;&#x6839;&#x636E;&#x9700;&#x8981;&#x7CBE;&#x786E;&#x5730;&#x67E5;&#x8BE2;&#x6570;&#x636E;&#xFF0C;&#x5E76;&#x6839;&#x636E;&#x4E1A;&#x52A1;&#x903B;&#x8F91;&#x8FDB;&#x884C;&#x7EC4;&#x5408;&#x548C;&#x8F6C;&#x6362;&#x3002;&#x8FD9;&#x79CD;&#x524D;&#x7AEF;&#x9A71;&#x52A8;&#x7684;&#x6570;&#x636E;&#x83B7;&#x53D6;&#x65B9;&#x5F0F;&#x80FD;&#x591F;&#x63D0;&#x9AD8;&#x5F00;&#x53D1;&#x6548;&#x7387;&#x5E76;&#x4F18;&#x5316;&#x7528;&#x6237;&#x4F53;&#x9A8C;&#x3002;</li>
+<li>&#x591A;&#x5E73;&#x53F0;&#x548C;&#x591A;&#x8BBE;&#x5907;&#x7684;&#x6570;&#x636E;&#x4EA4;&#x4E92;&#xFF1A;GraphQL &#x7684;&#x7075;&#x6D3B;&#x6027;&#x4F7F;&#x5F97;&#x5B83;&#x9002;&#x7528;&#x4E8E;&#x4E0D;&#x540C;&#x5E73;&#x53F0;&#x548C;&#x8BBE;&#x5907;&#x4E4B;&#x95F4;&#x7684;&#x6570;&#x636E;&#x4EA4;&#x4E92;&#xFF0C;&#x5982; Web&#x3001;&#x79FB;&#x52A8;&#x5E94;&#x7528;&#x3001;IoT &#x8BBE;&#x5907;&#x7B49;&#x3002;GraphQL &#x67E5;&#x8BE2;&#x8BED;&#x8A00;&#x7684;&#x53EF;&#x6269;&#x5C55;&#x6027;&#x4F7F;&#x5F97;&#x670D;&#x52A1;&#x7AEF;&#x53EF;&#x4EE5;&#x6839;&#x636E;&#x5BA2;&#x6237;&#x7AEF;&#x7684;&#x9700;&#x6C42;&#x52A8;&#x6001;&#x8C03;&#x6574;&#x8FD4;&#x56DE;&#x7684;&#x6570;&#x636E;&#x7ED3;&#x6784;&#xFF0C;&#x6EE1;&#x8DB3;&#x4E0D;&#x540C;&#x8BBE;&#x5907;&#x548C;&#x5E73;&#x53F0;&#x7684;&#x9700;&#x6C42;&#x3002;</li>
+<li>&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#xFF1A;GraphQL &#x53EF;&#x4EE5;&#x4F5C;&#x4E3A;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x4E2D;&#x7684;&#x901A;&#x4FE1;&#x534F;&#x8BAE;&#xFF0C;&#x63D0;&#x4F9B;&#x670D;&#x52A1;&#x95F4;&#x7684;&#x6570;&#x636E;&#x4EA4;&#x4E92;&#x548C;&#x67E5;&#x8BE2;&#x80FD;&#x529B;&#x3002;&#x6BCF;&#x4E2A;&#x5FAE;&#x670D;&#x52A1;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x5B9A;&#x4E49;&#x81EA;&#x5DF1;&#x7684; GraphQL &#x63A5;&#x53E3;&#x6765;&#x63D0;&#x4F9B;&#x7279;&#x5B9A;&#x7684;&#x529F;&#x80FD;&#x548C;&#x6570;&#x636E;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x6839;&#x636E;&#x9700;&#x8981;&#x7EC4;&#x5408;&#x548C;&#x67E5;&#x8BE2;&#x4E0D;&#x540C;&#x7684;&#x670D;&#x52A1;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x548C;&#x8BA2;&#x9605;&#x529F;&#x80FD;&#xFF1A;GraphQL &#x652F;&#x6301;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x7684;&#x8BA2;&#x9605;&#x548C;&#x63A8;&#x9001;&#xFF0C;&#x4F7F;&#x5F97;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x8BA2;&#x9605;&#x7279;&#x5B9A;&#x7684;&#x6570;&#x636E;&#x66F4;&#x65B0;&#x6216;&#x4E8B;&#x4EF6;&#x901A;&#x77E5;&#x3002;&#x8FD9;&#x5BF9;&#x4E8E;&#x5B9E;&#x65F6;&#x804A;&#x5929;&#x3001;&#x5B9E;&#x65F6;&#x901A;&#x77E5;&#x548C;&#x5B9E;&#x65F6;&#x534F;&#x4F5C;&#x7B49;&#x573A;&#x666F;&#x975E;&#x5E38;&#x6709;&#x7528;&#x3002;</li>
+</ol>
+<p>&#x603B;&#x4E4B;&#xFF0C;GraphQL &#x9002;&#x7528;&#x4E8E;&#x5404;&#x79CD;&#x9700;&#x8981;&#x7075;&#x6D3B;&#x3001;&#x9AD8;&#x6548;&#x548C;&#x53EF;&#x6269;&#x5C55;&#x6570;&#x636E;&#x67E5;&#x8BE2;&#x7684;&#x573A;&#x666F;&#x3002;&#x5B83;&#x53EF;&#x4EE5;&#x63D0;&#x9AD8;&#x524D;&#x7AEF;&#x5F00;&#x53D1;&#x6548;&#x7387;&#xFF0C;&#x51CF;&#x5C11;&#x7F51;&#x7EDC;&#x4F20;&#x8F93;&#x91CF;&#xFF0C;&#x9002;&#x5E94;&#x591A;&#x5E73;&#x53F0;&#x548C;&#x591A;&#x8BBE;&#x5907;&#x7684;&#x9700;&#x6C42;&#xFF0C;&#x5E76;&#x652F;&#x6301;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x4EA4;&#x4E92;&#x548C;&#x8BA2;&#x9605;&#x529F;&#x80FD;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<ol>
+<li>&#x5B9A;&#x4E49; GraphQL Schema</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a0ce64f7bf054f0296d1924fd733bdb4~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x521B;&#x5EFA; GraphQL Servlet</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0cba957c5f544432a61ccf45683ddb98~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x914D;&#x7F6E;&#x542F;&#x52A8;&#x7C7B;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/22086f4b828743818a1e0e39eeebb39f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x53D1;&#x9001; GraphQL &#x67E5;&#x8BE2;</li>
+</ol>
+<p>&#x4F7F;&#x7528; GraphQL &#x5BA2;&#x6237;&#x7AEF;&#xFF08;&#x5982; Altair&#x3001;GraphiQL &#x6216; Postman&#xFF09;&#x53D1;&#x9001; GraphQL &#x67E5;&#x8BE2;&#x3002;&#x6839;&#x636E;&#x4E0A;&#x8FF0;&#x793A;&#x4F8B;&#x4E2D;&#x7684;&#x6620;&#x5C04;&#x8DEF;&#x5F84; /graphql&#xFF0C;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x5411; <a href="https://link.juejin.cn/?target=http%3A%2F%2Flocalhost%3A8080%2Fgraphql" target="_blank">http://localhost:8080/graphql</a> &#x53D1;&#x9001; POST &#x8BF7;&#x6C42;&#x6765;&#x6267;&#x884C; GraphQL &#x67E5;&#x8BE2;&#x3002;</p>
+<h2 id="&#x56DB;&#x3001;grpc">&#x56DB;&#x3001;gRPC</h2>
+<h3 id="&#x5B9A;&#x4E49;">&#x5B9A;&#x4E49;</h3>
+<p>gRPC&#xFF0C;Google Remote Procedure Call&#xFF0C;&#x4E2D;&#x6587;&#x7FFB;&#x8BD1;&#x4E3A;&#xFF1A;Google &#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#x3002;&#x5B83;&#x662F;&#x4E00;&#x79CD;&#x9AD8;&#x6027;&#x80FD;&#x3001;&#x8DE8;&#x5E73;&#x53F0;&#x7684;&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#x6846;&#x67B6;&#xFF0C;&#x7531; Google &#x5F00;&#x53D1;&#x5E76;&#x5F00;&#x6E90;&#x3002;gRPC &#x57FA;&#x4E8E; Protocol Buffers&#xFF08;protobuf&#xFF09;&#x5E8F;&#x5217;&#x5316;&#x534F;&#x8BAE;&#x548C; HTTP/2 &#x4F20;&#x8F93;&#x534F;&#x8BAE;&#xFF0C;&#x7528;&#x5728;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x4E2D;&#x7684;&#x4E0D;&#x540C;&#x670D;&#x52A1;&#x4E4B;&#x95F4;&#x8FDB;&#x884C;&#x9AD8;&#x6548;&#x7684;&#x901A;&#x4FE1;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/996438a3ce4241f3a01b4fd6e1715209~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<p>gRPC&#x7684;&#x539F;&#x7406;&#x5982;&#x4E0B;&#xFF1A;</p>
+<ol>
+<li>&#x670D;&#x52A1;&#x5B9A;&#x4E49;&#xFF08;Service Definition&#xFF09;&#xFF1A;gRPC&#x4F7F;&#x7528;Protocol Buffers&#xFF08;protobuf&#xFF09;&#x6765;&#x5B9A;&#x4E49;&#x670D;&#x52A1;&#x63A5;&#x53E3;&#x548C;&#x6D88;&#x606F;&#x683C;&#x5F0F;&#x3002;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x4F7F;&#x7528;protobuf&#x8BED;&#x8A00;&#x5B9A;&#x4E49;&#x6587;&#x4EF6;&#x6765;&#x63CF;&#x8FF0;&#x670D;&#x52A1;&#x7684;&#x65B9;&#x6CD5;&#x3001;&#x8F93;&#x5165;&#x53C2;&#x6570;&#x548C;&#x8F93;&#x51FA;&#x7ED3;&#x679C;&#x3002;&#x8FD9;&#x4E9B;&#x5B9A;&#x4E49;&#x6587;&#x4EF6;&#x53EF;&#x4EE5;&#x6839;&#x636E;&#x9700;&#x8981;&#x751F;&#x6210;&#x4E0D;&#x540C;&#x7F16;&#x7A0B;&#x8BED;&#x8A00;&#x7684;&#x4EE3;&#x7801;&#x3002;</li>
+<li>&#x4EE3;&#x7801;&#x751F;&#x6210;&#xFF08;Code Generation&#xFF09;&#xFF1A;&#x57FA;&#x4E8E;&#x670D;&#x52A1;&#x5B9A;&#x4E49;&#x6587;&#x4EF6;&#xFF0C;gRPC&#x63D0;&#x4F9B;&#x4EE3;&#x7801;&#x751F;&#x6210;&#x5DE5;&#x5177;&#xFF0C;&#x6839;&#x636E;&#x6240;&#x9009;&#x7684;&#x76EE;&#x6807;&#x8BED;&#x8A00;&#x751F;&#x6210;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x7AEF;&#x7684;&#x4EE3;&#x7801;&#x3002;&#x751F;&#x6210;&#x7684;&#x4EE3;&#x7801;&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x7EC4;API&#xFF0C;&#x4F7F;&#x5F97;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x7AEF;&#x53EF;&#x4EE5;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x548C;&#x8C03;&#x7528;&#x3002;</li>
+<li>&#x4F20;&#x8F93;&#x534F;&#x8BAE;&#xFF08;Transport Protocol&#xFF09;&#xFF1A;gRPC&#x4F7F;&#x7528;HTTP/2&#x534F;&#x8BAE;&#x4F5C;&#x4E3A;&#x4F20;&#x8F93;&#x534F;&#x8BAE;&#x3002;HTTP/2&#x76F8;&#x6BD4;&#x4E8E;&#x4F20;&#x7EDF;&#x7684;HTTP/1.1&#x6709;&#x66F4;&#x597D;&#x7684;&#x6027;&#x80FD;&#x548C;&#x6548;&#x7387;&#xFF0C;&#x652F;&#x6301;&#x591A;&#x8DEF;&#x590D;&#x7528;&#x3001;&#x6D41;&#x548C;&#x5934;&#x90E8;&#x538B;&#x7F29;&#x7B49;&#x7279;&#x6027;&#xFF0C;&#x63D0;&#x4F9B;&#x4E86;&#x66F4;&#x5FEB;&#x7684;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x548C;&#x66F4;&#x4F4E;&#x7684;&#x5EF6;&#x8FDF;&#x3002;</li>
+<li>&#x5E8F;&#x5217;&#x5316;&#xFF08;Serialization&#xFF09;&#xFF1A;gRPC&#x4F7F;&#x7528;Protocol Buffers&#x4F5C;&#x4E3A;&#x9ED8;&#x8BA4;&#x7684;&#x5E8F;&#x5217;&#x5316;&#x673A;&#x5236;&#x3002;Protocol Buffers&#x662F;&#x4E00;&#x79CD;&#x9AD8;&#x6548;&#x3001;&#x53EF;&#x6269;&#x5C55;&#x7684;&#x4E8C;&#x8FDB;&#x5236;&#x6570;&#x636E;&#x5E8F;&#x5217;&#x5316;&#x683C;&#x5F0F;&#xFF0C;&#x53EF;&#x4EE5;&#x5C06;&#x7ED3;&#x6784;&#x5316;&#x6570;&#x636E;&#x5E8F;&#x5217;&#x5316;&#x4E3A;&#x7D27;&#x51D1;&#x7684;&#x4E8C;&#x8FDB;&#x5236;&#x683C;&#x5F0F;&#xFF0C;&#x5E76;&#x8FDB;&#x884C;&#x8DE8;&#x8BED;&#x8A00;&#x7684;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x3002;</li>
+<li>&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#xFF08;Remote Procedure Call&#xFF09;&#xFF1A;gRPC&#x901A;&#x8FC7;&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#x6A21;&#x5F0F;&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x8C03;&#x7528;&#x672C;&#x5730;&#x7684;Stub&#xFF08;&#x5BA2;&#x6237;&#x7AEF;&#x4EE3;&#x7406;&#xFF09;&#xFF0C;&#x5C06;&#x8BF7;&#x6C42;&#x7684;&#x53C2;&#x6570;&#x5C01;&#x88C5;&#x4E3A;&#x6D88;&#x606F;&#x5E76;&#x53D1;&#x9001;&#x7ED9;&#x670D;&#x52A1;&#x7AEF;&#x3002;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x6536;&#x5230;&#x8BF7;&#x6C42;&#x540E;&#x89E3;&#x6790;&#x6D88;&#x606F;&#xFF0C;&#x6267;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x903B;&#x8F91;&#xFF0C;&#x5E76;&#x5C06;&#x7ED3;&#x679C;&#x5C01;&#x88C5;&#x4E3A;&#x6D88;&#x606F;&#x8FD4;&#x56DE;&#x7ED9;&#x5BA2;&#x6237;&#x7AEF;&#x3002;</li>
+<li>&#x6D41;&#x5F0F;&#x4F20;&#x8F93;&#xFF08;Streaming&#xFF09;&#xFF1A;gRPC&#x652F;&#x6301;&#x6D41;&#x5F0F;&#x4F20;&#x8F93;&#xFF0C;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x7AEF;&#x901A;&#x8FC7;&#x6D41;&#x5F0F;&#x7684;&#x65B9;&#x5F0F;&#x53D1;&#x9001;&#x548C;&#x63A5;&#x6536;&#x6570;&#x636E;&#x3002;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x4E24;&#x79CD;&#x7C7B;&#x578B;&#x7684;&#x6D41;&#x5F0F;&#x4F20;&#x8F93;&#xFF1A;&#x5355;&#x5411;&#x6D41;&#x5F0F;&#x548C;&#x53CC;&#x5411;&#x6D41;&#x5F0F;&#x3002;&#x5355;&#x5411;&#x6D41;&#x5F0F;&#x5141;&#x8BB8;&#x5BA2;&#x6237;&#x7AEF;&#x6216;&#x670D;&#x52A1;&#x7AEF;&#x5728;&#x4E00;&#x6B21;&#x8BF7;&#x6C42;&#x6216;&#x54CD;&#x5E94;&#x4E2D;&#x53D1;&#x9001;&#x591A;&#x4E2A;&#x6D88;&#x606F;&#xFF0C;&#x800C;&#x53CC;&#x5411;&#x6D41;&#x5F0F;&#x5141;&#x8BB8;&#x53CC;&#x65B9;&#x540C;&#x65F6;&#x53D1;&#x9001;&#x548C;&#x63A5;&#x6536;&#x591A;&#x4E2A;&#x6D88;&#x606F;&#x3002;</li>
+<li>&#x5B89;&#x5168;&#x6027;&#xFF08;Security&#xFF09;&#xFF1A;gRPC&#x63D0;&#x4F9B;&#x4E86;&#x5B89;&#x5168;&#x6027;&#x652F;&#x6301;&#xFF0C;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;TLS/SSL&#x6765;&#x4FDD;&#x62A4;&#x901A;&#x4FE1;&#x7684;&#x5B89;&#x5168;&#x6027;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x7AEF;&#x53EF;&#x4EE5;&#x8FDB;&#x884C;&#x8EAB;&#x4EFD;&#x9A8C;&#x8BC1;&#x548C;&#x52A0;&#x5BC6;&#x901A;&#x4FE1;&#xFF0C;&#x4EE5;&#x786E;&#x4FDD;&#x6570;&#x636E;&#x7684;&#x4FDD;&#x5BC6;&#x6027;&#x548C;&#x5B8C;&#x6574;&#x6027;&#x3002;</li>
+</ol>
+<p>gRPC&#x7684;&#x8BBE;&#x8BA1;&#x76EE;&#x6807;&#x662F;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x9AD8;&#x6027;&#x80FD;&#x3001;&#x9AD8;&#x6548;&#x548C;&#x53EF;&#x6269;&#x5C55;&#x7684;&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#x89E3;&#x51B3;&#x65B9;&#x6848;&#x3002;&#x5B83;&#x7684;&#x4F7F;&#x7528;HTTP/2&#x548C;Protocol Buffers&#x7B49;&#x6280;&#x672F;&#xFF0C;&#x63D0;&#x4F9B;&#x4E86;&#x5FEB;&#x901F;&#x3001;&#x7075;&#x6D3B;&#x548C;&#x8DE8;&#x5E73;&#x53F0;&#x7684;&#x901A;&#x4FE1;&#x673A;&#x5236;&#xFF0C;&#x9002;&#x7528;&#x4E8E;&#x6784;&#x5EFA;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x548C;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<p>gRPC&#x5177;&#x6709;&#x4EE5;&#x4E0B;&#x51E0;&#x4E2A;&#x9002;&#x7528;&#x573A;&#x666F;&#xFF1A;</p>
+<ol>
+<li>&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#xFF1A;gRPC&#x5728;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x4E2D;&#x5F97;&#x5230;&#x5E7F;&#x6CDB;&#x5E94;&#x7528;&#x3002;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x9AD8;&#x6548;&#x7684;&#x8DE8;&#x670D;&#x52A1;&#x901A;&#x4FE1;&#x673A;&#x5236;&#xFF0C;&#x5141;&#x8BB8;&#x5C06;&#x4E00;&#x4E2A;&#x5927;&#x578B;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x62C6;&#x5206;&#x6210;&#x591A;&#x4E2A;&#x72EC;&#x7ACB;&#x7684;&#x3001;&#x53EF;&#x72EC;&#x7ACB;&#x90E8;&#x7F72;&#x548C;&#x6269;&#x5C55;&#x7684;&#x670D;&#x52A1;&#x3002;&#x901A;&#x8FC7;&#x4F7F;&#x7528;gRPC&#xFF0C;&#x5FAE;&#x670D;&#x52A1;&#x4E4B;&#x95F4;&#x53EF;&#x4EE5;&#x8FDB;&#x884C;&#x5FEB;&#x901F;&#x3001;&#x53EF;&#x9760;&#x7684;&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x8C03;&#x7528;&#xFF0C;&#x4EE5;&#x5B9E;&#x73B0;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x7684;&#x534F;&#x4F5C;&#x3002;</li>
+<li>&#x5BA2;&#x6237;&#x7AEF;-&#x670D;&#x52A1;&#x5668;&#x901A;&#x4FE1;&#xFF1A;gRPC&#x9002;&#x7528;&#x4E8E;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x5668;&#x4E4B;&#x95F4;&#x7684;&#x901A;&#x4FE1;&#x3002;&#x5BA2;&#x6237;&#x7AEF;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x751F;&#x6210;&#x7684;gRPC&#x5BA2;&#x6237;&#x7AEF;&#x5E93;&#x6765;&#x8C03;&#x7528;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x7684;&#x8FDC;&#x7A0B;&#x8FC7;&#x7A0B;&#x3002;&#x8FD9;&#x79CD;&#x901A;&#x4FE1;&#x6A21;&#x5F0F;&#x7279;&#x522B;&#x9002;&#x7528;&#x4E8E;&#x9700;&#x8981;&#x9AD8;&#x6548;&#x3001;&#x53EF;&#x9760;&#x548C;&#x4F4E;&#x5EF6;&#x8FDF;&#x7684;&#x7F51;&#x7EDC;&#x901A;&#x4FE1;&#x7684;&#x5E94;&#x7528;&#x573A;&#x666F;&#x3002;</li>
+<li>&#x591A;&#x8BED;&#x8A00;&#x901A;&#x4FE1;&#xFF1A;&#x7531;&#x4E8E;gRPC&#x4F7F;&#x7528;Protocol Buffers&#x4F5C;&#x4E3A;&#x63A5;&#x53E3;&#x5B9A;&#x4E49;&#x8BED;&#x8A00;&#xFF0C;&#x5B83;&#x63D0;&#x4F9B;&#x4E86;&#x8DE8;&#x591A;&#x79CD;&#x7F16;&#x7A0B;&#x8BED;&#x8A00;&#x7684;&#x901A;&#x4FE1;&#x80FD;&#x529B;&#x3002;&#x8FD9;&#x4F7F;&#x5F97;&#x4E0D;&#x540C;&#x8BED;&#x8A00;&#x7F16;&#x5199;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;gRPC&#x8FDB;&#x884C;&#x901A;&#x4FE1;&#xFF0C;&#x5B9E;&#x73B0;&#x8BED;&#x8A00;&#x65E0;&#x5173;&#x7684;&#x4EA4;&#x4E92;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x4F20;&#x8F93;&#xFF1A;gRPC&#x652F;&#x6301;&#x53CC;&#x5411;&#x6D41;&#x5F0F;&#x4F20;&#x8F93;&#xFF0C;&#x8FD9;&#x5BF9;&#x4E8E;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x573A;&#x666F;&#x975E;&#x5E38;&#x6709;&#x7528;&#x3002;&#x5B83;&#x5141;&#x8BB8;&#x670D;&#x52A1;&#x5668;&#x548C;&#x5BA2;&#x6237;&#x7AEF;&#x4E4B;&#x95F4;&#x5EFA;&#x7ACB;&#x957F;&#x8FDE;&#x63A5;&#xFF0C;&#x5E76;&#x901A;&#x8FC7;&#x6D41;&#x5F0F;&#x4F20;&#x8F93;&#x8FDB;&#x884C;&#x53CC;&#x5411;&#x901A;&#x4FE1;&#x3002;&#x8FD9;&#x5728;&#x9700;&#x8981;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E2D;&#x975E;&#x5E38;&#x6709;&#x7528;&#xFF0C;&#x5982;&#x5B9E;&#x65F6;&#x804A;&#x5929;&#x5E94;&#x7528;&#x3001;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x5206;&#x6790;&#x7B49;&#x3002;</li>
+<li>&#x9AD8;&#x6027;&#x80FD;&#x8981;&#x6C42;&#xFF1A;gRPC&#x4EE5;&#x5176;&#x9AD8;&#x6027;&#x80FD;&#x800C;&#x95FB;&#x540D;&#x3002;&#x5B83;&#x4F7F;&#x7528;&#x57FA;&#x4E8E;HTTP/2&#x7684;&#x4F20;&#x8F93;&#x534F;&#x8BAE;&#xFF0C;&#x5E76;&#x4F7F;&#x7528;&#x4E8C;&#x8FDB;&#x5236;&#x6570;&#x636E;&#x683C;&#x5F0F;&#xFF0C;&#x4EE5;&#x63D0;&#x4F9B;&#x66F4;&#x9AD8;&#x7684;&#x4F20;&#x8F93;&#x6548;&#x7387;&#x548C;&#x66F4;&#x4F4E;&#x7684;&#x5F00;&#x9500;&#x3002;&#x8FD9;&#x4F7F;&#x5F97;gRPC&#x975E;&#x5E38;&#x9002;&#x5408;&#x9700;&#x8981;&#x9AD8;&#x6027;&#x80FD;&#x901A;&#x4FE1;&#x7684;&#x573A;&#x666F;&#xFF0C;&#x5982;&#x5927;&#x89C4;&#x6A21;&#x6570;&#x636E;&#x5904;&#x7406;&#x3001;&#x9AD8;&#x541E;&#x5410;&#x91CF;&#x7684;&#x7CFB;&#x7EDF;&#x7B49;&#x3002;</li>
+</ol>
+<p>&#x603B;&#x4E4B;&#xFF0C;gRPC&#x9002;&#x7528;&#x4E8E;&#x9700;&#x8981;&#x9AD8;&#x6027;&#x80FD;&#x3001;&#x8DE8;&#x8BED;&#x8A00;&#x3001;&#x5B9E;&#x65F6;&#x901A;&#x4FE1;&#x548C;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x7684;&#x573A;&#x666F;&#x3002;&#x5B83;&#x5728;&#x4E91;&#x539F;&#x751F;&#x5E94;&#x7528;&#x3001;&#x5206;&#x5E03;&#x5F0F;&#x7CFB;&#x7EDF;&#x548C;&#x5FAE;&#x670D;&#x52A1;&#x67B6;&#x6784;&#x4E2D;&#x5F97;&#x5230;&#x5E7F;&#x6CDB;&#x5E94;&#x7528;&#xFF0C;&#x5E76;&#x4E14;&#x88AB;&#x8BB8;&#x591A;&#x5927;&#x578B;&#x4E92;&#x8054;&#x7F51;&#x516C;&#x53F8;&#x6240;&#x91C7;&#x7528;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<ol>
+<li>&#x5B9A;&#x4E49; gRPC &#x670D;&#x52A1;&#x548C;&#x6D88;&#x606F;&#xFF0C;&#x521B;&#x5EFA;xxx.proto &#x7684; protobuf &#x6587;&#x4EF6;&#xFF0C;&#x7528;&#x4E8E;&#x5B9A;&#x4E49;&#x670D;&#x52A1;&#x548C;&#x6D88;&#x606F;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/dd206c34f383494999ef6ee82e6bae96~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x5C06; xxx.proto &#x751F;&#x6210; Java &#x4EE3;&#x7801;&#xFF0C;&#x6307;&#x4EE4;&#x6267;&#x884C;&#x540E;&#xFF0C;&#x4F1A;&#x751F;&#x6210;&#x4E00;&#x4E2A;&#x5BF9;&#x5E94;&#x7684;Java&#x6587;&#x4EF6;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f4c844220f814fd6ba9ee5d9ba194fa5~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x521B;&#x5EFA;&#x670D;&#x52A1;&#x7AEF;&#xFF08;&#x5305;&#x62EC;&#x5B9E;&#x73B0;&#x548C;&#x542F;&#x52A8;&#x7C7B;&#xFF09;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9fa9f10b292a46aca3dc9c9581f3412f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/651a18db4d0d40cea609883c21d0c0cb~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x521B;&#x5EFA;&#x5BA2;&#x6237;&#x7AEF;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4393061475c9401fac4083ff586fde0a~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x5206;&#x522B;&#x8FD0;&#x884C; GrpcServer &#x548C; GrpcClient &#x7C7B;&#xFF0C;&#x542F;&#x52A8; gRPC &#x670D;&#x52A1;&#x7AEF;&#x548C;&#x5BA2;&#x6237;&#x7AEF;&#x3002;&#x670D;&#x52A1;&#x7AEF;&#x4F1A;&#x76D1;&#x542C;&#x7AEF;&#x53E3; 50051&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x4F1A;&#x5411;&#x670D;&#x52A1;&#x7AEF;&#x53D1;&#x9001;&#x8BF7;&#x6C42;&#x5E76;&#x63A5;&#x6536;&#x54CD;&#x5E94;&#x3002;</li>
+</ol>
+<h2 id="&#x4E94;&#x3001;websocket">&#x4E94;&#x3001;Websocket</h2>
+<h3 id="&#x5B9A;&#x4E49;">&#x5B9A;&#x4E49;</h3>
+<p>WebSocket &#x662F;&#x4E00;&#x79CD;&#x5728; Web &#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E2D;&#x5B9E;&#x73B0;&#x53CC;&#x5411;&#x901A;&#x4FE1;&#x7684;&#x534F;&#x8BAE;&#x3002;&#x76F8;&#x5BF9;&#x4E8E;&#x4F20;&#x7EDF;&#x7684; HTTP &#x8BF7;&#x6C42;-&#x54CD;&#x5E94;&#x6A21;&#x578B;&#xFF0C;WebSocket &#x5141;&#x8BB8;&#x670D;&#x52A1;&#x5668;&#x4E3B;&#x52A8;&#x5411;&#x5BA2;&#x6237;&#x7AEF;&#x63A8;&#x9001;&#x6D88;&#x606F;&#xFF0C;&#x800C;&#x4E0D;&#x9700;&#x8981;&#x5BA2;&#x6237;&#x7AEF;&#x5148;&#x53D1;&#x9001;&#x8BF7;&#x6C42;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0c2246410f474aac951985a5518a1c79~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<ol>
+<li>&#x63E1;&#x624B;&#xFF08;Handshake&#xFF09;&#x9636;&#x6BB5;&#xFF1A;</li>
+<li><ul>
+<li>&#x5BA2;&#x6237;&#x7AEF;&#x901A;&#x8FC7;&#x53D1;&#x9001; HTTP &#x8BF7;&#x6C42;&#xFF08;&#x901A;&#x5E38;&#x662F; GET &#x8BF7;&#x6C42;&#xFF09;&#x5411;&#x670D;&#x52A1;&#x5668;&#x8BF7;&#x6C42;&#x5EFA;&#x7ACB; WebSocket &#x8FDE;&#x63A5;&#x3002;</li>
+<li>&#x8BF7;&#x6C42;&#x5934;&#x4E2D;&#x5305;&#x542B;&#x7279;&#x6B8A;&#x7684; Upgrade &#x5B57;&#x6BB5;&#xFF0C;&#x8868;&#x660E;&#x5E0C;&#x671B;&#x5347;&#x7EA7;&#x5230; WebSocket &#x534F;&#x8BAE;&#x3002;</li>
+<li>&#x670D;&#x52A1;&#x5668;&#x5728;&#x6536;&#x5230;&#x8BF7;&#x6C42;&#x540E;&#xFF0C;&#x9A8C;&#x8BC1;&#x8BF7;&#x6C42;&#x5934;&#xFF0C;&#x5E76;&#x8FD4;&#x56DE;&#x7279;&#x6B8A;&#x7684;&#x54CD;&#x5E94;&#xFF0C;&#x8868;&#x793A;&#x5141;&#x8BB8;&#x5EFA;&#x7ACB; WebSocket &#x8FDE;&#x63A5;&#x3002;</li>
+<li>&#x63E1;&#x624B;&#x6210;&#x529F;&#x540E;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x5668;&#x4E4B;&#x95F4;&#x7684;&#x8FDE;&#x63A5;&#x4ECE; HTTP &#x534F;&#x8BAE;&#x5347;&#x7EA7;&#x4E3A; WebSocket &#x534F;&#x8BAE;&#x3002;</li>
+</ul>
+</li>
+<li>&#x6570;&#x636E;&#x4F20;&#x8F93;&#x9636;&#x6BB5;&#xFF1A;</li>
+<li><ul>
+<li>&#x5728;&#x63E1;&#x624B;&#x6210;&#x529F;&#x540E;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x5668;&#x4E4B;&#x95F4;&#x5EFA;&#x7ACB;&#x4E86;&#x53CC;&#x5411;&#x7684;&#x6301;&#x4E45;&#x8FDE;&#x63A5;&#x3002;</li>
+<li>&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x5668;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x8BE5;&#x8FDE;&#x63A5;&#x8FDB;&#x884C;&#x5B9E;&#x65F6;&#x7684;&#x53CC;&#x5411;&#x901A;&#x4FE1;&#x3002;</li>
+<li>&#x4EFB;&#x4E00;&#x65B9;&#x90FD;&#x53EF;&#x4EE5;&#x968F;&#x65F6;&#x53D1;&#x9001;&#x6D88;&#x606F;&#x5230;&#x5BF9;&#x65B9;&#xFF0C;&#x800C;&#x4E0D;&#x9700;&#x8981;&#x4E8B;&#x5148;&#x53D1;&#x9001;&#x8BF7;&#x6C42;&#x3002;</li>
+</ul>
+</li>
+<li>&#x5173;&#x95ED;&#x8FDE;&#x63A5;&#xFF1A;</li>
+<li><ul>
+<li>&#x4EFB;&#x4E00;&#x65B9;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x53D1;&#x9001;&#x7279;&#x5B9A;&#x7684;&#x6D88;&#x606F;&#x6765;&#x5173;&#x95ED; WebSocket &#x8FDE;&#x63A5;&#x3002;</li>
+<li>&#x5173;&#x95ED;&#x6D88;&#x606F;&#x4F1A;&#x7531;&#x5BF9;&#x65B9;&#x63A5;&#x6536;&#xFF0C;&#x5E76;&#x54CD;&#x5E94;&#x5173;&#x95ED;&#x6D88;&#x606F;&#xFF0C;&#x6700;&#x7EC8;&#x53CC;&#x65B9;&#x7684;&#x8FDE;&#x63A5;&#x88AB;&#x5173;&#x95ED;&#x3002;</li>
+</ul>
+</li>
+</ol>
+<p>WebSocket &#x534F;&#x8BAE;&#x4E0E;&#x4F20;&#x7EDF;&#x7684; HTTP &#x534F;&#x8BAE;&#x76F8;&#x6BD4;&#xFF0C;&#x6709;&#x4EE5;&#x4E0B;&#x4E3B;&#x8981;&#x533A;&#x522B;&#x548C;&#x7279;&#x70B9;&#xFF1A;</p>
+<ul>
+<li>&#x53CC;&#x5411;&#x901A;&#x4FE1;&#xFF1A;WebSocket &#x5141;&#x8BB8;&#x670D;&#x52A1;&#x5668;&#x4E3B;&#x52A8;&#x5411;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x9001;&#x6D88;&#x606F;&#xFF0C;&#x5B9E;&#x73B0;&#x4E86;&#x771F;&#x6B63;&#x7684;&#x53CC;&#x5411;&#x901A;&#x4FE1;&#xFF0C;&#x800C;&#x4E0D;&#x9700;&#x8981;&#x5BA2;&#x6237;&#x7AEF;&#x53D1;&#x8D77;&#x8BF7;&#x6C42;&#x3002;</li>
+<li>&#x6301;&#x4E45;&#x8FDE;&#x63A5;&#xFF1A;WebSocket &#x7684;&#x8FDE;&#x63A5;&#x662F;&#x6301;&#x4E45;&#x7684;&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x548C;&#x670D;&#x52A1;&#x5668;&#x4E4B;&#x95F4;&#x7684;&#x8FDE;&#x63A5;&#x4FDD;&#x6301;&#x6253;&#x5F00;&#x72B6;&#x6001;&#xFF0C;&#x53EF;&#x4EE5;&#x5728;&#x957F;&#x65F6;&#x95F4;&#x5185;&#x4FDD;&#x6301;&#x901A;&#x4FE1;&#x3002;</li>
+<li>&#x8F83;&#x5C11;&#x7684;&#x7F51;&#x7EDC;&#x5F00;&#x9500;&#xFF1A;&#x4E0E;&#x4F20;&#x7EDF;&#x7684; HTTP &#x8BF7;&#x6C42;-&#x54CD;&#x5E94;&#x6A21;&#x578B;&#x76F8;&#x6BD4;&#xFF0C;WebSocket &#x5728;&#x5EFA;&#x7ACB;&#x8FDE;&#x63A5;&#x540E;&#x53EA;&#x9700;&#x8981;&#x8F83;&#x5C11;&#x7684;&#x7F51;&#x7EDC;&#x5F00;&#x9500;&#xFF0C;&#x56E0;&#x4E3A;&#x4E0D;&#x9700;&#x8981;&#x9891;&#x7E41;&#x7684;&#x5EFA;&#x7ACB;&#x548C;&#x65AD;&#x5F00;&#x8FDE;&#x63A5;&#x3002;</li>
+<li>&#x8F83;&#x4F4E;&#x7684;&#x5EF6;&#x8FDF;&#xFF1A;&#x7531;&#x4E8E;&#x5B9E;&#x65F6;&#x53CC;&#x5411;&#x901A;&#x4FE1;&#xFF0C;WebSocket &#x5177;&#x6709;&#x8F83;&#x4F4E;&#x7684;&#x5EF6;&#x8FDF;&#xFF0C;&#x4F7F;&#x5F97;&#x5B9E;&#x65F6;&#x6027;&#x8981;&#x6C42;&#x8F83;&#x9AD8;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x66F4;&#x52A0;&#x53EF;&#x884C;&#x3002;</li>
+</ul>
+<p>WebSocket &#x534F;&#x8BAE;&#x5728;&#x5B9E;&#x65F6;&#x901A;&#x4FE1;&#x3001;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x66F4;&#x65B0;&#x3001;&#x5373;&#x65F6;&#x804A;&#x5929;&#x3001;&#x5B9E;&#x65F6;&#x534F;&#x4F5C;&#x7B49;&#x573A;&#x666F;&#x4E2D;&#x5F97;&#x5230;&#x5E7F;&#x6CDB;&#x5E94;&#x7528;&#x3002;&#x5B83;&#x4E3A; Web &#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x66F4;&#x9AD8;&#x6548;&#x3001;&#x66F4;&#x5B9E;&#x65F6;&#x7684;&#x901A;&#x4FE1;&#x65B9;&#x5F0F;&#xFF0C;&#x4F7F;&#x5F97;&#x5F00;&#x53D1;&#x8005;&#x53EF;&#x4EE5;&#x6784;&#x5EFA;&#x66F4;&#x5177;&#x4EA4;&#x4E92;&#x6027;&#x548C;&#x5B9E;&#x65F6;&#x6027;&#x7684;&#x5E94;&#x7528;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<ol>
+<li>&#x5373;&#x65F6;&#x901A;&#x8BAF;&#xFF1A;WebSocket&#x975E;&#x5E38;&#x9002;&#x5408;&#x7528;&#x4E8E;&#x5B9E;&#x73B0;&#x5373;&#x65F6;&#x901A;&#x8BAF;&#x5E94;&#x7528;&#xFF0C;&#x5982;&#x5728;&#x7EBF;&#x804A;&#x5929;&#x3001;&#x5373;&#x65F6;&#x6D88;&#x606F;&#x4F20;&#x9012;&#x548C;&#x5B9E;&#x65F6;&#x901A;&#x77E5;&#x3002;&#x5B83;&#x5141;&#x8BB8;&#x670D;&#x52A1;&#x5668;&#x548C;&#x5BA2;&#x6237;&#x7AEF;&#x4E4B;&#x95F4;&#x5B9E;&#x65F6;&#x5730;&#x53D1;&#x9001;&#x6D88;&#x606F;&#xFF0C;&#x800C;&#x4E0D;&#x9700;&#x8981;&#x5BA2;&#x6237;&#x7AEF;&#x4E0D;&#x65AD;&#x5730;&#x5411;&#x670D;&#x52A1;&#x5668;&#x53D1;&#x8D77;&#x8BF7;&#x6C42;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x66F4;&#x65B0;&#xFF1A;&#x5BF9;&#x4E8E;&#x9700;&#x8981;&#x5B9E;&#x65F6;&#x66F4;&#x65B0;&#x6570;&#x636E;&#x7684;&#x5E94;&#x7528;&#xFF0C;&#x5982;&#x80A1;&#x7968;&#x5E02;&#x573A;&#x884C;&#x60C5;&#x3001;&#x5373;&#x65F6;&#x6E38;&#x620F;&#x548C;&#x534F;&#x4F5C;&#x7F16;&#x8F91;&#x5DE5;&#x5177;&#xFF0C;WebSocket&#x63D0;&#x4F9B;&#x4E86;&#x5B9E;&#x65F6;&#x6027;&#x548C;&#x4F4E;&#x5EF6;&#x8FDF;&#x7684;&#x80FD;&#x529B;&#x3002;&#x670D;&#x52A1;&#x5668;&#x53EF;&#x4EE5;&#x5411;&#x5BA2;&#x6237;&#x7AEF;&#x63A8;&#x9001;&#x6700;&#x65B0;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x800C;&#x4E0D;&#x9700;&#x8981;&#x5BA2;&#x6237;&#x7AEF;&#x5B9A;&#x671F;&#x8F6E;&#x8BE2;&#x6216;&#x5237;&#x65B0;&#x9875;&#x9762;&#x3002;</li>
+<li>&#x5728;&#x7EBF;&#x591A;&#x4EBA;&#x6E38;&#x620F;&#xFF1A;WebSocket&#x4E3A;&#x5728;&#x7EBF;&#x591A;&#x4EBA;&#x6E38;&#x620F;&#x63D0;&#x4F9B;&#x4E86;&#x4E00;&#x79CD;&#x9AD8;&#x6548;&#x7684;&#x901A;&#x4FE1;&#x673A;&#x5236;&#x3002;&#x5B83;&#x53EF;&#x4EE5;&#x5B9E;&#x73B0;&#x73A9;&#x5BB6;&#x4E4B;&#x95F4;&#x7684;&#x5B9E;&#x65F6;&#x4E92;&#x52A8;&#x3001;&#x6570;&#x636E;&#x540C;&#x6B65;&#x548C;&#x4E8B;&#x4EF6;&#x901A;&#x77E5;&#xFF0C;&#x4F7F;&#x5F97;&#x591A;&#x4E2A;&#x73A9;&#x5BB6;&#x80FD;&#x591F;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x6E38;&#x620F;&#x4E16;&#x754C;&#x4E2D;&#x5B9E;&#x65F6;&#x5730;&#x4EA4;&#x4E92;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x534F;&#x4F5C;&#x5E94;&#x7528;&#xFF1A;WebSocket&#x53EF;&#x7528;&#x4E8E;&#x5B9E;&#x73B0;&#x5B9E;&#x65F6;&#x534F;&#x4F5C;&#x5DE5;&#x5177;&#xFF0C;&#x5982;&#x5728;&#x7EBF;&#x767D;&#x677F;&#x3001;&#x5171;&#x4EAB;&#x7F16;&#x8F91;&#x5DE5;&#x5177;&#x548C;&#x8FDC;&#x7A0B;&#x4F1A;&#x8BAE;&#x3002;&#x5B83;&#x5141;&#x8BB8;&#x591A;&#x4E2A;&#x7528;&#x6237;&#x5728;&#x540C;&#x4E00;&#x4E2A;&#x5E94;&#x7528;&#x4E2D;&#x5B9E;&#x65F6;&#x5730;&#x7F16;&#x8F91;&#x3001;&#x7ED8;&#x753B;&#x3001;&#x5199;&#x4F5C;&#x6216;&#x6F14;&#x793A;&#xFF0C;&#x4ECE;&#x800C;&#x5B9E;&#x73B0;&#x534F;&#x540C;&#x5DE5;&#x4F5C;&#x548C;&#x5373;&#x65F6;&#x53CD;&#x9988;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x63A8;&#x9001;&#x670D;&#x52A1;&#xFF1A;&#x5BF9;&#x4E8E;&#x9700;&#x8981;&#x5411;&#x5927;&#x91CF;&#x7528;&#x6237;&#x5B9E;&#x65F6;&#x63A8;&#x9001;&#x6D88;&#x606F;&#x6216;&#x4E8B;&#x4EF6;&#x7684;&#x5E94;&#x7528;&#xFF0C;&#x5982;&#x65B0;&#x95FB;&#x3001;&#x793E;&#x4EA4;&#x5A92;&#x4F53;&#x548C;&#x5B9E;&#x65F6;&#x76D1;&#x63A7;&#x7CFB;&#x7EDF;&#xFF0C;WebSocket&#x63D0;&#x4F9B;&#x4E86;&#x9AD8;&#x6548;&#x7684;&#x63A8;&#x9001;&#x673A;&#x5236;&#x3002;&#x670D;&#x52A1;&#x5668;&#x53EF;&#x4EE5;&#x5C06;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x6216;&#x4E8B;&#x4EF6;&#x63A8;&#x9001;&#x7ED9;&#x8BA2;&#x9605;&#x7684;&#x5BA2;&#x6237;&#x7AEF;&#xFF0C;&#x4EE5;&#x5B9E;&#x73B0;&#x5B9E;&#x65F6;&#x66F4;&#x65B0;&#x548C;&#x901A;&#x77E5;&#x3002;</li>
+</ol>
+<p>&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;&#x7531;&#x4E8E; WebSocket&#x4F7F;&#x7528;&#x5168;&#x53CC;&#x5DE5;&#x8FDE;&#x63A5;&#xFF0C;&#x5B83;&#x9700;&#x8981;&#x8F83;&#x9AD8;&#x7684;&#x670D;&#x52A1;&#x5668;&#x8D44;&#x6E90;&#x548C;&#x7F51;&#x7EDC;&#x652F;&#x6301;&#x3002;&#x5728;&#x9009;&#x62E9; WebSocket&#x4F5C;&#x4E3A;&#x901A;&#x4FE1;&#x534F;&#x8BAE;&#x65F6;&#xFF0C;&#x9700;&#x8981;&#x8003;&#x8651;&#x670D;&#x52A1;&#x5668;&#x7684;&#x6269;&#x5C55;&#x6027;&#x548C;&#x6027;&#x80FD;&#xFF0C;&#x5E76;&#x786E;&#x4FDD;&#x7F51;&#x7EDC;&#x73AF;&#x5883;&#x80FD;&#x591F;&#x652F;&#x6301; WebSocket&#x8FDE;&#x63A5;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<ol>
+<li>&#x521B;&#x5EFA;&#x670D;&#x52A1;&#x7AEF;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0b95449ff0884718820e84dec528d6cd~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x521B;&#x5EFA;&#x5BA2;&#x6237;&#x7AEF;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b16777bea13942e7ba60f8b40ae2d5a7~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<ol>
+<li>&#x8FD0;&#x884C;&#x670D;&#x52A1;&#x5668;&#x548C;&#x5BA2;&#x6237;&#x7AEF;&#xFF1A;&#x5206;&#x522B;&#x8FD0;&#x884C; MyWebSocketServer &#x548C; MyWebSocketClient &#x7C7B;&#xFF0C;&#x542F;&#x52A8; WebSocket &#x670D;&#x52A1;&#x5668;&#x548C;&#x5BA2;&#x6237;&#x7AEF;&#x3002;&#x670D;&#x52A1;&#x5668;&#x4F1A;&#x76D1;&#x542C;&#x7AEF;&#x53E3; 8080&#xFF0C;&#x5BA2;&#x6237;&#x7AEF;&#x4F1A;&#x8FDE;&#x63A5;&#x5230;&#x670D;&#x52A1;&#x5668;&#x5E76;&#x53D1;&#x9001;&#x6D88;&#x606F;&#x3002;</li>
+</ol>
+<h2 id="&#x516D;&#x3001;webhook">&#x516D;&#x3001;Webhook</h2>
+<h3 id="&#x539F;&#x7406;">&#x539F;&#x7406;</h3>
+<p>Webhook&#x662F;&#x4E00;&#x79CD;&#x901A;&#x8FC7;HTTP&#x534F;&#x8BAE;&#x5B9E;&#x73B0;&#x7684;&#x56DE;&#x8C03;&#x673A;&#x5236;&#xFF0C;&#x5141;&#x8BB8;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x5728;&#x7279;&#x5B9A;&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#x65F6;&#x5411;&#x6307;&#x5B9A;&#x7684;URL&#x53D1;&#x9001;HTTP&#x8BF7;&#x6C42;&#x3002;&#x5B83;&#x7684;&#x539F;&#x7406;&#x5982;&#x4E0B;&#xFF1A;</p>
+<ol>
+<li>&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#xFF1A;Webhook&#x7684;&#x89E6;&#x53D1;&#x662F;&#x7531;&#x7279;&#x5B9A;&#x4E8B;&#x4EF6;&#x7684;&#x53D1;&#x751F;&#x800C;&#x89E6;&#x53D1;&#x7684;&#x3002;&#x8FD9;&#x4E9B;&#x4E8B;&#x4EF6;&#x53EF;&#x4EE5;&#x662F;&#x5404;&#x79CD;&#x7C7B;&#x578B;&#x7684;&#xFF0C;&#x4F8B;&#x5982;&#x7528;&#x6237;&#x63D0;&#x4EA4;&#x8868;&#x5355;&#x3001;&#x65B0;&#x7684;&#x6570;&#x636E;&#x8BB0;&#x5F55;&#x3001;&#x72B6;&#x6001;&#x66F4;&#x65B0;&#x7B49;&#x3002;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x901A;&#x5E38;&#x4F1A;&#x5728;&#x67D0;&#x4E2A;&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#x65F6;&#x89E6;&#x53D1;&#x76F8;&#x5E94;&#x7684;Webhook&#x3002;</li>
+<li>&#x6CE8;&#x518C;Webhook&#xFF1A;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x901A;&#x5E38;&#x4F1A;&#x63D0;&#x4F9B;&#x4E00;&#x79CD;&#x6CE8;&#x518C;Webhook&#x7684;&#x673A;&#x5236;&#xFF0C;&#x5141;&#x8BB8;&#x7528;&#x6237;&#x6216;&#x5F00;&#x53D1;&#x8005;&#x5C06;&#x7279;&#x5B9A;&#x7684;URL&#x7ED1;&#x5B9A;&#x5230;&#x67D0;&#x4E2A;&#x4E8B;&#x4EF6;&#x4E0A;&#x3002;&#x8FD9;&#x4E2A;URL&#x5C31;&#x662F;&#x63A5;&#x6536;Webhook&#x8BF7;&#x6C42;&#x7684;&#x76EE;&#x6807;&#x5730;&#x5740;&#x3002;</li>
+<li>HTTP&#x8BF7;&#x6C42;&#xFF1A;&#x5F53;&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#x65F6;&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4F1A;&#x6784;&#x5EFA;&#x4E00;&#x4E2A;HTTP&#x8BF7;&#x6C42;&#xFF0C;&#x5E76;&#x5C06;&#x5305;&#x542B;&#x76F8;&#x5173;&#x4FE1;&#x606F;&#x7684;&#x6709;&#x6548;&#x8F7D;&#x8377;&#xFF08;Payload&#xFF09;&#x4F5C;&#x4E3A;&#x8BF7;&#x6C42;&#x7684;&#x5185;&#x5BB9;&#x3002;&#x901A;&#x5E38;&#xFF0C;&#x8BF7;&#x6C42;&#x7684;&#x65B9;&#x6CD5;&#x662F;POST&#xFF0C;&#x5E76;&#x4E14;&#x53EF;&#x4EE5;&#x5305;&#x542B;&#x5176;&#x4ED6;&#x76F8;&#x5173;&#x7684;&#x8BF7;&#x6C42;&#x5934;&#x548C;&#x53C2;&#x6570;&#x3002;</li>
+<li>&#x8BF7;&#x6C42;&#x53D1;&#x9001;&#xFF1A;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x901A;&#x8FC7;&#x5C06;&#x6784;&#x5EFA;&#x597D;&#x7684;HTTP&#x8BF7;&#x6C42;&#x53D1;&#x9001;&#x5230;&#x6CE8;&#x518C;&#x7684;Webhook&#x76EE;&#x6807;URL&#x3002;&#x8FD9;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x76F4;&#x63A5;&#x53D1;&#x9001;&#x8BF7;&#x6C42;&#x6216;&#x4F7F;&#x7528;HTTP&#x5BA2;&#x6237;&#x7AEF;&#x5E93;&#x5B9E;&#x73B0;&#x3002;</li>
+<li>&#x63A5;&#x6536;&#x548C;&#x5904;&#x7406;&#xFF1A;Webhook&#x76EE;&#x6807;URL&#x4E0A;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x6536;&#x5230;&#x8BF7;&#x6C42;&#x540E;&#xFF0C;&#x53EF;&#x4EE5;&#x6839;&#x636E;&#x8BF7;&#x6C42;&#x4E2D;&#x7684;&#x6709;&#x6548;&#x8F7D;&#x8377;&#x548C;&#x5176;&#x4ED6;&#x76F8;&#x5173;&#x4FE1;&#x606F;&#x6765;&#x5904;&#x7406;&#x4E8B;&#x4EF6;&#x3002;&#x5904;&#x7406;&#x7684;&#x65B9;&#x5F0F;&#x53EF;&#x4EE5;&#x662F;&#x5B58;&#x50A8;&#x6570;&#x636E;&#x3001;&#x6267;&#x884C;&#x7279;&#x5B9A;&#x64CD;&#x4F5C;&#x3001;&#x89E6;&#x53D1;&#x5176;&#x4ED6;&#x52A8;&#x4F5C;&#x7B49;&#xFF0C;&#x5177;&#x4F53;&#x53D6;&#x51B3;&#x4E8E;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x7684;&#x9700;&#x6C42;&#x3002;</li>
+<li>&#x54CD;&#x5E94;&#xFF1A;&#x63A5;&#x6536;&#x5230;Webhook&#x8BF7;&#x6C42;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x53EF;&#x4EE5;&#x8FD4;&#x56DE;&#x9002;&#x5F53;&#x7684;HTTP&#x54CD;&#x5E94;&#xFF0C;&#x4EE5;&#x901A;&#x77E5;&#x53D1;&#x9001;Webhook&#x8BF7;&#x6C42;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x8BF7;&#x6C42;&#x7684;&#x5904;&#x7406;&#x7ED3;&#x679C;&#x3002;&#x54CD;&#x5E94;&#x53EF;&#x4EE5;&#x5305;&#x542B;&#x72B6;&#x6001;&#x7801;&#x3001;&#x6D88;&#x606F;&#x548C;&#x5176;&#x4ED6;&#x76F8;&#x5173;&#x7684;&#x6570;&#x636E;&#x3002;</li>
+</ol>
+<p>Webhook&#x7684;&#x5DE5;&#x4F5C;&#x539F;&#x7406;&#x662F;&#x57FA;&#x4E8E;&#x4E8B;&#x4EF6;&#x9A71;&#x52A8;&#x548C; HTTP&#x901A;&#x4FE1;&#x7684;&#x673A;&#x5236;&#x3002;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x5C06;&#x611F;&#x5174;&#x8DA3;&#x7684;&#x4E8B;&#x4EF6;&#x4E0E;&#x7279;&#x5B9A;&#x7684;URL&#x8FDB;&#x884C;&#x7ED1;&#x5B9A;&#xFF0C;&#x5E76;&#x5728;&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#x65F6;&#x5411;&#x8BE5;URL&#x53D1;&#x9001;HTTP&#x8BF7;&#x6C42;&#x3002;&#x76EE;&#x6807;URL&#x4E0A;&#x7684;&#x670D;&#x52A1;&#x7AEF;&#x63A5;&#x6536;&#x5230;&#x8BF7;&#x6C42;&#x540E;&#xFF0C;&#x6267;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x5904;&#x7406;&#x903B;&#x8F91;&#xFF0C;&#x5E76;&#x8FD4;&#x56DE;&#x9002;&#x5F53;&#x7684;&#x54CD;&#x5E94;&#x3002;&#x8FD9;&#x79CD;&#x673A;&#x5236;&#x53EF;&#x4EE5;&#x5B9E;&#x73B0;&#x5B9E;&#x65F6;&#x7684;&#x3001;&#x5F02;&#x6B65;&#x7684;&#x4E8B;&#x4EF6;&#x901A;&#x77E5;&#x548C;&#x6570;&#x636E;&#x4F20;&#x9012;&#xFF0C;&#x5E38;&#x7528;&#x4E8E;&#x4E0E;&#x7B2C;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#x96C6;&#x6210;&#x3001;&#x5B9E;&#x73B0;&#x81EA;&#x52A8;&#x5316;&#x5904;&#x7406;&#x548C;&#x5B9E;&#x65F6;&#x901A;&#x77E5;&#x7B49;&#x573A;&#x666F;&#x3002;</p>
+<h3 id="&#x4F7F;&#x7528;&#x573A;&#x666F;">&#x4F7F;&#x7528;&#x573A;&#x666F;</h3>
+<p>Webhooks&#x7684;&#x4F7F;&#x7528;&#x573A;&#x666F;&#xFF1A;</p>
+<ol>
+<li>&#x5B9E;&#x65F6;&#x901A;&#x77E5;&#x548C;&#x4E8B;&#x4EF6;&#x89E6;&#x53D1;&#xFF1A;Webhooks&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x5B9E;&#x65F6;&#x901A;&#x77E5;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x5173;&#x4E8E;&#x7279;&#x5B9A;&#x4E8B;&#x4EF6;&#x7684;&#x53D1;&#x751F;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x793E;&#x4EA4;&#x5A92;&#x4F53;&#x5E73;&#x53F0;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;Webhooks&#x6765;&#x901A;&#x77E5;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x6709;&#x5173;&#x7528;&#x6237;&#x53D1;&#x5E03;&#x65B0;&#x5E16;&#x5B50;&#x3001;&#x8BC4;&#x8BBA;&#x6216;&#x70B9;&#x8D5E;&#x7684;&#x4E8B;&#x4EF6;&#x3002;&#x8FD9;&#x6837;&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x7ACB;&#x5373;&#x54CD;&#x5E94;&#x8FD9;&#x4E9B;&#x4E8B;&#x4EF6;&#xFF0C;&#x8FDB;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x5904;&#x7406;&#x6216;&#x66F4;&#x65B0;&#x3002;</li>
+<li>&#x6570;&#x636E;&#x540C;&#x6B65;&#x548C;&#x66F4;&#x65B0;&#xFF1A;Webhooks&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x5B9E;&#x73B0;&#x6570;&#x636E;&#x7684;&#x5B9E;&#x65F6;&#x540C;&#x6B65;&#x548C;&#x66F4;&#x65B0;&#x3002;&#x5F53;&#x4E00;&#x4E2A;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E2D;&#x7684;&#x6570;&#x636E;&#x53D1;&#x751F;&#x53D8;&#x5316;&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;Webhooks&#x901A;&#x77E5;&#x5176;&#x4ED6;&#x76F8;&#x5173;&#x7684;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x8FDB;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x66F4;&#x65B0;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x7535;&#x5B50;&#x5546;&#x52A1;&#x7F51;&#x7AD9;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;Webhooks&#x901A;&#x77E5;&#x5E93;&#x5B58;&#x7BA1;&#x7406;&#x7CFB;&#x7EDF;&#x67D0;&#x4E2A;&#x4EA7;&#x54C1;&#x7684;&#x5E93;&#x5B58;&#x6570;&#x91CF;&#x53D1;&#x751F;&#x53D8;&#x5316;&#xFF0C;&#x4EE5;&#x4FBF;&#x53CA;&#x65F6;&#x66F4;&#x65B0;&#x5E93;&#x5B58;&#x4FE1;&#x606F;&#x3002;</li>
+<li>&#x96C6;&#x6210;&#x7B2C;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#xFF1A;Webhooks&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x4E0E;&#x7B2C;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#x8FDB;&#x884C;&#x96C6;&#x6210;&#x3002;&#x901A;&#x8FC7;&#x6CE8;&#x518C;Webhooks&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x63A5;&#x6536;&#x6765;&#x81EA;&#x7B2C;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#x7684;&#x901A;&#x77E5;&#x548C;&#x6570;&#x636E;&#x66F4;&#x65B0;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x652F;&#x4ED8;&#x7F51;&#x5173;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;Webhooks&#x901A;&#x77E5;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x5173;&#x4E8E;&#x652F;&#x4ED8;&#x72B6;&#x6001;&#x7684;&#x66F4;&#x65B0;&#xFF0C;&#x4EE5;&#x4FBF;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x53CA;&#x65F6;&#x5904;&#x7406;&#x8BA2;&#x5355;&#x72B6;&#x6001;&#x53D8;&#x5316;&#x3002;</li>
+<li>&#x81EA;&#x52A8;&#x5316;&#x6D41;&#x7A0B;&#x548C;&#x5DE5;&#x4F5C;&#x6D41;&#xFF1A;Webhooks&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x89E6;&#x53D1;&#x81EA;&#x52A8;&#x5316;&#x6D41;&#x7A0B;&#x548C;&#x5DE5;&#x4F5C;&#x6D41;&#x3002;&#x5F53;&#x7279;&#x5B9A;&#x4E8B;&#x4EF6;&#x53D1;&#x751F;&#x65F6;&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x53D1;&#x9001;Webhooks&#x6765;&#x89E6;&#x53D1;&#x5176;&#x4ED6;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x6267;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x64CD;&#x4F5C;&#x3002;&#x4F8B;&#x5982;&#xFF0C;&#x5F53;&#x7528;&#x6237;&#x6CE8;&#x518C;&#x65B0;&#x8D26;&#x53F7;&#x65F6;&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x53D1;&#x9001;Webhooks&#x901A;&#x77E5;&#x5176;&#x4ED6;&#x7CFB;&#x7EDF;&#x8FDB;&#x884C;&#x7528;&#x6237;&#x6570;&#x636E;&#x7684;&#x521B;&#x5EFA;&#x548C;&#x5904;&#x7406;&#x3002;</li>
+<li>&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x5206;&#x6790;&#x548C;&#x76D1;&#x63A7;&#xFF1A;Webhooks&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x5B9E;&#x65F6;&#x6570;&#x636E;&#x5206;&#x6790;&#x548C;&#x76D1;&#x63A7;&#x3002;&#x5F53;&#x7279;&#x5B9A;&#x6307;&#x6807;&#x8FBE;&#x5230;&#x6216;&#x8D85;&#x8FC7;&#x9608;&#x503C;&#x65F6;&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x53D1;&#x9001;Webhooks&#x901A;&#x77E5;&#x6570;&#x636E;&#x5206;&#x6790;&#x7CFB;&#x7EDF;&#x6216;&#x76D1;&#x63A7;&#x7CFB;&#x7EDF;&#x8FDB;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x5904;&#x7406;&#x548C;&#x8B66;&#x62A5;&#x3002;&#x8FD9;&#x6837;&#x53EF;&#x4EE5;&#x53CA;&#x65F6;&#x53D1;&#x73B0;&#x548C;&#x89E3;&#x51B3;&#x6F5C;&#x5728;&#x7684;&#x95EE;&#x9898;&#x6216;&#x5F02;&#x5E38;&#x60C5;&#x51B5;&#x3002;</li>
+</ol>
+<p>&#x603B;&#x4E4B;&#xFF0C;Webhooks&#x662F;&#x4E00;&#x79CD;&#x5F3A;&#x5927;&#x7684;&#x5DE5;&#x5177;&#xFF0C;&#x53EF;&#x4EE5;&#x5728;&#x4E0D;&#x540C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x4E4B;&#x95F4;&#x5B9E;&#x73B0;&#x5B9E;&#x65F6;&#x901A;&#x4FE1;&#x3001;&#x6570;&#x636E;&#x540C;&#x6B65;&#x548C;&#x81EA;&#x52A8;&#x5316;&#x6D41;&#x7A0B;&#x3002;&#x901A;&#x8FC7;&#x4F7F;&#x7528;Webhooks&#xFF0C;&#x5E94;&#x7528;&#x7A0B;&#x5E8F;&#x53EF;&#x4EE5;&#x66F4;&#x9AD8;&#x6548;&#x5730;&#x54CD;&#x5E94;&#x4E8B;&#x4EF6;&#x548C;&#x66F4;&#x65B0;&#xFF0C;&#x5E76;&#x4E0E;&#x5176;&#x4ED6;&#x7CFB;&#x7EDF;&#x8FDB;&#x884C;&#x96C6;&#x6210;&#xFF0C;&#x63D0;&#x4F9B;&#x66F4;&#x597D;&#x7684;&#x7528;&#x6237;&#x4F53;&#x9A8C;&#x548C;&#x529F;&#x80FD;&#x6269;&#x5C55;&#x6027;&#x3002;</p>
+<h3 id="&#x793A;&#x4F8B;">&#x793A;&#x4F8B;</h3>
+<p>&#x793A;&#x4F8B;&#x5F88;&#x7B80;&#x5355;&#xFF0C;&#x901A;&#x8FC7;&#x7F16;&#x5199;&#x4E86;&#x4E00;&#x4E2A;&#x6700;&#x5E38;&#x7528;&#x7684; HTTP &#x65B9;&#x5F0F;&#x6765;&#x8C03;&#x7528;&#x6307;&#x5B9A;&#x7684; webhook&#x5730;&#x5740;&#x3002; &#x201C;YOUR_WEBHOOK_URL&#x201D; &#x53EF;&#x4EE5;&#x66FF;&#x6362;&#x4E3A;&#x5B9E;&#x9645; Webhook URL&#xFF0C;&#x800C; Webhook URL&#x5BF9;&#x5E94;&#x7684;&#x670D;&#x52A1;&#x5668;&#x53EF;&#x4EE5;&#x662F;&#x4EFB;&#x4F55;&#x8BED;&#x8A00;&#x5F00;&#x53D1;&#x7684;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bd82230439cd462299046223e6ecc918~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<p>&#x5728;&#x65E5;&#x5E38;&#x5F00;&#x53D1;&#x4E2D;&#xFF0C;webhook&#x4F7F;&#x7528;&#x6700;&#x591A;&#x7684;&#x573A;&#x666F;&#x662F;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#x5BF9;&#x63A5;&#xFF0C;&#x6BD4;&#x5982;&#xFF1A;&#x4E09;&#x65B9;&#x652F;&#x4ED8;&#xFF0C;&#x6211;&#x4EEC;&#x4F1A;&#x5728;&#x8BF7;&#x6C42;&#x4E09;&#x65B9;&#x652F;&#x4ED8;&#x7684;&#x53C2;&#x6570;&#x4E2D;&#x8BBE;&#x7F6E;&#x4E00;&#x4E2A;&#x7528;&#x6237;&#x4E1A;&#x52A1;&#x670D;&#x52A1;&#x5668;&#x56DE;&#x8C03;&#x5730;&#x5740;&#xFF0C;&#x8FD9;&#x6837;&#x4E09;&#x65B9;&#x670D;&#x52A1;&#x5904;&#x7406;&#x5B8C;&#x6570;&#x636E;&#x540E;&#xFF0C;&#x53EF;&#x4EE5;&#x628A;&#x7ED3;&#x679C;&#x901A;&#x8FC7;&#x8BF7;&#x6C42;&#x56DE;&#x8C03;&#x5730;&#x5740;&#x7684;&#x65B9;&#x5F0F;&#x8FDB;&#x884C;&#x8FD4;&#x56DE;&#xFF0C;&#x8FD9;&#x6837;&#x5C31;&#x53EF;&#x4EE5;&#x51CF;&#x5C11;&#x4E1A;&#x52A1;&#x670D;&#x52A1;&#x5668;&#x540C;&#x6B65;&#x8C03;&#x7528;&#x8D85;&#x65F6;&#x7684;&#x95EE;&#x9898;&#xFF0C;&#x5C06;&#x540C;&#x6B65;&#x6539;&#x5F02;&#x6B65;&#x3002;</p>
+<p>&#x518D;&#x6BD4;&#x5982; github&#x7684;webhook&#x529F;&#x80FD;&#xFF0C;&#x53EF;&#x5F53;github server&#x6536;&#x5230;push&#x4E8B;&#x4EF6;&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;webhook&#x5BF9;&#x5E94;&#x7684;&#x4E8B;&#x4EF6;&#xFF0C;&#x5982;&#x4E0B;&#x56FE;&#xFF1A;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/aec49e575b314a6da5e092e7b47fc58f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp" alt="Image"></p>
+<h2 id="&#x4E03;&#x3001;&#x603B;&#x7ED3;">&#x4E03;&#x3001;&#x603B;&#x7ED3;</h2>
+<p>&#x672C;&#x6587;&#x5206;&#x6790;&#x4E86;&#x6700;&#x6D41;&#x884C;&#x7684; 6&#x79CD; API&#x67B6;&#x6784;&#x98CE;&#x683C;&#xFF0C;&#x5206;&#x522B;&#x4ECE;&#x5B9A;&#x4E49;&#x5230;&#x539F;&#x7406;&#xFF0C;&#x4ECE;&#x4F7F;&#x7528;&#x573A;&#x666F;&#x518D;&#x5230;&#x5B9E;&#x4F8B;&#x5206;&#x6790;&#xFF0C;&#x6BCF;&#x79CD;&#x98CE;&#x683C;&#x90FD;&#x6709;&#x5176;&#x4F18;&#x7F3A;&#x70B9;&#x548C;&#x5408;&#x9002;&#x7684;&#x4F7F;&#x7528;&#x573A;&#x666F;&#xFF0C;&#x6216;&#x8BB8;&#x6709;&#x4E9B;&#x67B6;&#x6784;&#x98CE;&#x683C;&#x662F;&#x4F60;&#x5DE5;&#x4F5C;&#x4E2D;&#x4E00;&#x76F4;&#x5728;&#x4F7F;&#x7528;&#xFF0C;&#x6BD4;&#x5982;&#xFF1A;RESTful&#xFF0C;&#x6216;&#x8BB8;&#x6709;&#x4E9B;&#x67B6;&#x6784;&#x98CE;&#x683C;&#x4F60;&#x4E0D;&#x66FE;&#x542C;&#x8FC7;&#xFF0C;&#x6BD4;&#x5982;&#xFF1A;SOAP&#x3002;</p>
+<p>&#x5B58;&#x5728;&#x5373;&#x5408;&#x7406;&#xFF0C;&#x4E86;&#x89E3;&#x8FD9;&#x4E9B; API&#x67B6;&#x6784;&#x98CE;&#x683C;&#xFF0C;&#x4E00;&#x65B9;&#x9762;&#x53EF;&#x4EE5;&#x5E2E;&#x52A9;&#x6211;&#x4EEC;&#x4E86;&#x89E3; API&#x53D1;&#x5C55;&#x7684;&#x4E00;&#x4E2A;&#x5386;&#x53F2;&#x8FC7;&#x7A0B;&#xFF0C;&#x4E00;&#x65B9;&#x9762;&#x53EF;&#x4EE5;&#x5E2E;&#x52A9;&#x6211;&#x4EEC;&#x5728;&#x5177;&#x4F53;&#x7684;&#x573A;&#x666F;&#x9009;&#x62E9;&#x66F4;&#x5408;&#x9002;&#x7684;&#x67B6;&#x6784;&#x98CE;&#x683C;&#xFF0C;&#x66F4;&#x91CD;&#x8981;&#x7684;&#x662F;&#xFF0C;&#x5B83;&#x53EF;&#x4EE5;&#x66F4;&#x597D;&#x7684;&#x62D3;&#x5BBD;&#x6211;&#x4EEC;&#x7684;&#x6280;&#x672F;&#x89C6;&#x91CE;&#xFF0C;&#x6307;&#x4E0D;&#x5B9A;&#x54EA;&#x4E00;&#x5929;&#x5DE5;&#x4F5C;&#x4E2D;&#x5C31;&#x9700;&#x8981;&#x4F7F;&#x7528;&#x5230;&#x8FD9;&#x79CD;&#x98CE;&#x683C;&#x3002;</p>
+<p>&#x53E6;&#x5916;&#xFF0C;&#x6BD4;&#x8F83;&#x5EFA;&#x8BAE;&#x7684;&#x4E00;&#x70B9;&#xFF1A;&#x5F53;&#x6211;&#x4EEC;&#x5728;&#x9047;&#x5230;&#x4E00;&#x4E2A;&#x77E5;&#x8BC6;&#x70B9;&#x65F6;&#xFF0C;&#x6700;&#x597D;&#x662F;&#x80FD;&#x4E86;&#x89E3;&#x8FD9;&#x4E00;&#x7C7B;&#xFF0C;&#x8FD9;&#x6837;&#x5C31;&#x80FD;&#x505A;&#x5230;&#x70B9;&#x5230;&#x9762;&#x7684;&#x5347;&#x534E;&#xFF0C;&#x771F;&#x6B63;&#x5B9E;&#x73B0;&#x89E6;&#x7C7B;&#x65C1;&#x901A;&#xFF0C;&#x4E3E;&#x4E00;&#x53CD;&#x4E09;&#x3002;</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="8种架构模式.html" class="navigation navigation-prev " aria-label="Previous page: 8种架构模式">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="遇到面试官问微服务架构设计到底该如何回答.html" class="navigation navigation-next " aria-label="Next page: 遇到面试官问微服务架构设计到底该如何回答">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"6种最流行的API架构风格","level":"8.4.4","depth":2,"next":{"title":"遇到面试官问微服务架构设计到底该如何回答","level":"8.4.5","depth":2,"path":"后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.md","ref":"后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.md","articles":[]},"previous":{"title":"8种架构模式","level":"8.4.3","depth":2,"path":"后端笔记/代码与业务场景/8种架构模式.md","ref":"后端笔记/代码与业务场景/8种架构模式.md","articles":[]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"后端笔记/代码与业务场景/6种最流行的API架构风格.md","mtime":"2024-07-19T05:46:27.267Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

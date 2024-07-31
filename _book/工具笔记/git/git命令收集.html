@@ -1,0 +1,2822 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>git命令收集 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="git问题收集.html" />
+    
+    
+    <link rel="prev" href="git不同场景使用的命令.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                <a href="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.4" data-path="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                <a href="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="../../后端笔记/springboot/springboot问题收集.html">
+            
+                <a href="../../后端笔记/springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../../后端笔记/springcloud/API网关详解.html">
+            
+                <a href="../../后端笔记/springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../../后端笔记/redis/Redis高可用篇.html">
+            
+                <a href="../../后端笔记/redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                <a href="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                <a href="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.4" data-path="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../typora/Typora实现图片自动上传.html">
+            
+                <a href="../typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../idea/IDEA突然找不到类了.html">
+            
+                <a href="../idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="git不同场景使用的命令.html">
+            
+                <a href="git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="9.3.2" data-path="git命令收集.html">
+            
+                <a href="git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="git问题收集.html">
+            
+                <a href="git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="你合并代码用merge还是用rebase.html">
+            
+                <a href="你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="../docker/Docker-compose简介与安装.html">
+            
+                <a href="../docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="../docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="../docker/docker常用命令讲解.html">
+            
+                <a href="../docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="../docker/Docker常用软件的安装.html">
+            
+                <a href="../docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="../docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="../docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="../docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.9" data-path="../docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="../docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="../docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="../docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="../docker/dokcer简介和安装.html">
+            
+                <a href="../docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="../docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >git命令收集</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="git&#x547D;&#x4EE4;&#x6536;&#x96C6;">git&#x547D;&#x4EE4;&#x6536;&#x96C6;</h1>
+<h2 id="&#x4E00;&#x3001;-git-&#x5E38;&#x7528;&#x547D;&#x4EE4;&#x901F;&#x67E5;">&#x4E00;&#x3001; Git &#x5E38;&#x7528;&#x547D;&#x4EE4;&#x901F;&#x67E5;</h2>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git branch</td>
+<td>&#x67E5;&#x770B;&#x672C;&#x5730;&#x6240;&#x6709;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git status</td>
+<td>&#x67E5;&#x770B;&#x5F53;&#x524D;&#x72B6;&#x6001;</td>
+</tr>
+<tr>
+<td>git commit</td>
+<td>&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git branch -a</td>
+<td>&#x67E5;&#x770B;&#x6240;&#x6709;&#x7684;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -r</td>
+<td>&#x67E5;&#x770B;&#x8FDC;&#x7A0B;&#x6240;&#x6709;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git commit -am &quot;init&quot;</td>
+<td>&#x63D0;&#x4EA4;&#x5E76;&#x4E14;&#x52A0;&#x6CE8;&#x91CA;</td>
+</tr>
+<tr>
+<td>git remote add origin git@192.168.1.119:ndshow</td>
+<td>&#x5C06;&#x6587;&#x4EF6;&#x7ED9;&#x63A8;&#x5230;&#x670D;&#x52A1;&#x5668;&#x4E0A;</td>
+</tr>
+<tr>
+<td>git push origin master</td>
+<td>&#x663E;&#x793A;&#x8FDC;&#x7A0B;&#x5E93;origin&#x91CC;&#x7684;&#x8D44;&#x6E90;</td>
+</tr>
+<tr>
+<td>git remote show origin</td>
+<td></td>
+</tr>
+<tr>
+<td>git push origin master:develop</td>
+<td></td>
+</tr>
+<tr>
+<td>git push origin master:hb-dev</td>
+<td>&#x5C06;&#x672C;&#x5730;&#x5E93;&#x4E0E;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x7684;&#x5E93;&#x8FDB;&#x884C;&#x5173;&#x8054;</td>
+</tr>
+<tr>
+<td>git checkout --track origin/dev</td>
+<td>&#x5207;&#x6362;&#x5230;&#x8FDC;&#x7A0B;dev&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -D master develop</td>
+<td>&#x5220;&#x9664;&#x672C;&#x5730;&#x5E93;develop</td>
+</tr>
+<tr>
+<td>git checkout -b dev</td>
+<td>&#x5EFA;&#x7ACB;&#x4E00;&#x4E2A;&#x65B0;&#x7684;&#x672C;&#x5730;&#x5206;&#x652F;dev</td>
+</tr>
+<tr>
+<td>git merge origin/dev</td>
+<td>&#x5C06;&#x5206;&#x652F;dev&#x4E0E;&#x5F53;&#x524D;&#x5206;&#x652F;&#x8FDB;&#x884C;&#x5408;&#x5E76;</td>
+</tr>
+<tr>
+<td>git checkout dev</td>
+<td>&#x5207;&#x6362;&#x5230;&#x672C;&#x5730;dev&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git remote show</td>
+<td>&#x67E5;&#x770B;&#x8FDC;&#x7A0B;&#x5E93;</td>
+</tr>
+<tr>
+<td>git add .</td>
+<td></td>
+</tr>
+<tr>
+<td>git rm</td>
+<td>&#x6587;&#x4EF6;&#x540D;(&#x5305;&#x62EC;&#x8DEF;&#x5F84;) &#x4ECE;git&#x4E2D;&#x5220;&#x9664;&#x6307;&#x5B9A;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git clone git://github.com/schacon/grit.git</td>
+<td>&#x4ECE;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x5C06;&#x4EE3;&#x7801;&#x7ED9;&#x62C9;&#x4E0B;&#x6765;</td>
+</tr>
+<tr>
+<td>git config --list</td>
+<td>&#x770B;&#x6240;&#x6709;&#x7528;&#x6237;</td>
+</tr>
+<tr>
+<td>git ls-files</td>
+<td>&#x770B;&#x5DF2;&#x7ECF;&#x88AB;&#x63D0;&#x4EA4;&#x7684;</td>
+</tr>
+<tr>
+<td>git rm [file name]</td>
+<td>&#x5220;&#x9664;&#x4E00;&#x4E2A;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git commit -a</td>
+<td>&#x63D0;&#x4EA4;&#x5F53;&#x524D;repos&#x7684;&#x6240;&#x6709;&#x7684;&#x6539;&#x53D8;</td>
+</tr>
+<tr>
+<td>git add [file name]</td>
+<td>&#x6DFB;&#x52A0;&#x4E00;&#x4E2A;&#x6587;&#x4EF6;&#x5230;git index</td>
+</tr>
+<tr>
+<td>git commit -v</td>
+<td>&#x5F53;&#x4F60;&#x7528;&#xFF0D;v&#x53C2;&#x6570;&#x7684;&#x65F6;&#x5019;&#x53EF;&#x4EE5;&#x770B;commit&#x7684;&#x5DEE;&#x5F02;</td>
+</tr>
+<tr>
+<td>git commit -m &quot;This is the message describing the commit&quot;</td>
+<td>&#x6DFB;&#x52A0;commit&#x4FE1;&#x606F;</td>
+</tr>
+<tr>
+<td>git commit -a</td>
+<td>-a&#x662F;&#x4EE3;&#x8868;add&#xFF0C;&#x628A;&#x6240;&#x6709;&#x7684;change&#x52A0;&#x5230;git index&#x91CC;&#x7136;&#x540E;&#x518D;commit</td>
+</tr>
+<tr>
+<td>git commit -a -v</td>
+<td>&#x4E00;&#x822C;&#x63D0;&#x4EA4;&#x547D;&#x4EE4;</td>
+</tr>
+<tr>
+<td>git log</td>
+<td>&#x770B;&#x4F60;commit&#x7684;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git diff</td>
+<td>&#x67E5;&#x770B;&#x5C1A;&#x672A;&#x6682;&#x5B58;&#x7684;&#x66F4;&#x65B0;</td>
+</tr>
+<tr>
+<td>git rm a.a</td>
+<td>&#x79FB;&#x9664;&#x6587;&#x4EF6;(&#x4ECE;&#x6682;&#x5B58;&#x533A;&#x548C;&#x5DE5;&#x4F5C;&#x533A;&#x4E2D;&#x5220;&#x9664;)</td>
+</tr>
+<tr>
+<td>git rm --cached a.a</td>
+<td>&#x79FB;&#x9664;&#x6587;&#x4EF6;(&#x53EA;&#x4ECE;&#x6682;&#x5B58;&#x533A;&#x4E2D;&#x5220;&#x9664;)</td>
+</tr>
+<tr>
+<td>git commit -m &quot;remove&quot;</td>
+<td>&#x79FB;&#x9664;&#x6587;&#x4EF6;(&#x4ECE;Git&#x4E2D;&#x5220;&#x9664;)</td>
+</tr>
+<tr>
+<td>git rm -f a.a</td>
+<td>&#x5F3A;&#x884C;&#x79FB;&#x9664;&#x4FEE;&#x6539;&#x540E;&#x6587;&#x4EF6;(&#x4ECE;&#x6682;&#x5B58;&#x533A;&#x548C;&#x5DE5;&#x4F5C;&#x533A;&#x4E2D;&#x5220;&#x9664;)</td>
+</tr>
+<tr>
+<td>git diff --cached</td>
+<td>&#x6216; $ git diff --staged &#x67E5;&#x770B;&#x5C1A;&#x672A;&#x63D0;&#x4EA4;&#x7684;&#x66F4;&#x65B0;</td>
+</tr>
+<tr>
+<td>git stash push</td>
+<td>&#x5C06;&#x6587;&#x4EF6;&#x7ED9;push&#x5230;&#x4E00;&#x4E2A;&#x4E34;&#x65F6;&#x7A7A;&#x95F4;&#x4E2D;</td>
+</tr>
+<tr>
+<td>git stash pop</td>
+<td>&#x5C06;&#x6587;&#x4EF6;&#x4ECE;&#x4E34;&#x65F6;&#x7A7A;&#x95F4;pop&#x4E0B;&#x6765;</td>
+</tr>
+<tr>
+<td>git remote add origin git@github.com:username/Hello-World.git</td>
+<td></td>
+</tr>
+<tr>
+<td>git push origin master</td>
+<td>&#x5C06;&#x672C;&#x5730;&#x9879;&#x76EE;&#x7ED9;&#x63D0;&#x4EA4;&#x5230;&#x670D;&#x52A1;&#x5668;&#x4E2D;</td>
+</tr>
+<tr>
+<td>git pull</td>
+<td>&#x672C;&#x5730;&#x4E0E;&#x670D;&#x52A1;&#x5668;&#x7AEF;&#x540C;&#x6B65;</td>
+</tr>
+<tr>
+<td>git push</td>
+<td>(&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x540D;) (&#x5206;&#x652F;&#x540D;) &#x5C06;&#x672C;&#x5730;&#x5206;&#x652F;&#x63A8;&#x9001;&#x5230;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x53BB;&#x3002;</td>
+</tr>
+<tr>
+<td>git push origin serverfix:awesomebranch</td>
+<td></td>
+</tr>
+<tr>
+<td>git fetch</td>
+<td>&#x76F8;&#x5F53;&#x4E8E;&#x662F;&#x4ECE;&#x8FDC;&#x7A0B;&#x83B7;&#x53D6;&#x6700;&#x65B0;&#x7248;&#x672C;&#x5230;&#x672C;&#x5730;&#xFF0C;&#x4E0D;&#x4F1A;&#x81EA;&#x52A8;merge</td>
+</tr>
+<tr>
+<td>git commit -a -m &quot;log_message&quot;</td>
+<td>(-a&#x662F;&#x63D0;&#x4EA4;&#x6240;&#x6709;&#x6539;&#x52A8;&#xFF0C;-m&#x662F;&#x52A0;&#x5165;log&#x4FE1;&#x606F;) &#x672C;&#x5730;&#x4FEE;&#x6539;&#x540C;&#x6B65;&#x81F3;&#x670D;&#x52A1;&#x5668;&#x7AEF; &#xFF1A;</td>
+</tr>
+<tr>
+<td>git branch branch_0.1 master</td>
+<td>&#x4ECE;&#x4E3B;&#x5206;&#x652F;master&#x521B;&#x5EFA;branch_0.1&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -m branch_0.1 branch_1.0</td>
+<td>&#x5C06;branch_0.1&#x91CD;&#x547D;&#x540D;&#x4E3A;branch_1.0</td>
+</tr>
+<tr>
+<td>git checkout branch_1.0/master</td>
+<td>&#x5207;&#x6362;&#x5230;branch_1.0/master&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>du -hs</td>
+<td></td>
+</tr>
+<tr>
+<td>git branch</td>
+<td>&#x5220;&#x9664;&#x8FDC;&#x7A0B;branch</td>
+</tr>
+<tr>
+<td>git push origin</td>
+<td>branch_remote_name</td>
+</tr>
+<tr>
+<td>git branch -r -d branch_remote_name</td>
+</tr>
+</tbody>
+</table>
+<p>&#x521D;&#x59CB;&#x5316;&#x7248;&#x672C;&#x5E93;&#xFF0C;&#x5E76;&#x63D0;&#x4EA4;&#x5230;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x7AEF;</p>
+<pre><code class="lang-bash">mkdir WebApp
+<span class="hljs-built_in">cd</span> WebApp
+git init &#x672C;&#x5730;&#x521D;&#x59CB;&#x5316;
+<span class="hljs-comment"># touch README</span>
+git add README &#x6DFB;&#x52A0;&#x6587;&#x4EF6;
+git commit -m <span class="hljs-string">&apos;first commit&apos;</span>
+git remote add origin git@github.com:daixu/WebApp.git
+</code></pre>
+<p>&#x589E;&#x52A0;&#x4E00;&#x4E2A;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x7AEF;
+&#x4E0A;&#x9762;&#x7684;&#x547D;&#x4EE4;&#x4F1A;&#x589E;&#x52A0;URL&#x5730;&#x5740;&#x4E3A;&apos;git@github.com:daixu/WebApp.git&apos;&#xFF0C;&#x540D;&#x79F0;&#x4E3A;origin&#x7684;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x5E93;&#xFF0C;&#x4EE5;&#x540E;&#x63D0;&#x4EA4;&#x4EE3;&#x7801;&#x7684;&#x65F6;&#x5019;&#x53EA;&#x9700;&#x8981;&#x4F7F;&#x7528; origin&#x522B;&#x540D;&#x5373;&#x53EF;</p>
+<h2 id="&#x4E8C;&#x3001;-git-&#x547D;&#x4EE4;&#x901F;&#x67E5;&#x8868;">&#x4E8C;&#x3001; Git &#x547D;&#x4EE4;&#x901F;&#x67E5;&#x8868;</h2>
+<h3 id="1&#x3001;&#x5E38;&#x7528;&#x7684;git&#x547D;&#x4EE4;">1&#x3001;&#x5E38;&#x7528;&#x7684;Git&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git add</td>
+<td>&#x6DFB;&#x52A0;&#x81F3;&#x6682;&#x5B58;&#x533A;</td>
+</tr>
+<tr>
+<td>git add&#x2013;interactive</td>
+<td>&#x4EA4;&#x4E92;&#x5F0F;&#x6DFB;&#x52A0;</td>
+</tr>
+<tr>
+<td>git apply</td>
+<td>&#x5E94;&#x7528;&#x8865;&#x4E01;</td>
+</tr>
+<tr>
+<td>git am</td>
+<td>&#x5E94;&#x7528;&#x90AE;&#x4EF6;&#x683C;&#x5F0F;&#x8865;&#x4E01;</td>
+</tr>
+<tr>
+<td>git annotate</td>
+<td>&#x540C;&#x4E49;&#x8BCD;&#xFF0C;&#x7B49;&#x540C;&#x4E8E; git blame</td>
+</tr>
+<tr>
+<td>git archive</td>
+<td>&#x6587;&#x4EF6;&#x5F52;&#x6863;&#x6253;&#x5305;</td>
+</tr>
+<tr>
+<td>git bisect</td>
+<td>&#x4E8C;&#x5206;&#x67E5;&#x627E;</td>
+</tr>
+<tr>
+<td>git blame</td>
+<td>&#x6587;&#x4EF6;&#x9010;&#x884C;&#x8FFD;&#x6EAF;</td>
+</tr>
+<tr>
+<td>git branch</td>
+<td>&#x5206;&#x652F;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git cat-file</td>
+<td>&#x7248;&#x672C;&#x5E93;&#x5BF9;&#x8C61;&#x7814;&#x7A76;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git checkout</td>
+<td>&#x68C0;&#x51FA;&#x5230;&#x5DE5;&#x4F5C;&#x533A;&#x3001;&#x5207;&#x6362;&#x6216;&#x521B;&#x5EFA;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git cherry-pick</td>
+<td>&#x63D0;&#x4EA4;&#x62E3;&#x9009;</td>
+</tr>
+<tr>
+<td>git citool</td>
+<td>&#x56FE;&#x5F62;&#x5316;&#x63D0;&#x4EA4;&#xFF0C;&#x76F8;&#x5F53;&#x4E8E; git gui &#x547D;&#x4EE4;</td>
+</tr>
+<tr>
+<td>git clean</td>
+<td>&#x6E05;&#x9664;&#x5DE5;&#x4F5C;&#x533A;&#x672A;&#x8DDF;&#x8E2A;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git clone</td>
+<td>&#x514B;&#x9686;&#x7248;&#x672C;&#x5E93;</td>
+</tr>
+<tr>
+<td>git commit</td>
+<td>&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git config</td>
+<td>&#x67E5;&#x8BE2;&#x548C;&#x4FEE;&#x6539;&#x914D;&#x7F6E;</td>
+</tr>
+<tr>
+<td>git describe</td>
+<td>&#x901A;&#x8FC7;&#x91CC;&#x7A0B;&#x7891;&#x76F4;&#x89C2;&#x5730;&#x663E;&#x793A;&#x63D0;&#x4EA4;ID</td>
+</tr>
+<tr>
+<td>git diff</td>
+<td>&#x5DEE;&#x5F02;&#x6BD4;&#x8F83;</td>
+</tr>
+<tr>
+<td>git difftool&#x8C03;&#x7528;&#x56FE;&#x5F62;&#x5316;&#x5DEE;&#x5F02;&#x6BD4;&#x8F83;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git fetch</td>
+<td>&#x83B7;&#x53D6;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x7684;&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git format-patch</td>
+<td>&#x521B;&#x5EFA;&#x90AE;&#x4EF6;&#x683C;&#x5F0F;&#x7684;&#x8865;&#x4E01;&#x6587;&#x4EF6;&#x3002;&#x53C2;&#x89C1; git am &#x547D;&#x4EE4;</td>
+</tr>
+<tr>
+<td>git grep</td>
+<td>&#x6587;&#x4EF6;&#x5185;&#x5BB9;&#x641C;&#x7D22;&#x5B9A;&#x4F4D;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git gui</td>
+<td>&#x57FA;&#x4E8E;Tcl/Tk&#x7684;&#x56FE;&#x5F62;&#x5316;&#x5DE5;&#x5177;&#xFF0C;&#x4FA7;&#x91CD;&#x63D0;&#x4EA4;&#x7B49;&#x64CD;&#x4F5C;</td>
+</tr>
+<tr>
+<td>git help</td>
+<td>&#x5E2E;&#x52A9;</td>
+</tr>
+<tr>
+<td>git init</td>
+<td>&#x7248;&#x672C;&#x5E93;&#x521D;&#x59CB;&#x5316;</td>
+</tr>
+<tr>
+<td>git init-db</td>
+<td>&#x540C;&#x4E49;&#x8BCD;&#xFF0C;&#x7B49;&#x540C;&#x4E8E; git init</td>
+</tr>
+<tr>
+<td>git log</td>
+<td>&#x663E;&#x793A;&#x63D0;&#x4EA4;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git merge</td>
+<td>&#x5206;&#x652F;&#x5408;&#x5E76;</td>
+</tr>
+<tr>
+<td>git mergetool</td>
+<td>&#x56FE;&#x5F62;&#x5316;&#x51B2;&#x7A81;&#x89E3;&#x51B3;</td>
+</tr>
+<tr>
+<td>git mv</td>
+<td>&#x91CD;&#x547D;&#x540D;</td>
+</tr>
+<tr>
+<td>git pull</td>
+<td>&#x62C9;&#x56DE;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x7684;&#x63D0;&#x4EA4;</td>
+<td></td>
+</tr>
+<tr>
+<td>git push</td>
+<td>&#x63A8;&#x9001;&#x81F3;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;</td>
+</tr>
+<tr>
+<td>git rebase</td>
+<td>&#x5206;&#x652F;&#x53D8;&#x57FA;</td>
+</tr>
+<tr>
+<td>git rebase&#x2013;interactive</td>
+<td>&#x4EA4;&#x4E92;&#x5F0F;&#x5206;&#x652F;&#x53D8;&#x57FA;</td>
+</tr>
+<tr>
+<td>git reflog</td>
+<td>&#x5206;&#x652F;&#x7B49;&#x5F15;&#x7528;&#x53D8;&#x66F4;&#x8BB0;&#x5F55;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git remote</td>
+<td>&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git repo-config</td>
+<td>&#x540C;&#x4E49;&#x8BCD;&#xFF0C;&#x7B49;&#x540C;&#x4E8E; git config</td>
+</tr>
+<tr>
+<td>git reset</td>
+<td>&#x91CD;&#x7F6E;&#x6539;&#x53D8;&#x5206;&#x652F;&#x201C;&#x6E38;&#x6807;&#x201D;&#x6307;&#x5411;</td>
+</tr>
+<tr>
+<td>git rev-parse</td>
+<td>&#x5C06;&#x5404;&#x79CD;&#x5F15;&#x7528;&#x8868;&#x793A;&#x6CD5;&#x8F6C;&#x6362;&#x4E3A;&#x54C8;&#x5E0C;&#x503C;&#x7B49;</td>
+</tr>
+<tr>
+<td>git revert</td>
+<td>&#x53CD;&#x8F6C;&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git rm</td>
+<td>&#x5220;&#x9664;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git show</td>
+<td>&#x663E;&#x793A;&#x5404;&#x79CD;&#x7C7B;&#x578B;&#x7684;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git stage</td>
+<td>&#x540C;&#x4E49;&#x8BCD;&#xFF0C;&#x7B49;&#x540C;&#x4E8E; git add</td>
+</tr>
+<tr>
+<td>git stash</td>
+<td>&#x4FDD;&#x5B58;&#x548C;&#x6062;&#x590D;&#x8FDB;&#x5EA6;</td>
+</tr>
+<tr>
+<td>git status</td>
+<td>&#x663E;&#x793A;&#x5DE5;&#x4F5C;&#x533A;&#x6587;&#x4EF6;&#x72B6;&#x6001;</td>
+</tr>
+<tr>
+<td>git tag</td>
+<td>&#x91CC;&#x7A0B;&#x7891;&#x7BA1;&#x7406;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2&#x3001;&#x5BF9;&#x8C61;&#x5E93;&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;">2&#x3001;&#x5BF9;&#x8C61;&#x5E93;&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git commit-tree</td>
+<td>&#x4ECE;&#x6811;&#x5BF9;&#x8C61;&#x521B;&#x5EFA;&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git hash-object</td>
+<td>&#x4ECE;&#x6807;&#x51C6;&#x8F93;&#x5165;&#x6216;&#x6587;&#x4EF6;&#x8BA1;&#x7B97;&#x54C8;&#x5E0C;&#x503C;&#x6216;&#x521B;&#x5EFA;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git ls-files</td>
+<td>&#x663E;&#x793A;&#x5DE5;&#x4F5C;&#x533A;&#x548C;&#x6682;&#x5B58;&#x533A;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git ls-tree</td>
+<td>&#x663E;&#x793A;&#x6811;&#x5BF9;&#x8C61;&#x5305;&#x542B;&#x7684;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git mktag</td>
+<td>&#x8BFB;&#x53D6;&#x6807;&#x51C6;&#x8F93;&#x5165;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x91CC;&#x7A0B;&#x7891;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git mktree</td>
+<td>&#x8BFB;&#x53D6;&#x6807;&#x51C6;&#x8F93;&#x5165;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x6811;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git read-tree</td>
+<td>&#x8BFB;&#x53D6;&#x6811;&#x5BF9;&#x8C61;&#x5230;&#x6682;&#x5B58;&#x533A;</td>
+</tr>
+<tr>
+<td>git update-index</td>
+<td>&#x5DE5;&#x4F5C;&#x533A;&#x5185;&#x5BB9;&#x6CE8;&#x518C;&#x5230;&#x6682;&#x5B58;&#x533A;&#x53CA;&#x6682;&#x5B58;&#x533A;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git unpack-file</td>
+<td>&#x521B;&#x5EFA;&#x4E34;&#x65F6;&#x6587;&#x4EF6;&#x5305;&#x542B;&#x6307;&#x5B9A; blob &#x7684;&#x5185;&#x5BB9;</td>
+</tr>
+<tr>
+<td>git write-tree</td>
+<td>&#x4ECE;&#x6682;&#x5B58;&#x533A;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x6811;&#x5BF9;&#x8C61;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3&#x3001;&#x5F15;&#x7528;&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;">3&#x3001;&#x5F15;&#x7528;&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git check-ref-format</td>
+<td>&#x68C0;&#x67E5;&#x5F15;&#x7528;&#x540D;&#x79F0;&#x662F;&#x5426;&#x7B26;&#x5408;&#x89C4;&#x8303;</td>
+</tr>
+<tr>
+<td>git for-each-ref</td>
+<td>&#x5F15;&#x7528;&#x8FED;&#x4EE3;&#x5668;&#xFF0C;&#x7528;&#x4E8E;shell&#x7F16;&#x7A0B;</td>
+</tr>
+<tr>
+<td>git ls-remote</td>
+<td>&#x663E;&#x793A;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x7684;&#x5F15;&#x7528;</td>
+</tr>
+<tr>
+<td>git name-rev</td>
+<td>&#x5C06;&#x63D0;&#x4EA4;ID&#x663E;&#x793A;&#x4E3A;&#x53CB;&#x597D;&#x540D;&#x79F0;</td>
+</tr>
+<tr>
+<td>git peek-remote</td>
+<td>&#x8FC7;&#x65F6;&#x547D;&#x4EE4;&#xFF0C;&#x8BF7;&#x4F7F;&#x7528; git ls-remote</td>
+</tr>
+<tr>
+<td>git rev-list</td>
+<td>&#x663E;&#x793A;&#x7248;&#x672C;&#x8303;&#x56F4;</td>
+</tr>
+<tr>
+<td>git show-branch</td>
+<td>&#x663E;&#x793A;&#x5206;&#x652F;&#x5217;&#x8868;&#x53CA;&#x62D3;&#x6251;&#x5173;&#x7CFB;</td>
+</tr>
+<tr>
+<td>git show-ref</td>
+<td>&#x663E;&#x793A;&#x672C;&#x5730;&#x5F15;&#x7528;</td>
+</tr>
+<tr>
+<td>git symbolic-ref</td>
+<td>&#x663E;&#x793A;&#x6216;&#x8005;&#x8BBE;&#x7F6E;&#x7B26;&#x53F7;&#x5F15;&#x7528;</td>
+</tr>
+<tr>
+<td>git update-ref</td>
+<td>&#x66F4;&#x65B0;&#x5F15;&#x7528;&#x7684;&#x6307;&#x5411;</td>
+</tr>
+<tr>
+<td>git verify-tag</td>
+<td>&#x6821;&#x9A8C; GPG &#x7B7E;&#x540D;&#x7684;Tag</td>
+</tr>
+</tbody>
+</table>
+<h3 id="4&#x3001;&#x7248;&#x672C;&#x5E93;&#x7BA1;&#x7406;&#x76F8;&#x5173;&#x547D;&#x4EE4;">4&#x3001;&#x7248;&#x672C;&#x5E93;&#x7BA1;&#x7406;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git count-objects</td>
+<td>&#x663E;&#x793A;&#x677E;&#x6563;&#x5BF9;&#x8C61;&#x7684;&#x6570;&#x91CF;&#x548C;&#x78C1;&#x76D8;&#x5360;&#x7528;</td>
+</tr>
+<tr>
+<td>git filter-branch</td>
+<td>&#x7248;&#x672C;&#x5E93;&#x91CD;&#x6784;</td>
+</tr>
+<tr>
+<td>git fsck</td>
+<td>&#x5BF9;&#x8C61;&#x5E93;&#x5B8C;&#x6574;&#x6027;&#x68C0;&#x67E5;</td>
+</tr>
+<tr>
+<td>git fsck-objects</td>
+<td>&#x540C;&#x4E49;&#x8BCD;&#xFF0C;&#x7B49;&#x540C;&#x4E8E; git fsck</td>
+</tr>
+<tr>
+<td>git gc</td>
+<td>&#x7248;&#x672C;&#x5E93;&#x5B58;&#x50A8;&#x4F18;&#x5316;</td>
+</tr>
+<tr>
+<td>git index-pack</td>
+<td>&#x4ECE;&#x6253;&#x5305;&#x6587;&#x4EF6;&#x521B;&#x5EFA;&#x5BF9;&#x5E94;&#x7684;&#x7D22;&#x5F15;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git lost-found</td>
+<td>&#x8FC7;&#x65F6;&#xFF0C;&#x8BF7;&#x4F7F;&#x7528; git fsck &#x2013;lost-found &#x547D;&#x4EE4;</td>
+</tr>
+<tr>
+<td>git pack-objects</td>
+<td>&#x4ECE;&#x6807;&#x51C6;&#x8F93;&#x5165;&#x8BFB;&#x5165;&#x5BF9;&#x8C61;ID&#xFF0C;&#x6253;&#x5305;&#x5230;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git pack-redundant</td>
+<td>&#x67E5;&#x627E;&#x591A;&#x4F59;&#x7684; pack &#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git pack-refs</td>
+<td>&#x5C06;&#x5F15;&#x7528;&#x6253;&#x5305;&#x5230; .git/packed-refs &#x6587;&#x4EF6;&#x4E2D;</td>
+</tr>
+<tr>
+<td>git prune</td>
+<td>&#x4ECE;&#x5BF9;&#x8C61;&#x5E93;&#x5220;&#x9664;&#x8FC7;&#x671F;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git prune-packed</td>
+<td>&#x5C06;&#x5DF2;&#x7ECF;&#x6253;&#x5305;&#x7684;&#x677E;&#x6563;&#x5BF9;&#x8C61;&#x5220;&#x9664;</td>
+</tr>
+<tr>
+<td>git relink</td>
+<td>&#x4E3A;&#x672C;&#x5730;&#x7248;&#x672C;&#x5E93;&#x4E2D;&#x76F8;&#x540C;&#x7684;&#x5BF9;&#x8C61;&#x5EFA;&#x7ACB;&#x786C;&#x8FDE;&#x63A5;</td>
+</tr>
+<tr>
+<td>git repack</td>
+<td>&#x5C06;&#x7248;&#x672C;&#x5E93;&#x672A;&#x6253;&#x5305;&#x7684;&#x677E;&#x6563;&#x5BF9;&#x8C61;&#x6253;&#x5305;</td>
+</tr>
+<tr>
+<td>git show-index</td>
+<td>&#x8BFB;&#x53D6;&#x5305;&#x7684;&#x7D22;&#x5F15;&#x6587;&#x4EF6;&#xFF0C;&#x663E;&#x793A;&#x6253;&#x5305;&#x6587;&#x4EF6;&#x4E2D;&#x7684;&#x5185;&#x5BB9;</td>
+</tr>
+<tr>
+<td>git unpack-objects</td>
+<td>&#x4ECE;&#x6253;&#x5305;&#x6587;&#x4EF6;&#x91CA;&#x653E;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git verify-pack</td>
+<td>&#x6821;&#x9A8C;&#x5BF9;&#x8C61;&#x5E93;&#x6253;&#x5305;&#x6587;&#x4EF6;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="5&#x3001;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x76F8;&#x5173;&#x547D;&#x4EE4;">5&#x3001;&#x6570;&#x636E;&#x4F20;&#x8F93;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git fetch-pack</td>
+<td>&#x6267;&#x884C; git fetch &#x6216; git pull &#x547D;&#x4EE4;&#x65F6;&#x5728;&#x672C;&#x5730;&#x6267;&#x884C;&#x6B64;&#x547D;&#x4EE4;&#xFF0C;&#x7528;&#x4E8E;&#x4ECE;&#x5176;&#x4ED6;&#x7248;&#x672C;&#x5E93;&#x83B7;&#x53D6;&#x7F3A;&#x5931;&#x7684;&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git receive-pack</td>
+<td>&#x6267;&#x884C; git push &#x547D;&#x4EE4;&#x65F6;&#x5728;&#x8FDC;&#x7A0B;&#x6267;&#x884C;&#x7684;&#x547D;&#x4EE4;&#xFF0C;&#x7528;&#x4E8E;&#x63A5;&#x53D7;&#x63A8;&#x9001;&#x7684;&#x6570;&#x636E;</td>
+</tr>
+<tr>
+<td>git send-pack</td>
+<td>&#x6267;&#x884C; git push &#x547D;&#x4EE4;&#x65F6;&#x5728;&#x672C;&#x5730;&#x6267;&#x884C;&#x7684;&#x547D;&#x4EE4;&#xFF0C;&#x7528;&#x4E8E;&#x5411;&#x5176;&#x4ED6;&#x7248;&#x672C;&#x5E93;&#x63A8;&#x9001;&#x6570;&#x636E;</td>
+</tr>
+<tr>
+<td>git upload-archive</td>
+<td>&#x6267;&#x884C; git archive &#x2013;remote &#x547D;&#x4EE4;&#x57FA;&#x4E8E;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x521B;&#x5EFA;&#x5F52;&#x6863;&#x65F6;&#xFF0C;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x6267;&#x884C;&#x6B64;&#x547D;&#x4EE4;&#x4F20;&#x9001;&#x5F52;&#x6863;</td>
+</tr>
+<tr>
+<td>git upload-pack</td>
+<td>&#x6267;&#x884C; git fetch &#x6216; git pull &#x547D;&#x4EE4;&#x65F6;&#x5728;&#x8FDC;&#x7A0B;&#x6267;&#x884C;&#x6B64;&#x547D;&#x4EE4;&#xFF0C;&#x5C06;&#x5BF9;&#x8C61;&#x6253;&#x5305;&#x3001;&#x4E0A;&#x4F20;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="6&#x3001;&#x90AE;&#x4EF6;&#x76F8;&#x5173;&#x547D;&#x4EE4;">6&#x3001;&#x90AE;&#x4EF6;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git imap-send</td>
+<td>&#x5C06;&#x8865;&#x4E01;&#x901A;&#x8FC7; IMAP &#x53D1;&#x9001;</td>
+</tr>
+<tr>
+<td>git mailinfo</td>
+<td>&#x4ECE;&#x90AE;&#x4EF6;&#x5BFC;&#x51FA;&#x63D0;&#x4EA4;&#x8BF4;&#x660E;&#x548C;&#x8865;&#x4E01;</td>
+</tr>
+<tr>
+<td>git mailsplit</td>
+<td>&#x5C06; mbox &#x6216; Maildir &#x683C;&#x5F0F;&#x90AE;&#x7BB1;&#x4E2D;&#x90AE;&#x4EF6;&#x9010;&#x4E00;&#x63D0;&#x53D6;&#x4E3A;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git request-pull</td>
+<td>&#x521B;&#x5EFA;&#x5305;&#x542B;&#x63D0;&#x4EA4;&#x95F4;&#x5DEE;&#x5F02;&#x548C;&#x6267;&#x884C;PULL&#x64CD;&#x4F5C;&#x5730;&#x5740;&#x7684;&#x4FE1;&#x606F;</td>
+</tr>
+<tr>
+<td>git send-email</td>
+<td>&#x53D1;&#x9001;&#x90AE;&#x4EF6;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="7&#x3001;&#x534F;&#x8BAE;&#x76F8;&#x5173;&#x547D;&#x4EE4;">7&#x3001;&#x534F;&#x8BAE;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git daemon</td>
+<td>&#x5B9E;&#x73B0;Git&#x534F;&#x8BAE;</td>
+</tr>
+<tr>
+<td>git http-backend</td>
+<td>&#x5B9E;&#x73B0;HTTP&#x534F;&#x8BAE;&#x7684;CGI&#x7A0B;&#x5E8F;&#xFF0C;&#x652F;&#x6301;&#x667A;&#x80FD;HTTP&#x534F;&#x8BAE;</td>
+</tr>
+<tr>
+<td>git instaweb</td>
+<td>&#x5373;&#x65F6;&#x542F;&#x52A8;&#x6D4F;&#x89C8;&#x5668;&#x901A;&#x8FC7; gitweb &#x6D4F;&#x89C8;&#x5F53;&#x524D;&#x7248;&#x672C;&#x5E93;</td>
+</tr>
+<tr>
+<td>git shell</td>
+<td>&#x53D7;&#x9650;&#x5236;&#x7684;shell&#xFF0C;&#x63D0;&#x4F9B;&#x4EC5;&#x6267;&#x884C;Git&#x547D;&#x4EE4;&#x7684;SSH&#x8BBF;&#x95EE;</td>
+</tr>
+<tr>
+<td>git update-server-info</td>
+<td>&#x66F4;&#x65B0;&#x54D1;&#x534F;&#x8BAE;&#x9700;&#x8981;&#x7684;&#x8F85;&#x52A9;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git http-fetch</td>
+<td>&#x901A;&#x8FC7;HTTP&#x534F;&#x8BAE;&#x83B7;&#x53D6;&#x7248;&#x672C;&#x5E93;</td>
+</tr>
+<tr>
+<td>git http-push</td>
+<td>&#x901A;&#x8FC7;HTTP/DAV&#x534F;&#x8BAE;&#x63A8;&#x9001;</td>
+</tr>
+<tr>
+<td>git remote-ext</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x901A;&#x8FC7;&#x5916;&#x90E8;&#x547D;&#x4EE4;&#x63D0;&#x4F9B;&#x6269;&#x5C55;&#x534F;&#x8BAE;&#x652F;&#x6301;</td>
+</tr>
+<tr>
+<td>git remote-fd</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x4F7F;&#x7528;&#x6587;&#x4EF6;&#x63CF;&#x8FF0;&#x7B26;&#x4F5C;&#x4E3A;&#x534F;&#x8BAE;&#x63A5;&#x53E3;</td>
+</tr>
+<tr>
+<td>git remote-ftp</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x63D0;&#x4F9B;&#x5BF9;FTP&#x534F;&#x8BAE;&#x7684;&#x652F;&#x6301;</td>
+</tr>
+<tr>
+<td>git remote-ftps</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x63D0;&#x4F9B;&#x5BF9;FTPS&#x534F;&#x8BAE;&#x7684;&#x652F;&#x6301;</td>
+</tr>
+<tr>
+<td>git remote-http</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x63D0;&#x4F9B;&#x5BF9;HTTP&#x534F;&#x8BAE;&#x7684;&#x652F;&#x6301;</td>
+</tr>
+<tr>
+<td>git remote-https</td>
+<td>&#x7531;Git&#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x63D0;&#x4F9B;&#x5BF9;HTTPS&#x534F;&#x8BAE;&#x7684;&#x652F;&#x6301;</td>
+</tr>
+<tr>
+<td>git remote-testgit</td>
+<td>&#x534F;&#x8BAE;&#x6269;&#x5C55;&#x793A;&#x4F8B;&#x811A;&#x672C;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="8&#x3001;&#x7248;&#x672C;&#x5E93;&#x8F6C;&#x6362;&#x548C;&#x4EA4;&#x4E92;&#x76F8;&#x5173;&#x547D;&#x4EE4;">8&#x3001;&#x7248;&#x672C;&#x5E93;&#x8F6C;&#x6362;&#x548C;&#x4EA4;&#x4E92;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git archimport</td>
+<td>&#x5BFC;&#x5165;Arch&#x7248;&#x672C;&#x5E93;&#x5230;Git</td>
+</tr>
+<tr>
+<td>git bundle</td>
+<td>&#x63D0;&#x4EA4;&#x6253;&#x5305;&#x548C;&#x89E3;&#x5305;&#xFF0C;&#x4EE5;&#x4FBF;&#x5728;&#x4E0D;&#x540C;&#x7248;&#x672C;&#x5E93;&#x95F4;&#x4F20;&#x9012;</td>
+</tr>
+<tr>
+<td>git cvsexportcommit</td>
+<td>&#x5C06;Git&#x7684;&#x4E00;&#x4E2A;&#x63D0;&#x4EA4;&#x4F5C;&#x4E3A;&#x4E00;&#x4E2A;CVS&#x68C0;&#x51FA;</td>
+</tr>
+<tr>
+<td>git cvsimport</td>
+<td>&#x5BFC;&#x5165;CVS&#x7248;&#x672C;&#x5E93;&#x5230;Git&#x3002;&#x6216;&#x8005;&#x4F7F;&#x7528; cvs2git</td>
+</tr>
+<tr>
+<td>git cvsserver</td>
+<td>Git&#x7684;CVS&#x534F;&#x8BAE;&#x6A21;&#x62DF;&#x5668;&#xFF0C;&#x53EF;&#x4F9B;CVS&#x547D;&#x4EE4;&#x8BBF;&#x95EE;Git&#x7248;&#x672C;&#x5E93;</td>
+</tr>
+<tr>
+<td>git fast-export</td>
+<td>&#x5C06;&#x63D0;&#x4EA4;&#x5BFC;&#x51FA;&#x4E3A; git-fast-import &#x683C;&#x5F0F;</td>
+</tr>
+<tr>
+<td>git fast-import</td>
+<td>&#x5176;&#x4ED6;&#x7248;&#x672C;&#x5E93;&#x8FC1;&#x79FB;&#x81F3;Git&#x7684;&#x901A;&#x7528;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git svn</td>
+<td>Git &#x4F5C;&#x4E3A;&#x524D;&#x7AEF;&#x64CD;&#x4F5C; Subversion</td>
+</tr>
+</tbody>
+</table>
+<h3 id="9&#x3001;&#x5408;&#x5E76;&#x76F8;&#x5173;&#x7684;&#x8F85;&#x52A9;&#x547D;&#x4EE4;">9&#x3001;&#x5408;&#x5E76;&#x76F8;&#x5173;&#x7684;&#x8F85;&#x52A9;&#x547D;&#x4EE4;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git merge-base</td>
+<td>&#x4F9B;&#x5176;&#x4ED6;&#x811A;&#x672C;&#x8C03;&#x7528;&#xFF0C;&#x627E;&#x5230;&#x4E24;&#x4E2A;&#x6216;&#x591A;&#x4E2A;&#x63D0;&#x4EA4;&#x6700;&#x8FD1;&#x7684;&#x5171;&#x540C;&#x7956;&#x5148;</td>
+</tr>
+<tr>
+<td>git merge-file</td>
+<td>&#x9488;&#x5BF9;&#x6587;&#x4EF6;&#x7684;&#x4E24;&#x4E2A;&#x4E0D;&#x540C;&#x7248;&#x672C;&#x6267;&#x884C;&#x4E09;&#x5411;&#x6587;&#x4EF6;&#x5408;&#x5E76;</td>
+</tr>
+<tr>
+<td>git merge-index</td>
+<td>&#x5BF9;index&#x4E2D;&#x7684;&#x51B2;&#x7A81;&#x6587;&#x4EF6;&#x8C03;&#x7528;&#x6307;&#x5B9A;&#x7684;&#x51B2;&#x7A81;&#x89E3;&#x51B3;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git merge-octopus</td>
+<td>&#x5408;&#x5E76;&#x4E24;&#x4E2A;&#x4EE5;&#x4E0A;&#x5206;&#x652F;&#x3002;&#x53C2;&#x89C1; git merge &#x7684;octopus&#x5408;&#x5E76;&#x7B56;&#x7565;</td>
+</tr>
+<tr>
+<td>git merge-one-file</td>
+<td>&#x7531; git merge-index &#x8C03;&#x7528;&#x7684;&#x6807;&#x51C6;&#x8F85;&#x52A9;&#x7A0B;&#x5E8F;</td>
+</tr>
+<tr>
+<td>git merge-ours</td>
+<td>&#x5408;&#x5E76;&#x4F7F;&#x7528;&#x672C;&#x5730;&#x7248;&#x672C;&#xFF0C;&#x629B;&#x5F03;&#x4ED6;&#x4EBA;&#x7248;&#x672C;&#x3002;&#x53C2;&#x89C1; git merge &#x7684;ours&#x5408;&#x5E76;&#x7B56;&#x7565;</td>
+</tr>
+<tr>
+<td>git merge-recursive</td>
+<td>&#x9488;&#x5BF9;&#x4E24;&#x4E2A;&#x5206;&#x652F;&#x7684;&#x4E09;&#x5411;&#x5408;&#x5E76;&#x3002;&#x53C2;&#x89C1; git merge &#x7684;recursive&#x5408;&#x5E76;&#x7B56;&#x7565;</td>
+</tr>
+<tr>
+<td>git merge-resolve</td>
+<td>&#x9488;&#x5BF9;&#x4E24;&#x4E2A;&#x5206;&#x652F;&#x7684;&#x4E09;&#x5411;&#x5408;&#x5E76;&#x3002;&#x53C2;&#x89C1; git merge &#x7684;resolve&#x5408;&#x5E76;&#x7B56;&#x7565;</td>
+</tr>
+<tr>
+<td>git merge-subtree</td>
+<td>&#x5B50;&#x6811;&#x5408;&#x5E76;&#x3002;&#x53C2;&#x89C1; git merge &#x7684; subtree &#x5408;&#x5E76;&#x7B56;&#x7565;</td>
+</tr>
+<tr>
+<td>git merge-tree</td>
+<td>&#x663E;&#x5F0F;&#x4E09;&#x5411;&#x5408;&#x5E76;&#x7ED3;&#x679C;&#xFF0C;&#x4E0D;&#x6539;&#x53D8;&#x6682;&#x5B58;&#x533A;</td>
+</tr>
+<tr>
+<td>git fmt-merge-msg</td>
+<td>&#x4F9B;&#x6267;&#x884C;&#x5408;&#x5E76;&#x64CD;&#x4F5C;&#x7684;&#x811A;&#x672C;&#x8C03;&#x7528;&#xFF0C;&#x7528;&#x4E8E;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x5408;&#x5E76;&#x63D0;&#x4EA4;&#x8BF4;&#x660E;</td>
+</tr>
+<tr>
+<td>git rerere</td>
+<td>&#x91CD;&#x7528;&#x6240;&#x8BB0;&#x5F55;&#x7684;&#x51B2;&#x7A81;&#x89E3;&#x51B3;&#x65B9;&#x6848;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="10&#x3001;-&#x6742;&#x9879;">10&#x3001; &#x6742;&#x9879;</h3>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git bisect&#x2013;helper</td>
+<td>&#x7531; git bisect &#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x786E;&#x8BA4;&#x4E8C;&#x5206;&#x67E5;&#x627E;&#x8FDB;&#x5EA6;</td>
+</tr>
+<tr>
+<td>git check-attr</td>
+<td>&#x663E;&#x793A;&#x67D0;&#x4E2A;&#x6587;&#x4EF6;&#x662F;&#x5426;&#x8BBE;&#x7F6E;&#x4E86;&#x67D0;&#x4E2A;&#x5C5E;&#x6027;</td>
+</tr>
+<tr>
+<td>git checkout-index</td>
+<td>&#x4ECE;&#x6682;&#x5B58;&#x533A;&#x62F7;&#x8D1D;&#x6587;&#x4EF6;&#x81F3;&#x5DE5;&#x4F5C;&#x533A;</td>
+</tr>
+<tr>
+<td>git cherry</td>
+<td>&#x67E5;&#x627E;&#x6CA1;&#x6709;&#x5408;&#x5E76;&#x5230;&#x4E0A;&#x6E38;&#x7684;&#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git diff-files</td>
+<td>&#x6BD4;&#x8F83;&#x6682;&#x5B58;&#x533A;&#x548C;&#x5DE5;&#x4F5C;&#x533A;&#xFF0C;&#x76F8;&#x5F53;&#x4E8E; git diff &#x2013;raw</td>
+</tr>
+<tr>
+<td>git diff-index</td>
+<td>&#x6BD4;&#x8F83;&#x6682;&#x5B58;&#x533A;&#x548C;&#x7248;&#x672C;&#x5E93;&#xFF0C;&#x76F8;&#x5F53;&#x4E8E; git diff &#x2013;cached &#x2013;raw</td>
+</tr>
+<tr>
+<td>git diff-tree</td>
+<td>&#x6BD4;&#x8F83;&#x4E24;&#x4E2A;&#x6811;&#x5BF9;&#x8C61;&#xFF0C;&#x76F8;&#x5F53;&#x4E8E; git diff &#x2013;raw A B</td>
+</tr>
+<tr>
+<td>git difftool&#x2013;helper</td>
+<td>&#x7531; git difftool &#x547D;&#x4EE4;&#x8C03;&#x7528;&#xFF0C;&#x9ED8;&#x8BA4;&#x8981;&#x4F7F;&#x7528;&#x7684;&#x5DEE;&#x5F02;&#x6BD4;&#x8F83;&#x5DE5;&#x5177;</td>
+</tr>
+<tr>
+<td>git get-tar-commit-id</td>
+<td>&#x4ECE; git archive &#x521B;&#x5EFA;&#x7684; tar &#x5305;&#x4E2D;&#x63D0;&#x53D6;&#x63D0;&#x4EA4;ID</td>
+</tr>
+<tr>
+<td>git gui&#x2013;askpass</td>
+<td>&#x547D;&#x4EE4; git gui &#x7684;&#x83B7;&#x53D6;&#x7528;&#x6237;&#x53E3;&#x4EE4;&#x8F93;&#x5165;&#x754C;&#x9762;</td>
+</tr>
+<tr>
+<td>git notes</td>
+<td>&#x63D0;&#x4EA4;&#x8BC4;&#x8BBA;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git patch-id</td>
+<td>&#x8865;&#x4E01;&#x8FC7;&#x6EE4;&#x884C;&#x53F7;&#x548C;&#x7A7A;&#x767D;&#x5B57;&#x7B26;&#x540E;&#x751F;&#x6210;&#x8865;&#x4E01;&#x552F;&#x4E00;ID</td>
+</tr>
+<tr>
+<td>git quiltimport</td>
+<td>&#x5C06;Quilt&#x8865;&#x4E01;&#x5217;&#x8868;&#x5E94;&#x7528;&#x5230;&#x5F53;&#x524D;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git replace</td>
+<td>&#x63D0;&#x4EA4;&#x66FF;&#x6362;</td>
+</tr>
+<tr>
+<td>git shortlog</td>
+<td>&#x5BF9; git log &#x7684;&#x6C47;&#x603B;&#x8F93;&#x51FA;&#xFF0C;&#x9002;&#x5408;&#x4E8E;&#x4EA7;&#x54C1;&#x53D1;&#x5E03;&#x8BF4;&#x660E;</td>
+</tr>
+<tr>
+<td>git stripspace</td>
+<td>&#x5220;&#x9664;&#x7A7A;&#x884C;&#xFF0C;&#x4F9B;&#x5176;&#x4ED6;&#x811A;&#x672C;&#x8C03;&#x7528;</td>
+</tr>
+<tr>
+<td>git submodule</td>
+<td>&#x5B50;&#x6A21;&#x7EC4;&#x7BA1;&#x7406;</td>
+</tr>
+<tr>
+<td>git tar-tree</td>
+<td>&#x8FC7;&#x65F6;&#x547D;&#x4EE4;&#xFF0C;&#x8BF7;&#x4F7F;&#x7528; git archive</td>
+</tr>
+<tr>
+<td>git var</td>
+<td>&#x663E;&#x793A; Git &#x73AF;&#x5883;&#x53D8;&#x91CF;</td>
+</tr>
+<tr>
+<td>git web&#x2013;browse</td>
+<td>&#x542F;&#x52A8;&#x6D4F;&#x89C8;&#x5668;&#x4EE5;&#x67E5;&#x770B;&#x76EE;&#x5F55;&#x6216;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git whatchanged</td>
+<td>&#x663E;&#x793A;&#x63D0;&#x4EA4;&#x5386;&#x53F2;&#x53CA;&#x6BCF;&#x6B21;&#x63D0;&#x4EA4;&#x7684;&#x6539;&#x52A8;</td>
+</tr>
+<tr>
+<td>git-mergetool&#x2013;lib</td>
+<td>&#x5305;&#x542B;&#x4E8E;&#x5176;&#x4ED6;&#x811A;&#x672C;&#x4E2D;&#xFF0C;&#x63D0;&#x4F9B;&#x5408;&#x5E76;/&#x5DEE;&#x5F02;&#x6BD4;&#x8F83;&#x5DE5;&#x5177;&#x7684;&#x9009;&#x62E9;&#x548C;&#x6267;&#x884C;</td>
+</tr>
+<tr>
+<td>git-parse-remote</td>
+<td>&#x5305;&#x542B;&#x4E8E;&#x5176;&#x4ED6;&#x811A;&#x672C;&#x4E2D;&#xFF0C;&#x63D0;&#x4F9B;&#x64CD;&#x4F5C;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#x5E93;&#x7684;&#x51FD;&#x6570;</td>
+</tr>
+<tr>
+<td>git-sh-setup</td>
+<td>&#x5305;&#x542B;&#x4E8E;&#x5176;&#x4ED6;&#x811A;&#x672C;&#x4E2D;&#xFF0C;&#x63D0;&#x4F9B; shell &#x7F16;&#x7A0B;&#x7684;&#x51FD;&#x6570;&#x5E93;</td>
+</tr>
+</tbody>
+</table>
+<h2 id="git&#x547D;&#x4EE4;&#x53C2;&#x8003;&#x624B;&#x518C;&#x6587;&#x672C;&#x7248;">Git&#x547D;&#x4EE4;&#x53C2;&#x8003;&#x624B;&#x518C;(&#x6587;&#x672C;&#x7248;)</h2>
+<table>
+<thead>
+<tr>
+<th>&#x547D;&#x4EE4;</th>
+<th>&#x7B80;&#x8981;&#x8BF4;&#x660E;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>git init</td>
+<td># &#x521D;&#x59CB;&#x5316;&#x672C;&#x5730;git&#x4ED3;&#x5E93;&#xFF08;&#x521B;&#x5EFA;&#x65B0;&#x4ED3;&#x5E93;&#xFF09;</td>
+</tr>
+<tr>
+<td>git config --global user.name &quot;xxx&quot;</td>
+<td># &#x914D;&#x7F6E;&#x7528;&#x6237;&#x540D;</td>
+</tr>
+<tr>
+<td>git config --global user.email &quot;xxx@xxx.com&quot;</td>
+<td># &#x914D;&#x7F6E;&#x90AE;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git config --global color.ui true</td>
+<td># git status&#x7B49;&#x547D;&#x4EE4;&#x81EA;&#x52A8;&#x7740;&#x8272;</td>
+</tr>
+<tr>
+<td>git config --global color.status auto</td>
+<td></td>
+</tr>
+<tr>
+<td>git config --global color.diff auto</td>
+<td></td>
+</tr>
+<tr>
+<td>git config --global color.branch auto</td>
+<td></td>
+</tr>
+<tr>
+<td>git config --global color.interactive auto</td>
+<td></td>
+</tr>
+<tr>
+<td>git clone git+ssh://git@192.168.53.168/VT.git</td>
+<td># clone&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;</td>
+</tr>
+<tr>
+<td>git status</td>
+<td># &#x67E5;&#x770B;&#x5F53;&#x524D;&#x7248;&#x672C;&#x72B6;&#x6001;&#xFF08;&#x662F;&#x5426;&#x4FEE;&#x6539;&#xFF09;</td>
+</tr>
+<tr>
+<td>git add xyz</td>
+<td># &#x6DFB;&#x52A0;xyz&#x6587;&#x4EF6;&#x81F3;index</td>
+</tr>
+<tr>
+<td>git add .</td>
+<td></td>
+<td># &#x589E;&#x52A0;&#x5F53;&#x524D;&#x5B50;&#x76EE;&#x5F55;&#x4E0B;&#x6240;&#x6709;&#x66F4;&#x6539;&#x8FC7;&#x7684;&#x6587;&#x4EF6;&#x81F3;index</td>
+</tr>
+<tr>
+<td>git commit -m &apos;xxx&apos;</td>
+<td></td>
+<td># &#x63D0;&#x4EA4;</td>
+</tr>
+<tr>
+<td>git commit --amend -m &apos;xxx&apos;</td>
+<td></td>
+<td># &#x5408;&#x5E76;&#x4E0A;&#x4E00;&#x6B21;&#x63D0;&#x4EA4;&#xFF08;&#x7528;&#x4E8E;&#x53CD;&#x590D;&#x4FEE;&#x6539;&#xFF09;</td>
+</tr>
+<tr>
+<td>git commit -am &apos;xxx&apos;</td>
+<td></td>
+<td># &#x5C06;add&#x548C;commit&#x5408;&#x4E3A;&#x4E00;&#x6B65;</td>
+</tr>
+<tr>
+<td>git rm xxx</td>
+<td># &#x5220;&#x9664;index&#x4E2D;&#x7684;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git rm -r *</td>
+<td># &#x9012;&#x5F52;&#x5220;&#x9664;</td>
+</tr>
+<tr>
+<td>git log</td>
+<td># &#x663E;&#x793A;&#x63D0;&#x4EA4;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git log -1</td>
+<td># &#x663E;&#x793A;1&#x884C;&#x65E5;&#x5FD7; -n&#x4E3A;n&#x884C;</td>
+</tr>
+<tr>
+<td>git log -5</td>
+<td></td>
+</tr>
+<tr>
+<td>git log --stat</td>
+<td># &#x663E;&#x793A;&#x63D0;&#x4EA4;&#x65E5;&#x5FD7;&#x53CA;&#x76F8;&#x5173;&#x53D8;&#x52A8;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git log -p -m</td>
+<td></td>
+</tr>
+<tr>
+<td>git show dfb02e6e4f2f7b573337763e5c0013802e392818</td>
+<td># &#x663E;&#x793A;&#x67D0;&#x4E2A;&#x63D0;&#x4EA4;&#x7684;&#x8BE6;&#x7EC6;&#x5185;&#x5BB9;</td>
+</tr>
+<tr>
+<td>git show dfb02</td>
+<td># &#x53EF;&#x53EA;&#x7528;commitid&#x7684;&#x524D;&#x51E0;&#x4F4D;</td>
+</tr>
+<tr>
+<td>git show HEAD</td>
+<td># &#x663E;&#x793A;HEAD&#x63D0;&#x4EA4;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git show HEAD^</td>
+<td># &#x663E;&#x793A;HEAD&#x7684;&#x7236;&#xFF08;&#x4E0A;&#x4E00;&#x4E2A;&#x7248;&#x672C;&#xFF09;&#x7684;&#x63D0;&#x4EA4;&#x65E5;&#x5FD7; ^^&#x4E3A;&#x4E0A;&#x4E24;&#x4E2A;&#x7248;&#x672C; ^5&#x4E3A;&#x4E0A;5&#x4E2A;&#x7248;&#x672C;</td>
+</tr>
+<tr>
+<td>git tag</td>
+<td># &#x663E;&#x793A;&#x5DF2;&#x5B58;&#x5728;&#x7684;tag</td>
+</tr>
+<tr>
+<td>git tag -a v2.0 -m &apos;xxx&apos;</td>
+<td># &#x589E;&#x52A0;v2.0&#x7684;tag</td>
+</tr>
+<tr>
+<td>git show v2.0</td>
+<td># &#x663E;&#x793A;v2.0&#x7684;&#x65E5;&#x5FD7;&#x53CA;&#x8BE6;&#x7EC6;&#x5185;&#x5BB9;</td>
+</tr>
+<tr>
+<td>git log v2.0</td>
+<td># &#x663E;&#x793A;v2.0&#x7684;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git diff</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x672A;&#x6DFB;&#x52A0;&#x81F3;index&#x7684;&#x53D8;&#x66F4;</td>
+</tr>
+<tr>
+<td>git diff --cached</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x5DF2;&#x6DFB;&#x52A0;index&#x4F46;&#x8FD8;&#x672A;commit&#x7684;&#x53D8;&#x66F4;</td>
+</tr>
+<tr>
+<td>git diff HEAD^</td>
+<td># &#x6BD4;&#x8F83;&#x4E0E;&#x4E0A;&#x4E00;&#x4E2A;&#x7248;&#x672C;&#x7684;&#x5DEE;&#x5F02;</td>
+</tr>
+<tr>
+<td>git diff HEAD -- ./lib</td>
+<td># &#x6BD4;&#x8F83;&#x4E0E;HEAD&#x7248;&#x672C;lib&#x76EE;&#x5F55;&#x7684;&#x5DEE;&#x5F02;</td>
+</tr>
+<tr>
+<td>git diff origin/master..master</td>
+<td># &#x6BD4;&#x8F83;&#x8FDC;&#x7A0B;&#x5206;&#x652F;master&#x4E0A;&#x6709;&#x672C;&#x5730;&#x5206;&#x652F;master&#x4E0A;&#x6CA1;&#x6709;&#x7684;</td>
+</tr>
+<tr>
+<td>git diff origin/master..master --stat</td>
+<td># &#x53EA;&#x663E;&#x793A;&#x5DEE;&#x5F02;&#x7684;&#x6587;&#x4EF6;&#xFF0C;&#x4E0D;&#x663E;&#x793A;&#x5177;&#x4F53;&#x5185;&#x5BB9;</td>
+</tr>
+<tr>
+<td>git remote add origin git+ssh://git@192.168.53.168/VT.git</td>
+<td># &#x589E;&#x52A0;&#x8FDC;&#x7A0B;&#x5B9A;&#x4E49;&#xFF08;&#x7528;&#x4E8E;push/pull/fetch&#xFF09;</td>
+</tr>
+<tr>
+<td>git branch</td>
+<td># &#x663E;&#x793A;&#x672C;&#x5730;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch --contains 50089</td>
+<td># &#x663E;&#x793A;&#x5305;&#x542B;&#x63D0;&#x4EA4;50089&#x7684;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -a</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -r</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x539F;&#x521B;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch --merged</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x5DF2;&#x5408;&#x5E76;&#x5230;&#x5F53;&#x524D;&#x5206;&#x652F;&#x7684;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch --no-merged</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x672A;&#x5408;&#x5E76;&#x5230;&#x5F53;&#x524D;&#x5206;&#x652F;&#x7684;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git branch -m master master_copy</td>
+<td># &#x672C;&#x5730;&#x5206;&#x652F;&#x6539;&#x540D;</td>
+</tr>
+<tr>
+<td>git checkout -b master_copy</td>
+<td># &#x4ECE;&#x5F53;&#x524D;&#x5206;&#x652F;&#x521B;&#x5EFA;&#x65B0;&#x5206;&#x652F;master_copy&#x5E76;&#x68C0;&#x51FA;</td>
+</tr>
+<tr>
+<td>git checkout -b master master_copy</td>
+<td># &#x4E0A;&#x9762;&#x7684;&#x5B8C;&#x6574;&#x7248;</td>
+</tr>
+<tr>
+<td>git checkout features/performance</td>
+<td># &#x68C0;&#x51FA;&#x5DF2;&#x5B58;&#x5728;&#x7684;features/performance&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git checkout --track hotfixes/BJVEP933</td>
+<td># &#x68C0;&#x51FA;&#x8FDC;&#x7A0B;&#x5206;&#x652F;hotfixes/BJVEP933&#x5E76;&#x521B;&#x5EFA;&#x672C;&#x5730;&#x8DDF;&#x8E2A;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git checkout v2.0</td>
+<td># &#x68C0;&#x51FA;&#x7248;&#x672C;v2.0</td>
+</tr>
+<tr>
+<td>git checkout -b devel origin/develop</td>
+<td># &#x4ECE;&#x8FDC;&#x7A0B;&#x5206;&#x652F;develop&#x521B;&#x5EFA;&#x65B0;&#x672C;&#x5730;&#x5206;&#x652F;devel&#x5E76;&#x68C0;&#x51FA;</td>
+</tr>
+<tr>
+<td>git checkout -- README</td>
+<td># &#x68C0;&#x51FA;head&#x7248;&#x672C;&#x7684;README&#x6587;&#x4EF6;&#xFF08;&#x53EF;&#x7528;&#x4E8E;&#x4FEE;&#x6539;&#x9519;&#x8BEF;&#x56DE;&#x9000;&#xFF09;</td>
+</tr>
+<tr>
+<td>git merge origin/master</td>
+<td># &#x5408;&#x5E76;&#x8FDC;&#x7A0B;master&#x5206;&#x652F;&#x81F3;&#x5F53;&#x524D;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git cherry-pick ff44785404a8e</td>
+<td># &#x5408;&#x5E76;&#x63D0;&#x4EA4;ff44785404a8e&#x7684;&#x4FEE;&#x6539;</td>
+</tr>
+<tr>
+<td>git push origin master</td>
+<td># &#x5C06;&#x5F53;&#x524D;&#x5206;&#x652F;push&#x5230;&#x8FDC;&#x7A0B;master&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git push origin :hotfixes/BJVEP933</td>
+<td># &#x5220;&#x9664;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x7684;hotfixes/BJVEP933&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git push --tags</td>
+<td># &#x628A;&#x6240;&#x6709;tag&#x63A8;&#x9001;&#x5230;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;</td>
+</tr>
+<tr>
+<td>git fetch</td>
+<td># &#x83B7;&#x53D6;&#x6240;&#x6709;&#x8FDC;&#x7A0B;&#x5206;&#x652F;&#xFF08;&#x4E0D;&#x66F4;&#x65B0;&#x672C;&#x5730;&#x5206;&#x652F;&#xFF0C;&#x53E6;&#x9700;merge&#xFF09;</td>
+</tr>
+<tr>
+<td>git fetch --prune</td>
+<td># &#x83B7;&#x53D6;&#x6240;&#x6709;&#x539F;&#x521B;&#x5206;&#x652F;&#x5E76;&#x6E05;&#x9664;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x5DF2;&#x5220;&#x6389;&#x7684;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git pull origin master</td>
+<td># &#x83B7;&#x53D6;&#x8FDC;&#x7A0B;&#x5206;&#x652F;master&#x5E76;merge&#x5230;&#x5F53;&#x524D;&#x5206;&#x652F;</td>
+</tr>
+<tr>
+<td>git mv README README2</td>
+<td># &#x91CD;&#x547D;&#x540D;&#x6587;&#x4EF6;README&#x4E3A;README2</td>
+</tr>
+<tr>
+<td>git reset --hard HEAD</td>
+<td># &#x5C06;&#x5F53;&#x524D;&#x7248;&#x672C;&#x91CD;&#x7F6E;&#x4E3A;HEAD&#xFF08;&#x901A;&#x5E38;&#x7528;&#x4E8E;merge&#x5931;&#x8D25;&#x56DE;&#x9000;&#xFF09;</td>
+</tr>
+<tr>
+<td>git rebase</td>
+<td></td>
+</tr>
+<tr>
+<td>git branch -d hotfixes/BJVEP933</td>
+<td># &#x5220;&#x9664;&#x5206;&#x652F;hotfixes/BJVEP933&#xFF08;&#x672C;&#x5206;&#x652F;&#x4FEE;&#x6539;&#x5DF2;&#x5408;&#x5E76;&#x5230;&#x5176;&#x4ED6;&#x5206;&#x652F;&#xFF09;</td>
+</tr>
+<tr>
+<td>git branch -D hotfixes/BJVEP933</td>
+<td># &#x5F3A;&#x5236;&#x5220;&#x9664;&#x5206;&#x652F;hotfixes/BJVEP933</td>
+</tr>
+<tr>
+<td>git ls-files</td>
+<td># &#x5217;&#x51FA;git index&#x5305;&#x542B;&#x7684;&#x6587;&#x4EF6;</td>
+</tr>
+<tr>
+<td>git show-branch</td>
+<td># &#x56FE;&#x793A;&#x5F53;&#x524D;&#x5206;&#x652F;&#x5386;&#x53F2;</td>
+</tr>
+<tr>
+<td>git show-branch --all</td>
+<td># &#x56FE;&#x793A;&#x6240;&#x6709;&#x5206;&#x652F;&#x5386;&#x53F2;</td>
+</tr>
+<tr>
+<td>git whatchanged</td>
+<td># &#x663E;&#x793A;&#x63D0;&#x4EA4;&#x5386;&#x53F2;&#x5BF9;&#x5E94;&#x7684;&#x6587;&#x4EF6;&#x4FEE;&#x6539;</td>
+</tr>
+<tr>
+<td>git revert dfb02e6e4f2f7b573337763e5c0013802e392818</td>
+<td># &#x64A4;&#x9500;&#x63D0;&#x4EA4;dfb02e6e4f2f7b573337763e5c0013802e392818</td>
+</tr>
+<tr>
+<td>git ls-tree HEAD</td>
+<td># &#x5185;&#x90E8;&#x547D;&#x4EE4;&#xFF1A;&#x663E;&#x793A;&#x67D0;&#x4E2A;git&#x5BF9;&#x8C61;</td>
+</tr>
+<tr>
+<td>git rev-parse v2.0</td>
+<td># &#x5185;&#x90E8;&#x547D;&#x4EE4;&#xFF1A;&#x663E;&#x793A;&#x67D0;&#x4E2A;ref&#x5BF9;&#x4E8E;&#x7684;SHA1 HASH</td>
+</tr>
+<tr>
+<td>git reflog</td>
+<td># &#x663E;&#x793A;&#x6240;&#x6709;&#x63D0;&#x4EA4;&#xFF0C;&#x5305;&#x62EC;&#x5B64;&#x7ACB;&#x8282;&#x70B9;</td>
+</tr>
+<tr>
+<td>git show HEAD@{5</td>
+<td></td>
+</tr>
+<tr>
+<td>git show master@{yesterday}</td>
+<td># &#x663E;&#x793A;master&#x5206;&#x652F;&#x6628;&#x5929;&#x7684;&#x72B6;&#x6001;</td>
+</tr>
+<tr>
+<td>git log --pretty=format:&apos;%h %s&apos; --graph</td>
+<td># &#x56FE;&#x793A;&#x63D0;&#x4EA4;&#x65E5;&#x5FD7;</td>
+</tr>
+<tr>
+<td>git show HEAD~3</td>
+<td></td>
+</tr>
+<tr>
+<td>git show -s --pretty=raw 2be7fcb476</td>
+<td></td>
+</tr>
+<tr>
+<td>git stash</td>
+<td># &#x6682;&#x5B58;&#x5F53;&#x524D;&#x4FEE;&#x6539;&#xFF0C;&#x5C06;&#x6240;&#x6709;&#x81F3;&#x4E3A;HEAD&#x72B6;&#x6001;</td>
+</tr>
+<tr>
+<td>git stash list</td>
+<td># &#x67E5;&#x770B;&#x6240;&#x6709;&#x6682;&#x5B58;</td>
+</tr>
+<tr>
+<td>git stash show -p stash@{0}</td>
+<td># &#x53C2;&#x8003;&#x7B2C;&#x4E00;&#x6B21;&#x6682;&#x5B58;</td>
+</tr>
+<tr>
+<td>git stash apply stash@{0}</td>
+<td># &#x5E94;&#x7528;&#x7B2C;&#x4E00;&#x6B21;&#x6682;&#x5B58;</td>
+</tr>
+<tr>
+<td>git grep &quot;delete from&quot;</td>
+<td># &#x6587;&#x4EF6;&#x4E2D;&#x641C;&#x7D22;&#x6587;&#x672C;&#x201C;delete from&#x201D;</td>
+</tr>
+<tr>
+<td>git grep -e &apos;</td>
+<td>#define&apos; --and -e SORT_DIRENT</td>
+</tr>
+<tr>
+<td>git gc</td>
+<td></td>
+</tr>
+<tr>
+<td>git fsck</td>
+</tr>
+</tbody>
+</table>
+<p>Git &#x662F;&#x4E00;&#x4E2A;&#x5F88;&#x5F3A;&#x5927;&#x7684;&#x5206;&#x5E03;&#x5F0F;&#x7248;&#x672C;&#x63A7;&#x5236;&#x7CFB;&#x7EDF;&#x3002;&#x5B83;&#x4E0D;&#x4F46;&#x9002;&#x7528;&#x4E8E;&#x7BA1;&#x7406;&#x5927;&#x578B;&#x5F00;&#x6E90;&#x8F6F;&#x4EF6;&#x7684;&#x6E90;&#x4EE3;&#x7801;&#xFF0C;&#x7BA1;&#x7406;&#x79C1;&#x4EBA;&#x7684;&#x6587;&#x6863;&#x548C;&#x6E90;&#x4EE3;&#x7801;&#x4E5F;&#x6709;&#x5F88;&#x591A;&#x4F18;&#x52BF;&#x3002;</p>
+<h2 id="git&#x5E38;&#x7528;&#x64CD;&#x4F5C;&#x547D;&#x4EE4;&#xFF1A;">Git&#x5E38;&#x7528;&#x64CD;&#x4F5C;&#x547D;&#x4EE4;&#xFF1A;</h2>
+<h3 id="&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x76F8;&#x5173;&#x547D;&#x4EE4;">&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<ul>
+<li>&#x68C0;&#x51FA;&#x4ED3;&#x5E93;&#xFF1A;$ git clone git://github.com/jquery/jquery.git</li>
+<li>&#x67E5;&#x770B;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git remote -v</li>
+<li>&#x6DFB;&#x52A0;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git remote add [name] [url]</li>
+<li>&#x5220;&#x9664;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git remote rm [name]</li>
+<li>&#x4FEE;&#x6539;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git remote set-url --push [name] [newUrl]</li>
+<li>&#x62C9;&#x53D6;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git pull [remoteName] [localBranchName]</li>
+<li>&#x63A8;&#x9001;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git push [remoteName] [localBranchName]</li>
+</ul>
+<p>&#x5982;&#x679C;&#x60F3;&#x628A;&#x672C;&#x5730;&#x7684;&#x67D0;&#x4E2A;&#x5206;&#x652F;test&#x63D0;&#x4EA4;&#x5230;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF0C;&#x5E76;&#x4F5C;&#x4E3A;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x7684;master&#x5206;&#x652F;&#xFF0C;&#x6216;&#x8005;&#x4F5C;&#x4E3A;&#x53E6;&#x5916;&#x4E00;&#x4E2A;&#x540D;&#x53EB;test&#x7684;&#x5206;&#x652F;&#xFF0C;&#x5982;&#x4E0B;&#xFF1A;</p>
+<p>$git push origin test:master // &#x63D0;&#x4EA4;&#x672C;&#x5730;test&#x5206;&#x652F;&#x4F5C;&#x4E3A;&#x8FDC;&#x7A0B;&#x7684;master&#x5206;&#x652F;</p>
+<p>$git push origin test:test // &#x63D0;&#x4EA4;&#x672C;&#x5730;test&#x5206;&#x652F;&#x4F5C;&#x4E3A;&#x8FDC;&#x7A0B;&#x7684;test&#x5206;&#x652F;</p>
+<h3 id="&#x5206;&#x652F;branch&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;">&#x5206;&#x652F;(branch)&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<ul>
+<li><p>&#x67E5;&#x770B;&#x672C;&#x5730;&#x5206;&#x652F;&#xFF1A;$ git branch</p>
+</li>
+<li><p>&#x67E5;&#x770B;&#x8FDC;&#x7A0B;&#x5206;&#x652F;&#xFF1A;$ git branch -r</p>
+</li>
+<li><p>&#x521B;&#x5EFA;&#x672C;&#x5730;&#x5206;&#x652F;&#xFF1A;$ git branch [name] ----&#x6CE8;&#x610F;&#x65B0;&#x5206;&#x652F;&#x521B;&#x5EFA;&#x540E;&#x4E0D;&#x4F1A;&#x81EA;&#x52A8;&#x5207;&#x6362;&#x4E3A;&#x5F53;&#x524D;&#x5206;&#x652F;</p>
+</li>
+<li><p>&#x5207;&#x6362;&#x5206;&#x652F;&#xFF1A;$ git checkout [name]</p>
+</li>
+<li><p>&#x521B;&#x5EFA;&#x65B0;&#x5206;&#x652F;&#x5E76;&#x7ACB;&#x5373;&#x5207;&#x6362;&#x5230;&#x65B0;&#x5206;&#x652F;&#xFF1A;$ git checkout -b [name]</p>
+</li>
+<li><p>&#x5220;&#x9664;&#x5206;&#x652F;&#xFF1A;$ git branch -d [name] ---- -d&#x9009;&#x9879;&#x53EA;&#x80FD;&#x5220;&#x9664;&#x5DF2;&#x7ECF;&#x53C2;&#x4E0E;&#x4E86;&#x5408;&#x5E76;&#x7684;&#x5206;&#x652F;&#xFF0C;&#x5BF9;&#x4E8E;&#x672A;&#x6709;&#x5408;&#x5E76;&#x7684;&#x5206;&#x652F;&#x662F;&#x65E0;&#x6CD5;&#x5220;&#x9664;&#x7684;&#x3002;&#x5982;&#x679C;&#x60F3;&#x5F3A;&#x5236;&#x5220;&#x9664;&#x4E00;&#x4E2A;&#x5206;&#x652F;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;-D&#x9009;&#x9879;</p>
+</li>
+<li><p>&#x5408;&#x5E76;&#x5206;&#x652F;&#xFF1A;$ git merge [name] ----&#x5C06;&#x540D;&#x79F0;&#x4E3A;[name]&#x7684;&#x5206;&#x652F;&#x4E0E;&#x5F53;&#x524D;&#x5206;&#x652F;&#x5408;&#x5E76;</p>
+</li>
+<li><p>&#x521B;&#x5EFA;&#x8FDC;&#x7A0B;&#x5206;&#x652F;(&#x672C;&#x5730;&#x5206;&#x652F;push&#x5230;&#x8FDC;&#x7A0B;)&#xFF1A;$ git push origin [name]</p>
+</li>
+<li><p>&#x5220;&#x9664;&#x8FDC;&#x7A0B;&#x5206;&#x652F;&#xFF1A;$ git push origin :heads/[name] &#x6216; $ gitpush origin :[name]</p>
+</li>
+<li><p>&#x521B;&#x5EFA;&#x7A7A;&#x7684;&#x5206;&#x652F;&#xFF1A;(&#x6267;&#x884C;&#x547D;&#x4EE4;&#x4E4B;&#x524D;&#x8BB0;&#x5F97;&#x5148;&#x63D0;&#x4EA4;&#x4F60;&#x5F53;&#x524D;&#x5206;&#x652F;&#x7684;&#x4FEE;&#x6539;&#xFF0C;&#x5426;&#x5219;&#x4F1A;&#x88AB;&#x5F3A;&#x5236;&#x5220;&#x5E72;&#x51C0;&#x6CA1;&#x5F97;&#x540E;&#x6094;)</p>
+<p><code>$git symbolic-ref HEAD refs/heads/[name]</code></p>
+<p><code>$rm .git/index</code></p>
+<p><code>$git clean -fdx</code></p>
+</li>
+</ul>
+<h3 id="&#x7248;&#x672C;tag&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;">&#x7248;&#x672C;(tag)&#x64CD;&#x4F5C;&#x76F8;&#x5173;&#x547D;&#x4EE4;</h3>
+<ul>
+<li>&#x67E5;&#x770B;&#x7248;&#x672C;&#xFF1A;$ git tag</li>
+<li>&#x521B;&#x5EFA;&#x7248;&#x672C;&#xFF1A;$ git tag [name]</li>
+<li>&#x5220;&#x9664;&#x7248;&#x672C;&#xFF1A;$ git tag -d [name]</li>
+<li>&#x67E5;&#x770B;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#xFF1A;$ git tag -r</li>
+<li>&#x521B;&#x5EFA;&#x8FDC;&#x7A0B;&#x7248;&#x672C;(&#x672C;&#x5730;&#x7248;&#x672C;push&#x5230;&#x8FDC;&#x7A0B;)&#xFF1A;$ git push origin [name]</li>
+<li>&#x5220;&#x9664;&#x8FDC;&#x7A0B;&#x7248;&#x672C;&#xFF1A;$ git push origin :refs/tags/[name]</li>
+<li>&#x5408;&#x5E76;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#x7684;tag&#x5230;&#x672C;&#x5730;&#xFF1A;$ git pull origin --tags</li>
+<li>&#x4E0A;&#x4F20;&#x672C;&#x5730;tag&#x5230;&#x8FDC;&#x7A0B;&#x4ED3;&#x5E93;&#xFF1A;$ git push origin --tags</li>
+<li>&#x521B;&#x5EFA;&#x5E26;&#x6CE8;&#x91CA;&#x7684;tag&#xFF1A;$ git tag -a [name] -m &apos;yourMessage&apos;</li>
+</ul>
+<h3 id="&#x5B50;&#x6A21;&#x5757;submodule&#x76F8;&#x5173;&#x64CD;&#x4F5C;&#x547D;&#x4EE4;">&#x5B50;&#x6A21;&#x5757;(submodule)&#x76F8;&#x5173;&#x64CD;&#x4F5C;&#x547D;&#x4EE4;</h3>
+<ul>
+<li><p>&#x6DFB;&#x52A0;&#x5B50;&#x6A21;&#x5757;&#xFF1A;$ git submodule add [url] [path]</p>
+</li>
+<li><p>&#x5982;&#xFF1A;$git submodule add git://github.com/soberh/ui-libs.git src/main/webapp/ui-libs</p>
+</li>
+<li><p>&#x521D;&#x59CB;&#x5316;&#x5B50;&#x6A21;&#x5757;&#xFF1A;$ git submodule init ----&#x53EA;&#x5728;&#x9996;&#x6B21;&#x68C0;&#x51FA;&#x4ED3;&#x5E93;&#x65F6;&#x8FD0;&#x884C;&#x4E00;&#x6B21;&#x5C31;&#x884C;</p>
+</li>
+<li><p>&#x66F4;&#x65B0;&#x5B50;&#x6A21;&#x5757;&#xFF1A;$ git submodule update ----&#x6BCF;&#x6B21;&#x66F4;&#x65B0;&#x6216;&#x5207;&#x6362;&#x5206;&#x652F;&#x540E;&#x90FD;&#x9700;&#x8981;&#x8FD0;&#x884C;&#x4E00;&#x4E0B;</p>
+</li>
+<li><p>&#x5220;&#x9664;&#x5B50;&#x6A21;&#x5757;&#xFF1A;&#xFF08;&#x5206;4&#x6B65;&#x8D70;&#x54E6;&#xFF09;</p>
+</li>
+</ul>
+<ol>
+<li>$ git rm --cached [path]</li>
+<li>&#x7F16;&#x8F91;&#x201C;.gitmodules&#x201D;&#x6587;&#x4EF6;&#xFF0C;&#x5C06;&#x5B50;&#x6A21;&#x5757;&#x7684;&#x76F8;&#x5173;&#x914D;&#x7F6E;&#x8282;&#x70B9;&#x5220;&#x9664;&#x6389;</li>
+<li>&#x7F16;&#x8F91;&#x201C; .git/config&#x201D;&#x6587;&#x4EF6;&#xFF0C;&#x5C06;&#x5B50;&#x6A21;&#x5757;&#x7684;&#x76F8;&#x5173;&#x914D;&#x7F6E;&#x8282;&#x70B9;&#x5220;&#x9664;&#x6389;</li>
+<li>&#x624B;&#x52A8;&#x5220;&#x9664;&#x5B50;&#x6A21;&#x5757;&#x6B8B;&#x7559;&#x7684;&#x76EE;&#x5F55;</li>
+</ol>
+<h3 id="&#x5FFD;&#x7565;&#x4E00;&#x4E9B;&#x6587;&#x4EF6;&#x3001;&#x6587;&#x4EF6;&#x5939;&#x4E0D;&#x63D0;&#x4EA4;">&#x5FFD;&#x7565;&#x4E00;&#x4E9B;&#x6587;&#x4EF6;&#x3001;&#x6587;&#x4EF6;&#x5939;&#x4E0D;&#x63D0;&#x4EA4;</h3>
+<p>&#x5728;&#x4ED3;&#x5E93;&#x6839;&#x76EE;&#x5F55;&#x4E0B;&#x521B;&#x5EFA;&#x540D;&#x79F0;&#x4E3A;&#x201C;.gitignore&#x201D;&#x7684;&#x6587;&#x4EF6;&#xFF0C;&#x5199;&#x5165;&#x4E0D;&#x9700;&#x8981;&#x7684;&#x6587;&#x4EF6;&#x5939;&#x540D;&#x6216;&#x6587;&#x4EF6;&#xFF0C;&#x6BCF;&#x4E2A;&#x5143;&#x7D20;&#x5360;&#x4E00;&#x884C;&#x5373;&#x53EF;&#xFF0C;&#x5982;target&#x3001;bin&#x3001;*.db</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="git不同场景使用的命令.html" class="navigation navigation-prev " aria-label="Previous page: git不同场景使用的命令">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="git问题收集.html" class="navigation navigation-next " aria-label="Next page: git问题收集">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"git命令收集","level":"9.3.2","depth":2,"next":{"title":"git问题收集","level":"9.3.3","depth":2,"path":"工具笔记/git/git问题收集.md","ref":"工具笔记/git/git问题收集.md","articles":[]},"previous":{"title":"git不同场景使用的命令","level":"9.3.1","depth":2,"path":"工具笔记/git/git不同场景使用的命令.md","ref":"工具笔记/git/git不同场景使用的命令.md","articles":[]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"工具笔记/git/git命令收集.md","mtime":"2024-07-10T09:30:43.307Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

@@ -1,0 +1,1544 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>Docker数据备份恢复与迁移 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="Docker私有仓库的搭建与配置.html" />
+    
+    
+    <link rel="prev" href="Docker容器数据卷与数据卷容器.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.2" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.3.1" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.2" data-path="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.3" data-path="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                <a href="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.4" data-path="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.5" data-path="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.6" data-path="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                <a href="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.3.7" data-path="../../后端笔记/springboot/springboot问题收集.html">
+            
+                <a href="../../后端笔记/springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../../后端笔记/springcloud/API网关详解.html">
+            
+                <a href="../../后端笔记/springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../../后端笔记/redis/Redis高可用篇.html">
+            
+                <a href="../../后端笔记/redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.2.1" data-path="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.2.2" data-path="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                <a href="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.3.1" data-path="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.3.2" data-path="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.4.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.2" data-path="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.3" data-path="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                <a href="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.4" data-path="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.4.5" data-path="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../typora/Typora实现图片自动上传.html">
+            
+                <a href="../typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../idea/IDEA突然找不到类了.html">
+            
+                <a href="../idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../git/git不同场景使用的命令.html">
+            
+                <a href="../git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../git/git命令收集.html">
+            
+                <a href="../git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../git/git问题收集.html">
+            
+                <a href="../git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4" data-path="本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.4.1" data-path="本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.2" data-path="Docker-compose简介与安装.html">
+            
+                <a href="Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.3" data-path="docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.4" data-path="docker常用命令讲解.html">
+            
+                <a href="docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.5" data-path="Docker常用软件的安装.html">
+            
+                <a href="Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.6" data-path="Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.7" data-path="Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.8" data-path="Docker容器数据卷与数据卷容器.html">
+            
+                <a href="Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="9.4.9" data-path="Docker数据备份恢复与迁移.html">
+            
+                <a href="Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.10" data-path="Docker私有仓库的搭建与配置.html">
+            
+                <a href="Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.11" data-path="Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.12" data-path="Dockerfile解析与镜像制.html">
+            
+                <a href="Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.13" data-path="dokcer简介和安装.html">
+            
+                <a href="dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.4.14" data-path="IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="12.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >Docker数据备份恢复与迁移</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="docker&#x6570;&#x636E;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;">Docker&#x6570;&#x636E;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;</h1>
+<h2 id="&#x4E00;&#x3001;&#x524D;&#x8A00;">&#x4E00;&#x3001;&#x524D;&#x8A00;</h2>
+<p>&#x2002;&#x2002;&#x5728;<a href="https://juejin.cn/post/7154444403888062472" target="_blank">&#x4E0A;&#x4E00;&#x7BC7;&#x6587;&#x7AE0;</a>&#x4E2D;&#x5DF2;&#x7ECF;&#x4ECB;&#x7ECD;&#x4E86; <a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.docker.com%2F" target="_blank">docker</a> &#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x4E0E;&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;, &#x4E0B;&#x9762;&#x6B63;&#x5F0F;&#x8FDB;&#x5165;&#x5230; docker &#x6570;&#x636E;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;&#x7684;&#x8BB2;&#x89E3;&#x3002;</p>
+<h2 id="&#x4E8C;&#x3001;docker-&#x6570;&#x636E;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;">&#x4E8C;&#x3001;docker &#x6570;&#x636E;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;</h2>
+<p>&#x2002;&#x2002;&#x2002;&#x2002;&#x6709;&#x65F6;&#x5728; docker &#x4E2D;&#x4EA7;&#x751F;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x8FDB;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x5907;&#x4EFD;&#x548C;&#x8FC1;&#x79FB;&#x5230;&#x53E6;&#x5916;&#x4E00;&#x53F0;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#xFF0C;&#x5E76;&#x5728;&#x53E6;&#x4E00;&#x53F0;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x8FDB;&#x884C;&#x6570;&#x636E;&#x7684;&#x6062;&#x590D;&#xFF0C;&#x90A3;&#x4E48;&#x6539;&#x5982;&#x4F55;&#x64CD;&#x4F5C;&#x5462;&#xFF1F;&#x5982;&#x4E0B;&#x5C06;&#x4ECB;&#x7ECD;&#x4E09;&#x79CD;&#x65B9;&#x5F0F;&#x8FDB;&#x884C;&#x6570;&#x636E;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;&#xFF1A;</p>
+<h3 id="&#x65B9;&#x5F0F;&#x4E00;&#xFF1A;docker-&#x5BB9;&#x5668;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;">&#x65B9;&#x5F0F;&#x4E00;&#xFF1A;docker &#x5BB9;&#x5668;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;</h3>
+<h4 id="1&#x3001;docker-&#x5BB9;&#x5668;&#x7684;&#x5907;&#x4EFD;-&#x5BFC;&#x51FA;">1&#x3001;docker &#x5BB9;&#x5668;&#x7684;&#x5907;&#x4EFD; (&#x5BFC;&#x51FA;)</h4>
+<pre><code class="lang-bash">docker <span class="hljs-built_in">export</span> -o &#x5BB9;&#x5668;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) &#x5BB9;&#x5668;ID&#x6216;&#x5BB9;&#x5668;&#x540D;&#x79F0;
+&#x6216;
+docker <span class="hljs-built_in">export</span> &#x5BB9;&#x5668;ID&#x6216;&#x5BB9;&#x5668;&#x540D;&#x79F0; &gt; &#x5BB9;&#x5668;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) 
+
+&#x793A;&#x4F8B;&#xFF1A;
+docker <span class="hljs-built_in">export</span> -o $(<span class="hljs-built_in">pwd</span>)/newtomcat.tar mytomcat
+&#x6216;
+docker <span class="hljs-built_in">export</span> mytomcat &gt; $(<span class="hljs-built_in">pwd</span>)/newtomcat.tar 
+
+&#x6CE8;&#x91CA;&#xFF1A;
+$(<span class="hljs-built_in">pwd</span>)&#x662F;docker&#x652F;&#x6301;&#x7684;&#x83B7;&#x53D6;&#x5F53;&#x524D;&#x76EE;&#x5F55;&#x8DEF;&#x5F84;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x4E0E;linux&#x7684;<span class="hljs-built_in">pwd</span>&#x7C7B;&#x4F3C;
+$(<span class="hljs-built_in">pwd</span>)/newtomcat.tar &#x8868;&#x793A;&#x5728;&#x5F53;&#x524D;&#x76EE;&#x5F55;&#x4E0B;&#x751F;&#x6210;&#x4E00;&#x4E2A;newtomcat.tar&#x538B;&#x7F29;&#x6587;&#x4EF6;
+
+&#x5907;&#x6CE8;&#xFF1A;
+&#x5BB9;&#x5668;&#x53EF;&#x4EE5;&#x4E0D;&#x542F;&#x52A8;&#x8FDB;&#x884C;&#x5907;&#x4EFD;&#x64CD;&#x4F5C;
+</code></pre>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9244d79a9ba444e789bb8c747e2cdd21~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+<h4 id="2&#x3001;docker-&#x5BB9;&#x5668;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D;-&#x5BFC;&#x5165;">2&#x3001;docker &#x5BB9;&#x5668;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D; (&#x5BFC;&#x5165;)</h4>
+<pre><code class="lang-javascript">docker <span class="hljs-keyword">import</span> &#x5BB9;&#x5668;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) &#x65B0;&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;]
+&#x6216;
+docker <span class="hljs-keyword">import</span> /URL &#x65B0;&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;]
+
+&#x793A;&#x4F8B;&#xFF1A;
+docker <span class="hljs-keyword">import</span> $(pwd)/newtomcat.tar newtomcat:v1<span class="hljs-number">.0</span>
+&#x6216;
+docker <span class="hljs-keyword">import</span> http:<span class="hljs-comment">//example.com/exampleimage.tgz example/imagerepo</span>
+</code></pre>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01db7c766d874bf7a9d16cb9ac4f3f31~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+<h3 id="&#x65B9;&#x5F0F;&#x4E8C;&#xFF1A;docker-&#x955C;&#x50CF;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;">&#x65B9;&#x5F0F;&#x4E8C;&#xFF1A;docker &#x955C;&#x50CF;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;</h3>
+<h4 id="1&#x3001;docker-&#x955C;&#x50CF;&#x7684;&#x5907;&#x4EFD;-&#x5BFC;&#x51FA;">1&#x3001;docker &#x955C;&#x50CF;&#x7684;&#x5907;&#x4EFD; (&#x5BFC;&#x51FA;)</h4>
+<pre><code class="lang-scss">docker save -o &#x955C;&#x50CF;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) &#x955C;&#x50CF;ID&#x6216;&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;]
+&#x6216;
+docker save &#x955C;&#x50CF;ID&#x6216;&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;] &gt; &#x955C;&#x50CF;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;)
+
+&#x793A;&#x4F8B;&#xFF1A;
+docker save -o $(pwd)/mytomcat.tar newtomcat:v1.0
+&#x6216;
+docker save newtomcat:v1.0 &gt; $(pwd)/mytomcat.tar
+</code></pre>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2f11d87db54746be8f421a064176414f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+<h4 id="2&#x3001;docker-&#x955C;&#x50CF;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D;-&#x5BFC;&#x5165;">2&#x3001;docker &#x955C;&#x50CF;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D; (&#x5BFC;&#x5165;)</h4>
+<pre><code class="lang-bash">docker load -i &#x955C;&#x50CF;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;)
+&#x6216;
+docker load &lt; &#x955C;&#x50CF;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;)
+
+&#x793A;&#x4F8B;&#xFF1A;
+docker load -i $(<span class="hljs-built_in">pwd</span>)/mytomcat.tar
+&#x6216;
+docker load &lt; $(<span class="hljs-built_in">pwd</span>)/mytomcat.tar
+</code></pre>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b3402b9628ba41378ad5ce02fea3a2e5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img">
+&#x6CE8;&#x610F;&#xFF1A;&#x7528;&#x6237;&#x65E2;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; <code>docker load</code> &#x6765;&#x5BFC;&#x5165;<code>&#x955C;&#x50CF;&#x5B58;&#x50A8;&#x6587;&#x4EF6;</code>&#x5230;&#x672C;&#x5730;&#x955C;&#x50CF;&#x5E93;&#xFF0C;&#x4E5F;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; <code>docker import</code> &#x6765;&#x5BFC;&#x5165;&#x4E00;&#x4E2A;<code>&#x5BB9;&#x5668;&#x5FEB;&#x7167;</code>&#x5230;&#x672C;&#x5730;&#x955C;&#x50CF;&#x5E93;&#x3002;&#x8FD9;&#x4E24;&#x8005;&#x7684;&#x533A;&#x522B;&#x5728;&#x4E8E;<code>&#x5BB9;&#x5668;&#x5FEB;&#x7167;&#x6587;&#x4EF6;</code>&#x5C06;&#x4E22;&#x5F03;&#x6240;&#x6709;&#x7684;<code>&#x5386;&#x53F2;&#x8BB0;&#x5F55;&#x548C;&#x5143;&#x6570;&#x636E;&#x4FE1;&#x606F;</code>&#xFF08;&#x5373;&#x4EC5;&#x4FDD;&#x5B58;&#x5BB9;&#x5668;&#x5F53;&#x65F6;&#x7684;&#x5FEB;&#x7167;&#x72B6;&#x6001;)&#xFF0C;&#x800C;&#x955C;&#x50CF;&#x5B58;&#x50A8;&#x6587;&#x4EF6;&#x5C06;<code>&#x4FDD;&#x5B58;&#x5B8C;&#x6574;&#x8BB0;&#x5F55;&#xFF0C;&#x4F53;&#x79EF;&#x4E5F;&#x8981;&#x5927;</code>&#x3002;&#x6B64;&#x5916;&#xFF0C;<code>&#x5BB9;&#x5668;&#x5FEB;&#x7167;&#x6587;&#x4EF6;</code>&#x65B9;&#x5F0F;&#x5BFC;&#x5165;&#x53EF;&#x4EE5;<code>&#x91CD;&#x65B0;&#x6307;&#x5B9A;&#x955C;&#x50CF;&#x6807;&#x7B7E;&#x7B49;&#x5143;&#x6570;&#x636E;&#x4FE1;&#x606F;</code>&#x3002;</p>
+<h3 id="&#x65B9;&#x5F0F;&#x4E09;&#xFF1A;docker-&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;">&#x65B9;&#x5F0F;&#x4E09;&#xFF1A;docker &#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;&#x3001;&#x6062;&#x590D;&#x4E0E;&#x8FC1;&#x79FB;</h3>
+<h4 id="1&#x3001;docker-&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;-&#x5BFC;&#x51FA;">1&#x3001;docker &#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD; (&#x5BFC;&#x51FA;)</h4>
+<pre><code class="lang-javascript"><span class="hljs-comment">//&#x5355;&#x4E2A;&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;</span>
+docker run --volumes-<span class="hljs-keyword">from</span> &#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;ID/&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;&#x540D;&#x79F0; -v &#x5BBF;&#x4E3B;&#x673A;&#x5907;&#x4EFD;&#x76EE;&#x5F55;:&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55; &#x955C;&#x50CF;ID/&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;] tar cvf &#x5BB9;&#x5668;&#x76EE;&#x5F55;/&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) &#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x6587;&#x4EF6;/&#x76EE;&#x5F55;
+
+<span class="hljs-comment">//&#x591A;&#x4E2A;&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;</span>
+docker run --volumes-<span class="hljs-keyword">from</span> &#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;ID/&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;&#x540D;&#x79F0; -v &#x5BBF;&#x4E3B;&#x673A;&#x5907;&#x4EFD;&#x76EE;&#x5F55;:&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55; &#x955C;&#x50CF;ID/&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;] tar cvf &#x5BB9;&#x5668;&#x76EE;&#x5F55;/&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;) &#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x6587;&#x4EF6;<span class="hljs-number">1</span>/&#x76EE;&#x5F55;<span class="hljs-number">1</span> &#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x6587;&#x4EF6;<span class="hljs-number">2</span>/&#x76EE;&#x5F55;<span class="hljs-number">2</span>
+
+&#x793A;&#x4F8B;&#xFF1A;
+<span class="hljs-comment">//&#x5355;&#x4E2A;&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;</span>
+docker run --volumes-<span class="hljs-keyword">from</span> mycentos -v $(pwd):<span class="hljs-regexp">/backup centos tar cvf /</span>backup/newcentos.tar /containerVolume
+
+<span class="hljs-comment">//&#x591A;&#x4E2A;&#x6570;&#x636E;&#x5377;&#x7684;&#x5907;&#x4EFD;</span>
+docker run --volumes-<span class="hljs-keyword">from</span> mycentos -v $(pwd):<span class="hljs-regexp">/backup centos tar cvf /</span>backup/newcentos.tar /containerVolume1 /containerVolume2
+
+<span class="hljs-comment">//&#x5982;&#x679C;&#x60F3;&#x8981;&#x5728;&#x6267;&#x884C;&#x5B8C;&#x5907;&#x4EFD;&#x6307;&#x4EE4;&#x540E;&#xFF0C;&#x5220;&#x9664;&#x4E34;&#x65F6;&#x5BB9;&#x5668;&#xFF0C;&#x8BF7;&#x5728;run &#x540E;&#x9762;&#x52A0;&#x4E0A;--rm&#x5C5E;&#x6027;&#xFF0C;&#x8868;&#x793A;&#x5728;&#x6267;&#x884C;&#x5B8C;&#x540E;&#x7ACB;&#x5373;&#x5220;&#x9664;&#x8BE5;&#x5BB9;&#x5668;</span>
+docker run --rm --volumes-<span class="hljs-keyword">from</span> mycentos -v $(pwd):<span class="hljs-regexp">/backup centos tar cvf /</span>backup/newcentos.tar /containerVolume
+</code></pre>
+<p>&#x6CE8;&#x610F;&#xFF1A;</p>
+<ol>
+<li>&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;&#x53EF;&#x4EE5;<code>&#x4E0D;&#x542F;&#x52A8;(&#x5373;&#x5BB9;&#x5668;&#x9000;&#x51FA;&#x505C;&#x6B62;)</code>&#x8FDB;&#x884C;&#x5907;&#x4EFD;&#x64CD;&#x4F5C;</li>
+<li>&#x8FD9;&#x91CC;&#x7684;<code>&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;&#x7684;&#x8DEF;&#x5F84;</code>&#x8981;&#x9009;&#x62E9;&#x5BFC;&#x51FA;&#x5230;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;&#x4E0B;</code>&#xFF0C;&#x5373; &#x5982;&#x679C;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x4E3A; / backup&#xFF0C;&#x5219;<code>&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;&#x7684;&#x8DEF;&#x5F84;</code>&#x4E3A;<code>/backup/newcentos.tar</code>&#xFF0C;&#x56E0;&#x4E3A;<code>&#x5BBF;&#x4E3B;&#x673A;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x4E0E;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x505A;&#x4E86;<code>&#x6570;&#x636E;&#x5377;&#x6302;&#x8F7D;</code>&#xFF0C;&#x53EA;&#x6709;&#x5C06;<code>&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;&#x7684;&#x5BFC;&#x51FA;&#x8DEF;&#x5F84;</code>&#x9009;&#x62E9;&#x5728;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x4E0B;&#xFF0C;&#x624D;&#x80FD;&#x540C;&#x6B65;&#x5230;<code>&#x5BBF;&#x4E3B;&#x673A;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x4E0B;&#x3002;</li>
+</ol>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/227f0e2ebcc14152a10b70377843b463~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+<h4 id="2&#x3001;docker-&#x6570;&#x636E;&#x5377;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D;-&#x5BFC;&#x5165;">2&#x3001;docker &#x6570;&#x636E;&#x5377;&#x7684;&#x8FC1;&#x79FB;&#x4E0E;&#x6062;&#x590D; (&#x5BFC;&#x5165;)</h4>
+<pre><code class="lang-javascript"><span class="hljs-comment">//&#x5355;&#x4E2A;&#x6570;&#x636E;&#x5377; &#x4E0E; &#x591A;&#x4E2A;&#x6570;&#x636E;&#x5377;&#x7684; &#x6570;&#x636E;&#x5377;&#x6062;&#x590D;&#x6307;&#x4EE4;&#x76F8;&#x540C;</span>
+docker run --volumes-<span class="hljs-keyword">from</span> &#x9700;&#x8981;&#x6062;&#x590D;&#x6570;&#x636E;&#x7684;&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;ID/&#x540D;&#x79F0; -v &#x5BBF;&#x4E3B;&#x673A;&#x5907;&#x4EFD;&#x76EE;&#x5F55;:&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55; &#x955C;&#x50CF;ID/&#x955C;&#x50CF;&#x540D;&#x79F0;[:&#x7248;&#x672C;&#x53F7;] tar xvf &#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;/&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;(&#x683C;&#x5F0F;&#x4E3A;tar&#x538B;&#x7F29;&#x6587;&#x4EF6;)
+
+&#x793A;&#x4F8B;&#xFF1A;
+docker run --volumes-<span class="hljs-keyword">from</span> mycentos -v $(pwd):<span class="hljs-regexp">/backup centos tar xvf /</span>backup/newcentos.tar
+
+<span class="hljs-comment">//&#x5982;&#x679C;&#x60F3;&#x8981;&#x5728;&#x6267;&#x884C;&#x5B8C;&#x6570;&#x636E;&#x6062;&#x590D;&#x6307;&#x4EE4;&#x540E;&#xFF0C;&#x5220;&#x9664;&#x4E34;&#x65F6;&#x5BB9;&#x5668;&#xFF0C;&#x8BF7;&#x5728;run &#x540E;&#x9762;&#x52A0;&#x4E0A;--rm&#x5C5E;&#x6027;&#xFF0C;&#x8868;&#x793A;&#x5728;&#x6267;&#x884C;&#x5B8C;&#x540E;&#x7ACB;&#x5373;&#x5220;&#x9664;&#x8BE5;&#x5BB9;&#x5668;</span>
+docker run --rm --volumes-<span class="hljs-keyword">from</span> mycentos -v $(pwd):<span class="hljs-regexp">/backup centos tar xvf /</span>backup/newcentos.tar
+</code></pre>
+<p>&#x6CE8;&#x610F;&#xFF1A;</p>
+<ol>
+<li>&#x9700;&#x8981;&#x6062;&#x590D;&#x6570;&#x636E;&#x7684;&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668;&#x53EF;&#x4EE5;<code>&#x4E0D;&#x542F;&#x52A8;(&#x5373;&#x5BB9;&#x5668;&#x9000;&#x51FA;&#x505C;&#x6B62;)</code>&#x8FDB;&#x884C;&#x6570;&#x636E;&#x6062;&#x590D;&#x64CD;&#x4F5C;</li>
+<li>&#x5982;&#x679C;&#x8981;&#x628A;&#x6570;&#x636E;&#x5377;&#x6062;&#x590D;&#x5230;<code>&#x65B0;&#x7684;&#x5BB9;&#x5668;</code>&#x4E2D;&#xFF0C;&#x90A3;&#x4E48;<code>&#x65B0;&#x7684;&#x5BB9;&#x5668;</code>&#x4E2D;&#x7684;<code>&#x6570;&#x636E;&#x5377;</code>&#x8981;&#x4E0E;&#x4E4B;&#x524D;<code>&#x5907;&#x4EFD;&#x7684;&#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x7684;&#x8DEF;&#x5F84;&#x548C;&#x540D;&#x79F0;&#x8981;&#x4E00;&#x81F4;</code>&#xFF0C;(&#x5373;&#xFF1A;&#x4E4B;&#x524D;&#x8981;<code>&#x5907;&#x4EFD;&#x7684;&#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;</code>&#x4E3A;<code>/data</code> &#x6216;&#x8005; <code>/var/containerVolume</code>&#xFF0C;&#x90A3;&#x4E48;<code>&#x65B0;&#x5BB9;&#x5668;</code>&#x7684;<code>&#x6570;&#x636E;&#x5377;</code>&#x7684;&#x8DEF;&#x5F84;&#x548C;&#x540D;&#x79F0;&#x4E5F;&#x8981;&#x4E3A;<code>/data</code> &#x6216;&#x8005; <code>/var/containerVolume</code>)&#xFF0C;&#x4F8B;&#x5B50;&#xFF1A;&#x4E4B;&#x524D;&#x9700;&#x8981;&#x5907;&#x4EFD;&#x7684;&#x5BB9;&#x5668;&#x4E0E;&#x5BBF;&#x4E3B;&#x673A;&#x7684;&#x6302;&#x8F7D;&#x60C5;&#x51B5;&#x4E3A;<code>-v ~/hostVolume:/containerVolume</code>&#xFF0C;&#x90A3;&#x4E48;&#x9700;&#x8981;&#x5907;&#x4EFD;&#x7684;&#x65B0;&#x5BB9;&#x5668;&#x4E0E;&#x5BBF;&#x4E3B;&#x673A;&#x7684;&#x6302;&#x8F7D;&#x60C5;&#x51B5;&#x4E3A;&#xFF1A;<code>-v ~/host:/containerVolume</code>&#xFF0C;<code>&#x5373;&#x65B0;&#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x7684;&#x8DEF;&#x5F84;&#x548C;&#x540D;&#x79F0; &#x8981;&#x4E0E; &#x5907;&#x4EFD;&#x7684;&#x5BB9;&#x5668;&#x6570;&#x636E;&#x5377;&#x8DEF;&#x5F84;&#x548C;&#x540D;&#x79F0;&#x5FC5;&#x987B;&#x4E00;&#x81F4;&#xFF0C;&#x4E3A;/containerVolume</code>&#xFF0C;&#x5BBF;&#x4E3B;&#x673A;&#x7684;&#x6570;&#x636E;&#x5377;&#x8DEF;&#x5F84;&#x548C;&#x540D;&#x79F0;&#x53EF;&#x4EE5;&#x4E0D;&#x4E00;&#x81F4;</li>
+<li>&#x8FD9;&#x91CC;&#x7684;<code>&#x6570;&#x636E;&#x5377;&#x538B;&#x7F29;&#x6587;&#x4EF6;</code>&#x8981;&#x9009;&#x62E9;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;&#x4E0B;</code>&#x7684;&#xFF0C;(&#x5373; &#x5982;&#x679C;<code>&#x5BB9;&#x5668;&#x5907;&#x4EFD;&#x76EE;&#x5F55;</code>&#x4E3A;<code>/backup</code>&#xFF0C;&#x5219;<code>&#x6570;&#x636E;&#x5377;&#x5BFC;&#x51FA;&#x6587;&#x4EF6;&#x7684;&#x8DEF;&#x5F84;</code>&#x4E3A;<code>/backup/newcentos.tar</code>)</li>
+</ol>
+<p>1&#x3001;&#x5220;&#x9664;&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668; mycentos &#x4E2D;&#x7684;&#x6570;&#x636E;&#x5377;&#x91CC;&#x7684; data.txt &#x6587;&#x4EF6;&#xFF0C;&#x6A21;&#x62DF;&#x6570;&#x636E;&#x7684;&#x4E22;&#x5931;
+<img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3245cfa6f76f4243a0b01ce7a887bc1a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+<p>2&#x3001;&#x5BF9;&#x4E22;&#x5931;&#x6570;&#x636E;&#x7684;&#x6570;&#x636E;&#x5377;&#x5BB9;&#x5668; mycentos &#x8FDB;&#x884C;&#x6570;&#x636E;&#x7684;&#x6062;&#x590D;
+<img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b358638585f04dd49247121dc02aadd6~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp" alt="img"></p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="Docker容器数据卷与数据卷容器.html" class="navigation navigation-prev " aria-label="Previous page: Docker容器数据卷与数据卷容器">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="Docker私有仓库的搭建与配置.html" class="navigation navigation-next " aria-label="Next page: Docker私有仓库的搭建与配置">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"Docker数据备份恢复与迁移","level":"9.4.9","depth":2,"next":{"title":"Docker私有仓库的搭建与配置","level":"9.4.10","depth":2,"path":"工具笔记/docker/Docker私有仓库的搭建与配置.md","ref":"工具笔记/docker/Docker私有仓库的搭建与配置.md","articles":[]},"previous":{"title":"Docker容器数据卷与数据卷容器","level":"9.4.8","depth":2,"path":"工具笔记/docker/Docker容器数据卷与数据卷容器.md","ref":"工具笔记/docker/Docker容器数据卷与数据卷容器.md","articles":[]},"dir":"ltr"},"config":{"plugins":["livereload"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"工具笔记/docker/Docker数据备份恢复与迁移.md","mtime":"2024-07-30T01:53:27.462Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-07-31T03:16:31.516Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+
