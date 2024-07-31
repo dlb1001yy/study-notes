@@ -53,6 +53,8 @@
 
 #### Spring Cloud
 
+- [springcloud\API网关详解](/后端笔记/springcloud\API网关详解.md)
+
 #### MyBatis
 
 - [Mybatis官方网站学习](/后端笔记/MyBatis/Mybatis官方网站学习.md)
@@ -140,3 +142,4 @@
 #### shell
 
 - [18个工作中常用Shell脚本](/其他语言笔记/shell/18个工作中常用Shell脚本.md)
+
