@@ -53,7 +53,7 @@
 
 #### Spring Cloud
 
-- [springcloud\API网关详解](/后端笔记/springcloud\API网关详解.md)
+- [API网关详解](/后端笔记/springcloud/API网关详解.md)
 
 #### MyBatis
 
