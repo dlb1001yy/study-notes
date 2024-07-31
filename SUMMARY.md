@@ -26,10 +26,9 @@
 - JVM
 
 - 多线程
-
   - [深度解析CompletableFuture](/后端笔记/多线程/深度解析CompletableFuture.md)
-
   - [线程池中线程异常后是销毁还是复用](/后端笔记/多线程/线程池中线程异常后是销毁还是复用.md)
+
 
 
 - Spring
@@ -61,9 +60,9 @@
 
   
     - [把MyBatis替换成MyBatis-Plus出事了](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.md)
-  
+    
     - [把MyBatis替换成MyBatis-Plus出事了(后续补充)](/后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了(后续补充).md)
-  
+
 
 
 - Redis
@@ -80,6 +79,7 @@
   - [写代码有这16个好习惯](/后端笔记/代码习惯积累/写代码有这16个好习惯.md)
   - [CodeReview提升代码质量与团队能力的利器](/后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.md)
 
+
 - 代码与业务场景
 
   - [亿级流量和高并发挑战如何实现](/后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.md)
@@ -91,6 +91,7 @@
   - [6种最流行的API架构风格](/后端笔记/代码与业务场景/6种最流行的API架构风格.md)
 
   - [遇到面试官问微服务架构设计到底该如何回答](/后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.md)
+  
 
 
 ## 工具笔记
@@ -99,21 +100,17 @@
 
   - [Typora实现图片自动上传](/工具笔记/typora/Typora实现图片自动上传.md)
   - [Typora安装PicGo-Core太慢的解决办法](/工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.md)
-
 - Idea
 
   - [2023版IDEA安装破解教程](/工具笔记/idea/2023版IDEA安装破解教程.md)
   - [IDEA突然找不到类了](/工具笔记/idea/IDEA突然找不到类了.md)
-
 - Git
 
   - [git不同场景使用的命令](/工具笔记/git/git不同场景使用的命令.md)
   - [git命令收集](/工具笔记/git/git命令收集.md)
   - [git问题收集](/工具笔记/git/git问题收集.md)
   - [你合并代码用merge还是用rebase](/工具笔记/git/你合并代码用merge还是用rebase.md)
-
 - docker
-
   - [本地镜像推送到阿里云和下载镜像到本地](/工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.md)
 
   - [Docker-compose简介与安装](/工具笔记/docker/Docker-compose简介与安装.md)
