@@ -25,6 +25,7 @@
 #### JavaScript基础学习
 
 - [JavaScript学习总结](/前端笔记/JavaScript基础学习/JavaScript学习总结.md)
+- [前端JavaScript实现下载文件的功能](/前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.md)
 
 ### 后端笔记
 

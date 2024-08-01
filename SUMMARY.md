@@ -18,6 +18,7 @@
 - elementUI
 - JavaScript基础学习
   - [JavaScript学习总结](/前端笔记/JavaScript基础学习/JavaScript学习总结.md)
+  - [前端JavaScript实现下载文件的功能](/前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.md)
 
 ## 后端笔记
 
@@ -28,8 +29,6 @@
 - 多线程
   - [深度解析CompletableFuture](/后端笔记/多线程/深度解析CompletableFuture.md)
   - [线程池中线程异常后是销毁还是复用](/后端笔记/多线程/线程池中线程异常后是销毁还是复用.md)
-
-
 
 - Spring
 
