@@ -26,6 +26,11 @@
 
 - [JavaScript学习总结](/前端笔记/JavaScript基础学习/JavaScript学习总结.md)
 - [前端JavaScript实现下载文件的功能](/前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.md)
+- [JavaScript问题记录](/前端笔记/JavaScript基础学习/JavaScript问题记录.md)
+- [xhr使用的简单总结](/前端笔记/JavaScript基础学习/xhr使用的简单总结.md)
+- [ES的简介与ES6](/前端笔记/JavaScript基础学习/ES的简介与ES6.md)
+- [ES7和ES8.md](/前端笔记/JavaScript基础学习/ES7和ES8.md)
+- [ES9和ES10](/前端笔记/JavaScript基础学习/ES9和ES10.md)
 
 ### 后端笔记
 
@@ -83,6 +88,7 @@
 - [8种架构模式](/后端笔记/代码与业务场景/8种架构模式.md)
 - [6种最流行的API架构风格](/后端笔记/代码与业务场景/6种最流行的API架构风格.md)
 - [遇到面试官问微服务架构设计到底该如何回答](/后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.md)
+- [EasyExcel导出一万条数据就OOM](/后端笔记/代码与业务场景/EasyExcel导出一万条数据就OOM.md)
 
 ### 工具笔记
 
