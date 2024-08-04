@@ -113,6 +113,9 @@
   - [git命令收集](/工具笔记/git/git命令收集.md)
   - [git问题收集](/工具笔记/git/git问题收集.md)
   - [你合并代码用merge还是用rebase](/工具笔记/git/你合并代码用merge还是用rebase.md)
+
+
+
 - docker
   - [本地镜像推送到阿里云和下载镜像到本地](/工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.md)
 
@@ -163,6 +166,7 @@
 - python
   - [详解python中常用配置的读取方法](/其他语言笔记/python/详解python中常用配置的读取方法.md)
   - [Python向Excel写入内容的常用方法大全](/其他语言笔记/python/Python向Excel写入内容的常用方法大全.md)
+  - [Python中pip常用命令](/其他语言笔记/python/Python中pip常用命令.md)
 
 
 
