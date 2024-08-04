@@ -1,0 +1,1859 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>ES11和ES12和ES13新特性 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    
+    <link rel="prev" href="ES9和ES10.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../前端框架/fineui/fineui详解.html">
+            
+                <a href="../前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../前端框架/vue/vue2文档学习.html">
+            
+                <a href="../前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../前端框架/vue/vue2文档学习.html">
+            
+                <a href="../前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../前端框架/vue/vue3文档学习.html">
+            
+                <a href="../前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="JavaScript学习总结.html">
+            
+                <a href="JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.2" data-path="前端JavaScript实现下载文件的功能.html">
+            
+                <a href="前端JavaScript实现下载文件的功能.html">
+            
+                    
+                    前端JavaScript实现下载文件的功能
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.3" data-path="JavaScript问题记录.html">
+            
+                <a href="JavaScript问题记录.html">
+            
+                    
+                    JavaScript问题记录
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.4" data-path="xhr使用的简单总结.html">
+            
+                <a href="xhr使用的简单总结.html">
+            
+                    
+                    xhr使用的简单总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.5" data-path="ES的简介与ES6.html">
+            
+                <a href="ES的简介与ES6.html">
+            
+                    
+                    ES的简介与ES6新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.6" data-path="ES7和ES8.html">
+            
+                <a href="ES7和ES8.html">
+            
+                    
+                    ES7和ES8新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.7" data-path="ES9和ES10.html">
+            
+                <a href="ES9和ES10.html">
+            
+                    
+                    ES9和ES10新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="3.3.8" data-path="ES11和ES12和ES13新特性.html">
+            
+                <a href="ES11和ES12和ES13新特性.html">
+            
+                    
+                    ES11和ES12和ES13新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" >
+            
+                <span>
+            
+                    
+                    Java基础
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" >
+            
+                <span>
+            
+                    
+                    多线程
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.6.1" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.2" data-path="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.3" data-path="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                <a href="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.4" data-path="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.5" data-path="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.6" data-path="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                <a href="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.7" data-path="../../后端笔记/springboot/springboot问题收集.html">
+            
+                <a href="../../后端笔记/springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.1.1" data-path="../../后端笔记/springcloud/API网关详解.html">
+            
+                <a href="../../后端笔记/springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.html">
+            
+                <a href="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.html">
+            
+                    
+                    把MyBatis替换成MyBatis-Plus出事了
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="6.1.2" data-path="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.html">
+            
+                <a href="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.html">
+            
+                    
+                    把MyBatis替换成MyBatis-Plus出事了后续补充
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.1.1" data-path="../../后端笔记/redis/Redis高可用篇.html">
+            
+                <a href="../../后端笔记/redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="7.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.2.1" data-path="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.2.2" data-path="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                <a href="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.3.1" data-path="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.2" data-path="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.2" data-path="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.3" data-path="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                <a href="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.4" data-path="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.5" data-path="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.6" data-path="../../后端笔记/代码与业务场景/EasyExcel导出一万条数据就OOM.html">
+            
+                <a href="../../后端笔记/代码与业务场景/EasyExcel导出一万条数据就OOM.html">
+            
+                    
+                    EasyExcel导出一万条数据就OOM
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                <a href="../../工具笔记/typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../../工具笔记/typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                <a href="../../工具笔记/idea/2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                <a href="../../工具笔记/idea/IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                <a href="../../工具笔记/git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../../工具笔记/git/git命令收集.html">
+            
+                <a href="../../工具笔记/git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../../工具笔记/git/git问题收集.html">
+            
+                <a href="../../工具笔记/git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../../工具笔记/git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../../工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                <a href="../../工具笔记/docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.4" data-path="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                <a href="../../工具笔记/docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.5" data-path="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                <a href="../../工具笔记/docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.6" data-path="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../../工具笔记/docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.7" data-path="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.8" data-path="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../../工具笔记/docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.9" data-path="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../../工具笔记/docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.10" data-path="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../../工具笔记/docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.11" data-path="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../../工具笔记/docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.12" data-path="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../../工具笔记/docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.13" data-path="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                <a href="../../工具笔记/docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.14" data-path="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../../工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="11.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="11.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="13.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="13.1.3" data-path="../../其他语言笔记/python/Python中pip常用命令.html">
+            
+                <a href="../../其他语言笔记/python/Python中pip常用命令.html">
+            
+                    
+                    Python中pip常用命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="14.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="14.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >ES11和ES12和ES13新特性</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="es11&#x3001;es12&#x3001;es13-&#x65B0;&#x7279;&#x6027;">ES11&#x3001;ES12&#x3001;ES13 &#x65B0;&#x7279;&#x6027;</h1>
+<h2 id="es11-&#x65B0;&#x7279;&#x6027;&#xFF1A;">ES11 &#x65B0;&#x7279;&#x6027;&#xFF1A;</h2>
+<ol>
+<li>&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26; ?.&#xFF1A;&#x5728;&#x8BBF;&#x95EE;&#x5BF9;&#x8C61;&#x7684;&#x5C5E;&#x6027;&#x6216;&#x65B9;&#x6CD5;&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26;&#x6765;&#x907F;&#x514D;&#x56E0;&#x4E3A;&#x5BF9;&#x8C61;&#x4E0D;&#x5B58;&#x5728;&#x6216;&#x5C5E;&#x6027;&#x4E0D;&#x5B58;&#x5728;&#x5BFC;&#x81F4;&#x7684;&#x5F02;&#x5E38;&#x9519;&#x8BEF;&#x3002;
+JS&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26; ?.&#x7528;&#x4E8E;&#x7B80;&#x5316;&#x5728;&#x8BBF;&#x95EE;&#x53EF;&#x80FD;&#x4E3A;null&#x6216;undefined&#x7684;&#x5BF9;&#x8C61;&#x6216;&#x5C5E;&#x6027;&#x65F6;&#x7684;&#x4EE3;&#x7801;&#x3002;&#x5B83;&#x7684;&#x4E3B;&#x8981;&#x4F7F;&#x7528;&#x65B9;&#x6CD5;&#x5982;&#x4E0B;&#xFF1A;</li>
+</ol>
+<p>&#x8BBF;&#x95EE;&#x5D4C;&#x5957;&#x7684;&#x5C5E;&#x6027;&#x6216;&#x65B9;&#x6CD5;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> obj = {
+  prop1: {
+    prop2: {
+      prop3: <span class="hljs-string">&apos;value&apos;</span>
+    }
+  }
+};
+
+<span class="hljs-keyword">const</span> propValue = obj?.prop1?.prop2?.prop3; <span class="hljs-comment">// &apos;value&apos;</span>
+</code></pre>
+<p>&#x5728;ES12&#x65B0;&#x51FA;&#x4E86;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26; ?. &#x7684;&#x5347;&#x7EA7;&#xFF1A;&#x652F;&#x6301;&#x5BF9;&#x51FD;&#x6570;&#x7684;&#x8C03;&#x7528;&#x3001;&#x6570;&#x7EC4;&#x7684;&#x8BBF;&#x95EE;&#x548C;&#x5BF9;&#x503C;&#x7C7B;&#x578B;&#x7684;&#x5B58;&#x53D6;
+&#x5982;&#x679C;&#x5D4C;&#x5957;&#x7684;&#x5C5E;&#x6027;&#x6216;&#x65B9;&#x6CD5;&#x4E0D;&#x5B58;&#x5728;&#xFF0C;&#x90A3;&#x4E48;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26;&#x4F1A;&#x8FD4;&#x56DE;undefined&#xFF0C;&#x800C;&#x4E0D;&#x662F;&#x629B;&#x51FA;TypeError&#x3002;</p>
+<p>&#x8C03;&#x7528;&#x51FD;&#x6570;&#xFF08;&#x65B9;&#x6CD5;&#xFF09;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> obj = {
+  prop1: {
+    doSomething: () =&gt; <span class="hljs-string">&apos;done&apos;</span>
+  }
+};
+
+<span class="hljs-keyword">const</span> result = obj?.prop1?.doSomething?.(); <span class="hljs-comment">// &apos;done&apos;</span>
+</code></pre>
+<p>&#x5982;&#x679C;&#x51FD;&#x6570;&#x4E0D;&#x5B58;&#x5728;&#xFF0C;&#x90A3;&#x4E48;&#x8C03;&#x7528;&#x4F1A;&#x88AB;&#x8DF3;&#x8FC7;&#xFF0C;&#x4EE5;&#x907F;&#x514D;&#x629B;&#x51FA;TypeError&#x3002;</p>
+<p>&#x5904;&#x7406;&#x6570;&#x7EC4;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> arr = [ 
+  { name: <span class="hljs-string">&apos;Peter&apos;</span>, age: <span class="hljs-number">25</span> },
+  { name: <span class="hljs-string">&apos;John&apos;</span>, age: <span class="hljs-number">30</span> },
+  <span class="hljs-literal">null</span>,
+  <span class="hljs-literal">undefined</span>
+];
+
+<span class="hljs-keyword">const</span> age = arr[<span class="hljs-number">1</span>]?.age; <span class="hljs-comment">// 30</span>
+
+<span class="hljs-keyword">const</span> nonExistent = arr[<span class="hljs-number">3</span>]?.nonExistent?.property; <span class="hljs-comment">// undefined</span>
+</code></pre>
+<p>&#x5728;&#x8BBF;&#x95EE;&#x6570;&#x7EC4;&#x4E2D;&#x7684;&#x5143;&#x7D20;&#x65F6;&#xFF0C;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26;&#x53EF;&#x4EE5;&#x9632;&#x6B62;&#x629B;&#x51FA;TypeError&#x3002;</p>
+<p>&#x9664;&#x6B64;&#x4E4B;&#x5916;&#xFF0C;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26;&#x8FD8;&#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x8BBF;&#x95EE;&#x5BF9;&#x8C61;&#x7684;Symbol&#x5C5E;&#x6027;&#x548C;Proxy&#x4EE3;&#x7406;&#x5BF9;&#x8C61;&#x4E2D;&#x7684;&#x5C5E;&#x6027;&#x7B49;&#x3002;&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26;&#x5728;ES2020&#x4E2D;&#x624D;&#x88AB;&#x5F15;&#x5165;&#xFF0C;&#x56E0;&#x6B64;&#x6709;&#x4E9B;&#x6D4F;&#x89C8;&#x5668;&#x6216;Node.js&#x7248;&#x672C;&#x53EF;&#x80FD;&#x4E0D;&#x652F;&#x6301;&#x5B83;&#x3002;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;Babel&#x7B49;&#x5DE5;&#x5177;&#x8FDB;&#x884C;&#x8F6C;&#x8BD1;&#x3002;</p>
+<ol>
+<li>Nullish coalescing &#x64CD;&#x4F5C;&#x7B26; ??&#xFF1A;&#x7528;&#x4E8E;&#x5224;&#x65AD;&#x53D8;&#x91CF;&#x662F;&#x5426;&#x4E3A; null &#x6216;&#x8005; undefined&#xFF0C;&#x5E76;&#x7ED9;&#x51FA;&#x9ED8;&#x8BA4;&#x503C;&#x3002;
+Nullish coalescing &#x64CD;&#x4F5C;&#x7B26; ?? &#x53EF;&#x4EE5;&#x7528;&#x6765;&#x68C0;&#x67E5;&#x4E00;&#x4E2A;&#x503C;&#x662F;&#x5426;&#x4E3A; null &#x6216; undefined&#xFF0C;&#x5982;&#x679C;&#x662F;&#xFF0C;&#x5219;&#x8FD4;&#x56DE;&#x9ED8;&#x8BA4;&#x503C;&#xFF0C;&#x5982;&#x679C;&#x4E0D;&#x662F;&#xFF0C;&#x5219;&#x8FD4;&#x56DE;&#x8BE5;&#x503C;&#x3002;</li>
+</ol>
+<p>&#x4F7F;&#x7528;&#x65B9;&#x6CD5;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">let</span> variable1 = <span class="hljs-literal">null</span>;
+<span class="hljs-keyword">let</span> variable2 = <span class="hljs-literal">undefined</span>;
+<span class="hljs-keyword">let</span> variable3 = <span class="hljs-number">0</span>;
+<span class="hljs-keyword">let</span> variable4 = <span class="hljs-string">&apos;&apos;</span>;
+
+<span class="hljs-built_in">console</span>.log(variable1 ?? <span class="hljs-string">&apos;default value&apos;</span>); <span class="hljs-comment">// &#x8F93;&#x51FA; &apos;default value&apos;</span>
+<span class="hljs-built_in">console</span>.log(variable2 ?? <span class="hljs-string">&apos;default value&apos;</span>); <span class="hljs-comment">// &#x8F93;&#x51FA; &apos;default value&apos;</span>
+<span class="hljs-built_in">console</span>.log(variable3 ?? <span class="hljs-string">&apos;default value&apos;</span>); <span class="hljs-comment">// &#x8F93;&#x51FA; 0</span>
+<span class="hljs-built_in">console</span>.log(variable4 ?? <span class="hljs-string">&apos;default value&apos;</span>); <span class="hljs-comment">// &#x8F93;&#x51FA; &apos;&apos;</span>
+</code></pre>
+<p>&#x5728;&#x4E0A;&#x9762;&#x7684;&#x4F8B;&#x5B50;&#x4E2D;&#xFF0C;&#x53D8;&#x91CF; variable1 &#x548C; variable2 &#x7684;&#x503C;&#x4E3A; null &#x548C; undefined&#xFF0C;&#x6240;&#x4EE5;&#x4F7F;&#x7528; ?? &#x64CD;&#x4F5C;&#x7B26;&#x8FD4;&#x56DE;&#x4E86;&#x6307;&#x5B9A;&#x7684;&#x9ED8;&#x8BA4;&#x503C;&#x3002;&#x53D8;&#x91CF; variable3 &#x548C; variable4 &#x7684;&#x503C;&#x4E0D;&#x662F; null &#x6216; undefined&#xFF0C;&#x6240;&#x4EE5;&#x8FD4;&#x56DE;&#x4E86;&#x5B83;&#x4EEC;&#x7684;&#x539F;&#x59CB;&#x503C;&#x3002;</p>
+<ol>
+<li>Promise.allSettled() &#x65B9;&#x6CD5;&#xFF1A;&#x53EF;&#x4EE5;&#x63A5;&#x6536;&#x4E00;&#x7EC4; Promise&#xFF0C;&#x4E0D;&#x7BA1; Promise &#x662F;&#x5426;&#x88AB;&#x89E3;&#x6790;&#xFF0C;&#x90FD;&#x4F1A;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x72B6;&#x6001;&#x4E3A;&#x201C;&#x5DF2;&#x89E3;&#x6790;&#x201D;&#x7684; Promise &#x6570;&#x7EC4;&#x3002;
+Promise.allSettled() &#x65B9;&#x6CD5;&#x63A5;&#x53D7;&#x4E00;&#x4E2A; Promise &#x6570;&#x7EC4;&#xFF0C;&#x5B83;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x65B0;&#x7684; Promise &#x5BF9;&#x8C61;&#xFF0C;&#x8BE5;&#x5BF9;&#x8C61;&#x5C06;&#x5728;&#x6240;&#x6709; Promise &#x5B8C;&#x6210;&#x6216;&#x62D2;&#x7EDD;&#x540E;&#x89E3;&#x51B3;&#x3002;&#x4E0E; Promise.all() &#x4E0D;&#x540C;&#x7684;&#x662F;&#xFF0C;&#x5373;&#x4F7F;&#x5176;&#x4E2D;&#x4E00;&#x4E9B; Promise &#x88AB;&#x62D2;&#x7EDD;&#xFF0C;&#x8FD4;&#x56DE;&#x7684; Promise &#x4ECD;&#x5C06;&#x88AB;&#x89E3;&#x51B3;&#x3002;&#x8FD4;&#x56DE;&#x7684; Promise &#x5C06;&#x89E3;&#x51B3;&#x4E00;&#x4E2A;&#x5E26;&#x6709;&#x6240;&#x6709; Promise &#x7ED3;&#x679C;&#x7684;&#x6570;&#x7EC4;&#xFF0C;&#x6BCF;&#x4E2A; Promise &#x7ED3;&#x679C;&#x90FD;&#x662F;&#x4E00;&#x4E2A;&#x5E26;&#x6709;&#x4EE5;&#x4E0B;&#x5C5E;&#x6027;&#x7684;&#x5BF9;&#x8C61;&#xFF1A;</li>
+</ol>
+<p>status&#xFF1A;&#x8868;&#x793A; Promise &#x7684;&#x72B6;&#x6001;&#xFF0C;&#x53EF;&#x4EE5;&#x662F; &#x201C;fulfilled&#x201D; &#x6216; &#x201C;rejected&#x201D;&#x3002;
+value&#xFF08;&#x5982;&#x679C;&#x72B6;&#x6001;&#x4E3A; &#x201C;fulfilled&#x201D;&#xFF09;&#xFF1A;&#x8868;&#x793A;&#x89E3;&#x51B3;&#x7684;&#x503C;&#x3002;
+reason&#xFF08;&#x5982;&#x679C;&#x72B6;&#x6001;&#x4E3A; &#x201C;rejected&#x201D;&#xFF09;&#xFF1A;&#x8868;&#x793A;&#x62D2;&#x7EDD;&#x7684;&#x539F;&#x56E0;&#x3002;
+&#x4E0B;&#x9762;&#x662F; Promise.allSettled() &#x65B9;&#x6CD5;&#x7684;&#x4F7F;&#x7528;&#x65B9;&#x6CD5;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-built_in">Promise</span>.allSettled(promises)
+  .then(results =&gt; {
+    results.forEach(result =&gt; {
+      <span class="hljs-keyword">if</span> (result.status === <span class="hljs-string">&quot;fulfilled&quot;</span>) {
+        <span class="hljs-built_in">console</span>.log(<span class="hljs-string">`Promise resolved with value: <span class="hljs-subst">${result.value}</span>`</span>);
+      } <span class="hljs-keyword">else</span> {
+        <span class="hljs-built_in">console</span>.log(<span class="hljs-string">`Promise rejected with reason: <span class="hljs-subst">${result.reason}</span>`</span>);
+      }
+    });
+  })
+  .catch(error =&gt; <span class="hljs-built_in">console</span>.error(error));
+</code></pre>
+<p>&#x5176;&#x4E2D;&#xFF0C;promises &#x662F;&#x4E00;&#x4E2A; Promise &#x6570;&#x7EC4;&#xFF0C;results &#x662F;&#x4E00;&#x4E2A;&#x5E26;&#x6709;&#x6240;&#x6709; Promise &#x7ED3;&#x679C;&#x7684;&#x6570;&#x7EC4;&#x3002;&#x5728;&#x7ED3;&#x679C;&#x6570;&#x7EC4;&#x4E2D;&#xFF0C;&#x6BCF;&#x4E2A; Promise &#x7ED3;&#x679C;&#x53EF;&#x4EE5;&#x8BBF;&#x95EE; status&#x3001;value &#x6216; reason &#x5C5E;&#x6027;&#xFF0C;&#x4EE5;&#x6839;&#x636E; Promise &#x7684;&#x72B6;&#x6001;&#x786E;&#x5B9A;&#x7ED3;&#x679C;&#x3002;&#x5728; .then() &#x65B9;&#x6CD5;&#x4E2D;&#xFF0C;&#x60A8;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; forEach() &#x5FAA;&#x73AF;&#x6765;&#x904D;&#x5386;&#x6BCF;&#x4E2A; Promise &#x7ED3;&#x679C;&#x5E76;&#x6267;&#x884C;&#x76F8;&#x5E94;&#x7684;&#x64CD;&#x4F5C;&#x3002;</p>
+<p>&#x5982;&#x679C; Promise &#x6570;&#x7EC4;&#x4E2D;&#x4EFB;&#x4F55;&#x4E00;&#x4E2A; Promise &#x88AB;&#x62D2;&#x7EDD;&#xFF0C;&#x5219;&#x5728;&#x8FD4;&#x56DE;&#x7684; Promise &#x4E0A;&#x8C03;&#x7528;&#x7684; .catch() &#x65B9;&#x6CD5;&#x5C06;&#x6355;&#x83B7;&#x8BE5;&#x9519;&#x8BEF;&#x3002;</p>
+<ol>
+<li>String.prototype.replaceAll() &#x65B9;&#x6CD5;&#xFF1A;&#x7528;&#x4E8E;&#x66FF;&#x6362;&#x5B57;&#x7B26;&#x4E32;&#x4E2D;&#x6240;&#x6709;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#x3002;
+String.prototype.replaceAll() &#x65B9;&#x6CD5;&#x662F;&#x7528;&#x4E8E;&#x66FF;&#x6362;&#x5B57;&#x7B26;&#x4E32;&#x4E2D;&#x6240;&#x6709;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#x7684;&#x65B9;&#x6CD5;&#x3002;&#x8BE5;&#x65B9;&#x6CD5;&#x9700;&#x8981;&#x4F20;&#x5165;&#x4E24;&#x4E2A;&#x53C2;&#x6570;&#xFF1A;&#x8981;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#x548C;&#x7528;&#x6765;&#x66FF;&#x6362;&#x5339;&#x914D;&#x7684;&#x5B57;&#x7B26;&#x4E32;&#x3002;&#x5B83;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x65B0;&#x7684;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;&#x8BE5;&#x5B57;&#x7B26;&#x4E32;&#x662F;&#x7531;&#x539F;&#x5B57;&#x7B26;&#x4E32;&#x4E2D;&#x6240;&#x6709;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#x66FF;&#x6362;&#x6210;&#x6307;&#x5B9A;&#x5B57;&#x7B26;&#x4E32;&#x540E;&#x7684;&#x7ED3;&#x679C;&#x3002;</li>
+</ol>
+<p>&#x4F7F;&#x7528;&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> str = <span class="hljs-string">&apos;hello world!&apos;</span>;
+<span class="hljs-keyword">const</span> newStr = str.replaceAll(<span class="hljs-string">&apos;l&apos;</span>, <span class="hljs-string">&apos;x&apos;</span>);
+<span class="hljs-built_in">console</span>.log(newStr); <span class="hljs-comment">// &apos;hexxo worxd!&apos;</span>
+</code></pre>
+<p>&#x5728;&#x4E0A;&#x9762;&#x7684;&#x4F8B;&#x5B50;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8C03;&#x7528;&#x4E86; replaceAll() &#x65B9;&#x6CD5;&#x6765;&#x5C06; str &#x4E2D;&#x6240;&#x6709;&#x7684; l &#x5B57;&#x7B26;&#x66FF;&#x6362;&#x6210; x &#x5B57;&#x7B26;&#x3002;&#x6267;&#x884C;&#x7ED3;&#x679C;&#x4E3A; &apos;hexxo worxd!&apos;&#x3002;</p>
+<p>&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;&#x8BE5;&#x65B9;&#x6CD5;&#x662F;&#x5728; ES2021 &#x4E2D;&#x5F15;&#x5165;&#x7684;&#xFF0C;&#x56E0;&#x6B64;&#x5728;&#x4E00;&#x4E9B;&#x65E7;&#x7684;&#x6D4F;&#x89C8;&#x5668;&#x7248;&#x672C;&#x4E2D;&#x53EF;&#x80FD;&#x4E0D;&#x652F;&#x6301;&#xFF0C;&#x9700;&#x8981;&#x4F7F;&#x7528; polyfill &#x6216;&#x5176;&#x4ED6;&#x66FF;&#x4EE3;&#x65B9;&#x6848;&#x6765;&#x5B9E;&#x73B0;&#x3002;</p>
+<h2 id="es12-&#x65B0;&#x7279;&#x6027;&#xFF1A;">ES12 &#x65B0;&#x7279;&#x6027;&#xFF1A;</h2>
+<ol>
+<li>&#x53EF;&#x9009;&#x94FE;&#x64CD;&#x4F5C;&#x7B26; ?. &#x7684;&#x5347;&#x7EA7;&#xFF1A;&#x652F;&#x6301;&#x5BF9;&#x51FD;&#x6570;&#x7684;&#x8C03;&#x7528;&#x3001;&#x6570;&#x7EC4;&#x7684;&#x8BBF;&#x95EE;&#x548C;&#x5BF9;&#x503C;&#x7C7B;&#x578B;&#x7684;&#x5B58;&#x53D6;&#x3002;&#xFF08;&#x89C1;&#x4E0A;&#xFF09;</li>
+<li>Promise.any() &#x65B9;&#x6CD5;&#xFF1A;&#x5728;&#x4F20;&#x5165;&#x7684;&#x4E00;&#x7EC4; Promise &#x4E2D;&#x81F3;&#x5C11;&#x6709;&#x4E00;&#x4E2A;&#x89E3;&#x6790;&#xFF08;&#x6216;&#x62D2;&#x7EDD;&#xFF09;&#x65F6;&#x624D;&#x4F1A;&#x8FD4;&#x56DE; Promise &#x89E3;&#x6790;&#x7684;&#x65B9;&#x6CD5;&#x3002;
+Promise.any() &#x65B9;&#x6CD5;&#x63A5;&#x6536;&#x4E00;&#x4E2A; Promise &#x5BF9;&#x8C61;&#x6570;&#x7EC4;&#xFF0C;&#x8FD4;&#x56DE;&#x6570;&#x7EC4;&#x4E2D;&#x7B2C;&#x4E00;&#x4E2A;&#x6210;&#x529F;&#x7684; Promise &#x5BF9;&#x8C61;&#x7684;&#x503C;&#x3002;&#x5982;&#x679C;&#x6240;&#x6709; Promise &#x5BF9;&#x8C61;&#x90FD;&#x5931;&#x8D25;&#x4E86;&#xFF0C;&#x5219;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A; AggregateError &#x5BF9;&#x8C61;&#xFF0C;&#x5176;&#x4E2D;&#x5305;&#x542B;&#x6240;&#x6709; Promise &#x5BF9;&#x8C61;&#x7684; rejection &#x539F;&#x56E0;&#x3002;</li>
+</ol>
+<p>&#x4EE5;&#x4E0B;&#x662F; Promise.any() &#x65B9;&#x6CD5;&#x7684;&#x7528;&#x6CD5;&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> promise1 = <span class="hljs-built_in">Promise</span>.resolve(<span class="hljs-number">1</span>);
+<span class="hljs-keyword">const</span> promise2 = <span class="hljs-built_in">Promise</span>.resolve(<span class="hljs-number">2</span>);
+<span class="hljs-keyword">const</span> promise3 = <span class="hljs-built_in">Promise</span>.reject(<span class="hljs-string">&apos;Error 3&apos;</span>);
+
+<span class="hljs-built_in">Promise</span>.any([promise1, promise2, promise3])
+  .then(result =&gt; <span class="hljs-built_in">console</span>.log(result))
+  .catch(error =&gt; <span class="hljs-built_in">console</span>.log(error));
+
+<span class="hljs-comment">// Output:</span>
+<span class="hljs-comment">// 1</span>
+</code></pre>
+<p>&#x5728;&#x4E0A;&#x8FF0;&#x793A;&#x4F8B;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x521B;&#x5EFA;&#x4E86;&#x4E09;&#x4E2A; Promise &#x5BF9;&#x8C61;&#xFF0C;&#x5176;&#x4E2D; promise1 &#x548C; promise2 &#x6210;&#x529F;&#x5730;&#x89E3;&#x51B3;&#x5E76;&#x8FD4;&#x56DE;&#x5B83;&#x4EEC;&#x7684;&#x503C;&#xFF0C;&#x800C; promise3 &#x5931;&#x8D25;&#x5E76;&#x629B;&#x51FA;&#x4E00;&#x4E2A;&#x9519;&#x8BEF;&#x3002;&#x4F7F;&#x7528; Promise.any() &#x65B9;&#x6CD5;&#xFF0C;&#x6211;&#x4EEC;&#x4F20;&#x9012;&#x4E86;&#x4E00;&#x4E2A;&#x5305;&#x542B;&#x8FD9;&#x4E09;&#x4E2A; Promise &#x5BF9;&#x8C61;&#x7684;&#x6570;&#x7EC4;&#x3002;&#x7531;&#x4E8E; promise1 &#x548C; promise2 &#x90FD;&#x6210;&#x529F;&#x4E86;&#xFF0C;Promise.any() &#x65B9;&#x6CD5;&#x8FD4;&#x56DE;&#x7B2C;&#x4E00;&#x4E2A;&#x6210;&#x529F;&#x7684; Promise &#x5BF9;&#x8C61;&#x7684;&#x503C;&#xFF0C;&#x4E5F;&#x5C31;&#x662F; 1&#x3002;</p>
+<p>&#x5982;&#x679C;&#x6211;&#x4EEC;&#x5C06; promise3 &#x4ECE;&#x6570;&#x7EC4;&#x4E2D;&#x79FB;&#x9664;&#xFF0C;&#x5219; Promise.any() &#x65B9;&#x6CD5;&#x5C31;&#x4F1A;&#x629B;&#x51FA;&#x4E00;&#x4E2A; AggregateError &#x5BF9;&#x8C61;&#xFF0C;&#x5176;&#x4E2D;&#x5305;&#x542B; promise1 &#x548C; promise2 &#x7684; rejection &#x539F;&#x56E0;&#x3002;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> promise1 = <span class="hljs-built_in">Promise</span>.resolve(<span class="hljs-number">1</span>);
+<span class="hljs-keyword">const</span> promise2 = <span class="hljs-built_in">Promise</span>.resolve(<span class="hljs-number">2</span>);
+<span class="hljs-keyword">const</span> promise3 = <span class="hljs-built_in">Promise</span>.reject(<span class="hljs-string">&apos;Error 3&apos;</span>);
+
+<span class="hljs-built_in">Promise</span>.any([promise1, promise2])
+  .then(result =&gt; <span class="hljs-built_in">console</span>.log(result))
+  .catch(error =&gt; <span class="hljs-built_in">console</span>.log(error));
+
+<span class="hljs-comment">// Output:</span>
+<span class="hljs-comment">// AggregateError: All promises were rejected</span>
+<span class="hljs-comment">//    at &lt;anonymous&gt;</span>
+<span class="hljs-comment">//    at processTicksAndRejections (internal/process/task_queues.js:97:5)</span>
+</code></pre>
+<p>&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;Promise.any() &#x65B9;&#x6CD5;&#x662F;&#x5728; ES2021 &#x4E2D;&#x5F15;&#x5165;&#x7684;&#xFF0C;&#x56E0;&#x6B64;&#xFF0C;&#x5728;&#x4E00;&#x4E9B;&#x8F83;&#x65E7;&#x7684;&#x6D4F;&#x89C8;&#x5668;&#x6216; Node.js &#x7248;&#x672C;&#x4E2D;&#x53EF;&#x80FD;&#x65E0;&#x6CD5;&#x4F7F;&#x7528;&#x3002;</p>
+<ol>
+<li>WeakRef &#x548C; Finalizer API&#xFF1A;&#x53EF;&#x4EE5;&#x4F7F;&#x5F00;&#x53D1;&#x8005;&#x66F4;&#x597D;&#x5730;&#x63A7;&#x5236;&#x5185;&#x5B58;&#x7BA1;&#x7406;&#x3002;
+JavaScript&#x4E2D;&#x7684;WeakRef&#x548C;Finalizer API&#x662F;ES2021&#x7684;&#x65B0;&#x7279;&#x6027;&#xFF0C;&#x5B83;&#x4EEC;&#x65E8;&#x5728;&#x5E2E;&#x52A9;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x66F4;&#x8F7B;&#x677E;&#x5730;&#x7BA1;&#x7406;&#x5185;&#x5B58;&#x3002;</li>
+</ol>
+<p>WeakRef&#x5141;&#x8BB8;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x5BF9;&#x5BF9;&#x8C61;&#x7684;&#x5F31;&#x5F15;&#x7528;&#xFF0C;&#x8FD9;&#x610F;&#x5473;&#x7740;&#x5F53;&#x5BF9;&#x8C61;&#x4E0D;&#x518D;&#x88AB;&#x7A0B;&#x5E8F;&#x4E2D;&#x7684;&#x4EFB;&#x4F55;&#x5F3A;&#x5F15;&#x7528;&#x6240;&#x5F15;&#x7528;&#x65F6;&#xFF0C;&#x5B83;&#x5C06;&#x88AB;&#x6807;&#x8BB0;&#x4E3A;&#x53EF;&#x56DE;&#x6536;&#x3002;&#x5B83;&#x7684;&#x8BED;&#x6CD5;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> weakRef = <span class="hljs-keyword">new</span> WeakRef(object);
+</code></pre>
+<p>&#x5176;&#x4E2D;&#xFF0C;object&#x662F;&#x8981;&#x521B;&#x5EFA;&#x5F31;&#x5F15;&#x7528;&#x7684;&#x5BF9;&#x8C61;&#x3002;&#x5F53;&#x7A0B;&#x5E8F;&#x4E2D;&#x4E0D;&#x518D;&#x6709;&#x4EFB;&#x4F55;&#x5F3A;&#x5F15;&#x7528;&#x65F6;&#xFF0C;&#x6211;&#x4EEC;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x8C03;&#x7528;weakRef.deref()&#x65B9;&#x6CD5;&#x6765;&#x83B7;&#x53D6;&#x5F31;&#x5F15;&#x7528;&#x6307;&#x5411;&#x7684;&#x5BF9;&#x8C61;&#x3002;&#x5982;&#x679C;&#x5BF9;&#x8C61;&#x5DF2;&#x7ECF;&#x88AB;&#x56DE;&#x6536;&#xFF0C;deref()&#x65B9;&#x6CD5;&#x5C06;&#x8FD4;&#x56DE;undefined&#x3002;</p>
+<p>Finalizer API &#x5141;&#x8BB8;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x5728;&#x5185;&#x5B58;&#x56DE;&#x6536;&#x4E4B;&#x524D;&#x6267;&#x884C;&#x4E00;&#x4E9B;&#x64CD;&#x4F5C;&#xFF0C;&#x6BD4;&#x5982;&#x6E05;&#x7406;&#x8D44;&#x6E90;&#x6216;&#x65E5;&#x5FD7;&#x3002;&#x5B83;&#x7684;&#x8BED;&#x6CD5;&#x5982;&#x4E0B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">new</span> FinalizationRegistry(callback);
+</code></pre>
+<p>&#x5176;&#x4E2D;&#xFF0C;callback&#x662F;&#x5728;&#x5BF9;&#x8C61;&#x88AB;&#x56DE;&#x6536;&#x65F6;&#x8C03;&#x7528;&#x7684;&#x56DE;&#x8C03;&#x51FD;&#x6570;&#x3002;&#x5F53;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;FinalizationRegistry&#x5BF9;&#x8C61;&#x65F6;&#xFF0C;&#x5B83;&#x4F1A;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x6CE8;&#x518C;&#x5BF9;&#x8C61;&#x7684;&#x65B9;&#x6CD5;&#xFF1A;</p>
+<p>registry.register(object, data, [holdTime]);</p>
+<p>&#x5176;&#x4E2D;&#xFF0C;object&#x662F;&#x8981;&#x6CE8;&#x518C;&#x7684;&#x5BF9;&#x8C61;&#xFF0C;data&#x662F;&#x4E00;&#x4E2A;&#x4EFB;&#x610F;&#x7684;&#x989D;&#x5916;&#x6570;&#x636E;&#xFF0C;holdTime&#x662F;&#x5BF9;&#x8C61;&#x5728;&#x6CA1;&#x6709;&#x4EFB;&#x4F55;&#x5F3A;&#x5F15;&#x7528;&#x65F6;&#x4FDD;&#x7559;&#x7684;&#x65F6;&#x95F4;&#xFF0C;&#x4EE5;&#x6BEB;&#x79D2;&#x4E3A;&#x5355;&#x4F4D;&#x3002;&#x5F53;&#x5BF9;&#x8C61;&#x88AB;&#x56DE;&#x6536;&#x65F6;&#xFF0C;callback&#x51FD;&#x6570;&#x5C06;&#x88AB;&#x8C03;&#x7528;&#x5E76;&#x4F20;&#x5165;&#x6CE8;&#x518C;&#x65F6;&#x63D0;&#x4F9B;&#x7684;data&#x53C2;&#x6570;&#x3002;</p>
+<p>&#x4F7F;&#x7528;WeakRef&#x548C;Finalizer API&#x53EF;&#x4EE5;&#x5E2E;&#x52A9;&#x5F00;&#x53D1;&#x4EBA;&#x5458;&#x66F4;&#x597D;&#x5730;&#x7BA1;&#x7406;&#x5185;&#x5B58;&#x5E76;&#x6E05;&#x7406;&#x8D44;&#x6E90;&#x3002;&#x4F46;&#x662F;&#xFF0C;&#x7531;&#x4E8E;&#x8FD9;&#x4E9B;API&#x662F;&#x65B0;&#x7684;&#xFF0C;&#x6709;&#x4E9B;&#x6D4F;&#x89C8;&#x5668;&#x53EF;&#x80FD;&#x4E0D;&#x652F;&#x6301;&#x5B83;&#x4EEC;&#x3002;&#x5728;&#x4F7F;&#x7528;&#x4E4B;&#x524D;&#xFF0C;&#x8BF7;&#x786E;&#x4FDD;&#x60A8;&#x7684;&#x76EE;&#x6807;&#x5E73;&#x53F0;&#x652F;&#x6301;&#x8FD9;&#x4E9B;API&#x3002;</p>
+<ol>
+<li>&#x6570;&#x5B57;&#x5206;&#x9694;&#x7B26;&#xFF1A;&#x5728;&#x6570;&#x5B57;&#x4E2D;&#x4F7F;&#x7528;&#x4E0B;&#x5212;&#x7EBF;&#x4F5C;&#x4E3A;&#x5206;&#x9694;&#x7B26;&#xFF0C;&#x66F4;&#x5BB9;&#x6613;&#x9605;&#x8BFB;&#x548C;&#x7406;&#x89E3;&#x6570;&#x5B57;&#x3002;
+JS&#x6570;&#x5B57;&#x5206;&#x9694;&#x7B26;&#x662F;&#x4E00;&#x4E2A;&#x65B0;&#x7684;&#x7279;&#x6027;&#xFF0C;&#x5B83;&#x53EF;&#x4EE5;&#x5C06;&#x6570;&#x5B57;&#x7528;&#x4E0B;&#x5212;&#x7EBF;&#x6216;&#x7A7A;&#x683C;&#x5206;&#x9694;&#x6210;&#x66F4;&#x6613;&#x8BFB;&#x7684;&#x5F62;&#x5F0F;&#xFF0C;&#x800C;&#x4E0D;&#x4F1A;&#x5F71;&#x54CD;&#x6570;&#x5B57;&#x7684;&#x503C;&#x3002;&#x4F8B;&#x5982;&#xFF1A;</li>
+</ol>
+<pre><code class="lang-js"><span class="hljs-keyword">let</span> million = <span class="hljs-number">1</span>_000_000;
+<span class="hljs-keyword">let</span> pi = <span class="hljs-number">3.14159</span>_26535;
+<span class="hljs-keyword">let</span> binary = <span class="hljs-number">0b1010</span>_0001_1000_0101;
+</code></pre>
+<p>&#x8FD9;&#x91CC;&#xFF0C;&#x6570;&#x5B57;1,000,000&#x88AB;&#x5199;&#x4E3A;1_000_000&#xFF0C;&#x6570;&#x5B57;3.1415926535&#x88AB;&#x5199;&#x4E3A;3.14159_26535&#xFF0C;&#x6570;&#x5B57;&#x4E8C;&#x8FDB;&#x5236;1010000110000101&#x88AB;&#x5199;&#x4E3A;0b1010_0001_1000_0101&#x3002;</p>
+<p>&#x6CE8;&#x610F;&#xFF0C;&#x6570;&#x5B57;&#x4E2D;&#x7684;&#x4E0B;&#x5212;&#x7EBF;&#x4E0D;&#x80FD;&#x653E;&#x5728;&#x6570;&#x5B57;&#x7684;&#x5F00;&#x5934;&#x6216;&#x7ED3;&#x5C3E;&#xFF0C;&#x4E5F;&#x4E0D;&#x80FD;&#x653E;&#x5728;&#x5C0F;&#x6570;&#x70B9;&#x524D;&#x540E;&#xFF0C;&#x4E5F;&#x4E0D;&#x80FD;&#x5728;&#x79D1;&#x5B66;&#x8BA1;&#x6570;&#x6CD5;&#x4E2D;&#x7684;e&#x6216;E&#x7684;&#x524D;&#x540E;&#x3002;&#x6B64;&#x5916;&#xFF0C;&#x5728;&#x65E7;&#x7248;&#x672C;&#x7684;&#x6D4F;&#x89C8;&#x5668;&#x4E2D;&#xFF0C;&#x6570;&#x5B57;&#x5206;&#x9694;&#x7B26;&#x53EF;&#x80FD;&#x4E0D;&#x88AB;&#x652F;&#x6301;&#xFF0C;&#x9700;&#x8981;&#x4F7F;&#x7528;polyfill&#x6765;&#x5B9E;&#x73B0;&#x3002;</p>
+<ol>
+<li>String.prototype.matchAll() &#x65B9;&#x6CD5;&#xFF1A;&#x7528;&#x4E8E;&#x67E5;&#x627E;&#x6240;&#x6709;&#x5339;&#x914D;&#x4E00;&#x4E2A;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x7684;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x8FED;&#x4EE3;&#x5668;&#x3002;
+JavaScript&#x4E2D;&#x7684;String.prototype.matchAll()&#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x5728;&#x5B57;&#x7B26;&#x4E32;&#x4E2D;&#x68C0;&#x7D22;&#x6240;&#x6709;&#x5339;&#x914D;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x6A21;&#x5F0F;&#x7684;&#x7ED3;&#x679C;&#xFF0C;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x8FED;&#x4EE3;&#x5668;&#x5BF9;&#x8C61;&#xFF0C;&#x53EF;&#x4EE5;&#x901A;&#x8FC7;&#x8BE5;&#x5BF9;&#x8C61;&#x4F9D;&#x6B21;&#x8BBF;&#x95EE;&#x6BCF;&#x4E2A;&#x5339;&#x914D;&#x9879;&#x7684;&#x8BE6;&#x7EC6;&#x4FE1;&#x606F;&#x3002;</li>
+</ol>
+<p>&#x8BE5;&#x65B9;&#x6CD5;&#x63A5;&#x6536;&#x4E00;&#x4E2A;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x4F5C;&#x4E3A;&#x53C2;&#x6570;&#xFF0C;&#x5E76;&#x8FD4;&#x56DE;&#x4E00;&#x4E2A;&#x8FED;&#x4EE3;&#x5668;&#x5BF9;&#x8C61;&#x3002;&#x6BCF;&#x4E2A;&#x5339;&#x914D;&#x9879;&#x90FD;&#x662F;&#x4E00;&#x4E2A;&#x6570;&#x7EC4;&#xFF0C;&#x5305;&#x542B;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#x53CA;&#x5176;&#x76F8;&#x5173;&#x4FE1;&#x606F;&#xFF0C;&#x4F8B;&#x5982;&#x5339;&#x914D;&#x7684;&#x4F4D;&#x7F6E;&#x3001;&#x6355;&#x83B7;&#x7EC4;&#x7B49;&#x3002;</p>
+<p>&#x4E0B;&#x9762;&#x662F;&#x4E00;&#x4E2A;&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> str = <span class="hljs-string">&quot;Hello world, hello JavaScript!&quot;</span>;
+<span class="hljs-keyword">const</span> regex = <span class="hljs-regexp">/(hello) (\w+)/gi</span>;
+
+<span class="hljs-keyword">const</span> matches = str.matchAll(regex);
+
+<span class="hljs-keyword">for</span> (<span class="hljs-keyword">const</span> match <span class="hljs-keyword">of</span> matches) {
+  <span class="hljs-built_in">console</span>.log(match);
+}
+</code></pre>
+<p>&#x8F93;&#x51FA;&#xFF1A;</p>
+<pre><code class="lang-js">[<span class="hljs-string">&quot;hello world&quot;</span>, <span class="hljs-string">&quot;hello&quot;</span>, <span class="hljs-string">&quot;world&quot;</span>, index: <span class="hljs-number">0</span>, input: <span class="hljs-string">&quot;Hello world, hello JavaScript!&quot;</span>, groups: <span class="hljs-literal">undefined</span>]
+[<span class="hljs-string">&quot;hello JavaScript&quot;</span>, <span class="hljs-string">&quot;hello&quot;</span>, <span class="hljs-string">&quot;JavaScript&quot;</span>, index: <span class="hljs-number">13</span>, input: <span class="hljs-string">&quot;Hello world, hello JavaScript!&quot;</span>, groups: <span class="hljs-literal">undefined</span>]
+</code></pre>
+<p>&#x53EF;&#x4EE5;&#x770B;&#x5230;&#xFF0C;&#x8FED;&#x4EE3;&#x5668;&#x8FD4;&#x56DE;&#x4E86;&#x4E24;&#x4E2A;&#x5339;&#x914D;&#x9879;&#xFF0C;&#x6BCF;&#x4E2A;&#x5339;&#x914D;&#x9879;&#x90FD;&#x662F;&#x4E00;&#x4E2A;&#x6570;&#x7EC4;&#xFF0C;&#x7B2C;&#x4E00;&#x4E2A;&#x5143;&#x7D20;&#x662F;&#x5339;&#x914D;&#x7684;&#x5B50;&#x5B57;&#x7B26;&#x4E32;&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x7684;&#x5143;&#x7D20;&#x662F;&#x6355;&#x83B7;&#x7EC4;&#x7684;&#x503C;&#xFF0C;&#x6700;&#x540E;&#x662F;&#x4E00;&#x4E9B;&#x9644;&#x52A0;&#x4FE1;&#x606F;&#x3002;&#x5728;&#x8FD9;&#x4E2A;&#x4F8B;&#x5B50;&#x4E2D;&#xFF0C;&#x6B63;&#x5219;&#x8868;&#x8FBE;&#x5F0F;&#x5339;&#x914D;&#x4E86;&#x4E24;&#x6B21;&#xFF0C;&#x5206;&#x522B;&#x662F;&quot;hello world&quot;&#x548C;&quot;hello JavaScript&quot;&#x3002;</p>
+<p>&#x9700;&#x8981;&#x6CE8;&#x610F;&#x7684;&#x662F;&#xFF0C;String.prototype.matchAll()&#x65B9;&#x6CD5;&#x662F;ES2018&#x65B0;&#x589E;&#x7684;&#x65B9;&#x6CD5;&#xFF0C;&#x9700;&#x8981;&#x5728;&#x652F;&#x6301;&#x8BE5;&#x65B9;&#x6CD5;&#x7684;&#x6D4F;&#x89C8;&#x5668;&#x6216;Node.js&#x7248;&#x672C;&#x4E2D;&#x4F7F;&#x7528;&#x3002;&#x5982;&#x679C;&#x9700;&#x8981;&#x652F;&#x6301;&#x4F4E;&#x7248;&#x672C;&#x7684;&#x73AF;&#x5883;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;RegExp.prototype.exec()&#x65B9;&#x6CD5;&#x4EE5;&#x53CA;&#x5FAA;&#x73AF;&#x6765;&#x5B9E;&#x73B0;&#x7C7B;&#x4F3C;&#x7684;&#x529F;&#x80FD;&#x3002;</p>
+<h2 id="es13-&#x65B0;&#x7279;&#x6027;&#xFF1A;">ES13 &#x65B0;&#x7279;&#x6027;&#xFF1A;</h2>
+<ol>
+<li>BigInt&#xFF1A;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x4EFB;&#x610F;&#x7CBE;&#x5EA6;&#x6574;&#x6570;&#x3002;&#xFF08;ES11&#x5C31;&#x51FA;&#x4E86;&#xFF0C;&#x653E;&#x9519;&#x4F4D;&#x7F6E;&#x4E86;&#xFF0C;&#x62B1;&#x6B49;&#xFF09;
+BigInt &#x662F; JavaScript &#x4E2D;&#x65B0;&#x589E;&#x7684;&#x6570;&#x636E;&#x7C7B;&#x578B;&#xFF0C;&#x7528;&#x4E8E;&#x8868;&#x793A;&#x4EFB;&#x610F;&#x7CBE;&#x5EA6;&#x7684;&#x6574;&#x6570;&#x3002;&#x5728;&#x65E7;&#x7248; JavaScript &#x4E2D;&#xFF0C;&#x6570;&#x5B57;&#x7C7B;&#x578B;&#x7684;&#x6700;&#x5927;&#x503C;&#x4E3A; 2^53 - 1&#xFF0C;&#x8D85;&#x51FA;&#x8FD9;&#x4E2A;&#x8303;&#x56F4;&#x7684;&#x6574;&#x6570;&#x4F1A;&#x51FA;&#x73B0;&#x7CBE;&#x5EA6;&#x95EE;&#x9898;&#x3002;BigInt &#x53EF;&#x4EE5;&#x89E3;&#x51B3;&#x8FD9;&#x4E2A;&#x95EE;&#x9898;&#xFF0C;&#x53EF;&#x4EE5;&#x8868;&#x793A;&#x4EFB;&#x610F;&#x5927;&#x7684;&#x6574;&#x6570;&#x3002;&#x4EE5;&#x4E0B;&#x662F; JS BigInt &#x7684;&#x4F7F;&#x7528;&#x65B9;&#x6CD5;&#xFF1A;</li>
+</ol>
+<p>&#x5728;&#x6570;&#x5B57;&#x540E;&#x9762;&#x52A0; n &#x8868;&#x793A;&#x4E00;&#x4E2A; BigInt&#xFF0C;&#x4F8B;&#x5982; 1234567890n&#x3002;
+&#x4F7F;&#x7528; BigInt() &#x51FD;&#x6570;&#x5C06;&#x4E00;&#x4E2A;&#x6570;&#x5B57;&#x8F6C;&#x6362;&#x6210; BigInt &#x7C7B;&#x578B;&#xFF0C;&#x4F8B;&#x5982; BigInt(123456)&#x3002;
+BigInt &#x53EF;&#x4EE5;&#x8FDB;&#x884C;&#x5E38;&#x89C1;&#x7684;&#x6570;&#x5B66;&#x64CD;&#x4F5C;&#xFF0C;&#x4F8B;&#x5982; +, -, *, /&#xFF0C;% &#x7B49;&#x3002;
+&#x6CE8;&#x610F;&#xFF0C;&#x5728;&#x4F7F;&#x7528; BigInt &#x8FDB;&#x884C;&#x6570;&#x5B66;&#x64CD;&#x4F5C;&#x65F6;&#xFF0C;&#x9700;&#x8981;&#x4F7F;&#x7528; BigInt &#x7C7B;&#x578B;&#x7684;&#x53D8;&#x91CF;&#x6216;&#x5B57;&#x9762;&#x91CF;&#xFF0C;&#x4E0D;&#x80FD;&#x548C;&#x6570;&#x5B57;&#x7C7B;&#x578B;&#x6DF7;&#x5408;&#x8BA1;&#x7B97;&#x3002;
+&#x4E0B;&#x9762;&#x662F;&#x4E00;&#x4E2A;&#x7B80;&#x5355;&#x7684;&#x793A;&#x4F8B;&#xFF0C;&#x5C55;&#x793A;&#x4E86;&#x5982;&#x4F55;&#x4F7F;&#x7528; BigInt&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-comment">// &#x521B;&#x5EFA; BigInt &#x53D8;&#x91CF;</span>
+<span class="hljs-keyword">const</span> a = <span class="hljs-number">12345678901234567890</span>n;
+<span class="hljs-keyword">const</span> b = BigInt(<span class="hljs-number">9876543210</span>);
+
+<span class="hljs-comment">// &#x8FDB;&#x884C;&#x6570;&#x5B66;&#x64CD;&#x4F5C;</span>
+<span class="hljs-keyword">const</span> c = a + b;
+<span class="hljs-keyword">const</span> d = a - b;
+<span class="hljs-keyword">const</span> e = a * b;
+<span class="hljs-keyword">const</span> f = a / b;
+<span class="hljs-keyword">const</span> g = a % b;
+
+<span class="hljs-comment">// &#x8F93;&#x51FA;&#x7ED3;&#x679C;</span>
+<span class="hljs-built_in">console</span>.log(c); <span class="hljs-comment">// 12345678911111111100n</span>
+<span class="hljs-built_in">console</span>.log(d); <span class="hljs-comment">// 12345678901224791380n</span>
+<span class="hljs-built_in">console</span>.log(e); <span class="hljs-comment">// 121932631137021824023361955n</span>
+<span class="hljs-built_in">console</span>.log(f); <span class="hljs-comment">// 1249999999n</span>
+<span class="hljs-built_in">console</span>.log(g); <span class="hljs-comment">// 1234567880n</span>
+</code></pre>
+<p>&#x6CE8;&#x610F;&#xFF0C;&#x65E7;&#x7248;&#x6D4F;&#x89C8;&#x5668;&#x53EF;&#x80FD;&#x4E0D;&#x652F;&#x6301; BigInt &#x6570;&#x636E;&#x7C7B;&#x578B;&#x3002;&#x5728;&#x8FD9;&#x79CD;&#x60C5;&#x51B5;&#x4E0B;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528;&#x7B2C;&#x4E09;&#x65B9;&#x5E93;&#xFF0C;&#x4F8B;&#x5982; bigint-polyfill&#x3002;</p>
+<ol>
+<li>Nullish coalescing &#x64CD;&#x4F5C;&#x7B26; ?? &#x7684;&#x5347;&#x7EA7;&#xFF1A;&#x53EF;&#x4EE5;&#x652F;&#x6301;&#x66F4;&#x591A;&#x7684;&#x903B;&#x8F91;&#x8FD0;&#x7B97;&#x7B26;&#x3002;(&#x89C1;&#x4E0A;)</li>
+<li>Optional catch binding&#xFF1A;&#x5728; catch &#x5B50;&#x53E5;&#x4E2D;&#x58F0;&#x660E;&#x7684;&#x53D8;&#x91CF;&#x4E0D;&#x518D;&#x662F;&#x5F3A;&#x5236;&#x6027;&#x7684;&#xFF0C;&#x5982;&#x679C;&#x53D8;&#x91CF;&#x540D;&#x7701;&#x7565;&#xFF0C;&#x5219;&#x4E0D;&#x4F1A;&#x521B;&#x5EFA;&#x7ED1;&#x5B9A;&#x3002;
+ES2019 &#x5F15;&#x5165;&#x4E86;&#x53EF;&#x9009;&#x7684; catch &#x7ED1;&#x5B9A;&#x8BED;&#x6CD5;&#xFF0C;&#x53EF;&#x4EE5;&#x66F4;&#x65B9;&#x4FBF;&#x5730;&#x8BBF;&#x95EE; catch &#x5757;&#x4E2D;&#x7684;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#x3002;&#x5728;&#x4EE5;&#x524D;&#x7684;&#x7248;&#x672C;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x5728; catch &#x5757;&#x4E2D;&#x624B;&#x52A8;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x53D8;&#x91CF;&#x6765;&#x5B58;&#x50A8;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#x3002;</li>
+</ol>
+<p>Optional catch binding &#x53EF;&#x4EE5;&#x7528;&#x4E8E;&#x4EE5;&#x4E0B;&#x60C5;&#x51B5;&#xFF1A;</p>
+<p>&#x5982;&#x679C; catch &#x5757;&#x4E2D;&#x4E0D;&#x9700;&#x8981;&#x8BBF;&#x95EE;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#xFF0C;&#x53EF;&#x4EE5;&#x7701;&#x7565;&#x53C2;&#x6570;&#x3002;
+&#x5982;&#x679C;&#x9700;&#x8981;&#x8BBF;&#x95EE;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; catch (error) &#x6216; catch (e) &#x6765;&#x8BBF;&#x95EE;&#x9519;&#x8BEF;&#x4FE1;&#x606F;&#x3002;
+&#x4E0B;&#x9762;&#x662F;&#x4E00;&#x4E9B;&#x4F7F;&#x7528; Optional catch binding &#x7684;&#x4F8B;&#x5B50;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">try</span> {
+  <span class="hljs-comment">// some code</span>
+} <span class="hljs-keyword">catch</span> {
+  <span class="hljs-comment">// handle error</span>
+}
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-comment">// some code</span>
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-comment">// handle error</span>
+}
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-comment">// some code</span>
+} <span class="hljs-keyword">catch</span> (e) {
+  <span class="hljs-comment">// handle error</span>
+}
+</code></pre>
+<p>&#x4F7F;&#x7528; Optional catch binding &#x4E0D;&#x4EC5;&#x53EF;&#x4EE5;&#x7B80;&#x5316;&#x4EE3;&#x7801;&#xFF0C;&#x800C;&#x4E14;&#x53EF;&#x4EE5;&#x4F7F;&#x4EE3;&#x7801;&#x66F4;&#x6E05;&#x6670;&#x6613;&#x61C2;&#x3002;</p>
+<ol>
+<li>Array.prototype.flat() &#x548C; Array.prototype.flatMap() &#x65B9;&#x6CD5;&#xFF1A;&#x7528;&#x4E8E;&#x5904;&#x7406;&#x591A;&#x7EF4;&#x6570;&#x7EC4;&#x548C;&#x6620;&#x5C04;&#x64CD;&#x4F5C;&#x3002;
+Array.prototype.flat():</li>
+</ol>
+<p>&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x628A;&#x4E00;&#x4E2A;&#x5D4C;&#x5957;&#x7684;&#x6570;&#x7EC4;&#x201C;&#x62CD;&#x5E73;&#x201D;&#xFF0C;&#x53D8;&#x6210;&#x4E00;&#x4E2A;&#x4E00;&#x7EF4;&#x6570;&#x7EC4;&#x3002;&#x5B83;&#x7684;&#x53C2;&#x6570;&#x662F;&#x4E00;&#x4E2A;&#x6574;&#x6570;&#xFF0C;&#x8868;&#x793A;&#x8981;&#x62CD;&#x5E73;&#x7684;&#x5C42;&#x6570;&#xFF0C;&#x9ED8;&#x8BA4;&#x4E3A;1&#x3002;&#x5982;&#x679C;&#x5C42;&#x6570;&#x4E3A;Infinity&#xFF0C;&#x5219;&#x4F1A;&#x5BF9;&#x6240;&#x6709;&#x5D4C;&#x5957;&#x8FDB;&#x884C;&#x62CD;&#x5E73;&#x3002;</p>
+<p>&#x4F8B;&#x5982;&#xFF0C;&#x6709;&#x4E00;&#x4E2A;&#x4E09;&#x5C42;&#x5D4C;&#x5957;&#x7684;&#x6570;&#x7EC4;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> arr = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, [<span class="hljs-number">3</span>, <span class="hljs-number">4</span>, [<span class="hljs-number">5</span>, <span class="hljs-number">6</span>, [<span class="hljs-number">7</span>, <span class="hljs-number">8</span>]]]];
+</code></pre>
+<p>&#x4F7F;&#x7528; flat() &#x65B9;&#x6CD5;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> newArr = arr.flat(<span class="hljs-number">3</span>);
+<span class="hljs-built_in">console</span>.log(newArr); <span class="hljs-comment">// [1, 2, 3, 4, 5, 6, 7, 8]</span>
+</code></pre>
+<p>Array.prototype.flatMap():</p>
+<p>&#x8FD9;&#x4E2A;&#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x5BF9;&#x6570;&#x7EC4;&#x7684;&#x6BCF;&#x4E2A;&#x5143;&#x7D20;&#x6267;&#x884C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#xFF0C;&#x7136;&#x540E;&#x628A;&#x6267;&#x884C;&#x7ED3;&#x679C;&#x201C;&#x62CD;&#x5E73;&#x201D;&#x6210;&#x4E00;&#x4E2A;&#x65B0;&#x6570;&#x7EC4;&#x3002;&#x5B83;&#x7684;&#x53C2;&#x6570;&#x662F;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#xFF0C;&#x8BE5;&#x51FD;&#x6570;&#x63A5;&#x53D7;&#x4E09;&#x4E2A;&#x53C2;&#x6570;&#xFF1A;&#x5F53;&#x524D;&#x5143;&#x7D20;&#x3001;&#x5143;&#x7D20;&#x7D22;&#x5F15;&#x3001;&#x539F;&#x6570;&#x7EC4;&#x3002;</p>
+<p>&#x4F8B;&#x5982;&#xFF0C;&#x6709;&#x4E00;&#x4E2A;&#x6570;&#x7EC4;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> arr = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>];
+</code></pre>
+<p>&#x4F7F;&#x7528; flatMap() &#x65B9;&#x6CD5;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> newArr = arr.flatMap(x =&gt; [x * <span class="hljs-number">2</span>]);
+<span class="hljs-built_in">console</span>.log(newArr); <span class="hljs-comment">// [2, 4, 6]</span>
+</code></pre>
+<p>&#x4E0A;&#x8FF0;&#x4F8B;&#x5B50;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x628A;&#x6BCF;&#x4E2A;&#x5143;&#x7D20;&#x4E58;&#x4EE5;2&#xFF0C;&#x7136;&#x540E;&#x628A;&#x6267;&#x884C;&#x7ED3;&#x679C;&#x201C;&#x62CD;&#x5E73;&#x201D;&#x6210;&#x4E00;&#x4E2A;&#x65B0;&#x6570;&#x7EC4;&#x3002;&#x7ED3;&#x679C;&#x4E3A;[2, 4, 6]&#x3002;&#x6CE8;&#x610F;&#xFF0C;&#x5982;&#x679C;&#x51FD;&#x6570;&#x8FD4;&#x56DE;&#x7684;&#x662F;&#x4E00;&#x4E2A;&#x6570;&#x7EC4;&#xFF0C;flatMap() &#x65B9;&#x6CD5;&#x4F1A;&#x201C;&#x62CD;&#x5E73;&#x201D;&#x8FD9;&#x4E2A;&#x6570;&#x7EC4;&#x3002;&#x4F8B;&#x5982;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> arr = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>];
+<span class="hljs-keyword">const</span> newArr = arr.flatMap(x =&gt; [[x * <span class="hljs-number">2</span>]]);
+<span class="hljs-built_in">console</span>.log(newArr); <span class="hljs-comment">// [[2], [4], [6]]</span>
+</code></pre>
+<ol>
+<li>Object.fromEntries() &#x65B9;&#x6CD5;&#xFF1A;&#x53EF;&#x4EE5;&#x5C06;&#x952E;&#x503C;&#x5BF9;&#x6570;&#x7EC4;&#x8F6C;&#x6362;&#x6210;&#x5BF9;&#x8C61;&#x3002;
+JavaScript&#x7684;Object.fromEntries()&#x65B9;&#x6CD5;&#x53EF;&#x4EE5;&#x5C06;&#x7531;&#x952E;&#x503C;&#x5BF9;&#x6570;&#x7EC4;&#x7EC4;&#x6210;&#x7684;&#x6570;&#x7EC4;&#x8F6C;&#x6362;&#x4E3A;&#x5BF9;&#x8C61;&#x3002;</li>
+</ol>
+<p>&#x8BED;&#x6CD5;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-built_in">Object</span>.fromEntries(iterable)
+</code></pre>
+<p>&#x53C2;&#x6570;&#xFF1A;</p>
+<p>iterable&#xFF1A;&#x4E00;&#x4E2A;&#x53EF;&#x8FED;&#x4EE3;&#x5BF9;&#x8C61;&#xFF0C;&#x6BCF;&#x4E2A;&#x6210;&#x5458;&#x90FD;&#x662F;&#x4E00;&#x4E2A;&#x952E;&#x503C;&#x5BF9;&#x6570;&#x7EC4;&#x3002;
+&#x8FD4;&#x56DE;&#x503C;&#xFF1A;</p>
+<p>&#x4E00;&#x4E2A;&#x65B0;&#x7684;&#x5BF9;&#x8C61;&#xFF0C;&#x5176;&#x81EA;&#x8EAB;&#x5C5E;&#x6027;&#x5177;&#x6709;&#x4ECE;iterable&#x4E2D;&#x7684;&#x952E;&#x503C;&#x5BF9;&#x6240;&#x6784;&#x6210;&#x7684;&#x3002;
+&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code class="lang-js"><span class="hljs-keyword">const</span> entries = [[<span class="hljs-string">&apos;a&apos;</span>, <span class="hljs-number">1</span>], [<span class="hljs-string">&apos;b&apos;</span>, <span class="hljs-number">2</span>], [<span class="hljs-string">&apos;c&apos;</span>, <span class="hljs-number">3</span>]];
+<span class="hljs-keyword">const</span> obj = <span class="hljs-built_in">Object</span>.fromEntries(entries);
+<span class="hljs-built_in">console</span>.log(obj); <span class="hljs-comment">// { a: 1, b: 2, c: 3 }</span>
+</code></pre>
+<p>&#x5728;&#x8FD9;&#x4E2A;&#x4F8B;&#x5B50;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x5C06;&#x7531;&#x952E;&#x503C;&#x5BF9;&#x6570;&#x7EC4;&#x7EC4;&#x6210;&#x7684;&#x6570;&#x7EC4;entries&#x8F6C;&#x6362;&#x4E3A;&#x5BF9;&#x8C61;obj&#x3002;&#x73B0;&#x5728;&#xFF0C;obj&#x4E2D;&#x7684;&#x5C5E;&#x6027;&#x5C31;&#x662F;&#x952E;&#x503C;&#x5BF9;&#x6570;&#x7EC4;&#x4E2D;&#x7684;&#x952E;&#x548C;&#x503C;&#x3002;</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="ES9和ES10.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page: ES9和ES10新特性">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"ES11和ES12和ES13新特性","level":"3.3.8","depth":2,"next":{"title":"Java基础","level":"4.1","depth":1,"ref":"","articles":[]},"previous":{"title":"ES9和ES10新特性","level":"3.3.7","depth":2,"path":"前端笔记/JavaScript基础学习/ES9和ES10.md","ref":"前端笔记/JavaScript基础学习/ES9和ES10.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"前端笔记/JavaScript基础学习/ES11和ES12和ES13新特性.md","mtime":"2024-08-04T03:22:15.296Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-08-04T05:32:37.792Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

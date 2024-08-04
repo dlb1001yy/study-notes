@@ -28,9 +28,10 @@
 - [前端JavaScript实现下载文件的功能](/前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.md)
 - [JavaScript问题记录](/前端笔记/JavaScript基础学习/JavaScript问题记录.md)
 - [xhr使用的简单总结](/前端笔记/JavaScript基础学习/xhr使用的简单总结.md)
-- [ES的简介与ES6](/前端笔记/JavaScript基础学习/ES的简介与ES6.md)
-- [ES7和ES8.md](/前端笔记/JavaScript基础学习/ES7和ES8.md)
-- [ES9和ES10](/前端笔记/JavaScript基础学习/ES9和ES10.md)
+- [ES的简介与ES6新特性](/前端笔记/JavaScript基础学习/ES的简介与ES6.md)
+- [ES7和ES8新特性](/前端笔记/JavaScript基础学习/ES7和ES8.md)
+- [ES9和ES10新特性](/前端笔记/JavaScript基础学习/ES9和ES10.md)
+- [ES11和ES12和ES13新特性](/前端笔记/JavaScript基础学习/ES11和ES12和ES13新特性.md)
 
 ### 后端笔记
 
