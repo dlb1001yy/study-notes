@@ -132,6 +132,14 @@
 - [dokcer简介和安装](/工具笔记/docker/dokcer简介和安装.md)
 - [IDEA集成Docker构建容器镜像、部署项目](/工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.md)
 
+#### axure
+
+- [AxureRP8安装教程](/工具笔记/axure/AxureRP8安装教程.md)
+
+#### hbuilderx
+
+- [hbuilderx问题收集](/工具笔记/hbuilderx/hbuilderx问题收集.md)
+
 ### 学习收集
 
 #### 在线工具
