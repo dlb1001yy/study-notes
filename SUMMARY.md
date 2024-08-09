@@ -117,7 +117,7 @@
   - [IDEA突然找不到类了](/工具笔记/idea/IDEA突然找不到类了.md)
   - [使用IDEA中的SSH连接远程Linux系统服务器](/工具笔记/idea/使用IDEA中的SSH连接远程Linux系统服务器.md)
   - [在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器](/工具笔记/idea/在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器.md)
-  - [IDEA快捷部署项目](/后端笔记/springboot/IDEA快捷部署项目.md)
+  - [IDEA快捷部署项目](/工具笔记/idea/IDEA快捷部署项目.md)
 - Git
 
   - [git不同场景使用的命令](/工具笔记/git/git不同场景使用的命令.md)
