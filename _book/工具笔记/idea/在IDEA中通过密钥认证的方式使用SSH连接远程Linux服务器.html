@@ -1,0 +1,1863 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器 · 学习积累</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="author" content="dlb">
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="../../后端笔记/springboot/IDEA快捷部署项目.md" />
+    
+    
+    <link rel="prev" href="使用IDEA中的SSH连接远程Linux系统服务器.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    简介
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">前端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="2.1" >
+            
+                <span>
+            
+                    
+                    fineui
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1" data-path="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                <a href="../../前端笔记/前端框架/fineui/fineui详解.html">
+            
+                    
+                    fineui详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.2.1" data-path="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue2文档学习.html">
+            
+                    
+                    vue2文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2.2" data-path="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                <a href="../../前端笔记/前端框架/vue/vue3文档学习.html">
+            
+                    
+                    vue3文档学习
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" >
+            
+                <span>
+            
+                    
+                    TypeScript
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" >
+            
+                <span>
+            
+                    
+                    elementUI
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" >
+            
+                <span>
+            
+                    
+                    JavaScript基础学习
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.3.1" data-path="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript学习总结.html">
+            
+                    
+                    JavaScript学习总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.2" data-path="../../前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/前端JavaScript实现下载文件的功能.html">
+            
+                    
+                    前端JavaScript实现下载文件的功能
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.3" data-path="../../前端笔记/JavaScript基础学习/JavaScript问题记录.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/JavaScript问题记录.html">
+            
+                    
+                    JavaScript问题记录
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.4" data-path="../../前端笔记/JavaScript基础学习/xhr使用的简单总结.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/xhr使用的简单总结.html">
+            
+                    
+                    xhr使用的简单总结
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.5" data-path="../../前端笔记/JavaScript基础学习/ES的简介与ES6.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/ES的简介与ES6.html">
+            
+                    
+                    ES的简介与ES6新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.6" data-path="../../前端笔记/JavaScript基础学习/ES7和ES8.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/ES7和ES8.html">
+            
+                    
+                    ES7和ES8新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.7" data-path="../../前端笔记/JavaScript基础学习/ES9和ES10.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/ES9和ES10.html">
+            
+                    
+                    ES9和ES10新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3.8" data-path="../../前端笔记/JavaScript基础学习/ES11和ES12和ES13新特性.html">
+            
+                <a href="../../前端笔记/JavaScript基础学习/ES11和ES12和ES13新特性.html">
+            
+                    
+                    ES11和ES12和ES13新特性
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">后端笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" data-path="../../后端笔记/java基础/JDK发展史详解.html">
+            
+                <a href="../../后端笔记/java基础/JDK发展史详解.html">
+            
+                    
+                    JDK发展史详解
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.1.1" data-path="../../后端笔记/java基础/JDK发展史详解.html">
+            
+                <a href="../../后端笔记/java基础/JDK发展史详解.html">
+            
+                    
+                    JDK发展史详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.2" data-path="../../后端笔记/java基础/Java基础语法.html">
+            
+                <a href="../../后端笔记/java基础/Java基础语法.html">
+            
+                    
+                    Java基础语法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.3" data-path="../../后端笔记/java基础/Java基础教程之入门介绍上.html">
+            
+                <a href="../../后端笔记/java基础/Java基础教程之入门介绍上.html">
+            
+                    
+                    Java基础教程之入门介绍上
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.4" data-path="../../后端笔记/java基础/Java基础教程之入门介绍下.html">
+            
+                <a href="../../后端笔记/java基础/Java基础教程之入门介绍下.html">
+            
+                    
+                    Java基础教程之入门介绍下
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" >
+            
+                <span>
+            
+                    
+                    JVM
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" >
+            
+                <span>
+            
+                    
+                    多线程
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                <a href="../../后端笔记/多线程/深度解析CompletableFuture.html">
+            
+                    
+                    深度解析CompletableFuture
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                <a href="../../后端笔记/多线程/线程池中线程异常后是销毁还是复用.html">
+            
+                    
+                    线程池中线程异常后是销毁还是复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" >
+            
+                <span>
+            
+                    
+                    Spring
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5" >
+            
+                <span>
+            
+                    
+                    Spring MVC
+            
+                </span>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.6.1" data-path="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.html">
+            
+                    
+                    SpringBoot集成Druid监控慢SQL的详细过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.2" data-path="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot简单介绍分库分表.html">
+            
+                    
+                    SpringBoot简单介绍分库分表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.3" data-path="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                <a href="../../后端笔记/springboot/如何做到无感刷新token.html">
+            
+                    
+                    如何做到无感刷新token
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.4" data-path="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                <a href="../../后端笔记/springboot/springboot通过接口执行shell脚本.html">
+            
+                    
+                    springboot通过接口执行shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.5" data-path="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                <a href="../../后端笔记/springboot/SpringBoot多线程事务回滚的实现.html">
+            
+                    
+                    SpringBoot多线程事务回滚的实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.6" data-path="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                <a href="../../后端笔记/springboot/springboot事务回滚.html">
+            
+                    
+                    springboot事务回滚
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.7" data-path="../../后端笔记/springboot/springboot问题收集.html">
+            
+                <a href="../../后端笔记/springboot/springboot问题收集.html">
+            
+                    
+                    springboot问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" >
+            
+                <span>
+            
+                    
+                    Spring Cloud
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.1.1" data-path="../../后端笔记/springcloud/API网关详解.html">
+            
+                <a href="../../后端笔记/springcloud/API网关详解.html">
+            
+                    
+                    API网关详解
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" >
+            
+                <span>
+            
+                    
+                    MyBatis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.html">
+            
+                <a href="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了.html">
+            
+                    
+                    把MyBatis替换成MyBatis-Plus出事了
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="6.1.2" data-path="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.html">
+            
+                <a href="../../后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.html">
+            
+                    
+                    把MyBatis替换成MyBatis-Plus出事了后续补充
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" >
+            
+                <span>
+            
+                    
+                    Redis
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.1.1" data-path="../../后端笔记/redis/Redis高可用篇.html">
+            
+                <a href="../../后端笔记/redis/Redis高可用篇.html">
+            
+                    
+                    Redis高可用篇
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="7.2" >
+            
+                <span>
+            
+                    
+                    Mysql
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.2.1" data-path="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                <a href="../../后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.html">
+            
+                    
+                    MySQL千万级数据从190秒优化到1秒全过程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.2.2" data-path="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                <a href="../../后端笔记/mysql/表设计的18条军规.html">
+            
+                    
+                    表设计的18条军规
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3" >
+            
+                <span>
+            
+                    
+                    代码习惯积累
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.3.1" data-path="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                <a href="../../后端笔记/代码习惯积累/写代码有这16个好习惯.html">
+            
+                    
+                    写代码有这16个好习惯
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.2" data-path="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                <a href="../../后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.html">
+            
+                    
+                    CodeReview提升代码质量与团队能力的利器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.3" data-path="../../后端笔记/代码习惯积累/入职新公司快速掌握业务与技术的12条经验.html">
+            
+                <a href="../../后端笔记/代码习惯积累/入职新公司快速掌握业务与技术的12条经验.html">
+            
+                    
+                    入职新公司快速掌握业务与技术的12条经验
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="8.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="8.1.1" data-path="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                <a href="../../后端笔记/代码与业务场景/亿级流量和高并发挑战如何实现.html">
+            
+                    
+                    亿级流量和高并发挑战如何实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.2" data-path="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                <a href="../../后端笔记/代码与业务场景/接口不能对外暴露怎么办.html">
+            
+                    
+                    接口不能对外暴露怎么办
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.3" data-path="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                <a href="../../后端笔记/代码与业务场景/8种架构模式.html">
+            
+                    
+                    8种架构模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.4" data-path="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                <a href="../../后端笔记/代码与业务场景/6种最流行的API架构风格.html">
+            
+                    
+                    6种最流行的API架构风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.5" data-path="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                <a href="../../后端笔记/代码与业务场景/遇到面试官问微服务架构设计到底该如何回答.html">
+            
+                    
+                    遇到面试官问微服务架构设计到底该如何回答
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.1.6" data-path="../../后端笔记/代码与业务场景/EasyExcel导出一万条数据就OOM.html">
+            
+                <a href="../../后端笔记/代码与业务场景/EasyExcel导出一万条数据就OOM.html">
+            
+                    
+                    EasyExcel导出一万条数据就OOM
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">工具笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="9.1" >
+            
+                <span>
+            
+                    
+                    Typora
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.1.1" data-path="../typora/Typora实现图片自动上传.html">
+            
+                <a href="../typora/Typora实现图片自动上传.html">
+            
+                    
+                    Typora实现图片自动上传
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.1.2" data-path="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                <a href="../typora/Typora安装PicGo-Core太慢的解决办法.html">
+            
+                    
+                    Typora安装PicGo-Core太慢的解决办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2" >
+            
+                <span>
+            
+                    
+                    Idea
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.2.1" data-path="2023版IDEA安装破解教程.html">
+            
+                <a href="2023版IDEA安装破解教程.html">
+            
+                    
+                    2023版IDEA安装破解教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.2" data-path="IDEA突然找不到类了.html">
+            
+                <a href="IDEA突然找不到类了.html">
+            
+                    
+                    IDEA突然找不到类了
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.3" data-path="使用IDEA中的SSH连接远程Linux系统服务器.html">
+            
+                <a href="使用IDEA中的SSH连接远程Linux系统服务器.html">
+            
+                    
+                    使用IDEA中的SSH连接远程Linux系统服务器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="9.2.4" data-path="在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器.html">
+            
+                <a href="在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器.html">
+            
+                    
+                    在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.2.5" data-path="../../后端笔记/springboot/IDEA快捷部署项目.md">
+            
+                <span>
+            
+                    
+                    IDEA快捷部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3" >
+            
+                <span>
+            
+                    
+                    Git
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="9.3.1" data-path="../git/git不同场景使用的命令.html">
+            
+                <a href="../git/git不同场景使用的命令.html">
+            
+                    
+                    git不同场景使用的命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.2" data-path="../git/git命令收集.html">
+            
+                <a href="../git/git命令收集.html">
+            
+                    
+                    git命令收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.3" data-path="../git/git问题收集.html">
+            
+                <a href="../git/git问题收集.html">
+            
+                    
+                    git问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="9.3.4" data-path="../git/你合并代码用merge还是用rebase.html">
+            
+                <a href="../git/你合并代码用merge还是用rebase.html">
+            
+                    
+                    你合并代码用merge还是用rebase
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="10.1" data-path="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.1.1" data-path="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                <a href="../docker/本地镜像推送到阿里云和下载镜像到本地.html">
+            
+                    
+                    本地镜像推送到阿里云和下载镜像到本地
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.2" data-path="../docker/Docker-compose简介与安装.html">
+            
+                <a href="../docker/Docker-compose简介与安装.html">
+            
+                    
+                    Docker-compose简介与安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.3" data-path="../docker/docker-compose配置文件与常用命令讲解.html">
+            
+                <a href="../docker/docker-compose配置文件与常用命令讲解.html">
+            
+                    
+                    docker-compose配置文件与常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.4" data-path="../docker/docker常用命令讲解.html">
+            
+                <a href="../docker/docker常用命令讲解.html">
+            
+                    
+                    docker常用命令讲解
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.5" data-path="../docker/Docker常用软件的安装.html">
+            
+                <a href="../docker/Docker常用软件的安装.html">
+            
+                    
+                    Docker常用软件的安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.6" data-path="../docker/Docker可视化界面portainer的安装与使用.html">
+            
+                <a href="../docker/Docker可视化界面portainer的安装与使用.html">
+            
+                    
+                    Docker可视化界面portainer的安装与使用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.7" data-path="../docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                <a href="../docker/Docker企业级容器镜像仓库HarBor的搭建与配置.html">
+            
+                    
+                    Docker企业级容器镜像仓库HarBor的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.8" data-path="../docker/Docker容器数据卷与数据卷容器.html">
+            
+                <a href="../docker/Docker容器数据卷与数据卷容器.html">
+            
+                    
+                    Docker容器数据卷与数据卷容器
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.9" data-path="../docker/Docker数据备份恢复与迁移.html">
+            
+                <a href="../docker/Docker数据备份恢复与迁移.html">
+            
+                    
+                    Docker数据备份恢复与迁移
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.10" data-path="../docker/Docker私有仓库的搭建与配置.html">
+            
+                <a href="../docker/Docker私有仓库的搭建与配置.html">
+            
+                    
+                    Docker私有仓库的搭建与配置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.11" data-path="../docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                <a href="../docker/Docker网络模式详解以及容器间的网络通信.html">
+            
+                    
+                    Docker网络模式详解以及容器间的网络通信
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.12" data-path="../docker/Dockerfile解析与镜像制.html">
+            
+                <a href="../docker/Dockerfile解析与镜像制.html">
+            
+                    
+                    Dockerfile解析与镜像制
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.13" data-path="../docker/dokcer简介和安装.html">
+            
+                <a href="../docker/dokcer简介和安装.html">
+            
+                    
+                    dokcer简介和安装
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="10.1.14" data-path="../docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                <a href="../docker/IDEA集成Docker构建容器镜像、部署项目.html">
+            
+                    
+                    IDEA集成Docker构建容器镜像、部署项目
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="10.2" >
+            
+                <span>
+            
+                    
+                    axure
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.2.1" data-path="../axure/AxureRP8安装教程.html">
+            
+                <a href="../axure/AxureRP8安装教程.html">
+            
+                    
+                    AxureRP8安装教程
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="10.3" >
+            
+                <span>
+            
+                    
+                    hbuilderx
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="10.3.1" data-path="../hbuilderx/hbuilderx问题收集.html">
+            
+                <a href="../hbuilderx/hbuilderx问题收集.html">
+            
+                    
+                    hbuilderx问题收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">学习收集</li>
+        
+        
+    
+        <li class="chapter " data-level="11.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="11.1.1" data-path="../../学习收集/在线工具/工具网站收集.html">
+            
+                <a href="../../学习收集/在线工具/工具网站收集.html">
+            
+                    
+                    工具网站收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="11.1.2" data-path="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                <a href="../../学习收集/在线工具/jsoncrack本地部署与远程访问.html">
+            
+                    
+                    jsoncrack本地部署与远程访问
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="11.1.3" data-path="../../学习收集/在线工具/论坛网站.html">
+            
+                <a href="../../学习收集/在线工具/论坛网站.html">
+            
+                    
+                    论坛网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="12.1" >
+            
+                <span>
+            
+                    
+                    开源项目
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.1.1" data-path="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                <a href="../../学习收集/开源项目/线上开源项目收集.html">
+            
+                    
+                    线上开源项目收集
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="12.2" >
+            
+                <span>
+            
+                    
+                    学习网站
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="12.2.1" data-path="../../学习收集/学习网站/23大学习网站.html">
+            
+                <a href="../../学习收集/学习网站/23大学习网站.html">
+            
+                    
+                    23大学习网站
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">其它语言笔记</li>
+        
+        
+    
+        <li class="chapter " data-level="13.1" >
+            
+                <span>
+            
+                    
+                    python
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="13.1.1" data-path="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                <a href="../../其他语言笔记/python/详解python中常用配置的读取方法.html">
+            
+                    
+                    详解python中常用配置的读取方法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="13.1.2" data-path="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                <a href="../../其他语言笔记/python/Python向Excel写入内容的常用方法大全.html">
+            
+                    
+                    Python向Excel写入内容的常用方法大全
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="13.1.3" data-path="../../其他语言笔记/python/Python中pip常用命令.html">
+            
+                <a href="../../其他语言笔记/python/Python中pip常用命令.html">
+            
+                    
+                    Python中pip常用命令
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="divider"></li>
+        
+        
+    
+        <li class="chapter " data-level="14.1" >
+            
+                <span>
+            
+                    
+                    shell
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="14.1.1" data-path="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                <a href="../../其他语言笔记/shell/18个工作中常用Shell脚本.html">
+            
+                    
+                    18个工作中常用Shell脚本
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            本书使用 GitBook 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="&#x5728;idea&#x4E2D;&#x901A;&#x8FC7;&#x5BC6;&#x94A5;&#x8BA4;&#x8BC1;&#x7684;&#x65B9;&#x5F0F;&#x4F7F;&#x7528;ssh&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;linux&#x670D;&#x52A1;&#x5668;">&#x5728;IDEA&#x4E2D;&#x901A;&#x8FC7;&#x5BC6;&#x94A5;&#x8BA4;&#x8BC1;&#x7684;&#x65B9;&#x5F0F;&#x4F7F;&#x7528;SSH&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;Linux&#x670D;&#x52A1;&#x5668;</h1>
+<h2 id="&#x5F15;&#x5165;">&#x5F15;&#x5165;</h2>
+<p>&#x5982;&#x56FE;&#xFF0C;&#x5176;&#x4E2D;Password&#x662F;&#x901A;&#x8FC7;&#x5BC6;&#x7801;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x5373;&#x4F60;&#x53EA;&#x9700;&#x8981;&#x77E5;&#x9053;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x6307;&#x5B9A;&#x7528;&#x6237;&#x7684;&#x767B;&#x5F55;&#x5BC6;&#x7801;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x8FDE;&#x63A5;&#x5B83;&#xFF1B;&#x800C;Key pair&#x5219;&#x662F;&#x901A;&#x8FC7;&#x5BC6;&#x94A5;&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x5373;&#x4F60;&#x9700;&#x8981;&#x5728;&#x672C;&#x5730;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x751F;&#x6210;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#xFF0C;&#x7136;&#x540E;&#x4E0A;&#x4F20;&#x5230;&#x6307;&#x5B9A;&#x7684;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x4E0A;&#x624D;&#x80FD;&#x8FDB;&#x884C;&#x8BBF;&#x95EE;&#x3002;</p>
+<p>&#x81F3;&#x4E8E;&#x4E3A;&#x4EC0;&#x4E48;&#x4E0D;&#x901A;&#x8FC7;&#x5BC6;&#x7801;&#x8FDE;&#x63A5;&#x800C;&#x9700;&#x8981;&#x901A;&#x8FC7;&#x5BC6;&#x94A5;&#x8FDE;&#x63A5;&#x5462;&#xFF0C;&#x56E0;&#x4E3A;&#x6211;&#x4E0D;&#x77E5;&#x9053;&#x6211;&#x60F3;&#x8981;&#x8FDE;&#x63A5;&#x7684;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x7684;&#x5BC6;&#x7801;&#xFF0C;&#x4F46;&#x6211;&#x53C8;&#x9700;&#x8981;&#x53BB;&#x8FDE;&#x63A5;&#x5B83;&#xFF0C;&#x540C;&#x65F6;&#x6211;&#x4E5F;&#x62E5;&#x6709;&#x8FDC;&#x7A0B;&#x670D;&#x52A1;&#x5668;&#x7684;root&#x6743;&#x9650;&#xFF0C;&#x6240;&#x4EE5;&#x624D;&#x8003;&#x8651;&#x4F7F;&#x7528;&#x5BC6;&#x94A5;&#x8FDE;&#x63A5;&#x7684;&#x65B9;&#x5F0F;&#x3002;&#x5176;&#x4E2D;&#x4F7F;&#x7528;&#x5BC6;&#x7801;&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;Linux&#x670D;&#x52A1;&#x5668;&#x8BF7;&#x53C2;&#x8003;&#xFF1A;&#x4F7F;&#x7528;IDEA&#x4E2D;&#x7684;SSH&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;Linux&#x7CFB;&#x7EDF;&#x670D;&#x52A1;&#x5668;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5c5183a32bf1d508f37bbc1da059bfa7.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x6CE8;&#xFF1A;&#x6211;&#x8FD9;&#x91CC;&#x662F;&#x4F7F;&#x7528;Windows&#x7CFB;&#x7EDF;&#x4E0A;&#x7684;IDEA&#x53BB;&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;Linux&#x7CFB;&#x7EDF;&#x3002;</p>
+<h2 id="&#x6B65;&#x9AA4;">&#x6B65;&#x9AA4;</h2>
+<h3 id="&#x5728;windows&#x4E0A;&#x751F;&#x6210;&#x516C;&#x94A5;&#x8BC1;&#x4E66;">&#x5728;Windows&#x4E0A;&#x751F;&#x6210;&#x516C;&#x94A5;&#x8BC1;&#x4E66;</h3>
+<p>&#x7B2C;&#x4E00;&#x6B65;&#xFF0C;&#x6267;&#x884C;Win+R&#x547D;&#x4EE4;&#x8F93;&#x5165;cmd&#x6253;&#x5F00;DOS&#x547D;&#x4EE4;&#x884C;&#x7A97;&#x53E3;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2da8464b721464822b7be62e592e6083.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E8C;&#x6B65;&#xFF0C;&#x5728;&#x547D;&#x4EE4;&#x884C;&#x7A97;&#x53E3;&#x4E2D;&#x8F93;&#x5165;ssh -V&#x67E5;&#x770B;ssh&#x7248;&#x672C;&#x53F7;&#xFF0C;&#x5224;&#x65AD;ssh&#x662F;&#x5426;&#x53EF;&#x4EE5;&#x7528;&#xFF0C;&#x56E0;&#x4E3A;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x901A;&#x8FC7;ssh&#x6765;&#x751F;&#x6210;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/953ee4f07db162a2de67a9090f2b2c42.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x5982;&#x679C;&#x6253;&#x5370;&#x51FA;&#x7248;&#x672C;&#x53F7;&#x5219;&#x8868;&#x793A;ssh&#x547D;&#x4EE4;&#x53EF;&#x7528;&#xFF0C;&#x5982;&#x679C;&#x6CA1;&#x6709;&#x5219;&#x9700;&#x8981;&#x5B89;&#x88C5;Open SSH&#x5DE5;&#x5177;&#xFF0C;&#x5B89;&#x88C5;&#x8BF7;&#x53C2;&#x8003;&#x535A;&#x5BA2;&#x7684;&#x672B;&#x5C3E;&#x3002;</p>
+<p>&#x7B2C;&#x4E09;&#x6B65;&#xFF0C;ssh&#x547D;&#x4EE4;&#x53EF;&#x7528;&#x7684;&#x8BDD;&#xFF0C;&#x5C31;&#x7EE7;&#x7EED;&#x5728;&#x547D;&#x4EE4;&#x884C;&#x7A97;&#x53E3;&#x8F93;&#x5165;ssh-keygen -t rsa&#x751F;&#x6210;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x548C;&#x79C1;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;&#x3002;&#x751F;&#x6210;&#x7684;&#x76EE;&#x5F55;&#x4E5F;&#x6307;&#x660E;&#x4E86;&#xFF0C;&#x901A;&#x5E38;&#x5728;&#x7528;&#x6237;&#x7684;.ssh&#x76EE;&#x5F55;&#x4E0B;&#xFF0C;&#x5176;&#x4E2D;id_rsa&#x662F;&#x79C1;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;&#xFF0C;id_rsa.pub&#x4E3A;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/526955f677a2c4189234d664b01acedb.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5e4bc6421191f7c9079ce724f79ca39d.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x8FD9;&#x4E24;&#x4E2A;&#x6587;&#x4EF6;&#x90FD;&#x4F1A;&#x88AB;&#x7528;&#x5230;&#xFF0C;&#x5F88;&#x91CD;&#x8981;&#x3002;</p>
+<p>&#x5C06;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x653E;&#x5230;Linux&#x670D;&#x52A1;&#x5668;&#x4E0A;
+&#x5728;&#x4E0A;&#x4E00;&#x6B65;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x5DF2;&#x7ECF;&#x5728;&#x672C;&#x5730;Windows&#x7CFB;&#x7EDF;&#x751F;&#x6210;&#x4E86;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x548C;&#x79C1;&#x94A5;&#x8BC1;&#x4E66;&#xFF0C;&#x63A5;&#x4E0B;&#x6765;&#x5C31;&#x662F;&#x8981;&#x8BA9;&#x8FDC;&#x7A0B;Linux&#x7CFB;&#x7EDF;&#x4FE1;&#x4EFB;&#x672C;&#x5730;Windows&#x7CFB;&#x7EDF;&#xFF0C;&#x6240;&#x4EE5;&#x9700;&#x8981;&#x5C06;&#x5728;Windows&#x7CFB;&#x7EDF;&#x751F;&#x6210;&#x7684;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;id_rsa.pub&#x653E;&#x5230;Linux&#x7CFB;&#x7EDF;&#x7684;/root/.ssh&#x76EE;&#x5F55;&#x4E0B;&#xFF0C;&#x5982;&#x679C;&#x6CA1;&#x6709;&#x8FD9;&#x4E2A;&#x76EE;&#x5F55;&#x5219;&#x6267;&#x884C;mkdir -p /root/.ssh&#x547D;&#x4EE4;&#x8FDB;&#x884C;&#x521B;&#x5EFA;&#x3002;&#x4F46;&#x662F;&#x5177;&#x4F53;&#x6B65;&#x9AA4;&#x5982;&#x4E0B;&#xFF1A;</p>
+<p>&#x7B2C;&#x4E00;&#x6B65;&#xFF0C;&#x590D;&#x5236;Windows&#x7CFB;&#x7EDF;&#x4E0B;.ssh&#x76EE;&#x5F55;&#x4E0B;&#x751F;&#x6210;&#x7684;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;id_rsa.pub&#x7684;&#x5185;&#x5BB9;&#x3002;&#x4E0B;&#x9762;&#x7684;&#x5185;&#x5BB9;&#x662F;&#x6211;&#x672C;&#x5730;&#x751F;&#x6210;&#x7684;&#xFF0C;&#x53EA;&#x662F;&#x4F5C;&#x4E3A;&#x793A;&#x4F8B;&#xFF1A;</p>
+<pre><code>ssh-rsa AABCD3NzaC1yc2EAAAADAQABAAABAQDsQotEkKEto+tKtPe/f+Vqa6wYyVcrKYctzH9ufBKDCpuPx+GfudUZjXtHRYZExYRvoZPfJPRs+apsiO4EDjREFxCHJSrzhcY5Z/f01dUfMXWSJSG/jWyU+ihBa1AsHYpzBvspnkQ0YZJM/2C4YBNEiBGR44EFGP0VDm97Gprt7bUMst3r1AzieEbd2D6UeRtjJ9HfA//uV9VIIpfF0CyJTx2/w4w4jMtwmDSD0R/Kf7ujz36hmlrhrYAIBYcRxZsi5F7qn4pXEGpicjQ31RpjCZjKx4d9/FYGEb43s4Ufc47/hS4Hh0m4uTz7wYQk9 bbc@DESKTOP-L196HJJ
+</code></pre><p>&#x7B2C;&#x4E8C;&#x6B65;&#xFF0C;&#x5728;Linux&#x7CFB;&#x7EDF;&#x7684;/root/.ssh&#x76EE;&#x5F55;&#x4E0B;&#x6267;&#x884C;vi authorized_keys&#x547D;&#x4EE4;&#x521B;&#x5EFA;&#x4E00;&#x4E2A;&#x540D;&#x4E3A;authorized_keys&#x7684;&#x6587;&#x4EF6;&#xFF0C;&#x7136;&#x540E;&#x5C06;&#x7B2C;&#x4E00;&#x6B65;&#x590D;&#x5236;&#x7684;id_rsa.pub&#x7684;&#x5185;&#x5BB9;&#x7C98;&#x8D34;&#x5230;&#x8BE5;&#x6587;&#x4EF6;&#x5185;&#x3002;&#x8FD9;&#x6837;&#x8FDC;&#x7A0B;Linux&#x670D;&#x52A1;&#x5668;&#x5C31;&#x4FE1;&#x4EFB;&#x672C;&#x5730;&#x7684;Windows&#x7CFB;&#x7EDF;&#x670D;&#x52A1;&#x5668;&#x4E86;&#xFF0C;&#x4F60;&#x53EF;&#x4EE5;&#x5728;&#x672C;&#x5730;&#x7684;Windows&#x7CFB;&#x7EDF;&#x4E0A;&#x901A;&#x8FC7;ssh&#x8FDC;&#x7A0B;&#x767B;&#x5F55;Linux&#x7CFB;&#x7EDF;&#x4E86;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9b38b7fc912c8f5132be5fd19cf5da92.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E09;&#x6B65;&#xFF0C;&#x6D4B;&#x8BD5;&#x3002;&#x5728;&#x672C;&#x5730;Windows&#x7CFB;&#x7EDF;&#x4E0A;&#x8F93;&#x5165;ssh &#x7528;&#x6237;&#x540D;@IP&#x5730;&#x5740;&#x8FDB;&#x884C;&#x8FDC;&#x7A0B;&#x767B;&#x5F55;&#x3002;&#x5982;&#x679C;&#x80FD;&#x767B;&#x5F55;&#x6210;&#x529F;&#x5E76;&#x4E14;&#x80FD;&#x6267;&#x884C;Linux&#x547D;&#x4EE4;&#x8868;&#x793A;&#x914D;&#x7F6E;&#x6210;&#x529F;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f03b0fbfd62707da4457b48bf38a9ade.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x6CE8;&#x610F;&#xFF1A;</p>
+<ul>
+<li><p>&#x5176;&#x5B9E;&#x5C31;&#x662F;&#x5C06;&#x672C;&#x5730;Windows&#x7CFB;&#x7EDF;&#x4E0A;&#x7684;&#x516C;&#x94A5;&#x8BC1;&#x4E66;&#x6587;&#x4EF6;id_rsa.pub&#x6587;&#x4EF6;&#x4E0A;&#x4F20;&#x5230;&#x8FDC;&#x7A0B;Linux&#x7CFB;&#x7EDF;&#x4E0A;&#x7684;/root/.ssh&#x76EE;&#x5F55;&#x4E0B;&#x5E76;&#x4E14;&#x91CD;&#x547D;&#x540D;&#x4E3A;authorized_keys&#x3002;</p>
+</li>
+<li><p>&#x5982;&#x679C;&#x5DF2;&#x7ECF;&#x5B58;&#x5728;authorized_keys&#x6587;&#x4EF6;&#x4E86;&#xFF0C;&#x90A3;&#x4E48;&#x76F4;&#x63A5;&#x5C06;&#x590D;&#x5236;&#x7684;&#x5185;&#x5BB9;&#x6DFB;&#x52A0;&#x5230;&#x6587;&#x4EF6;&#x7684;&#x6700;&#x540E;&#x4E00;&#x884C;&#x3002;&#x56E0;&#x4E3A;&#x6BCF;&#x4E00;&#x884C;&#x90FD;&#x8868;&#x793A;&#x4E00;&#x6761;&#x4FE1;&#x4EFB;&#x8FDE;&#x63A5;&#xFF0C;&#x4E0D;&#x8981;&#x53BB;&#x5220;&#x9664;&#x3002;</p>
+</li>
+</ul>
+<h3 id="idea&#x901A;&#x8FC7;ssh&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;linux&#x670D;&#x52A1;&#x5668;">IDEA&#x901A;&#x8FC7;SSH&#x8FDE;&#x63A5;&#x8FDC;&#x7A0B;Linux&#x670D;&#x52A1;&#x5668;</h3>
+<p>&#x53EA;&#x6709;&#x524D;&#x4E24;&#x6B65;&#x64CD;&#x4F5C;&#x6210;&#x529F;&#xFF0C;&#x624D;&#x80FD;&#x901A;&#x8FC7;IDEA&#x6765;&#x8FDC;&#x7A0B;&#x8FDE;&#x63A5;&#x3002;</p>
+<p>&#x7B2C;&#x4E00;&#x6B65;&#xFF0C;&#x6253;&#x5F00;File&#xFF0C;&#x7136;&#x540E;&#x9009;&#x62E9;Settings...&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/692fb309fd5d11a465769d51cc9d4501.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E8C;&#x6B65;&#xFF0C;&#x9009;&#x62E9;Tools&#x4E0B;&#x7684;SSH Configurations&#x9762;&#x677F;&#xFF0C;&#x70B9;&#x51FB;+&#x53F7;&#x9009;&#x62E9;&#x65B0;&#x5EFA;SSH&#x8FDE;&#x63A5;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8351de82e2f63db335a348e9f1a2fdf5.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E09;&#x6B65;&#xFF0C;&#x8F93;&#x5165;&#x8FDE;&#x63A5;&#x53C2;&#x6570;&#x3002;Host&#x8F93;&#x5165;&#x8FDC;&#x7A0B;Linux&#x670D;&#x52A1;&#x5668;&#x7684;IP&#x5730;&#x5740;&#xFF1B;Port&#x8F93;&#x5165;&#x7AEF;&#x53E3;&#x53F7;&#xFF0C;&#x9ED8;&#x8BA4;&#x662F;22&#xFF1B;User name&#x8F93;&#x5165;&#x767B;&#x5F55;&#x7684;&#x7528;&#x6237;&#x540D;&#xFF1B;Authentication type&#x9009;&#x62E9;Key pair&#x8868;&#x793A;&#x901A;&#x8FC7;&#x5BC6;&#x94A5;&#x8FDB;&#x884C;&#x9A8C;&#x8BC1;&#xFF1B;Private key file&#x5219;&#x9009;&#x62E9;Windows&#x7CFB;&#x7EDF;&#x4E0B;&#x79C1;&#x94A5;&#x8BC1;&#x4E66;id_rsa&#x7684;&#x76EE;&#x5F55;&#xFF0C;&#x5373;&#x5728;&#x7528;&#x6237;&#x76EE;&#x5F55;&#x4E0B;&#x7684;.ssh&#x5B50;&#x76EE;&#x5F55;&#x4E2D;&#xFF1B;Passphrase&#x4E0D;&#x7528;&#x586B;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7a82125d24f7f19f709a370713179008.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ce471b0a90b4d6687a5c138b4edd4e5c.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x56DB;&#x6B65;&#xFF0C;&#x5982;&#x679C;&#x6709;&#x591A;&#x4E2A;&#x8FDE;&#x63A5;&#xFF0C;&#x90A3;&#x4E48;&#x5728;SSH Terminal&#x9762;&#x677F;&#x4E2D;&#x7684;SSH configuration&#x9009;&#x62E9;&#x6846;&#x4E2D;&#x9009;&#x62E9;&#x4E00;&#x53F0;&#x9ED8;&#x8BA4;&#x8FDE;&#x63A5;&#xFF0C;&#x6216;&#x8005;&#x9009;&#x62E9;Select SSH configuration on every run&#x8868;&#x793A;&#x5728;&#x6BCF;&#x6B21;&#x6253;&#x5F00;&#x65F6;&#x624B;&#x52A8;&#x9009;&#x62E9;&#x8981;&#x8FDE;&#x63A5;&#x7684;&#x4E3B;&#x673A;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/31556310951b69e16136b2bf08ff0efa.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E94;&#x6B65;&#xFF0C;&#x5728;&#x83DC;&#x5355;&#x6761;&#x4E0A;&#x7684;Tools&#x4E2D;&#x9009;&#x62E9;Start SSH Session...&#x5F00;&#x542F;&#x4F1A;&#x8BDD;&#x3002;&#x5728;&#x51FA;&#x73B0;&#x7684;Select Host to Connect&#x9762;&#x677F;&#x4E2D;&#x9009;&#x62E9;&#x8981;&#x8FDE;&#x63A5;&#x7684;&#x670D;&#x52A1;&#x5668;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/184720cae2af7b020d668c77eb1d7bf4.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/443f4fc59b94fb62a98b55d65d3526ff.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x516D;&#x6B65;&#xFF0C;&#x8FDE;&#x63A5;&#x6210;&#x529F;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/461f0f790e971b6dbba027ba1629a109.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x5176;&#x4ED6;
+&#x5B89;&#x88C5;Open SSH
+&#x8BE6;&#x7EC6;&#x53EF;&#x53C2;&#x8003;&#x5B98;&#x7F51;&#xFF1A;&#x5B89;&#x88C5; OpenSSH</p>
+<p>&#x53EF;&#x4EE5;&#x4F7F;&#x7528; Windows Server 2019 &#x548C; Windows 10 &#x8BBE;&#x5907;&#x4E0A;&#x7684; Windows &#x8BBE;&#x7F6E;&#x5B89;&#x88C5;&#x8FD9;&#x4E24;&#x4E2A; OpenSSH &#x7EC4;&#x4EF6;&#x3002;</p>
+<p>&#x7B2C;&#x4E00;&#x6B65;&#xFF0C;&#x5728;&#x5F00;&#x59CB;&#x83DC;&#x5355;&#xFF0C;&#x627E;&#x5230;&#x8BBE;&#x7F6E;&#xFF0C;&#x6253;&#x5F00;&#x540E;&#x9009;&#x62E9;&#x5E94;&#x7528;&#xFF0C;&#x63A5;&#x7740;&#x6253;&#x5F00;&#x5E94;&#x7528;&#x548C;&#x529F;&#x80FD;&#xFF0C;&#x9009;&#x62E9;&#x7BA1;&#x7406;&#x53EF;&#x9009;&#x529F;&#x80FD;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b7f83e2542193ba96ae80313fc70e7f8.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f29bba2cc48fb5ff32e2c45b216fb003.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ae0af0cb7052e13af8ed24a59c6b3d68.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x7B2C;&#x4E8C;&#x6B65;&#xFF0C;&#x626B;&#x63CF;&#x5217;&#x8868;&#xFF0C;&#x67E5;&#x770B;&#x662F;&#x5426;&#x5B89;&#x88C5;OpenSSH&#xFF0C;&#x5982;&#x679C;&#x672A;&#x5B89;&#x88C5;&#xFF0C;&#x5219;&#x5728;&#x6DFB;&#x52A0;&#x529F;&#x80FD;&#x4E0A;&#x8FDB;&#x884C;&#x6DFB;&#x52A0;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/96c631fcd188ceab421d0626f5ab72f1.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x5982;&#x679C;&#x672A;&#x5B89;&#x88C5;&#xFF0C;&#x5219;&#x67E5;&#x627E;OpenSSH &#x5BA2;&#x6237;&#x7AEF;&#xFF0C;&#x8FDB;&#x884C;&#x5B89;&#x88C5;&#xFF1B;&#x67E5;&#x627E;OpenSSH &#x670D;&#x52A1;&#x5668;&#xFF0C;&#x8FDB;&#x884C;&#x5B89;&#x88C5;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3b5ed1b744fba902997046bce4ea8aee.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x5B89;&#x88C5;&#x5B8C;&#x6210;&#x540E;&#xFF0C;&#x56DE;&#x5230;&#x53EF;&#x9009;&#x529F;&#x80FD;&#x5C31;&#x53EF;&#x4EE5;&#x770B;&#x5230;&#x5217;&#x51FA;&#x7684;OpenSSH&#x4E86;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2b38f43af3cb4db3d1d105b3fe1369bb.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+<p>&#x6700;&#x91CD;&#x8981;&#x7684;&#x662F;&#x6253;&#x5F00;DOS&#x7A97;&#x53E3;&#xFF0C;&#x8F93;&#x5165;ssh -V&#x547D;&#x4EE4;&#x9A8C;&#x8BC1;&#x662F;&#x5426;&#x53EF;&#x7528;&#x3002;</p>
+<p><img src="https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/620ebe1534ab88a78643ab551f96382d.png" alt="&#x5728;&#x8FD9;&#x91CC;&#x63D2;&#x5165;&#x56FE;&#x7247;&#x63CF;&#x8FF0;"></p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="使用IDEA中的SSH连接远程Linux系统服务器.html" class="navigation navigation-prev " aria-label="Previous page: 使用IDEA中的SSH连接远程Linux系统服务器">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="../../后端笔记/springboot/IDEA快捷部署项目.md" class="navigation navigation-next " aria-label="Next page: IDEA快捷部署项目">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器","level":"9.2.4","depth":2,"next":{"title":"IDEA快捷部署项目","level":"9.2.5","depth":2,"path":"后端笔记/springboot/IDEA快捷部署项目.md","ref":"后端笔记/springboot/IDEA快捷部署项目.md","articles":[]},"previous":{"title":"使用IDEA中的SSH连接远程Linux系统服务器","level":"9.2.3","depth":2,"path":"工具笔记/idea/使用IDEA中的SSH连接远程Linux系统服务器.md","ref":"工具笔记/idea/使用IDEA中的SSH连接远程Linux系统服务器.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"dlb","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"学习积累","language":"zh-hans","links":{"sidebar":{}},"gitbook":"3.2.3","description":"学习积累"},"file":{"path":"工具笔记/idea/在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器.md","mtime":"2024-08-09T01:22:32.955Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2024-08-09T01:47:06.492Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+
