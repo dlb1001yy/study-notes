@@ -129,32 +129,20 @@
 
 - docker
   - [本地镜像推送到阿里云和下载镜像到本地](/工具笔记/docker/本地镜像推送到阿里云和下载镜像到本地.md)
-
   - [Docker-compose简介与安装](/工具笔记/docker/Docker-compose简介与安装.md)
-
   - [docker-compose配置文件与常用命令讲解](/工具笔记/docker/docker-compose配置文件与常用命令讲解.md)
-
   - [docker常用命令讲解](/工具笔记/docker/docker常用命令讲解.md)
-
   - [Docker常用软件的安装](/工具笔记/docker/Docker常用软件的安装.md)
-
   - [Docker可视化界面portainer的安装与使用](/工具笔记/docker/Docker可视化界面portainer的安装与使用.md)
-
   - [Docker企业级容器镜像仓库HarBor的搭建与配置](/工具笔记/docker/Docker企业级容器镜像仓库HarBor的搭建与配置.md)
-
   - [Docker容器数据卷与数据卷容器](/工具笔记/docker/Docker容器数据卷与数据卷容器.md)
-
   - [Docker数据备份恢复与迁移](/工具笔记/docker/Docker数据备份恢复与迁移.md)
-
   - [Docker私有仓库的搭建与配置](/工具笔记/docker/Docker私有仓库的搭建与配置.md)
-
   - [Docker网络模式详解以及容器间的网络通信](/工具笔记/docker/Docker网络模式详解以及容器间的网络通信.md)
-
   - [Dockerfile解析与镜像制](/工具笔记/docker/Dockerfile解析与镜像制.md)
-
   - [dokcer简介和安装](/工具笔记/docker/dokcer简介和安装.md)
-
   - [IDEA集成Docker构建容器镜像、部署项目](/工具笔记/docker/IDEA集成Docker构建容器镜像、部署项目.md)
+  - [Docker安装ELK](/工具笔记/docker/Docker安装ELK.md)
 - axure
   - [AxureRP8安装教程](/工具笔记/axure/AxureRP8安装教程.md)
 
