@@ -62,6 +62,7 @@
 - [SpringBoot多线程事务回滚的实现](/后端笔记/springboot/SpringBoot多线程事务回滚的实现.md)
 - [springboot事务回滚](/后端笔记/springboot/springboot事务回滚.md)
 - [springboot问题收集](/后端笔记/springboot/springboot问题收集.md)
+- [让请求参数校验变的更加优雅](/后端笔记/springboot/让请求参数校验变的更加优雅.md)
 
 #### Spring Cloud
 
