@@ -81,6 +81,7 @@
 
   - [MySQL千万级数据从190秒优化到1秒全过程](/后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.md)
   - [表设计的18条军规](/后端笔记/mysql/表设计的18条军规.md)
+  - [Mysql8.0使用GROUPBY查询导致异常问题](/后端笔记/mysql/Mysql8.0使用GROUPBY查询导致异常问题.md)
 
 - 代码习惯积累
 
@@ -150,6 +151,8 @@
 
 - hbuilderx
   - [hbuilderx问题收集](/工具笔记/hbuilderx/hbuilderx问题收集.md)
+- Stirling-PDF
+  - [StirlingPDF的安装和使用.md](/工具笔记/stirling-pdf/StirlingPDF的安装和使用.md)
 
 
 ## 学习收集

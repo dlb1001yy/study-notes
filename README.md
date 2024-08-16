@@ -67,6 +67,7 @@
 #### Spring Cloud
 
 - [API网关详解](/后端笔记/springcloud/API网关详解.md)
+- [SpringCloudAlibabaAI简介](/后端笔记/springcloud/SpringCloudAlibabaAI简介.md)
 
 #### MyBatis
 
@@ -82,12 +83,14 @@
 
 - [MySQL千万级数据从190秒优化到1秒全过程](/后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.md)
 - [表设计的18条军规](/后端笔记/mysql/表设计的18条军规.md)
+- [Mysql8.0使用GROUPBY查询导致异常问题](/后端笔记/mysql/Mysql8.0使用GROUPBY查询导致异常问题.md)
 
 #### 代码习惯积累
 
 - [写代码有这16个好习惯](/后端笔记/代码习惯积累/写代码有这16个好习惯.md)
 - [CodeReview提升代码质量与团队能力的利器](/后端笔记/代码习惯积累/CodeReview提升代码质量与团队能力的利器.md)
 - [入职新公司快速掌握业务与技术的12条经验](/后端笔记/代码习惯积累/入职新公司快速掌握业务与技术的12条经验.md)
+- [研发规范](/后端笔记/代码习惯积累/研发规范.md)
 
 #### 代码与业务场景
 
@@ -146,6 +149,10 @@
 #### hbuilderx
 
 - [hbuilderx问题收集](/工具笔记/hbuilderx/hbuilderx问题收集.md)
+
+#### Stirling-PDF
+
+- [StirlingPDF的安装和使用.md](/工具笔记/stirling-pdf/StirlingPDF的安装和使用.md)
 
 ### 学习收集
 
