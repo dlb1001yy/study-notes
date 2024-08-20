@@ -34,31 +34,22 @@
   - [Java基础语法](/后端笔记/java基础/Java基础语法.md)
   - [Java基础教程之入门介绍上](/后端笔记/java基础/Java基础教程之入门介绍上.md)
   - [Java基础教程之入门介绍下](/后端笔记/java基础/Java基础教程之入门介绍下.md)
-
 - JVM
-
 - 多线程
   - [深度解析CompletableFuture](/后端笔记/多线程/深度解析CompletableFuture.md)
   - [线程池中线程异常后是销毁还是复用](/后端笔记/多线程/线程池中线程异常后是销毁还是复用.md)
-
 - Spring
+  - [RequestBodyAdvice和ResponseBodyAdvice是Spring框架中的两个接口](/后端笔记/spring/RequestBodyAdvice和ResponseBodyAdvice是Spring框架中的两个接口.md)
 
 - Spring MVC
-
 - Spring Boot
 
   - [SpringBoot集成Druid监控慢SQL的详细过程](/后端笔记/springboot/SpringBoot集成Druid监控慢SQL的详细过程.md)
-
   - [SpringBoot简单介绍分库分表](/后端笔记/springboot/SpringBoot简单介绍分库分表.md)
-
   - [如何做到无感刷新token](/后端笔记/springboot/如何做到无感刷新token.md)
-
   - [springboot通过接口执行shell脚本](/后端笔记/springboot/springboot通过接口执行shell脚本.md)
-
   - [SpringBoot多线程事务回滚的实现](/后端笔记/springboot/SpringBoot多线程事务回滚的实现.md)
-
   - [springboot事务回滚](/后端笔记/springboot/springboot事务回滚.md)
-
   - [springboot问题收集](/后端笔记/springboot/springboot问题收集.md)
 
 
@@ -82,6 +73,8 @@
   - [MySQL千万级数据从190秒优化到1秒全过程](/后端笔记/mysql/MySQL千万级数据从190秒优化到1秒全过程.md)
   - [表设计的18条军规](/后端笔记/mysql/表设计的18条军规.md)
   - [Mysql8.0使用GROUPBY查询导致异常问题](/后端笔记/mysql/Mysql8.0使用GROUPBY查询导致异常问题.md)
+  - [win系统如何同时安装MySQL5和MySQL8](/后端笔记/mysql/win系统如何同时安装MySQL5和MySQL8.md)
+  - [mysql问题记录](/后端笔记/mysql/mysql问题记录.md)
 
 - 代码习惯积累
 
