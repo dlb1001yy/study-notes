@@ -159,6 +159,10 @@
 
 - [StirlingPDF的安装和使用.md](/工具笔记/stirling-pdf/StirlingPDF的安装和使用.md)
 
+#### Excel
+
+- [excel中sheet1引用sheetl2中的数据怎么操作](/工具笔记/excel/excel中sheet1引用sheetl2中的数据怎么操作.md)
+
 ### 学习收集
 
 #### 在线工具

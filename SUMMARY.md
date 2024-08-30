@@ -141,11 +141,12 @@
   - [Docker安装ELK](/工具笔记/docker/Docker安装ELK.md)
 - axure
   - [AxureRP8安装教程](/工具笔记/axure/AxureRP8安装教程.md)
-
 - hbuilderx
   - [hbuilderx问题收集](/工具笔记/hbuilderx/hbuilderx问题收集.md)
 - Stirling-PDF
   - [StirlingPDF的安装和使用.md](/工具笔记/stirling-pdf/StirlingPDF的安装和使用.md)
+- Excel
+  - [excel中sheet1引用sheetl2中的数据怎么操作](/工具笔记/excel/excel中sheet1引用sheetl2中的数据怎么操作.md)
 
 
 ## 学习收集
