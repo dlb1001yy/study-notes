@@ -51,6 +51,7 @@
   - [SpringBoot多线程事务回滚的实现](/后端笔记/springboot/SpringBoot多线程事务回滚的实现.md)
   - [springboot事务回滚](/后端笔记/springboot/springboot事务回滚.md)
   - [springboot问题收集](/后端笔记/springboot/springboot问题收集.md)
+  - [SpringBoot配置动态数据源的实战详解](/后端笔记/springboot/SpringBoot配置动态数据源的实战详解.md)
 
 
 - Spring Cloud

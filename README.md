@@ -66,6 +66,7 @@
 - [springboot问题收集](/后端笔记/springboot/springboot问题收集.md)
 - [让请求参数校验变的更加优雅](/后端笔记/springboot/让请求参数校验变的更加优雅.md)
 - [RequestBodyAdvice和ResponseBodyAdvice是Spring框架中的两个接口](/后端笔记/springboot/RequestBodyAdvice和ResponseBodyAdvice是Spring框架中的两个接口.md)
+- [SpringBoot配置动态数据源的实战详解](/后端笔记/springboot/SpringBoot配置动态数据源的实战详解.md)
 
 #### Spring Cloud
 
