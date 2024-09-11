@@ -439,7 +439,7 @@ console.log(NaN instanceof Number);                  //false !!!
 
 因此，为了规范开发，在重写对象原型时一般都需要重新给 constructor 赋值，以保证对象实例的类型不被篡改。
 
-## 四、Object.prototype.toString.call()
+### 四、Object.prototype.toString.call()
 
 > toString() 是 Object 的原型方法，调用该方法，默认返回当前对象的 [[Class]] 。这是一个内部属性，其格式为 [object Xxx] ，其中 **Xxx 就是对象的类型**。
 >
