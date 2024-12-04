@@ -149,3 +149,107 @@ insertTodo(kw){
 ​    前端向后端传输数据时，如果是get传输，直接传在url后;如果是post传输，则在请求体body中传输。在body中的数据格式又有两种，一种是 json 数据格式，另一种是 字符串。具体要用哪种格式取决于后端入参的格式
 ​    如果后端接收ison数据类型，post 的 headers 需要设置{'content-type': 'application/ison' }，传给后端的数据就形如{'name':'edward’,'age':'25'}
 如果后端接收的是(表单)字符串类型，post 的 headers 需设置{'content-type': 'application/x-www-form-urlencoded'}，传输给后端的数据就形如'name=edward&age=25'
+
+# Js引入js三种方法
+
+```js
+方法1:在引入该js文件的根html文件使用script标签引入
+
+方法2:在js文件中创建dom元素,并放入html文件的head标签中
+// 创建一个新的script标签
+var script = document.createElement('script');
+// 设置script标签的src属性为要引入的JavaScript文件的URL
+script.src = 'path/to/your/javascript/file.js';
+// 将script标签添加到页面的head部分或者其他合适的位置
+document.head.appendChild(script);
+
+方法3:使用jQuery自带的$.getScript方法
+// 使用jQuery的getScript方法动态加载外部JavaScript文件
+$.getScript('path/to/your/javascript/file.js', function() {
+    // 在文件加载完成后执行的回调函数
+    console.log('External JavaScript file loaded successfully');
+});
+```
+
+# html引入jsencrypt
+
+`jsencrypt` 是一个JavaScript库，用于实现公钥加密。要在HTML中引入`jsencrypt`，你可以通过以下几种方式：
+
+1. 使用CDN引入：
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsencrypt/3.0.0-beta.1/jsencrypt.min.js"></script>
+
+1. 本地文件引入：
+
+   将`jsencrypt`库文件下载到本地项目目录，然后通过相对路径或者绝对路径引入。
+
+<script src="path/to/your/jsencrypt.min.js"></script>
+
+引入`jsencrypt`库后，你可以使用它来加密数据。以下是一个简单的例子：
+
+```js
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSEncrypt Example</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsencrypt/3.0.0-beta.1/jsencrypt.min.js"></script>
+</head>
+<body>
+    <script>
+        // 假设你有一个公钥
+        var publicKey = `-----BEGIN PUBLIC KEY-----
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE8EsqLnRjMm8WBx8Y9X2Bm5DQhWGF
+...
+-----END PUBLIC KEY-----`;
+        
+        // 实例化JSEncrypt对象
+        var encrypt = new JSEncrypt();
+        
+        // 设置公钥
+        encrypt.setPublicKey(publicKey);
+        
+        // 被加密的数据
+        var data = "Hello, World!";
+        
+        // 使用公钥加密数据
+        var encrypted = encrypt.encrypt(data);
+        
+        console.log('Encrypted:', encrypted);
+    </script>
+</body>
+</html>
+```
+
+在这个例子中，我们首先通过CDN引入了`jsencrypt`库。然后，我们创建了一个公钥，并使用它来加密一个简单的字符串。加密后的数据会输出到控制台。这个例子展示了如何在一个HTML页面中使用`jsencrypt`库进行公钥加密。
+
+# html引入crypto-js
+
+在HTML中引入`crypto-js`库，通常是通过在HTML文件中使用`<script>`标签来完成。你可以从CDN获取预打包的`crypto-js`库，或者下载到本地然后引入。以下是通过CDN引入`crypto-js`的例子：
+
+```js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CryptoJS Example</title>
+    <!-- 引入CryptoJS库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/crypto-js.min.js"></script>
+</head>
+<body>
+    <script>
+        // 使用CryptoJS进行哈希
+        var hash = CryptoJS.SHA256("Message");
+        console.log(hash.toString());
+    </script>
+</body>
+</html>
+```
+
+在上面的例子中，我们通过`<script>`标签引入了`crypto-js`的minified版本。在`<script>`标签内，你可以直接使用`CryptoJS`对象来访问库提供的各种加密算法。例如，SHA256，AES，MD5等。
+
+如果你希望使用本地版本的`crypto-js`，你需要将本地文件的路径提供给`src`属性，例如：
+
+<script src="path/to/crypto-js/crypto-js.js"></script>
+
+确保替换`path/to/crypto-js/crypto-js.js`为你本地文件的实际路径。
