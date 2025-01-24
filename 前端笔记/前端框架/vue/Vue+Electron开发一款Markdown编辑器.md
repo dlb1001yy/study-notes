@@ -835,3 +835,13 @@ ipc.on('pastePicture', (event, imgdata, imgtype, timestamp, filename, tagname) =
 ```
 
 致此，我们已完成了一个简单的 markdown 文本编辑器的搭建。
+
+# vue add electron-builder一直在下载
+
+vue add electron-builder一直在下载，或者卡在node install.js解决方案：
+
+在.npmrc配置文件中添加淘宝镜像：
+
+ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/
+
+如果没有.npmrc，可以手动添加一个，放在根目录即可。
