@@ -1,9 +1,9 @@
 1.更新包索引
-
 sudo apt update
-2.安装依赖包
 
+2.安装依赖包
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
+
 3.添加docker官方密钥
 
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
