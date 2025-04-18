@@ -64,18 +64,22 @@ sudo docker exec 856d790c064b /var/www/onlyoffice/documentserver/npm/json -f /et
 
 Docker安装实践（超简单） + 安装OnlyOffice_onlyoffice docker-CSDN博客
 
-linux安装natapp映射工具
+## linux安装natapp映射工具
+
 在本地电脑安装虚拟机，在虚拟机上安装centos后。由于本地电脑暂时不能连接网线只能连接wifi，尝试了各种网络适配器的连接方式，本地电脑均不能连接虚拟机上的linux（本地电脑和虚拟机上的linux不在同一个网段），但是虚拟机上的linux可以ping通本地电脑和外网IP，所以通过natapp外网映射工具作为中间桥梁让本地电脑连接到虚拟机上的IP和端口用来测试onlyOffice。natapp的部署流程如下：
 
-注册natapp并配置ip和端口；
+### 注册natapp并配置ip和端口；
+
 在官网NATAPP-内网穿透 基于ngrok的国内高速内网映射工具下载linux版的客户端，将客户端文件（natapp）放在/download目录下；
 给该客户端文件授权可执行的权限：chmod u+x natapp ；
 执行命令启动客户端：./natapp -authtoken=XXXX
 启动后，控制台会显示生成的外网地址，通过外网访问该地址即可访问到该linux的IP和配置的端口。
 启动：/download目录下执行：./natapp -authtoken=32f063241bc276d1
 
-安装字体和修改字号
-安装字体：
+## 安装字体和修改字号
+
+### 安装字体：
+
 准备字体文件
 复制c:\windows\fonts文件夹中想要安装的字体，如“仿宋 常规”
 
@@ -132,9 +136,10 @@ docker restart 856d790c064b
 
 ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/05ecbfe4ca763a0e0e991197410a02a9.png)
 
+## 常见问题：
 
-常见问题：
-问题：启动项目后打开文件的时候提示token is not correctly
+### 问题：启动项目后打开文件的时候提示token is not correctly
+
 处理：
 
 onlyoffice服务搭建过程中未添加自定义密钥，则会自动生成随机密钥。要获取默认密钥，请运行以下命令：
@@ -145,7 +150,8 @@ sudo docker exec 856d790c064b /var/www/onlyoffice/documentserver/npm/json -f /et
 启动项目后打开文件的时候提示文件无法保存，请检查连接或联系管理员
 处理：启动项目后，访问项目时不要使用127.0.0.1或者localhost，应使用IP地址访问如：http://172.16.1.111:9001
 
-其他问题
+## 其他问题
+
 若需要重新设置密钥，则按如下教程进行：
 将配置文件复制到设定目录
 
@@ -216,4 +222,36 @@ https://www.cnblogs.com/WangJianqiu/p/17373887.html
 
 启动vue报错 vue (＞=3.2.13) or @vue/compiler-sfc_lijun_xiao2009的博客-CSDN博客
 
+### 常见错误一：打开文档时提示下载失败
+
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/caf5fbb85c814805a50f9df0bd55bf15.png)
+
+
+onlyoffice在创建文档的时候，会复制一个空白文档到指定的文件存储目录下，提示下载失败，大概率是文件夹没有写入权限导致的。
+
+具体可进入容器，然后cd /var/log/onlyoffice/documentserver，查看各文件夹下的out.log日志文件来定位错误。
+
+### 错误二：The document security token is not correctly formed
+
+新版Onlyoffice的（JWT_ENABLED） 现在设置默认为 true。因此，解决方案是以“JWT_ENABLED=false”启动onlyoffice。所以onlyoffice的docker-compose.yml中我加了environment:- JWT_ENABLED="false"
+
+### 错误三：提示：这份文件无法保存。请检查连接设置或联系你的管理员。当你点击ok按钮，系统将提示你下载文档。
+
+经过对onlyoffice的开发不断增加对onlyoffice的理解也更多了。这个问题的主要原因是onlyoffice服务端无法调用我们传给onlyoffice服务器的回调地址或是我们传的回调接口返回的值是onlyoffice服务端无法识别的。如文档中要求接口返回{\"error\":0}表示回调成功。结果我们的接口没有返回或返回的值不是{\"error\":0}，这时onlyoffice服务端就是认为接口无法保存文档，这时这个提示就出来了。
+
+### 错误四：下载文档空白
+
+不知道大家有没有发现，当编辑完文档，然后关闭页面时，如果点击下载文档按钮，那么文档的内容可能会显示空白，或者文档的内容没有更新，仍然保持上次编辑时的内容，但如果点击在线编辑，却发现文档内容实际上已经变了。最后发现，当文档关闭后，word文档并没有实时的更新内容，需等待3-5秒，再下载文档时，才会正常。
+
+而且发现，文档在线编辑过程中，word文件不会保存数据，只有在线编辑网页关闭3-4秒后，内容才会被写入word文件。
+
+错误五：OnlyOffice前端界面出现“下载失败”
+如果发现日志文件中存在：Error: DNS lookup xxx.xxx.xxx.xx(family:undefined, host:undefined) is not allowed. Because, It is private IP address.那么需要编辑配置文件允许私有ip通过：
+
+编辑docker中/etc/onlyoffice/documentserver/default.json下的内容
+
+"request-filtering-agent" : {
+        "allowPrivateIPAddress": true,
+        "allowMetaIPAddress": true
+},
 
