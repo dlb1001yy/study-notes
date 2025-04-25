@@ -109,3 +109,26 @@ alter user 'root'@'localhost' identified with mysql_native_password by 'root';
 问题解决完毕，效果如下图所示：
 
 ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9331fd79be6a478ab7bf0e73b6e9f446.png)
+
+## 如何实现Mysql截取斜杠的值
+
+### 概述
+
+在Mysql中，如果需要截取斜杠的值，可以使用SUBSTRING_INDEX函数来实现。这个函数可以根据指定的分隔符来截取字符串的部分内容。
+
+### 流程
+
+为了帮助你更好地理解如何实现Mysql截取斜杠的值，下面是整个流程的步骤：
+
+将原始字符串使用SUBSTRING_INDEX函数根据斜杠进行分割，得到目标值
+
+### 步骤及代码
+
+| 步骤 | 代码                                                     | 说明                                  |
+| ---- | -------------------------------------------------------- | ------------------------------------- |
+| 1    | SELECT SUBSTRING_INDEX('your/original/string', '/', -1); | 使用SUBSTRING_INDEX函数截取斜杠后的值 |
+
+
+上面的代码中，'your/original/string’是你需要截取的原始字符串，斜杠后的-1表示截取最后一个斜杠后的值。
+
+`SELECT SUBSTRING_INDEX('your/original/string', '/', -1);`
