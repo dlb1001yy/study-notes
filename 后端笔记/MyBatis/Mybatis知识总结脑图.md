@@ -1,0 +1,29 @@
+- 分布式缓存MyBatis与Ehcache整合
+  - 下载与整合jar包
+    - Ehcache jar包
+    - 整合配置文件 ehcache.xml
+  - 整合测试
+    - JDBC与MySQL自增主键
+    - JdbcTemplate数据库访问
+  - 实现方案对比
+    - Hibernate
+    - MyBatis
+    - MySQL使用UUID实现主键
+  - MyBatis体系结构
+    - 添加PageHelper分页jar包
+    - SqlMapConfig.xml配置
+    - Mapper配置与使用
+      - 增删改查操作
+      - HashMap传递参数
+      - resultMap与resultType
+  - 缓存意义与原理
+    - 一级缓存配置
+    - 二级缓存应用场景
+    - 延迟加载实现方式
+  - MyBatis高级映射
+    - resultMap与动态SQL
+    - SQL片段与if条件
+    - 查询缓存与SQL语句
+  - MyBatis与Ehcache缓存框架整合
+    - 多对多关系支持
+    - 缓存刷新与查询策略

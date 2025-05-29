@@ -46,7 +46,7 @@
 
 图片.png
 
-  
+
 绿色表示成功
 
 图片.png
@@ -125,6 +125,34 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
 
   
 
-图片.png
+# 报错：error Component name "Home" should always be multi-word vue/multi-word-component-names
 
-本文转自 <https://www.jianshu.com/p/318a91bce00e>，如有侵权，请联系删除。
+原因：
+这个报错是由于eslint规则检测到组件名称不符合驼峰或多单词命名规则，而vue/multi-word-component-names是用于检测当前的组件名称是否使用驼峰或多单词命名的。
+
+解决办法：
+ 1、更改组件命名
+
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5efe20704c846f0e96efe4404ac476de.png)
+
+ 2、配置eslint规则
+
+在vue.config.js 文件，然后将属性lintOnSave 设置为 false
+
+![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ba32177fde1321e8cad1645923903a38.png)
+
+2、路径的配置
+    vue.config.js 配置了@代表src目录
+
+    
+        let path = require("path");
+    	module.exports = {
+    		configureWebpack: (config) => {
+    	    	config.resolve = { 
+    	      		extensions: ['.js', '.json', '.vue'],
+    	      		alias: {
+    	       	 		'@': path.resolve(__dirname, './src'),
+    	      		}
+    	    	}
+    	  	}
+    	}
