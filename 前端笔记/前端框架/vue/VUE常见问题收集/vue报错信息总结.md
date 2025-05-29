@@ -144,7 +144,7 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
 2、路径的配置
     vue.config.js 配置了@代表src目录
 
-    
+
         let path = require("path");
     	module.exports = {
     		configureWebpack: (config) => {
@@ -156,3 +156,25 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
     	    	}
     	  	}
     	}
+    	
+
+# 使用yarn安装依赖时报错 error Error: certificate has expired
+
+![img](https://img-blog.csdnimg.cn/direct/f615777492d9454d93c7f1a5ab32b046.png)
+
+报错的原因：HTTPS 证书验证失败
+
+解决方案：
+
+输入：yarn config list 
+
+查看strict-ssl
+
+![img](https://img-blog.csdnimg.cn/direct/9a2ed4e1eba94d8c8782c087b98b23f4.png)
+
+如果是true，输入：yarn config set strict-ssl false
+
+![img](https://img-blog.csdnimg.cn/direct/e40a866a715c402bacc3d97d8ea87594.png)
+
+此时就解决了，重新安装即可。
+
