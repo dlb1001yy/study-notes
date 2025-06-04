@@ -30,13 +30,29 @@ Spring AI，真的好像一个超级万能的适配器，帮我们解决了好�
 
 首先，我们需要在Maven项目中添加这个依赖：
 
-`<dependency>       <groupId>org.springframework.ai</groupId>       <artifactId>spring-ai-openai-spring-boot-starter</artifactId>       <version>0.8.1</version>   </dependency>   `
+```xml
+<dependency>       
+    <groupId>org.springframework.ai</groupId>       
+    <artifactId>spring-ai-openai-spring-boot-starter</artifactId>       
+    <version>0.8.1</version>   
+</dependency>
+```
+
+
 
 ##### 步骤2：修改配置文件
 
 接着，在`application.yml`文件中配置DeepSeek的OpenAI兼容端点和API密钥。
 
-`spring:     ai:       openai:         base-url: https://api.deepseek.com/v1  # DeepSeek的OpenAI式端点         api-key: sk-your-deepseek-key-here         chat.options:           model: deepseek-chat  # 使用DeepSeek的模型   `
+```yaml
+spring:     
+	ai:       
+		openai:         
+			base-url: https://api.deepseek.com/v1  # DeepSeek的OpenAI式端点         
+			api-key: sk-your-deepseek-key-here         
+			chat.options:           
+				model: deepseek-chat  # 使用DeepSeek的模型
+```
 
 **注意：**要记得去DeepSeek平台申请API密钥哦。
 
@@ -46,13 +62,32 @@ Spring AI，真的好像一个超级万能的适配器，帮我们解决了好�
 
 然后，你只需要在代码里写个简单的控制器，就能调用DeepSeek的模型生成响应了：
 
-`@RestController   @RequestMapping("/ai")   public class ChatController {          private final ChatClient chatClient;          public ChatController(ChatClient.Builder chatClientBuilder) {           this.chatClient = chatClientBuilder.build();       }          @GetMapping("/chat")       public String generate(@RequestParam(value = "message") String message) {           return chatClient.prompt(message).call().content();       }   }   `
+```java
+@RestController   
+@RequestMapping("/ai")   
+public class ChatController {          
+	private final ChatClient chatClient;          
+	public ChatController(ChatClient.Builder chatClientBuilder) {           
+		this.chatClient = chatClientBuilder.build();       
+	}          
+	@GetMapping("/chat")       
+	public String generate(@RequestParam(value = "message") String message) {           
+	return chatClient.prompt(message).call().content();       
+	}   
+}
+```
+
+
 
 ##### 步骤4：覆盖默认配置（可选）
 
 如果你想用不同的模型或者参数，可以在调用时临时覆盖默认配置，灵活得不行！
 
-`ChatResponse response = chatModel.call(       new Prompt(           "Generate the names of 5 famous pirates.",           OpenAiChatOptions.builder()               .withModel("deepseek-chat")               .withTemperature(0.4)               .build()       ));   `
+```java
+ChatResponse response = chatModel.call(new Prompt("Generate the names of 5 famous pirates.",  OpenAiChatOptions.builder().withModel("deepseek-chat").withTemperature(0.4).build()));   
+```
+
+
 
 #### 方法二：本地化部署
 
@@ -66,19 +101,56 @@ Spring AI，真的好像一个超级万能的适配器，帮我们解决了好�
 
 然后，给你的Maven项目添加这个依赖：
 
-`<dependency>       <groupId>org.springframework.ai</groupId>       <artifactId>spring-ai-ollama-spring-boot-starter</artifactId>       <version>0.8.1</version>   </dependency>   `
+```xml
+<dependency>       
+   <groupId>org.springframework.ai</groupId>
+   <artifactId>spring-ai-ollama-spring-boot-starter</artifactId>
+   <version>0.8.1</version>
+</dependency>
+```
+
+
 
 ##### 步骤3：修改配置文件
 
 接下来，在`application.yml`文件中配置Ollama的本地服务地址和DeepSeek模型名称。
 
-`spring:     ai:       ollama:         base-url: http://localhost:11434         chat:           model: deepseek-r1:1.5b  # 本地模型名称   `
+```yaml
+spring:     
+   ai:       
+   	ollama:         
+   		base-url: http://localhost:11434       
+   		chat:           
+   			model: deepseek-r1:1.5b  # 本地模型名称  
+```
+
+ 
 
 ##### 步骤4：在代码中调用
 
 最后，写个控制器，用来调用本地部署的DeepSeek模型，确保它能正确响应。
 
-`@RestController   @RequestMapping("/ai")   public class ChatController {          private final ChatClient chatClient;          public ChatController(ChatClient.Builder chatClient) {           this.chatClient = chatClient.build();       }          @GetMapping("/chat")       public ResponseEntity<Flux<String>> chat(@RequestParam(value = "message") String message) {           try {               Flux<String> response = chatClient.prompt(message).stream().content();               return ResponseEntity.ok(response);           } catch (Exception e) {               return ResponseEntity.badRequest().build();           }       }   }   `
+```Java
+@RestController
+@RequestMapping("/ai")   
+public class ChatController {          
+	private final ChatClient chatClient;          
+	public ChatController(ChatClient.Builder chatClient) {           
+		this.chatClient = chatClient.build();       
+	}          
+	@GetMapping("/chat")       
+	public ResponseEntity<Flux<String>> chat(@RequestParam(value = "message") String message) {           
+		try {               
+			Flux<String> response = chatClient.prompt(message).stream().content();               
+			return ResponseEntity.ok(response);           
+		} catch (Exception e) {               
+			return ResponseEntity.badRequest().build();           
+		}       
+	}   
+} 
+```
+
+
 
 ### 三、总结
 
@@ -93,9 +165,3 @@ Spring AI，真的好像一个超级万能的适配器，帮我们解决了好�
 总之，无论是用Spring AI来接入DeepSeek，还是其他AI服务商，都变得如此轻松和高效。对于我们这些每天要忙代码的程序员来说，真是省了不少心！
 
 最后，我为大家打造了一份deepseek的入门到精通教程，完全免费：**https://www.songshuhezi.com/deepseek**
-
-**同时，也欢迎加入下方的交流群，一起研究deepseek的最新玩法**
-
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ytcTQO90Quu4nPd5gVmkeu6TInPnsibS6zWUz2ibhTEHicvp67lJg53GQqlB7KtdCewDiaD4ACNibgV3hnZKqlnLMbg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
-
-本文转自 <https://mp.weixin.qq.com/s?__biz=Mzk0MDI3MTE0MQ==&mid=2247505935&idx=1&sn=1bf6a5f00ce90b5b84d66294ccbf2b35&chksm=c3bd0d9279f9f2198e654f5f8f5e2abe2de4ed73fe8b1e891df8b0c0622d16b9a2c31ea29b2c&scene=27>，如有侵权，请联系删除。
