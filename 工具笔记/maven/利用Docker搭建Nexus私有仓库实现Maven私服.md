@@ -1,4 +1,4 @@
-# 利用Docker搭建Nexus私有仓库实现Maven私服
+# -利用Docker搭建Nexus私有仓库实现Maven私服
 
 ## 一、前言
 
