@@ -11,7 +11,7 @@
 
 ##### fineui
 
-- [fineui详解](/前端笔记/前端框架/fineui/fineui详解.md)
+- [fineui详解](前端笔记/前端框架/fineui/fineui详解.md)
 
 ##### vue
 

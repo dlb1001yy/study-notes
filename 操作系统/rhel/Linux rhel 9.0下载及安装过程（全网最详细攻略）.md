@@ -6,7 +6,7 @@
 
 ### 2.rhel 9.0 虚拟机安装过程
 
-![](https://i-blog.csdnimg.cn/direct/3fd31dd319ba4b5386595bed3feb17d2.png)
+![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260415140607.png)
 
 #####        点击创建新的虚拟机
 
