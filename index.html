@@ -18,6 +18,12 @@
       subMaxLevel: 3,
       auto2top: true,
 	  routerMode: 'history',
+	  // 必须设置这个，解决子路径下的资源寻址问题
+	  basePath: '/study-notes/', 
+	  // 配合子路径，确保刷新不丢失状态
+	  alias: {
+		'/.*/_sidebar.md': '/_sidebar.md' 
+	  },
       search: {
         placeholder: '搜索',
         noData: '找不到结果',
