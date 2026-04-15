@@ -22,6 +22,7 @@ $excludeFiles = @(
 $excludeDirs = @(
     ".git",
     ".gitee",
+    ".qoder",
     "Typora-Images",
     "node_modules",
     "img"
