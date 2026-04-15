@@ -8,6 +8,7 @@
   <meta name="description" content="Description">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <link rel="stylesheet" href="//registry.npmmirror.com/docsify/4.13.1/files/lib/themes/vue.css">
+  <link rel="stylesheet" href="//registry.npmmirror.com/docsify-back-to-top/1.0.0/files/dist/style.min.css">
 </head>
 <body>
   <div id="app">加载中...</div>
@@ -30,11 +31,20 @@
         placeholder: '搜索',
         noData: '找不到结果',
         depth: 6
-      }
+      },
+	  // 回到顶部插件配置
+	  backToTop: {
+		size: '35px',           // 按钮大小
+		bottom: 15,             // 距离底部距离
+		right: 15,              // 距离右侧距离
+		logo: '↑',              // 按钮内显示的文字或图标 (也可以写 HTML: '<i class="fas fa-arrow-up"></i>')
+		bgColor: '#42b983'      // 按钮背景颜色 (建议用 Docsify 主题色)
+	  }
     }
   </script>
   <script src="//registry.npmmirror.com/docsify/4.13.1/files/lib/docsify.min.js"></script>
   <script src="//registry.npmmirror.com/docsify/4.13.1/files/lib/plugins/search.min.js"></script>
   <script src="//registry.npmmirror.com/prismjs/1.29.0/files/components/prism-java.min.js"></script>
+  <script src="//registry.npmmirror.com/docsify-back-to-top/1.0.0/files/dist/main.min.js"></script>
 </body>
 </html>
