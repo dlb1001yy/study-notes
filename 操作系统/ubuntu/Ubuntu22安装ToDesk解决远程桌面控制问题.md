@@ -1,21 +1,3 @@
-​
-
-目录
-
-收起
-
-一、安装
-
-1.1 弯路1（该节可直接跳过）
-
-1.2 弯路2
-
-二、 无法显示远程桌面，修改窗口系统
-
-三、查看配置文件，查看密码
-
-四、其他
-
 **一、安装**
 --------
 
@@ -25,13 +7,11 @@
 
 ![](https://picx.zhimg.com/v2-05acbfb5e8403eccf1b20c71308d31ed_1440w.jpg)
 
-官网Linux客户端
-
 ### **1.1 弯路1（该节可直接跳过）**
 
 > 按照官方的方法下载并安装：  
 
-```text
+```shell
 sudo apt-get install ./todesk-v4.7.2.0-amd64.deb
 ```
 
@@ -50,7 +30,7 @@ sudo dpkg -i todesk-v4.7.2.0-amd64.deb
 
 **解决方式：** 卸载高版本，安装低版本，打开终端，依次下载、安装、运行。
 
-```text
+```shell
 #卸载：
 sudo apt-get remove --purge todesk
 # 下载

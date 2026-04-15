@@ -11,5 +11,3 @@
     ：set ff=unix 然后保存退出
 
     ：wq! 回车
-
-本文转自 <https://www.cnblogs.com/keystone/p/10908264.html>，如有侵权，请联系删除。

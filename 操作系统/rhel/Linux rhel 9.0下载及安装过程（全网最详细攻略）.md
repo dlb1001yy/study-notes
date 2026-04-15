@@ -189,5 +189,3 @@
 ![](https://i-blog.csdnimg.cn/direct/ed4fbb316eb5414ba160bb317e3a98a3.png)​
 
 ##### 按照图片上进行设置（子网IP地址）
-
-本文转自 <https://blog.csdn.net/2301_80336341/article/details/145773048#comments_36325920>，如有侵权，请联系删除。
