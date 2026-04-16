@@ -35,21 +35,15 @@ docsify 是一个动态生成文档网站的工具。不同于 GitBook、Hexo �
 
 #### 1. 全局安装docsify
 
-
-
 ```undefined
 npm i docsify-cli -g
 ```
 
 安装成功后显示
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-7a27e13fec2c9dbc.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify1](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155108.png)
 
 #### 2. 初始化项目
-
-
 
 ```kotlin
 docsify init ./docs
@@ -65,31 +59,23 @@ docsify init ./docs
 
 直接编辑 `docs/README.md` 就能更新网站内容，当然也可以写多个页面。
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-df7f121395cd9db9.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/472/format/webp)
-
-image
+![docsify2](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155307.png)
 
 #### 3. 本地预览网站
 
 运行一个本地服务器，通过 `docsify serve` 可以方便的预览效果，而且提供 LiveReload 功能，可以实时的预览。默认通过 [http://localhost:3000](https://links.jianshu.com/go?to=http%3A%2F%2Flocalhost%3A3000)访问。
 
-
-
 ```undefined
 docsify serve docs
 ```
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-a17b236381908bfd.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/942/format/webp)
-
-image
+![docsify3](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155431.png)
 
 ### 常用配置项
 
 **Github Corner**
 
 通过设置index.html中window.$docsify的 `repo` 参数配置仓库地址或者 `username/repo` 的字符串，会在页面右上角渲染一个 [GitHub Corner](https://links.jianshu.com/go?to=http%3A%2F%2Ftholman.com%2Fgithub-corners%2F) 挂件，点击即可跳转到Github中对应的项目地址。
-
-
 
 ```xml
 <script>
@@ -101,9 +87,7 @@ image
   </script>
 ```
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-9524d5ddbbdc3ce5.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify4](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155526.png)
 
 **封面**
 
@@ -142,9 +126,7 @@ image
 
 展示效果如图：
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-ec2ff95895409af8.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify4](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155749.png)
 
 目前的背景是随机生成的渐变色，我们自定义背景色或者背景图。可以参考官网文档[封面](https://links.jianshu.com/go?to=https%3A%2F%2Fdocsify.js.org%2F%23%2Fzh-cn%2Fcover)这一章节自行设置。
 
@@ -175,9 +157,7 @@ image
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-defaults.css">
 ```
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-aa2703f10c532c72.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify6](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155835.png)
 
 [Simple](https://links.jianshu.com/go?to=https%3A%2F%2Fjhildenbiddle.github.io%2Fdocsify-themeable%2F%23%2Fthemes%3Fid%3Dsimple)
 
@@ -188,9 +168,7 @@ image
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-defaults.css">
 ```
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-d92a2bf986e01818.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify7](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155918.png)
 
 [Simple Dark](https://links.jianshu.com/go?to=https%3A%2F%2Fjhildenbiddle.github.io%2Fdocsify-themeable%2F%23%2Fthemes%3Fid%3Dsimple-dark)
 
@@ -201,9 +179,7 @@ image
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css">
 ```
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-e08a636d9c21cb3d.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify8](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160024.png)
 
 另外还有一种在网上看到的样式：
 
@@ -248,16 +224,12 @@ GitHub Pages 支持从三个地方读取文件
 
 我们推荐直接将文档放在 `docs/` 目录下，找到仓库的Settings设置页面
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-d1c9c034220eb8e0.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify9](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160108.png)
 
 开启 **GitHub Pages** 功能并选择 `master branch /docs folder` 选项。
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-d0c4a0e43809493f.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
-
-image
+![docsify10](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160203.png)
 
 发布成功后会显示网站地址，通过这个地址即可在线访问你编写的技术文档了。
 
-![img](https:////upload-images.jianshu.io/upload_images/2484592-1c660c663ce46e23.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200/format/webp)
+![docsify11](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160249.png)
