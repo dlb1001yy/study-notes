@@ -6,6 +6,12 @@
   * [爆肝整理DeepSeek平替网址合集](AI学习/爆肝整理DeepSeek平替网址合集.md)
   * [借助deepseek完成python的Deoldfiy黑白照着色工具](AI学习/借助deepseek完成python的Deoldfiy黑白照着色工具.md)
   * [如何设置ollama使用GPU并提高GPU使用率，不让你的CPU满载，不会出现卡顿](AI学习/如何设置ollama使用GPU并提高GPU使用率，不让你的CPU满载，不会出现卡顿.md)
+* **assets**
+  * **css**
+    * **docsify-darklight-theme**
+  * **js**
+    * **docsify-darklight-theme**
+    * **plugins**
 * **操作系统**
   * **rhel**
     * [Linux rhel 9.0下载及安装过程（全网最详细攻略）](<操作系统/rhel/Linux rhel 9.0下载及安装过程（全网最详细攻略）.md>)
@@ -52,6 +58,8 @@
       * [Docker Compose 网络设置](<工具笔记/docker/积累/Docker Compose 网络设置.md>)
       * [docker-compose.yml配置详解](工具笔记/docker/积累/docker-compose.yml配置详解.md)
       * [docker-compose入门到精通](工具笔记/docker/积累/docker-compose入门到精通.md)
+  * **docsify**
+    * [docsify文档生成器](工具笔记/docsify/docsify文档生成器.md)
   * **excel**
     * [excel中sheet1引用sheetl2中的数据怎么操作](工具笔记/excel/excel中sheet1引用sheetl2中的数据怎么操作.md)
   * **git**
