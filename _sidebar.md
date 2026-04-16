@@ -1,4 +1,4 @@
-* [棣栭〉](README.md)
+* [首页](README.md)
 
 * **AI学习**
   * [DeepSeek从入门到精通(清华大学版)脑图](<AI学习/DeepSeek从入门到精通(清华大学版)脑图.md>)

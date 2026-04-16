@@ -1,8 +1,12 @@
-# PowerShell 脚本：自动生成 Docsify 侧边栏菜单
+﻿# PowerShell 脚本：自动生成 Docsify 侧边栏菜单
 # 使用方法：在 study-notes 目录下运行 .\Generate-Sidebar.ps1
 # 兼容：Windows PowerShell 5.x
 
 $ErrorActionPreference = "Stop"
+
+# 设置控制台输出编码为 UTF-8，防止中文乱码
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$OutputEncoding = [System.Text.Encoding]::UTF8
 
 # 配置
 $rootPath = $PSScriptRoot
