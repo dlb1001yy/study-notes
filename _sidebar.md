@@ -6,12 +6,6 @@
   * [爆肝整理DeepSeek平替网址合集](AI学习/爆肝整理DeepSeek平替网址合集.md)
   * [借助deepseek完成python的Deoldfiy黑白照着色工具](AI学习/借助deepseek完成python的Deoldfiy黑白照着色工具.md)
   * [如何设置ollama使用GPU并提高GPU使用率，不让你的CPU满载，不会出现卡顿](AI学习/如何设置ollama使用GPU并提高GPU使用率，不让你的CPU满载，不会出现卡顿.md)
-* **assets**
-  * **css**
-    * **docsify-darklight-theme**
-  * **js**
-    * **docsify-darklight-theme**
-    * **plugins**
 * **操作系统**
   * **rhel**
     * [Linux rhel 9.0下载及安装过程（全网最详细攻略）](<操作系统/rhel/Linux rhel 9.0下载及安装过程（全网最详细攻略）.md>)

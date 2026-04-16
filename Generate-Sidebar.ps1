@@ -29,7 +29,8 @@ $excludeDirs = @(
     ".qoder",
     "Typora-Images",
     "node_modules",
-    "img"
+    "img",
+    "assets"
 )
 
 # 全局计数器
