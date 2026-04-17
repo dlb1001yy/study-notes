@@ -109,8 +109,8 @@ function Generate-Menu {
         $hasSubDirs = (Get-ChildItem -Path $dir.FullName -Directory -ErrorAction SilentlyContinue |
             Where-Object { $excludeDirs -notcontains $_.Name }).Count -gt 0
         
-        # 添加目录标题（粗体，不可点击）
-        [void]$sidebarContent.Add("${indent}* **$dirName**")
+        # 添加目录标题（使用链接格式，使折叠插件可以响应点击）
+        [void]$sidebarContent.Add("${indent}* [$dirName](#)")
         $script:menuItemCount++
         
         # 处理目录下的 .md 文件

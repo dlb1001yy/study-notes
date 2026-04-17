@@ -12,8 +12,6 @@
   <!-- <link rel="stylesheet" href="assets/css/dark.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/dolphin.css"> -->
   <link rel="stylesheet" href="assets/css/pure.css">
-  <!-- 侧边栏折叠插件样式 -->
-  <link rel="stylesheet" href="assets/css/sidebar.min.css" />
   <!-- <link rel="stylesheet" href="assets/css/theme-defaults.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/theme-simple-dark.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/theme-simple.css"> -->
@@ -24,14 +22,12 @@
     window.$docsify = {
       name: '',
       loadSidebar: true,
-      subMaxLevel: 3,
-      sidebarDisplayLevel: 0, // 侧边栏默认折叠层级，0=全部收起
       auto2top: true,
       repo: 'https://gitee.com/dlbyy/study-notes.git',//Gitee Corner 挂件
       coverpage: true,//激活封面功能。如果为true，则会从中加载_coverpage.md。
       // routerMode: 'history',
       // 必须设置这个，解决子路径下的资源寻址问题
-      basePath: '/study-notes/', 
+      // basePath: '/study-notes/', 
       // 配合子路径，确保刷新不丢失状态
       alias: {
       '/.*/_sidebar.md': '/_sidebar.md' 
@@ -62,7 +58,5 @@
   <script src="assets/js/prism-java.min.js"></script>
   <script src="assets/js/plugins/docsify-back-to-top.min.js"></script>
   <script src="assets/js/plugins/zoom-image.min.js"></script>
-  <!-- 侧边栏折叠插件 -->
-  <script src="assets/js/docsify-sidebar-collapse.min.js"></script>
 </body>
 </html>
