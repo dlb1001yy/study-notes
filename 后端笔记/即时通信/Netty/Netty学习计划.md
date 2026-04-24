@@ -23,7 +23,7 @@ Netty 入门相对简单，但是要在实际项目中用好它，出了问题�
 
 **比较常用的就是 get 和 put 系列方法，如下所示：**
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_1.jpg](http://www.52im.net/data/attachment/forum/201812/29/133250ysj3mxwxvb1319vt.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_1.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153438.jpg)
 
 
 ▲ 图 1 ByteBuffer 常用接口定义
@@ -34,7 +34,7 @@ Channel 是一个通道，可以通过它读取和写入数据，它就像自来
 
 **其中 SocketChannel 的继承关系如下图所示：**
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_2.jpg](http://www.52im.net/data/attachment/forum/201812/29/133645um44wcfm92msdxkf.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_2.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153445.jpg)
 
 
 ▲ 图 2 SocketChannel 继承关系
@@ -59,7 +59,7 @@ Selector 是 Java NIO 编程的基础，熟练地掌握 Selector 对于掌握 NI
 
 下面我们就通过对 Netty 的源码进行分析，看看 Netty 是如何对并发可变数据进行正确同步的。以 AbstractBootstrap 为例进行分析，首先看它的 option 方法：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_2.jpg](http://www.52im.net/data/attachment/forum/201812/29/133916art5fvg220idjmtg.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_2.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153451.jpg)
 
 
 
@@ -96,7 +96,7 @@ Netty 的核心类库可以分为 5 大类，需要熟练掌握：
 
 **2、Channel 和 Unsafe：**[io.netty.channel.Channel](http://docs.52im.net/extend/docs/src/netty4_1/io/netty/channel/Channel.html) 是 Netty 网络操作抽象类，它聚合了一组功能，包括但不限于网路的读、写，客户端发起连接、主动关闭连接，链路关闭，获取通信双方的网络地址等。它也包含了 Netty 框架相关的一些功能，包括获取该 Chanel 的 [EventLoop](http://docs.52im.net/extend/docs/src/netty4_1/io/netty/channel/EventLoop.html)，获取缓冲分配器 [ByteBufAllocator](http://docs.52im.net/extend/docs/src/netty4_1/io/netty/buffer/ByteBufAllocator.html) 和 pipeline 等。Unsafe 是个内部接口，聚合在 Channel 中协助进行网络读写相关的操作，它提供的主要功能如下表所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_4.jpg](http://www.52im.net/data/attachment/forum/201812/29/140155dye6w618k6k0ahhh.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_4.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153500.jpg)
 
 
 ▲ Unsafe API 功能列表
@@ -109,7 +109,7 @@ Netty 的核心类库可以分为 5 大类，需要熟练掌握：
 
 Netty 的 Channel 过滤器实现原理与 Servlet Filter 机制一致，它将 Channel 的数据管道抽象为 ChannelPipeline，消息在 ChannelPipeline 中流动和传递。ChannelPipeline 持有 I/O 事件拦截器 ChannelHandler 的链表，由 ChannelHandler 对 I/O 事件进行拦截和处理，可以方便地通过新增和删除 ChannelHandler 来实现不同的业务逻辑定制，不需要对已有的 ChannelHandler 进行修改，能够实现对修改封闭和对扩展的支持。ChannelPipeline 是 ChannelHandler 的容器，它负责 ChannelHandler 的管理和事件拦截与调度：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_5.jpg](http://www.52im.net/data/attachment/forum/201812/29/141229leydeeb06jjdzzwp.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_5.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153508.jpg)
 
 
 ▲ 图 3 ChannelPipeline 对事件流的拦截和处理流
@@ -130,7 +130,7 @@ Netty 的线程模型并不是一成不变的，它实际取决于用户的启�
 
 它的工作原理如下所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_6.jpg](http://www.52im.net/data/attachment/forum/201812/29/141237flii6silq6izkmqm.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_6.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153516.jpg)
 
 
 ▲ 图 4 Netty 的线程模型
@@ -141,7 +141,7 @@ Netty 的线程模型并不是一成不变的，它实际取决于用户的启�
 
 它的设计原理如下图所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_7.jpg](http://www.52im.net/data/attachment/forum/201812/29/141243zquuq7suqzytbyfz.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_7.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153523.jpg)
 
 
 ▲ 图 5 NioEventLoop 串行执行 ChannelHandler
@@ -159,14 +159,14 @@ Netty 的线程模型并不是一成不变的，它实际取决于用户的启�
 
 ChannelFuture 的状态迁移图如下所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_8.jpg](http://www.52im.net/data/attachment/forum/201812/29/141320j1y8pa4zoyby83xa.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_8.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153529.jpg)
 
 
 ▲ 图 6 ChannelFuture 状态迁移图
 
 Promise 是可写的 Future，Future 自身并没有写操作相关的接口，Netty 通过 [Promise](http://docs.52im.net/extend/docs/src/netty4_1/io/netty/util/concurrent/Promise.html) 对 [Future](http://docs.52im.net/extend/docs/src/netty4_1/io/netty/util/concurrent/Future.html) 进行扩展，用于设置 I/O 操作的结果，它的接口定义如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_9.jpg](http://www.52im.net/data/attachment/forum/201812/29/141329y1a4wm86md6sdw66.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_9.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153535.jpg)
 
 
 ▲ 图 7 Netty 的 Promise 接口定义
@@ -177,14 +177,14 @@ Promise 是可写的 Future，Future 自身并没有写操作相关的接口，N
 
 Netty 服务端创建流程如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_10.jpg](http://www.52im.net/data/attachment/forum/201812/29/145024u83d8xzj1q4k99td.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_10.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153542.jpg)
 
 
 ▲ 图 8 Netty 服务端创建流程
 
 Netty 客户端创建流程如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_11.jpg](http://www.52im.net/data/attachment/forum/201812/29/145030a88s8k88s75y42k5.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_11.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153548.jpg)
 
 
 ▲ 图 9 Netty 客户端创建流程
@@ -201,21 +201,21 @@ Netty 客户端创建流程如下：
 
 gRPC 通过对 Netty HTTP/2 的封装，向用户屏蔽底层 RPC 通信的协议细节，Netty HTTP/2 服务端的创建流程如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_11.jpg](http://www.52im.net/data/attachment/forum/201812/29/181933i2bxkf7ir17kannw.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_11.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153554.jpg)
 
 
 ▲ 图 10 Netty HTTP/2 服务端创建流程
 
 服务端 HTTP/2 消息的读写主要通过 gRPC 的 NettyServerHandler 实现，它的类继承关系如下所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_22.jpg](http://www.52im.net/data/attachment/forum/201812/29/181939n4sin999y7nizccy.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_22.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153559.jpg)
 
 
 ▲ 图 11 gRPC NettyServerHandler 类继承关系
 
 从类继承关系可以看出，NettyServerHandler 主要负责 HTTP/2 协议消息相关的处理，例如 HTTP/2 请求消息体和消息头的读取、Frame 消息的发送、Stream 状态消息的处理等，相关接口定义如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_33.jpg](http://www.52im.net/data/attachment/forum/201812/29/181944zm0tuuu4f9y49ttu.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_33.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153606.jpg)
 
 
 ▲ 图 12 NettyServerHandler 处理 HTTP/2 协议消息相关接口
@@ -229,7 +229,7 @@ gRPC 的客户端调用主要包括基于 Netty 的 HTTP/2 客户端创建、客
 
 gRPC 的客户端调用总体流程如下图所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_44.jpg](http://www.52im.net/data/attachment/forum/201812/29/182333tgm3bmy993db9y3m.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_44.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153612.jpg)
 
 
 ▲ 图 13 gRPC 客户端总体调用流程
@@ -263,7 +263,7 @@ gRPC 的客户端调用总体流程如下图所示：
 
 gRPC 服务端线程模型和交互图如下所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_55.jpg](http://www.52im.net/data/attachment/forum/201812/29/183022h77pomg77068p7om.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_55.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153618.jpg)
 
 
 ▲ 图 14 gRPC 服务端线程模型
@@ -281,7 +281,7 @@ gRPC 服务端线程模型和交互图如下所示：
 
 gRPC 客户端线程模型工作原理如下图所示（同步阻塞调用为例）：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_66.jpg](http://www.52im.net/data/attachment/forum/201812/29/183032oywmmp72guog22hz.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_66.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153625.jpg)
 
 
 ▲ 图 15 客户端调用线程模型
@@ -303,14 +303,14 @@ gRPC 采用的是网络 I/O 线程和业务调用线程分离的策略，大部�
 
 减少锁竞争优化：当前 gRPC 的线程切换策略如下：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_77.jpg](http://www.52im.net/data/attachment/forum/201812/29/183038wqnhrb76qzk6vh11.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_77.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153632.jpg)
 
 
 ▲ 图 16 gRPC 线程锁竞争
 
 优化之后的 gRPC 线程切换策略：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_88.jpg](http://www.52im.net/data/attachment/forum/201812/29/183057slizlripmyxuzru9.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_88.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153637.jpg)
 
 
 ▲ 图 17 gRPC 线程锁竞争优化
@@ -348,7 +348,7 @@ gRPC 采用的是网络 I/O 线程和业务调用线程分离的策略，大部�
 
 示例如下所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_99.jpg](http://www.52im.net/data/attachment/forum/201812/29/183841nr6wcfsnftzss6zu.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_99.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153644.jpg)
 
 
 ▲ 图 18 通过 MemoryAnalyzer 工具分析内存堆栈
@@ -361,7 +361,7 @@ gRPC 采用的是网络 I/O 线程和业务调用线程分离的策略，大部�
 
 如下图所示：
 
-![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_1010.jpg](http://www.52im.net/data/attachment/forum/201812/29/183835aiiwg8p1q16pq8uc.jpg)
+![写给初学者：Java高性能NIO框架Netty的学习方法和进阶策略_1010.jpg](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153651.jpg)
 
 
 ▲ 图 19 Netty NIO 线程运行堆栈

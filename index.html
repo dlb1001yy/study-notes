@@ -50,7 +50,29 @@
         logo: '↑',              // 按钮内显示的文字或图标 (也可以写 HTML: '<i class="fas fa-arrow-up"></i>')
         bgColor: '#42b983',      // 按钮背景颜色 (建议用 Docsify 主题色
         offset: 500             // 滚动多少才显示
-      }
+      },
+	  // 2. 添加插件逻辑
+	  plugins: [
+		function(hook, vm) {
+		  hook.beforeEach(function(html) {
+			// 构建编辑地址
+			// 注意：如果你是私有仓库或自建 GitLab，请对应修改 URL
+			var url = 'https://gitee.com/dlbyy/study-notes/tree/master/' + vm.route.file;
+			
+			var editHtml = [
+			  '<div style="overflow: auto">',
+			  '<div style="float: right; cursor: pointer;">',
+			  '<a href="' + url + '" target="_blank" style="text-decoration: none;">',
+			  '📝 编辑本页',
+			  '</a>',
+			  '</div>',
+			  '</div>'
+			].join('');
+
+			return editHtml + html;
+		  });
+		}
+	  ]
     }
   </script>
   <script src="assets/js/docsify.min.js"></script>

@@ -6,12 +6,23 @@
 - [_sidebar.md](file://_sidebar.md)
 - [_coverpage.md](file://_coverpage.md)
 - [README.md](file://README.md)
+- [Generate-Sidebar.ps1](file://Generate-Sidebar.ps1)
 - [docsify.min.js](file://assets/js/docsify.min.js)
 - [search.min.js](file://assets/js/plugins/search.min.js)
 - [docsify-back-to-top.min.js](file://assets/js/plugins/docsify-back-to-top.min.js)
 - [zoom-image.min.js](file://assets/js/plugins/zoom-image.min.js)
 - [prism-java.min.js](file://assets/js/prism-java.min.js)
+- [docsify部署及配置.md](file://工具笔记/docsify/docsify部署及配置.md)
+- [docsify文档生成器.md](file://工具笔记/docsify/docsify文档生成器.md)
 </cite>
+
+## 更新摘要
+**变更内容**
+- 新增docsify部署配置指南，提供完整的部署和配置说明
+- 改进了侧边栏生成脚本功能，将目录标题从静态粗体文本改为可点击链接格式
+- 增强了用户交互体验，使目录折叠功能更加直观
+- 优化了链接格式化逻辑，支持特殊字符路径的正确处理
+- 新增了详细的部署到Nginx、GitHub Pages等服务的配置说明
 
 ## 目录
 1. [项目简介](#项目简介)
@@ -19,10 +30,11 @@
 3. [核心组件](#核心组件)
 4. [架构概览](#架构概览)
 5. [详细组件分析](#详细组件分析)
-6. [依赖关系分析](#依赖关系分析)
-7. [性能考虑](#性能考虑)
-8. [故障排除指南](#故障排除指南)
-9. [结论](#结论)
+6. [部署配置指南](#部署配置指南)
+7. [依赖关系分析](#依赖关系分析)
+8. [性能考虑](#性能考虑)
+9. [故障排除指南](#故障排除指南)
+10. [结论](#结论)
 
 ## 项目简介
 
@@ -30,11 +42,12 @@
 
 **项目特色功能：**
 - 全文搜索（支持6级标题深度）
-- 侧边栏导航
+- 侧边栏导航（增强的可点击链接格式）
 - 代码高亮（Java等语言）
 - 响应式设计
 - 回到顶部功能
 - 图片缩放功能
+- **新增**：完整的部署配置指南，涵盖多种部署方案
 
 ## 项目结构
 
@@ -45,32 +58,38 @@ A[index.html] --> B[入口页面]
 C[_sidebar.md] --> D[侧边栏配置]
 E[_coverpage.md] --> F[封面配置]
 G[README.md] --> H[项目说明]
+I[Generate-Sidebar.ps1] --> J[侧边栏生成脚本]
 end
 subgraph "资源目录"
-I[assets/] --> J[css/ 样式文件]
-I --> K[js/ 脚本文件]
-I --> L[images/ 图片资源]
+K[assets/] --> L[css/ 样式文件]
+K --> M[js/ 脚本文件]
+K --> N[images/ 图片资源]
 end
 subgraph "内容目录"
-M[AI学习/] --> N[AI相关笔记]
-O[后端笔记/] --> P[Java技术栈]
-Q[前端笔记/] --> R[前端技术]
-S[工具笔记/] --> T[开发工具使用]
-U[其他语言笔记/] --> V[多语言学习]
-W[网络安全/] --> X[安全相关]
-Y[操作系统/] --> Z[系统管理]
+O[AI学习/] --> P[AI相关笔记]
+Q[后端笔记/] --> R[Java技术栈]
+S[前端笔记/] --> T[前端技术]
+U[工具笔记/] --> V[开发工具使用]
+W[其他语言笔记/] --> X[多语言学习]
+Y[网络安全/] --> Z[安全相关]
+AA[操作系统/] --> BB[系统管理]
+CC[工具笔记/docsify/] --> DD[部署配置文档]
 end
 ```
 
 **图表来源**
-- [index.html:1-64](file://index.html#L1-L64)
-- [_sidebar.md:1-1234](file://_sidebar.md#L1-L1234)
+- [index.html:1-63](file://index.html#L1-L63)
+- [_sidebar.md:1-1238](file://_sidebar.md#L1-L1238)
 - [README.md:142-174](file://README.md#L142-L174)
+- [Generate-Sidebar.ps1:1-149](file://Generate-Sidebar.ps1#L1-L149)
+- [docsify部署及配置.md:1-266](file://工具笔记/docsify/docsify部署及配置.md#L1-L266)
 
 **章节来源**
-- [index.html:1-64](file://index.html#L1-L64)
-- [_sidebar.md:1-1234](file://_sidebar.md#L1-L1234)
+- [index.html:1-63](file://index.html#L1-L63)
+- [_sidebar.md:1-1238](file://_sidebar.md#L1-L1238)
 - [README.md:142-174](file://README.md#L142-L174)
+- [Generate-Sidebar.ps1:1-149](file://Generate-Sidebar.ps1#L1-L149)
+- [docsify部署及配置.md:1-266](file://工具笔记/docsify/docsify部署及配置.md#L1-L266)
 
 ## 核心组件
 
@@ -94,7 +113,7 @@ B --> L[搜索配置]
 ```
 
 **图表来源**
-- [index.html:22-55](file://index.html#L22-L55)
+- [index.html:22-54](file://index.html#L22-L54)
 
 ### 资源加载机制
 
@@ -111,17 +130,16 @@ Index->>Docsify : 引入核心JS
 Docsify->>Plugins : 加载搜索插件
 Docsify->>Plugins : 加载回到顶部插件
 Docsify->>Plugins : 加载图片缩放插件
-Docsify->>Docsify : 初始化Markdown渲染器
 Docsify->>Browser : 渲染文档内容
 ```
 
 **图表来源**
-- [index.html:57-62](file://index.html#L57-L62)
+- [index.html:56-60](file://index.html#L56-L60)
 - [docsify.min.js:1-2](file://assets/js/docsify.min.js#L1-L2)
 
 **章节来源**
-- [index.html:22-55](file://index.html#L22-L55)
-- [index.html:57-62](file://index.html#L57-L62)
+- [index.html:22-54](file://index.html#L22-L54)
+- [index.html:56-60](file://index.html#L56-L60)
 
 ## 架构概览
 
@@ -165,7 +183,7 @@ W --> A
 ```
 
 **图表来源**
-- [index.html:18-62](file://index.html#L18-L62)
+- [index.html:18-60](file://index.html#L18-L60)
 - [docsify.min.js:1-2](file://assets/js/docsify.min.js#L1-L2)
 
 ### 数据流架构
@@ -198,12 +216,14 @@ H --> I
 ```
 
 **图表来源**
-- [index.html:22-55](file://index.html#L22-L55)
+- [index.html:22-54](file://index.html#L22-L54)
 - [README.md:119-140](file://README.md#L119-L140)
 
 ## 详细组件分析
 
 ### 侧边栏管理系统
+
+**更新** 侧边栏生成脚本已增强，支持将目录标题从静态粗体文本改为可点击链接格式，改进用户交互体验。
 
 侧边栏是 Docsify 的核心功能之一，负责文档的导航和组织：
 
@@ -227,23 +247,37 @@ class CategoryProcessor {
 +extractSubcategories() SubcategoryList
 +validatePaths() boolean
 }
+class SidebarGenerator {
++rootPath : string
++sidebarPath : string
++excludeFiles : string[]
++excludeDirs : string[]
++menuItemCount : int
++Generate-Menu(path, level) void
++Format-Link(title, path) string
++Needs-AngleBrackets(path) boolean
+}
 SidebarManager --> SidebarTree : creates
 SidebarManager --> CategoryProcessor : uses
 SidebarTree --> SidebarTree : contains
 CategoryProcessor --> Category : produces
+SidebarGenerator --> SidebarTree : generates
 ```
 
 **图表来源**
-- [_sidebar.md:1-1234](file://_sidebar.md#L1-L1234)
+- [_sidebar.md:1-1238](file://_sidebar.md#L1-L1238)
+- [Generate-Sidebar.ps1:72-132](file://Generate-Sidebar.ps1#L72-L132)
 
 侧边栏配置具有以下特点：
 - 支持多级分类结构
 - 自动识别 Markdown 文件
 - 动态生成导航链接
 - 支持分类折叠展开
+- **增强功能**：目录标题使用可点击链接格式 `[$dirName](#)`，使折叠插件可以响应点击
 
 **章节来源**
-- [_sidebar.md:1-1234](file://_sidebar.md#L1-L1234)
+- [_sidebar.md:1-1238](file://_sidebar.md#L1-L1238)
+- [Generate-Sidebar.ps1:112-114](file://Generate-Sidebar.ps1#L112-L114)
 
 ### 搜索功能实现
 
@@ -267,7 +301,7 @@ Note over SearchEngine,ContentIndex : 自动抓取所有页面内容
 ```
 
 **图表来源**
-- [index.html:38-45](file://index.html#L38-L45)
+- [index.html:37-44](file://index.html#L37-L44)
 
 搜索功能配置包括：
 - 搜索路径：自动抓取所有页面
@@ -276,7 +310,7 @@ Note over SearchEngine,ContentIndex : 自动抓取所有页面内容
 - 用户体验：占位符和无结果提示
 
 **章节来源**
-- [index.html:38-45](file://index.html#L38-L45)
+- [index.html:37-44](file://index.html#L37-L44)
 
 ### 主题和样式系统
 
@@ -327,7 +361,133 @@ C --> Q
 | 代码高亮 | 语法高亮显示 | `assets/js/prism-java.min.js` |
 
 **章节来源**
-- [index.html:57-62](file://index.html#L57-L62)
+- [index.html:56-60](file://index.html#L56-L60)
+
+### 侧边栏生成脚本增强功能
+
+**新增** 侧边栏生成脚本已增强，支持更智能的链接格式化和目录标题处理：
+
+```mermaid
+flowchart TD
+A[Generate-Sidebar.ps1] --> B[目录扫描]
+B --> C[格式化链接]
+C --> D[特殊字符检测]
+D --> E{Needs-AngleBrackets}
+E --> |包含特殊字符| F[[$title](<$path>)]]
+E --> |无特殊字符| G[[$title]($path)]
+F --> H[写入侧边栏文件]
+G --> H
+H --> I[菜单项计数]
+```
+
+**图表来源**
+- [Generate-Sidebar.ps1:50-70](file://Generate-Sidebar.ps1#L50-L70)
+- [Generate-Sidebar.ps1:112-114](file://Generate-Sidebar.ps1#L112-L114)
+
+增强功能包括：
+- **智能链接格式化**：根据路径是否包含特殊字符自动选择链接格式
+- **目录标题可点击**：使用 `[$dirName](#)` 格式使目录标题可点击展开/折叠
+- **特殊字符支持**：自动检测并正确处理包含空格、括号、逗号等特殊字符的路径
+- **UTF-8编码支持**：确保中文路径的正确显示和处理
+
+**章节来源**
+- [Generate-Sidebar.ps1:50-70](file://Generate-Sidebar.ps1#L50-L70)
+- [Generate-Sidebar.ps1:112-114](file://Generate-Sidebar.ps1#L112-L114)
+
+## 部署配置指南
+
+**新增** 项目现在包含了完整的部署配置指南，涵盖多种部署方案和最佳实践。
+
+### 官方推荐部署
+
+Docsify 提供了多种官方推荐的部署方式：
+
+#### 快速开始
+
+```bash
+# 安装 docsify-cli 工具
+npm i docsify-cli -g
+
+# 初始化项目
+docsify init ./docs
+
+# 预览网站
+docsify serve docs
+```
+
+#### 部署到服务器
+
+支持多种部署服务：
+- GitHub Pages
+- GitLab Pages  
+- Firebase Hosting
+- VPS
+- Netlify
+- ZEIT Now
+- AWS Amplify
+
+### 自定义配置
+
+项目使用了丰富的自定义配置选项：
+
+#### 基础配置
+- `loadSidebar: true` - 加载自定义侧边栏
+- `auto2top: true` - 切换页面后自动跳转到页面顶部
+- `name: ''` - 文档标题
+- `nameLink: '/'` - 点击标题后跳转链接
+- `routerMode: 'history'` - 设置路由模式为 history
+
+#### 搜索配置
+```javascript
+search: {
+  maxAge: 86400000,               // 过期时间，单位毫秒，默认一天
+  paths: 'auto',                  // 关键：自动抓取所有页面
+  placeholder: '搜索',
+  noData: '找不到结果',
+  depth: 6,                       // 搜索标题的最大层级
+  hideOtherSidebarContent: false, // 是否隐藏其他侧边栏内容
+}
+```
+
+#### 回到顶部配置
+```javascript
+backToTop: {
+  size: '35px',           // 按钮大小
+  bottom: 15,             // 距离底部距离
+  right: 15,              // 距离右侧距离
+  logo: '↑',              // 按钮内显示的文字或图标
+  bgColor: '#42b983',      // 按钮背景颜色
+  offset: 500             // 滚动多少才显示
+}
+```
+
+### 部署到 Nginx
+
+```nginx
+server {
+  listen 80;
+  server_name  wiki.juemuren4449.com;
+    location / {
+      try_files $uri $uri/ /index.html;
+      root /usr/local/wiki;
+      index  index.html index.htm;
+      add_header Cache-Control "no-cache, no-store";
+  }
+}
+```
+
+### GitHub Pages 部署
+
+GitHub Pages 支持从三个地方读取文件：
+- `docs/` 目录
+- master 分支
+- gh-pages 分支
+
+推荐直接将文档放在 `docs/` 目录下，开启 GitHub Pages 功能并选择 `master branch /docs folder` 选项。
+
+**章节来源**
+- [docsify部署及配置.md:1-266](file://工具笔记/docsify/docsify部署及配置.md#L1-L266)
+- [index.html:22-54](file://index.html#L22-L54)
 
 ## 依赖关系分析
 
@@ -363,7 +523,7 @@ A --> O
 ```
 
 **图表来源**
-- [index.html:57-62](file://index.html#L57-L62)
+- [index.html:56-60](file://index.html#L56-L60)
 
 ### 版本兼容性
 
@@ -438,8 +598,14 @@ F --> R[确认文件权限]
    - 插件状态验证
    - 路由信息查看
 
+3. **侧边栏生成脚本调试**
+   - 检查PowerShell执行权限
+   - 验证路径和文件权限
+   - 确认UTF-8编码输出
+
 **章节来源**
-- [index.html:22-55](file://index.html#L22-L55)
+- [index.html:22-54](file://index.html#L22-L54)
+- [Generate-Sidebar.ps1:1-149](file://Generate-Sidebar.ps1#L1-L149)
 
 ## 结论
 
@@ -450,17 +616,22 @@ F --> R[确认文件权限]
 - **模块化架构**：插件系统便于扩展
 - **响应式设计**：支持多设备访问
 - **SEO友好**：静态内容利于搜索引擎优化
+- **智能侧边栏**：增强的可点击链接格式提升用户体验
+- **完整的部署指南**：提供多种部署方案和最佳实践
 
 ### 功能特色
 - **智能导航**：自动化的侧边栏生成
 - **全文搜索**：高效的文档检索能力
 - **代码高亮**：专业的代码展示效果
 - **主题多样**：丰富的视觉体验选择
+- **增强交互**：可点击的目录标题，更好的折叠体验
+- **多平台部署**：支持GitHub Pages、Nginx等多种部署方式
 
 ### 发展建议
 1. **性能优化**：考虑资源压缩和CDN加速
 2. **功能扩展**：添加更多插件和主题
 3. **移动端优化**：进一步提升移动设备体验
 4. **国际化支持**：考虑多语言文档管理
+5. **自动化部署**：集成CI/CD流程，实现自动化构建和部署
 
-该项目为个人和团队提供了完整的文档解决方案，既满足了当前需求，又具备良好的扩展性和维护性。
+该项目为个人和团队提供了完整的文档解决方案，既满足了当前需求，又具备良好的扩展性和维护性。侧边栏生成脚本的增强功能显著提升了用户的交互体验，使文档浏览更加直观和便捷。新增的部署配置指南为用户提供了清晰的部署路径，降低了使用门槛，增强了项目的实用性。
