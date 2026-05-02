@@ -30,7 +30,8 @@ $excludeDirs = @(
     "Typora-Images",
     "node_modules",
     "img",
-    "assets"
+    "assets",
+	"images"
 )
 
 # 全局计数器
