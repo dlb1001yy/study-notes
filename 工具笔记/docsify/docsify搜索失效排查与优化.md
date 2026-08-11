@@ -225,3 +225,52 @@ server {
 | `index.html` | `search.paths` 四项加 `/study-notes/` 前缀（治本） |
 | `/etc/nginx/conf.d/default.conf` | 手动追加 `location = /README` 302 兜底（治标，可选） |
 | 浏览器 localStorage | 需 `localStorage.clear()` 清除旧搜索索引缓存 |
+
+---
+
+## 八、mermaid 流程图在网页中渲染（本地库 + 自实现插件）
+
+> 多篇文章（如 `网络安全/DHCP/DHCPv6 中继代理（Relay Agent）详解.md`）含 ```` ```mermaid ```` 代码块。Typora / VSCode 等 md 工具能直接出图，但 **Docsify 网页里只显示源代码**，不出图。
+
+### 1. 问题现象
+- 网页打开含 mermaid 的文档，```` ```mermaid ```` 块原样显示为代码（`<pre><code class="lang-mermaid">`），不渲染成流程图/时序图；
+- md 工具中同一文件能正常出图。
+
+### 2. 根因分析
+- **Docsify 核心不内置 mermaid 渲染能力**，只会把 ```` ```mermaid ```` 当作普通代码块高亮；
+- 本项目 `index.html` 此前未引入 mermaid 库，也未注册任何 mermaid 插件（已确认 `assets/js`、`index.html` 历史均无 mermaid 相关引入）；
+- 因此网页必然只显示源码。md 工具能出图是工具自身内置了 mermaid 引擎，与站点无关。
+
+### 3. 修复方案（本地文件引入，离线/内网可用）
+> 因部署服务器 `/study-notes/` 走 Nginx 且此前 CDN 下载被拒，采用**本地文件引入**，不依赖外网 CDN。
+
+#### A. 准备本地 mermaid 库
+将 mermaid 库下载到站点目录（已落地）：
+- `assets/js/plugins/mermaid.min.js`（约 3.18 MB，UMD 包，暴露 `window.mermaid`）
+
+#### B. 新增渲染插件 `assets/js/plugins/mermaid-render.js`
+逻辑：每次路由渲染完成（`hook.doneEach`）后，查找内容区所有 `code.lang-mermaid` / `code.language-mermaid` 代码块，用 `window.mermaid.render(id, graphDef)` 渲染成 SVG 并替换原 `<pre>`。要点：
+- `mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'default' })` 只初始化一次；
+- 渲染失败（语法错误）时保留原代码块，不破坏页面；
+- 同时监听 `DOMContentLoaded` 与 `hashchange` 兜底，确保首次加载与后退/前进都能渲染；
+- 已通过 `node --check` 语法校验。
+
+#### C. `index.html` 接入脚本
+在脚本列表末尾（sidebar-collapse 之后）追加两行：
+
+```html
+<!-- Mermaid 流程图渲染：本地库 + 自实现渲染插件（docsify 不内置 mermaid） -->
+<script src="assets/js/plugins/mermaid.min.js"></script>
+<script src="assets/js/plugins/mermaid-render.js"></script>
+```
+
+### 4. 验证结果
+访问 `http://gz.aeert.com:19612/study-notes/#/网络安全/DHCP/DHCPv6 中继代理（Relay Agent）详解`，```` ```mermaid ```` 时序图（客户端→中继代理→服务器）应渲染为可视化流程图，而非源码；切换其它含 mermaid 的文档同样生效。
+
+### 5. 相关文件
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/plugins/mermaid.min.js` | 新增：本地 mermaid 库（约 3.18 MB） |
+| `assets/js/plugins/mermaid-render.js` | 新增：自实现渲染插件，`node --check` 校验通过 |
+| `index.html` | 脚本列表末尾引入上述两个文件 |
