@@ -1010,7 +1010,7 @@
     * [SpringBoot中@Scheduled实现服务启动时执行一次](后端笔记/springboot/SpringBoot中@Scheduled实现服务启动时执行一次.md)
     * [vue + springboot 打包成一个.jar](<后端笔记/springboot/vue + springboot 打包成一个.jar.md>)
     * [web-terminal网络终端工具](后端笔记/springboot/web-terminal网络终端工具.md)
-    * [利用SpringBoot+rabbitmq 实现邮件异步发送，保证100%投递成功在之前的文章中，我们详细介绍了 Spr](<后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100%投递成功在之前的文章中，我们详细介绍了 Spr.md>)
+    * [利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr](<后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md>)
     * [让请求参数校验变的更加优雅](后端笔记/springboot/让请求参数校验变的更加优雅.md)
     * [如何做到无感刷新token](后端笔记/springboot/如何做到无感刷新token.md)
   * [springboot3整合redis](#)
