@@ -283,15 +283,6 @@ server {
   ```
   页面 mermaid 时序图正常出图。
 
-#### C. `index.html` 接入脚本
-在脚本列表末尾（sidebar-collapse 之后）追加两行：
-
-```html
-<!-- Mermaid 流程图渲染：本地库 + 自实现渲染插件（docsify 不内置 mermaid） -->
-<script src="assets/js/plugins/mermaid.min.js"></script>
-<script src="assets/js/plugins/mermaid-render.js"></script>
-```
-
 ### 4. 验证结果
 访问 `http://gz.aeert.com:19612/study-notes/#/网络安全/DHCP/DHCPv6 中继代理（Relay Agent）详解`，```` ```mermaid ```` 时序图（客户端→中继代理→服务器）**已实测渲染为可视化流程图，不再显示源码**。切换其它含 mermaid 的文档同样生效。右下角显示绿色「Mermaid OK」徽标。
 
@@ -302,3 +293,73 @@ server {
 | `assets/js/plugins/mermaid.min.js` | 新增：本地 mermaid 库（约 3.18 MB，服务器已确认 3.2M 上传成功） |
 | `assets/js/plugins/mermaid-render.js` | 新增并终版修复：以 `document` 为根 + 重试兜底 `#app` 异步时序；含诊断日志、页面错误块、调试徽标 |
 | `index.html` | 脚本列表末尾引入上述两个文件 |
+
+---
+
+## 九、左侧菜单含空格/特殊字符链接时自动收起（编码匹配修复）
+
+> 第八节 mermaid 落地、网页可正常出图后，发现访问部分文档时左侧菜单会"自动收起"（当前分支未展开），而另一些文档正常。
+
+### 1. 问题现象
+- 访问含空格标题的文档（如 `项目需求/AI生成需求/chatgpt/Java工程师专用 Prompt 模板库`）时，左侧菜单列表**自动收起**，当前文档所在分支未展开；
+- 访问无空格标题的文档（如 `网络安全/DNS/详细讲解DNS`）时左侧菜单**正常展开**当前分支并高亮；
+- 表现为"打开某些文档，左侧菜单就关上了"。
+
+### 2. 根因分析
+侧边栏折叠插件 `assets/js/plugins/sidebar-collapse.min.js` 在 `doneEach` 钩子里调用 `highlightAndOpen()`，用**精确字符串匹配**定位当前路由对应的 `<a>`：
+
+```js
+// 修复前
+function highlightAndOpen(){
+  var hash = decodeURIComponent(location.hash).replace(/ /g, "%20"),
+      link = document.querySelector('.sidebar-nav a[href="' + hash + '"]'),
+      li = link && findAncestorLi(link);
+  li && (li.classList.add("active"), openAncestors(li));
+}
+```
+
+- 浏览器地址栏中空格被编码为 `%20`（如 `Java工程师专用%20Prompt%20模板库`），经 `.replace(/ /g,"%20")` 后 hash 仍为 `%20` 形式；
+- 而 `_sidebar.md` 渲染出的 `<a href>` 实际可能是**字面空格**或**不同编码形式**（并非统一 `%20`）；
+- 两边编码不一致 → `querySelector('.sidebar-nav a[href="…%20…"]')` 返回 `null` → `openAncestors` 不被调用 → 当前分支不展开，菜单维持默认"全收起"，即"自动关闭"；
+- 无空格标题（如 `详细讲解DNS`）编码天然一致，故始终能精确匹配、正常展开。
+
+### 3. 修复方案（仅改 `highlightAndOpen` 函数体，控制改动范围）
+将精确 `href` 匹配改为**遍历 `.sidebar-nav a` 并对 `location.hash` 与每个 `href` 统一 `decodeURIComponent` 归一化后比较**（做两次 decode 兜底，兼容 `%20` 与字面空格、双重编码差异）：
+
+```js
+// 修复后
+function normalizeHref(s){ if(!s) return ""; s = String(s); try{ s = decodeURIComponent(s) }catch(e){} return s }
+function highlightAndOpen(){
+  var decoded = normalizeHref(location.hash),
+      links = document.querySelectorAll(".sidebar-nav a"),
+      li = null;
+  for (var i = 0; i < links.length; i++){
+    var h  = links[i].getAttribute("href") || "";
+    var d1 = normalizeHref(h),
+        d2 = normalizeHref(d1);   // 再 decode 一次，兼容双重编码
+    if (d1 === decoded || d2 === decoded){ li = findAncestorLi(links[i]); if (li) break; }
+  }
+  if (li){ li.classList.add("active"); openAncestors(li); }
+  else { console.warn("[sidebar-collapse] 未匹配当前路由菜单项:", decoded); }
+}
+```
+
+要点：
+- `normalizeHref` 对异常编码做 `try/catch` 兜底，避免某条错误编码中断遍历；
+- 匹配条件 `d1 === decoded || d2 === decoded`，兼容 `%20` / 字面空格 / 双重编码；
+- 匹配成功后给当前项加 `active` 并 `openAncestors(li)` 展开全部祖先分支；未匹配仅输出 `console.warn` 诊断，不影响其它逻辑；
+- 仅重写 `highlightAndOpen` 函数体，保留 `findAncestorLi`、`openAncestors`、`injectCss`、点击折叠、`doneEach` 调用等**所有现有逻辑不变**；
+- 已通过 `node --check` 语法校验。
+
+### 4. 验证结果（用户清缓存后实测）
+访问 `http://gz.aeert.com:19612/study-notes/#/`（F12 执行 `localStorage.clear()` 后刷新），控制台日志确认：
+- mermaid：出现 `[mermaid-render] #app 瞬时取不到，改用 document 作为根`、`发现 1/6 个`、`调用 run 节点数 1/6`，流程图正常出图；
+- sidebar：**目标含空格文档（如 `Java工程师专用 Prompt 模板库`）不再报"未匹配当前路由菜单项"**，当前分支自动展开并高亮；仅首页 `#/` 出现一次预期内的 `未匹配当前路由菜单项: #/`（首页无对应 `<a>`，属正常诊断日志，不影响使用）；
+- 无空格文档行为不变，点击折叠/展开、搜索跳转后展开均正常。
+
+### 5. 相关文件
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/plugins/sidebar-collapse.min.js` | 修改 `highlightAndOpen`：遍历 + 归一化（`decodeURIComponent`）匹配当前路由 `<a>`，兼容 `%20`/空格/双重编码 |
+| `index.html` / `mermaid-render.js` / `_sidebar.md` 等 | 未改动（本次仅收尾文档） |
