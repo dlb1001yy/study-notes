@@ -248,10 +248,13 @@ server {
 将 mermaid 库下载到站点目录（已落地）：
 - `assets/js/plugins/mermaid.min.js`（约 3.18 MB，UMD 包，暴露 `window.mermaid`）
 
-#### B. 新增渲染插件 `assets/js/plugins/mermaid-render.js`
-逻辑：每次路由渲染完成（`hook.doneEach`）后，查找内容区所有 `code.lang-mermaid` / `code.language-mermaid` 代码块，用 `window.mermaid.render(id, graphDef)` 渲染成 SVG 并替换原 `<pre>`。要点：
-- `mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'default' })` 只初始化一次；
-- 渲染失败（语法错误）时保留原代码块，不破坏页面；
+#### B. 新增渲染插件 `assets/js/plugins/mermaid-render.js`（终版，含诊断与兜底）
+逻辑：每次路由渲染完成（`hook.doneEach` / `hook.mounted`）后，把内容区所有 `code.lang-mermaid` / `code.language-mermaid` 代码块转成 `<div class="mermaid">`，再交给 `window.mermaid.run({nodes})` 渲染成 SVG 并替换原 `<pre>`。要点：
+- `mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'default' })` 只初始化一次（`window.__mermaidInited` 守卫）；
+- **根节点以 `document` 为主、`#app` 取不到时自动回退**（见下方 §3.D 的坑），并加最多 3 次、间隔 300ms 重试，覆盖 docsify 异步写入 DOM 的时序；
+- 渲染失败（语法错误）时在页面该位置显示**红色错误块**（含原始定义前几行 + 错误信息），不再静默吞掉；
+- 右下角注入调试徽标（绿「Mermaid OK」/ 红「Mermaid MISSING」），一眼判断库是否加载；
+- 控制台统一前缀 `[mermaid-render]`，打印：库加载、发现块数、调用 run、各类异常；
 - 同时监听 `DOMContentLoaded` 与 `hashchange` 兜底，确保首次加载与后退/前进都能渲染；
 - 已通过 `node --check` 语法校验。
 
@@ -264,13 +267,38 @@ server {
 <script src="assets/js/plugins/mermaid-render.js"></script>
 ```
 
+#### D. ⚠️ 部署后未生效的坑：插件依赖 `#app` 导致整段跳过（已修复）
+初版插件用 `var app = document.getElementById('app'); if (!app) return;` 作为根查找 mermaid 块。部署后**只显示源码不出图**，F12 控制台稳定打印：
+```
+[mermaid-render] #app 不存在，跳过
+```
+- 现象：徽标显示绿色「Mermaid OK」（库已加载），但 `renderMermaid` 取到 `#app` 为 `null` 直接 `return`，从未进入真正的渲染逻辑，故看不到"发现 N 个块"的日志。
+- 根因：Docsify 为 SPA，路由渲染是**异步**的；`hook.doneEach` / `hashchange` / `DOMContentLoaded` 等回调触发时，`#app` 容器在该瞬间尚未被浏览器解析/绑定，导致 `getElementById('app')` 返回 `null`。
+- 确认文件已上传：`ls -lh /opt/local/app/study-notes/assets/js/plugins/mermaid.min.js` → `3.2M`（排除"文件没传上去"）。
+- 修复：不再依赖 `#app`，改用 `document` 作为根查找 mermaid 块（`#app` 取不到时回退 `document`），并加最多 3 次、间隔 300ms 的重试。改后日志变为：
+  ```
+  [mermaid-render] 初始化成功 (securityLevel=loose)
+  [mermaid-render] 发现 mermaid 代码块: 1 个 (retry=0)
+  [mermaid-render] 调用 mermaid.run，节点数: 1
+  ```
+  页面 mermaid 时序图正常出图。
+
+#### C. `index.html` 接入脚本
+在脚本列表末尾（sidebar-collapse 之后）追加两行：
+
+```html
+<!-- Mermaid 流程图渲染：本地库 + 自实现渲染插件（docsify 不内置 mermaid） -->
+<script src="assets/js/plugins/mermaid.min.js"></script>
+<script src="assets/js/plugins/mermaid-render.js"></script>
+```
+
 ### 4. 验证结果
-访问 `http://gz.aeert.com:19612/study-notes/#/网络安全/DHCP/DHCPv6 中继代理（Relay Agent）详解`，```` ```mermaid ```` 时序图（客户端→中继代理→服务器）应渲染为可视化流程图，而非源码；切换其它含 mermaid 的文档同样生效。
+访问 `http://gz.aeert.com:19612/study-notes/#/网络安全/DHCP/DHCPv6 中继代理（Relay Agent）详解`，```` ```mermaid ```` 时序图（客户端→中继代理→服务器）**已实测渲染为可视化流程图，不再显示源码**。切换其它含 mermaid 的文档同样生效。右下角显示绿色「Mermaid OK」徽标。
 
 ### 5. 相关文件
 
 | 文件 | 改动 |
 | --- | --- |
-| `assets/js/plugins/mermaid.min.js` | 新增：本地 mermaid 库（约 3.18 MB） |
-| `assets/js/plugins/mermaid-render.js` | 新增：自实现渲染插件，`node --check` 校验通过 |
+| `assets/js/plugins/mermaid.min.js` | 新增：本地 mermaid 库（约 3.18 MB，服务器已确认 3.2M 上传成功） |
+| `assets/js/plugins/mermaid-render.js` | 新增并终版修复：以 `document` 为根 + 重试兜底 `#app` 异步时序；含诊断日志、页面错误块、调试徽标 |
 | `index.html` | 脚本列表末尾引入上述两个文件 |
