@@ -39,24 +39,6 @@
       subMaxLevel: 6,
       // 默认全部收起（仅展开当前路由所在分支），缩短首屏菜单
       sidebarDisplayLevel: 0,
-      search: {
-        maxAge: 86400000,               // 过期时间，单位毫秒，默认一天
-        // 关键：只索引核心分类，避免一次性并发抓取 1000+ .md 导致浏览器 ERR_INSUFFICIENT_RESOURCES
-        // 注意：paths 必须带 basePath 前缀 /study-notes/，否则搜索插件 toURL 生成的跳转链接为裸路径
-        // （如 /README?id=...），点击后打到 Nginx 根 location 返回 404。pathNamespaces 仅 auto 模式生效，
-        // 固定 paths 模式下不会给链接加前缀，因此前缀必须写在这里。
-        paths: [
-          '/study-notes/后端笔记/',
-          '/study-notes/前端笔记/',
-          '/study-notes/AI学习/',
-          '/study-notes/其他语言笔记/',
-        ],
-        pathNamespaces: ['/study-notes/'], // 对齐 basePath，修复子路径下搜索抓取根
-        placeholder: '搜索',
-        noData: '找不到结果',
-        depth: 6,                       // 搜索标题的最大层级
-        hideOtherSidebarContent: false, // 是否隐藏其他侧边栏内容
-      },
       // 回到顶部插件配置
       backToTop: {
         size: '35px',           // 按钮大小
@@ -91,7 +73,6 @@
     }
   </script>
   <script src="assets/js/docsify.min.js"></script>
-  <script src="assets/js/plugins/search.min.js"></script>
   <script src="assets/js/prism-java.min.js"></script>
   <script src="assets/js/plugins/docsify-back-to-top.min.js"></script>
   <script src="assets/js/plugins/zoom-image.min.js"></script>
