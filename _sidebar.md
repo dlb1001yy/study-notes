@@ -1,11 +1,5 @@
 * [首页](README.md)
 
-* [.codebuddy](#)
-  * [plans](#)
-    * [更新README以反映项目实际结构_603ae030](.codebuddy/plans/更新README以反映项目实际结构_603ae030.md)
-    * [修复Docsify在Nginx子路径下搜索失败_ba9c2a5b](.codebuddy/plans/修复Docsify在Nginx子路径下搜索失败_ba9c2a5b.md)
-    * [修复Docsify在Nginx子路径下搜索失败_dd52fd2c(未完成)](<.codebuddy/plans/修复Docsify在Nginx子路径下搜索失败_dd52fd2c(未完成).md>)
-    * [优化Docsify左侧菜单折叠_93140fdd](.codebuddy/plans/优化Docsify左侧菜单折叠_93140fdd.md)
 * [AI学习](#)
   * [DeepSeek从入门到精通(清华大学版)脑图](<AI学习/DeepSeek从入门到精通(清华大学版)脑图.md>)
   * [Spring宣布接入DeepSeek](AI学习/Spring宣布接入DeepSeek.md)

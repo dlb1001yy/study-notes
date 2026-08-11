@@ -31,7 +31,8 @@ $excludeDirs = @(
     "node_modules",
     "img",
     "assets",
-	"images"
+	"images",
+    ".codebuddy"
 )
 
 # 全局计数器
