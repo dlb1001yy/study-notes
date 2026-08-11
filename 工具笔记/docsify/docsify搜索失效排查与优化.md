@@ -363,3 +363,62 @@ function highlightAndOpen(){
 | --- | --- |
 | `assets/js/plugins/sidebar-collapse.min.js` | 修改 `highlightAndOpen`：遍历 + 归一化（`decodeURIComponent`）匹配当前路由 `<a>`，兼容 `%20`/空格/双重编码 |
 | `index.html` / `mermaid-render.js` / `_sidebar.md` 等 | 未改动（本次仅收尾文档） |
+
+---
+
+## 十、搜索结果点击跳转到首页（标题级 `?id=` 链接路径丢失）
+
+> 第九节 sidebar 修复收尾后，发现部分搜索结果点击后不是跳到对应文档，而是跳回首页 `#/`。
+
+### 1. 问题现象
+- 搜索框输入关键词（如 `开发工具`）出结果，点击结果后地址变为：
+  ```
+  http://gz.aeert.com:19612/study-notes/#/?id=%f0%9f%9b%a0%ef%b8%8f-%e5%bc%80%e5%8f%91%e5%b7%a5%e5%85%b7%ef%bc%88%e5%b7%a5%e5%85%b7%e7%ac%94%e8%ae%b0%e5%b7%a5%e5%85%b7%e7%ac%94%e8%ae%b0%ef%bc%89
+  ```
+  解码后：`#/?id=🛠️-开发工具（工具笔记工具笔记）`；
+- 页面落到首页（`#/`），而非对应文档；
+- 并非所有结果都如此：文件名/文档级匹配结果正常跳转，**命中标题文本**的结果才跳首页。
+
+### 2. 根因分析
+搜索插件 `assets/js/plugins/search.min.js`（压缩单行，旧版）的索引构建函数 `b(o,e,s,c)` 中，对**标题级（heading）匹配项**生成跳转 slug：
+
+```js
+// 修复前
+d = i.id ? s.toURL(o, {id: l(i.id)}) : s.toURL(o, {id: l(g(a))})
+```
+
+- `o` = 当前文档 namespace（路径，如 `/study-notes/工具笔记/`）；`s` = `i.router`；
+- `s.toURL(o, {id: <标题>})` 生成带 `?id=<标题>` 的链接；
+- Docsify 核心在 **hash 路由**（`#/`）下不识别 `?id=` 这种锚点查询串，实际链接路径被丢失为 `#/?id=<标题>`；
+- 点击后 Docsify 找不到对应路由，落到首页 `#/`。
+- 而**文档级匹配项**用 `d = s.toURL(o)`（不带 `id`），能正确生成 `#/<文档路径>`，跳转正常——这解释了「部分结果正常、含标题的结果跳首页」。
+
+### 3. 修复方案（仅改 `b()` 标题级分支，控制改动范围）
+将标题级匹配项的 `slug` 改为与文档级一致的 `s.toURL(o)`（即去掉 `{id:...}` 参数），点击跳到**文档顶部**；搜索结果显示的 `title` 仍保留标题文本，检索体验不变：
+
+```js
+// 修复后
+d = s.toURL(o)
+```
+
+操作要点：
+- 修改前已备份原文件为 `assets/js/plugins/search.min.js.bak`，便于回滚；
+- 压缩单行内该片段**唯一**，做精确字符串替换（非整行），不动函数其余逻辑、`i`/`a` 变量及后续语句；
+- 改后 `node --check` 语法校验通过；
+- `index.html` 的 search 配置（`paths` 带 `/study-notes/` 前缀、`pathNamespaces`、`depth:6`）保持不变，mermaid、sidebar 等模块未触碰。
+
+### 4. 必须清浏览器搜索缓存（关键）
+`search.maxAge: 86400000`（1 天），索引与生成链接会被 localStorage 缓存（键 `docsify.search.index*`、`docsify.search.expires*`）。**不改缓存，旧错误 `#/?id=` 链接仍被复用**。改完 `search.min.js` 后：
+- 打开站点按 F12 → Console 执行 `localStorage.clear()` 后刷新；或
+- 等 1 天自然过期。
+
+### 5. 验证结果（预期）
+清缓存后访问 `http://gz.aeert.com:19612/study-notes/#/`，搜索关键词并点击**命中标题**的结果，地址应为 `/study-notes/#/<文档路径>` 且正常渲染文档，不再 `#/?id=...` 跳首页；文件名/文档级结果行为不变。
+
+### 6. 相关文件
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/plugins/search.min.js` | 修改 `b()` 标题级分支：`slug` 由 `s.toURL(o,{id})` 改为 `s.toURL(o)`，点击跳文档顶部 |
+| `assets/js/plugins/search.min.js.bak` | 新增：修改前备份原文件，便于回滚 |
+| `index.html` | 未改动 |
