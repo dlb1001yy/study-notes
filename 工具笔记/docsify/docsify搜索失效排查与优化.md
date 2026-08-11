@@ -90,3 +90,71 @@ nginx -t && nginx -s reload
 | `/etc/nginx/conf.d/default.conf` | `merge_slashes off`（server 级）、`charset utf-8`、`error_page` 移除 404 |
 | 后端笔记/springboot/...100%投递...Spr.md | 重命名去掉裸 `%`（解码 URIError 隐患，已修复） |
 | `_sidebar.md` | 同步更新上述文件链接（两处） |
+
+---
+
+## 六、左侧菜单过长优化（折叠）
+
+> 搜索可用后，文件过多（1000+ 项）导致左侧 `_sidebar.md` 全展开，找文档很慢。引入侧边栏折叠，默认全部收起，按需展开。
+
+### 1. 问题现象
+- 进入页面左侧菜单把所有分类、子目录、文件**一次性全展开**，约 1000+ 项；
+- 滚动定位目标文档耗时，层级深时尤其难找。
+
+### 2. 方案选型
+| 方案 | 说明 | 结论 |
+| --- | --- | --- |
+| 折叠插件（docsify-sidebar-collapse 等价实现） | 目录可点击折叠/展开，默认收起 | ✅ 采用 |
+| 精简为一级分类 | 侧边栏只留分类，文件靠搜索 | ❌ 弱化浏览 |
+| 虚拟滚动/分页 | Docsify 生态不原生支持 | ❌ 成本高 |
+
+默认行为：**全部默认收起**（进入页面只看到顶层分类，点击才逐层展开）。
+
+### 3. 实现说明（与原计划偏差）
+- 原计划从 CDN 下载官方 `docsify-sidebar-collapse` 插件，但 CDN 下载被拒；改用 `web_fetch` 抓取的官方 JS 在转换中**损坏**（出现 `768 ul"` 碎片、pin 函数体缺失），不可用。
+- 因此**自实现等价本地折叠脚本** `assets/js/plugins/sidebar-collapse.min.js`，逻辑与官方一致：注入折叠 CSS + 点击切换 open/collapse + 当前路由所在分支自动展开并高亮。已通过 `node --check` 语法校验。
+- 经核实，该插件**按 `_sidebar.md` 的缩进嵌套自动折叠**，无需 `{fold}` 标记，故 `Generate-Sidebar.ps1` 与 `_sidebar.md` **均未改动**。
+
+### 4. 改动清单
+- 新增 `assets/js/plugins/sidebar-collapse.min.js`（本地折叠脚本）
+- 新增 `assets/js/plugins/sidebar.min.css`（arrow 箭头样式）
+- `index.html`：
+  - `<head>` 引入 `sidebar.min.css`
+  - `window.$docsify` 新增 `subMaxLevel: 6`（限制折叠处理的最大嵌套层级）
+  - 脚本列表末尾追加 `sidebar-collapse.min.js`
+
+关键片段：
+
+```html
+<!-- index.html <head> -->
+<link rel="stylesheet" href="assets/js/plugins/sidebar.min.css">
+```
+
+```js
+// index.html window.$docsify
+subMaxLevel: 6,        // 侧边栏折叠：限制插件处理的最大嵌套层级
+```
+
+```html
+<!-- index.html 脚本列表（zoom-image 之后） -->
+<script src="assets/js/plugins/sidebar-collapse.min.js"></script>
+```
+
+> 折叠脚本默认即全部收起，只有 `.open` 或当前路由 `.active` 分支才展开；`sidebarDisplayLevel` 等官方配置项保留以备将来替换插件，当前自实现脚本以"默认收起 + 自动展开当前分支"为准。
+
+### 5. 效果与验证
+- 进入页面左侧只显示顶层分类（后端笔记 / 前端笔记 / AI学习 / 其他语言笔记 等）；
+- 点击分类逐层展开，当前打开文档所在分支自动展开并高亮；
+- 搜索功能不受影响。
+
+请在 `http://gz.aeert.com:19612/study-notes/#/` 确认：首屏菜单变短、点击可展开、点击文件能跳转、搜索仍可用。
+
+### 6. 相关文件（本次新增）
+
+| 文件 | 改动 |
+| --- | --- |
+| `assets/js/plugins/sidebar-collapse.min.js` | 新增：本地自实现折叠脚本 |
+| `assets/js/plugins/sidebar.min.css` | 新增：arrow 箭头样式 |
+| `index.html` | 引入折叠 CSS/JS，`window.$docsify` 加 `subMaxLevel` |
+| `Generate-Sidebar.ps1` | 未改动（插件按缩进自动折叠） |
+| `_sidebar.md` | 未改动 |
