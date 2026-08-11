@@ -36,7 +36,13 @@
       homePage: 'README.md',
       search: {
         maxAge: 86400000,               // 过期时间，单位毫秒，默认一天
-        paths: 'auto',                  // 关键：自动抓取所有页面
+        // 关键：只索引核心分类，避免一次性并发抓取 1000+ .md 导致浏览器 ERR_INSUFFICIENT_RESOURCES
+        paths: [
+          '/后端笔记/',
+          '/前端笔记/',
+          '/AI学习/',
+          '/其他语言笔记/',
+        ],
         pathNamespaces: ['/study-notes/'], // 对齐 basePath，修复子路径下搜索抓取根
         placeholder: '搜索',
         noData: '找不到结果',
