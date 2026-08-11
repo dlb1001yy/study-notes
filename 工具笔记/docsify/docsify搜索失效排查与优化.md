@@ -158,3 +158,70 @@ subMaxLevel: 6,        // 侧边栏折叠：限制插件处理的最大嵌套层
 | `index.html` | 引入折叠 CSS/JS，`window.$docsify` 加 `subMaxLevel` |
 | `Generate-Sidebar.ps1` | 未改动（插件按缩进自动折叠） |
 | `_sidebar.md` | 未改动 |
+
+---
+
+## 七、搜索结果跳转 404（链接缺子路径前缀）
+
+> 第六节完成菜单折叠后，搜索能出结果，但**点击结果跳转**报 `404 Not Found / nginx/1.24.0`。
+
+### 1. 问题现象
+- 搜索框输入关键词能正常出结果；
+- 点击任一结果，浏览器地址变为 `http://gz.aeert.com:19612/README?id=mysql`（**注意缺少 `/study-notes/` 子路径，且无 `#/`**）；
+- 页面返回 `404 Not Found / nginx/1.24.0 (Ubuntu)`。
+
+### 2. 根因分析
+- `index.html` 的 `search.paths` 为 `['/后端笔记/','/前端笔记/','/AI学习/','/其他语言笔记/']`，**全部不带 `basePath` 前缀 `/study-notes/`**。
+- 搜索插件（`assets/js/plugins/search.min.js`）通过 `d = s.toURL(o,{id: l(g(a))})` 生成跳转链接，`o` 为索引时文件名（如 `README`、`mysql`）。因 `paths` 无前缀，`toURL` 产出裸链接 `/README?id=...`，且未走 `#/` hash 路由，直接打到 Nginx 根 location → 404。
+- `pathNamespaces: ['/study-notes/']` **仅在 `paths: 'auto'` 模式**用于推导抓取根；固定 `paths` 模式下不会给生成链接加前缀。上一轮（第三、六节）只解决了"搜不到内容"（并发/中文/error_page/折叠），未解决"跳转链接缺子路径前缀"的遗留 bug。
+
+### 3. 修复方案
+
+#### A. 前端（工作区 `index.html`，必改 · 治本）
+`search.paths` 四项全部加 `/study-notes/` 前缀，`pathNamespaces` 保持：
+
+```js
+search: {
+  maxAge: 86400000,
+  paths: [
+    '/study-notes/后端笔记/',
+    '/study-notes/前端笔记/',
+    '/study-notes/AI学习/',
+    '/study-notes/其他语言笔记/',
+  ],
+  pathNamespaces: ['/study-notes/'],
+  // ...其余保持不变
+}
+```
+
+改动后 `toURL` 会产出正确链接，形如 `/study-notes/#/README?id=mysql`。
+
+#### B. Nginx 兜底（服务器 `/etc/nginx/conf.d/default.conf`，手动改 · 治标）
+仅在已部署服务器上追加，作为裸路径兜底（治本仍是 A）：
+
+```nginx
+server {
+    # ... 现有配置 ...
+    # 搜索跳转兜底：裸路径重定向回子路径下的 hash 路由
+    location = /README { return 302 /study-notes/#/README; }
+}
+```
+
+> 说明：`location /study-notes/` 已含 `alias /opt/local/app/study-notes/; charset utf-8; try_files $uri $uri/ /study-notes/index.html;`，**无需改动**。改后 `nginx -t && nginx -s reload`。
+> 裸路径不止 `/README`，但其它文档名不固定、无法穷举；A 修复后正常结果均带 `/study-notes/#/`，兜底仅防历史/异常裸链接。
+
+### 4. 必须清浏览器搜索缓存（关键）
+`search.maxAge: 86400000`（1 天），索引与生成链接会被 localStorage 缓存（键 `docsify.search.index*`、`docsify.search.expires*`）。**不改缓存，旧错误裸链接仍被复用**。改完 `index.html` 后：
+- 打开站点按 F12 → Console 执行 `localStorage.clear()` 后刷新；或
+- 等 1 天自然过期。
+
+### 5. 验证结果
+清缓存后访问 `http://gz.aeert.com:19612/study-notes/#/`，搜索关键词并点击结果，地址应为 `/study-notes/#/...` 且正常渲染文档，不再 404。
+
+### 6. 相关文件
+
+| 文件 | 改动 |
+| --- | --- |
+| `index.html` | `search.paths` 四项加 `/study-notes/` 前缀（治本） |
+| `/etc/nginx/conf.d/default.conf` | 手动追加 `location = /README` 302 兜底（治标，可选） |
+| 浏览器 localStorage | 需 `localStorage.clear()` 清除旧搜索索引缓存 |
