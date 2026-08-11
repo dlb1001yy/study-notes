@@ -12,6 +12,7 @@
   <!-- <link rel="stylesheet" href="assets/css/dark.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/dolphin.css"> -->
   <link rel="stylesheet" href="assets/css/pure.css">
+  <link rel="stylesheet" href="assets/js/plugins/sidebar.min.css">
   <!-- <link rel="stylesheet" href="assets/css/theme-defaults.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/theme-simple-dark.css"> -->
   <!-- <link rel="stylesheet" href="assets/css/theme-simple.css"> -->
@@ -34,6 +35,10 @@
       },
       // 首页文件映射
       homePage: 'README.md',
+      // 侧边栏折叠：限制插件处理的最大嵌套层级
+      subMaxLevel: 6,
+      // 默认全部收起（仅展开当前路由所在分支），缩短首屏菜单
+      sidebarDisplayLevel: 0,
       search: {
         maxAge: 86400000,               // 过期时间，单位毫秒，默认一天
         // 关键：只索引核心分类，避免一次性并发抓取 1000+ .md 导致浏览器 ERR_INSUFFICIENT_RESOURCES
@@ -87,5 +92,6 @@
   <script src="assets/js/prism-java.min.js"></script>
   <script src="assets/js/plugins/docsify-back-to-top.min.js"></script>
   <script src="assets/js/plugins/zoom-image.min.js"></script>
+  <script src="assets/js/plugins/sidebar-collapse.min.js"></script>
 </body>
 </html>
