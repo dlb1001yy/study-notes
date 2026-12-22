@@ -56,7 +56,7 @@ gitbook init		# 初始化
 
 再执行 gitbook init，gitbook 就会自动创建相应章节，如下图所示：
 
-![](https://raw.githubusercontent.com/hj1933/img/master/iimg/20190622114000.png)
+![](../../Typora-Images/external/3d8b60632abdd234.png)
 
 还可以生成 HTML 静态文件，在浏览器中查看：
 
@@ -66,7 +66,7 @@ gitbook serve
 
 出现错误：
 
-![](https://raw.githubusercontent.com/hj1933/img/master/iimg/20190622114213.png)
+![](../../Typora-Images/external/372f7195694b9e9c.png)
 
 解决：找到 `C:\Users\hj\.gitbook\versions\3.2.3\lib\output\website\copyPluginAssets.js` 文件，注释掉第 112 行：
 
@@ -86,11 +86,11 @@ gitbook serve
 
 再次执行 `gitbook serve`：
 
-![](https://raw.githubusercontent.com/hj1933/img/master/iimg/20190622114417.png)
+![](../../Typora-Images/external/030843daeca17823.png)
 
 访问：`<http://localhost:4000/`：
 
-![](https://raw.githubusercontent.com/hj1933/img/master/iimg/20190622114501.png)
+![](../../Typora-Images/external/0c536c37096a3926.png)
 
 三、常用命令
 ------

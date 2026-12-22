@@ -27,7 +27,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909155917502](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909155917502.png)
+![image-20240909155917502](../../Typora-Images/external/0fd1de05cf60104a.png)
 
 
 注意：上面2行代码，首先实例化一个窗口对象，然后我们展示了这个窗口，让其真正显示出来。接下来我们的操作，就是针对这个窗口的一系列优化操作，请注意：这个优化操作使用的代码，都是放在这2句代码中间。
@@ -57,7 +57,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160101587](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160101587.png)
+![image-20240909160101587](../../Typora-Images/external/c56a816fadf04135.png)
 
 ## ③ 调整窗口位置(使用的是同一个方法)
 
@@ -88,7 +88,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160235775](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160235775.png)
+![image-20240909160235775](../../Typora-Images/external/651c47ca42986027.png)
 
 ## ④ 设置窗口的标题
 
@@ -119,7 +119,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160346599](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160346599.png)
+![image-20240909160346599](../../Typora-Images/external/ba99bf1cfe4f4230.png)
 
 ## ⑤ 添加标签控件，并定位
 
@@ -160,7 +160,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160346599](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160346599.png)
+![image-20240909160346599](../../Typora-Images/external/ba99bf1cfe4f4230.png)
 
 
 当然你也可以想到，这个方法肯定还可以修改字体样式、字体大小、字体颜色呀？具体怎么操作呢？我们接着往下面看。
@@ -201,7 +201,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160631897](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160631897.png)
+![image-20240909160631897](../../Typora-Images/external/9ba9cb2eedab41db.png)
 
 ## ⑥ 添加输入框，并定位
 
@@ -247,7 +247,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160838915](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160838915.png)
+![image-20240909160838915](../../Typora-Images/external/4530d32f0bc6c0a4.png)
 
 
 注意：很明显这样的摆放方式，并不是我们想要的。我们需要调整一下，下面我们专门花一个小节时间，去讲述怎么调整这个摆放位置。
@@ -302,7 +302,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909160951787](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909160951787.png)
+![image-20240909160951787](../../Typora-Images/external/46f03d250e68b853.png)
 
 ## ⑧ 添加点击按钮
 
@@ -353,7 +353,7 @@ root.mainloop()
 
 结果如下：
 
-![image-20240909161058522](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/image-20240909161058522.png)
+![image-20240909161058522](../../Typora-Images/external/3319e07c65c4d59e.png)
 
 
 至此界面已经简单搭建起来了，接下来要做的就是输入一个名字，点击签名设计后，会显示我的这个签名，此时就需要借助爬虫啦！明天我们将会发布该文的下篇哦，敬请期待。

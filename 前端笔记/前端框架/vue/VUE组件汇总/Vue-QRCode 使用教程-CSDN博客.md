@@ -71,6 +71,6 @@ Vue-QRCode 可以与其他 Vue 生态项目结合使用，例如：
 
 通过这些生态项目的结合，可以进一步扩展 Vue-QRCode 的功能和应用场景。
 
-[vue-qrcode QR code component for Vue.js ![vue-qrcode](https://cdn-static.gitcode.com/Group427321440.svg) 项目地址: https://gitcode.com/gh\_mirrors/vu/vue-qrcode](https://gitcode.com/gh_mirrors/vu/vue-qrcode/?utm_source=artical_gitcode&index=bottom&type=card& "vue-qrcode")
+[vue-qrcode QR code component for Vue.js ![vue-qrcode](../../../../Typora-Images/external/d5f890b2e791ae71.svg) 项目地址: https://gitcode.com/gh\_mirrors/vu/vue-qrcode](https://gitcode.com/gh_mirrors/vu/vue-qrcode/?utm_source=artical_gitcode&index=bottom&type=card& "vue-qrcode")
 
 本文转自 <https://blog.csdn.net/gitblog_01145/article/details/141841862>，如有侵权，请联系删除。

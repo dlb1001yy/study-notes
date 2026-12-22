@@ -174,7 +174,7 @@ DynamicChannelBuffer是一个很方便的Buffer，之所以叫Dynamic是因为�
 
 `WrappedChannelBuffer`都是几个对已有ChannelBuffer进行包装，完成特定功能的类。代码不贴了，实现都比较简单，列一下功能吧。
 
-![d205e7c6ea983ad4080661d14b44efc9](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424160424.png)
+![d205e7c6ea983ad4080661d14b44efc9](../../../Typora-Images/external/38f8d0026c2b4c98.png)
 
 
 可以看到，关于实现方面，Netty 3.7的buffer相关内容还是比较简单的，也没有太多费脑细胞的地方。

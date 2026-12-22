@@ -33,7 +33,7 @@ Reactor 模型实现模式总共有以下三种：
 
 ### **单线程 Reactor**
 
-![img](https://cdn.nlark.com/yuque/0/2025/png/92791/1742462935877-7675c3bf-01c4-440d-affc-2bd0d2979af5.png)
+![img](../../Typora-Images/external/e31ffc0b491f90a0.png)
 
 #### **执行流程**
 
@@ -56,7 +56,7 @@ Reactor 模型实现模式总共有以下三种：
 
 ### **多线程 Reactor**
 
-![img](https://cdn.nlark.com/yuque/0/2025/png/92791/1742462926652-f2b8d5a3-eefa-4ffe-bb3a-0e35fabc8b59.png)
+![img](../../Typora-Images/external/f0f8a5c5deb5275a.png)
 
 #### **执行流程**
 
@@ -81,7 +81,7 @@ Reactor 模型实现模式总共有以下三种：
 
 ### **主从 Reactor 多线程**
 
-![img](https://cdn.nlark.com/yuque/0/2025/png/92791/1742462915567-80e344de-1f04-47d6-a02d-3178b8f1656e.png)
+![img](../../Typora-Images/external/daee12d674386a46.png)
 
 #### **执行流程**
 

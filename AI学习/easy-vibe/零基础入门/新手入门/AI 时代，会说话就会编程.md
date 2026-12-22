@@ -8,7 +8,7 @@
 
 在传统编程学习路径中，我们总是被告知要先啃透晦涩的算法、掌握枯燥的语法，然后才配动手实践。但 **Easy-Vibe** 项目选择了一个颠覆性的起点：它让你**通过游戏直接探索大模型的多项AI能力**，在第一次用自己的话“调教”出贪吃蛇的那一刻，体验到Vibe Coding（氛围编程）的真正魔力。这是一套面向完全零基础学习者的认知重启——你不再是代码的“演奏者”，而是AI的“指挥家”。
 
-![Image Placeholder: https://placehold.co/1200x600?text=Easy-Vibe+Snake+Game+AI+Capabilities](https://placehold.co/1200x600?text=Easy-Vibe+Snake+Game+AI+Capabilities)
+![Image Placeholder: ../../../../Typora-Images/external/05c2f2a944c1ddb0.svg](../../../../Typora-Images/external/05c2f2a944c1ddb0.svg)
 
 ## 为什么选择游戏作为起点？
 

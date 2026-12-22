@@ -51,7 +51,7 @@
 
 而另一方面，选择其他盘安装JDK也是可行的。如果你的C盘空间有限或你更喜欢将系统文件和应用程序分散到不同的盘符中，你可以选择将JDK安装在其他盘上。在选择其他盘安装JDK时，需要确保该盘有足够的可用空间，并且注意设置正确的环境变量和路径，以确保系统能够正确地找到JDK并使用它。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814155847.png)
+![*](../../Typora-Images/external/37e6a672c5983d40.png)
 
 图1 JDK安装过程
 
@@ -59,7 +59,7 @@
 
 当JDK安装完成后，会出现图2所示页面。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814155914.png)
+![*](../../Typora-Images/external/3012a083fd558ca6.png)
 
 图2 JDK安装完成
 
@@ -89,19 +89,19 @@
 5. 在“`编辑环境变量`”操作面板，新建引用项 `%JAVA_HOME%\bin`（若使用JDK 8等早期版本可同时配置 `%JAVA_HOME%\jre\bin`，如图5所示），配置完成后点击“`确定`”逐层返回保存；
 6. 配置成功后，启动命令行方式（在“`运行`”界面输入 `cmd`，或者直接使用组合键 `Win+R` 打开运行窗口），输入：`java -version`，能够看到正确的JDK版本输出信息即表示安装配置成功（如图6所示）。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160023.png)
+![*](../../Typora-Images/external/ad5af67d8a335124.png)
 
 图3 设置环境变量PATH：步骤1
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160043.png)
+![*](../../Typora-Images/external/67c05235e6e11f02.png)
 
 图4 设置环境变量PATH：步骤2
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160101.png)
+![*](../../Typora-Images/external/dc869124719ad48e.png)
 
 图5 设置环境变量PATH：步骤3
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160123.png)
+![*](../../Typora-Images/external/5367497da4ee1722.png)
 
 图6 查看JDK是否成功安装
 
@@ -136,7 +136,7 @@ public class HelloWorld {
 1. **编译程序**：通过命令行进入程序所在的路径，执行命令 `javac HelloWorld.java`，编译成功后会生成 `HelloWorld.class` 字节码文件；
 2. **解释执行程序**：将生成的 `HelloWorld.class` 在JVM上解释执行，执行命令：`java HelloWorld`（如图7，注意不要带 `.class` 后缀）；
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160156.png)
+![*](../../Typora-Images/external/ca6c5afab36a3806.png)
 
 图7 编译和执行程序
 
@@ -167,7 +167,7 @@ Java
 - `public class` 定义的类：**类名称必须和文件名称保持严格一致**，否则程序将无法通过编译，并且在一个 `*.java` 源文件中只能有一个 `public class` 定义的类；
 - `class` 定义的类：类名称可以和文件名称不一致，在一个 `*.java` 程序中可以同时存在多个 `class` 定义的类，编译之后会生成多个独立的 `*.class` 字节码文件。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160219.png)
+![*](../../Typora-Images/external/a69574782fa5535e.png)
 
 图8 public class 和 class 定义类的区别
 
@@ -221,7 +221,7 @@ System.out.print("输出内容");
 
 在默认情况下，如果要执行某个 Java 字节码程序（`*.class` 文件），必须进入到该文件所在的目录。例如：程序保存在 `C:\Users\86182\Desktop` 目录中，如果切换到 D 盘目录下执行该程序，系统就会抛出异常，提示找不到或无法加载主类（如图9）。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160244.png)
+![*](../../Typora-Images/external/7d359a3a74b7ee5e.png)
 
 图9 在不同目录下执行会报错
 
@@ -239,7 +239,7 @@ SET CLASSPATH=*.class文件所在的路径
 
 例如，将 `CLASSPATH` 配置到桌面目录：先执行 `SET CLASSPATH=C:\Users\86182\Desktop`，随后在 D 盘路径下再次执行 `java HelloWorld`，程序就能正常运行（如图10）。
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260814160304.png)
+![*](../../Typora-Images/external/4410a05e60fb7dfc.png)
 
 图10 设置CLASSPATH后再执行则成功
 

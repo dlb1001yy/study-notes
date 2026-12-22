@@ -8,17 +8,17 @@
 
    若开发者需要进行Native相关工程的开发，请选择“**Native C++**”模板，更多模板的使用和说明请见[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-template-V5)。
 
-   ![点击放大](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130103407.21911086011070139642325395609789:50001231000000:2800:4E5E6C7438F3E05ECFD565F82F10CF1350F6DF8F130A0D22A3A3F766884FC923.png?needInitFileName=true?needInitFileName=true)
+   ![点击放大](../../Typora-Images/external/a6baaae37560a4d4.png)
 
 3. 进入配置工程界面，**Compatible SDK**表示兼容的最低API Version，此处以选择“**5.0.0(12)**”为例，其他参数保持默认设置即可。
 
-   ![点击放大](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130103407.94231191431901931053225854225750:50001231000000:2800:6A048659CB1467EE993FB7AD185E8B35024340500FF386720B2BF971E3F5481A.png?needInitFileName=true?needInitFileName=true)
+   ![点击放大](../../Typora-Images/external/cc97293371609408.png)
 
 4. 点击**Finish**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
 ## ArkTS工程目录结构（Stage模型）
 
-![点击放大](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130103407.91456112130728901678822870950863:50001231000000:2800:F984C1EFA4898F9B82711EA6F3A6D61B20FD1AC651D5F428EAA982559677D36B.png?needInitFileName=true?needInitFileName=true)
+![点击放大](../../Typora-Images/external/8dfd472dc23443af.png)
 
 - **AppScope > app.json5**：应用的全局配置信息，详见[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/app-configuration-file-V5)。
 - **entry**：HarmonyOS工程模块，编译构建生成一个HAP包。
@@ -110,7 +110,7 @@
 
    
 
-   ![img](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163550.47497075983742588054564833476110:50001231000000:2800:B516DA8B71004248DB2074ED0289E66C93DA7363B9D9AA27954D8D4460496F0D.png?needInitFileName=true?needInitFileName=true)
+   ![img](../../Typora-Images/external/068590777009e34a.png)
 
    
 
@@ -120,7 +120,7 @@
 
    - 新建第二个页面文件。在“**Project**”窗口，打开“**entry > src > main > ets**”，右键点击“**pages**”文件夹，选择“**New > ArkTS File**”，命名为“**Second**”，点击**回车键**。可以看到文件目录结构如下：
 
-     ![img](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163550.15156977794128391864400577088666:50001231000000:2800:F7431F99F600179BC908E395CBF3691AEC82B6BCCFEC40DCB9CDCAAADB8EAB38.png?needInitFileName=true?needInitFileName=true)
+     ![img](../../Typora-Images/external/855d92eb3e34f80a.png)
 
      说明
 
@@ -292,11 +292,11 @@
 
    
 
-3. 打开Index.ets文件，点击预览器中的![img](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163550.21446027048472803111705304741671:50001231000000:2800:1F6A38E67C41C4B74F3C776B678A24FA97EE1588D77D6770CA2362FF2C5A259A.png?needInitFileName=true?needInitFileName=true)按钮进行刷新。效果如下图所示：
+3. 打开Index.ets文件，点击预览器中的![img](../../Typora-Images/external/957847c1a4b5b787.png)按钮进行刷新。效果如下图所示：
 
    
 
-   ![img](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163550.46592120820176698855100017435117:50001231000000:2800:2702F5879BD3BE708F423490A045E84C6FA136DCC050CC0BB5E8C298CE0D518B.png?needInitFileName=true?needInitFileName=true)
+   ![img](../../Typora-Images/external/e010d47373ad0663.png)
 
    
 
@@ -308,15 +308,15 @@
 
    
 
-   ![点击放大](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163551.49524795295074865723574096059606:50001231000000:2800:1F674D456F21C97C7293744BF6E26494B1755AE344F1C28585BC02866F93E19E.png?needInitFileName=true?needInitFileName=true)
+   ![点击放大](../../Typora-Images/external/129936eba7b99eb4.png)
 
    
 
-3. 在编辑窗口右上角的工具栏，点击![img](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163551.98463882962341383281400984436960:50001231000000:2800:B797ED0AAC6BA8ADC40148501846A1B72464679F0DBB0E7E9588910B81D73025.png?needInitFileName=true?needInitFileName=true)按钮运行。效果如下图所示：
+3. 在编辑窗口右上角的工具栏，点击![img](../../Typora-Images/external/3add782dbc648325.png)按钮运行。效果如下图所示：
 
    
 
-   ![点击放大](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20241130163551.29936462349915738069236851953540:50001231000000:2800:C7236B95EC5AA6E5DFA0D6C4E1834621BD7EAA66EA4E0FE6EDC5800424CDF9E7.png?needInitFileName=true?needInitFileName=true)
+   ![点击放大](../../Typora-Images/external/fb35ad3d39bae4ff.png)
 
    
 

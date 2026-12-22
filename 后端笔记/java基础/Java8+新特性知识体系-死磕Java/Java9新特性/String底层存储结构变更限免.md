@@ -73,7 +73,7 @@ s
 
 在 Java 9 中，`String` 多了一个成员变量 `coder`，它代表编码的格式，0 表示 `Latin-1` ，1 表示 `UTF-16`，我们在看 `skString1` 和 `skString2`：
 
-![](https://sike.skjava.com/java-features/202310312000001.jpg)
+![](../../../../Typora-Images/external/5e9f0f26907a1826.jpg)
 
 从这张图可以清晰地看到 `“skjava”` 的字符编码是 `Latin-1`，而 `“死磕Java”` 的字符编码则是 `UTF-16`。不同的字符编码选择不同的方法来获取。其实你看下 String 里面的方法都是这种模式。
 

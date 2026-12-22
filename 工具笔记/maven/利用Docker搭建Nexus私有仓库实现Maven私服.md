@@ -26,7 +26,7 @@ services:
 注意最后一行`volumens`映射的位置，如需备份还原，只需要将这个文件夹打包恢复即可。
 写好后，运行`docker-compose up -d`运行即可。然后访问服务器的`6005`端口，看到这个界面就算搭建成功了。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451745.png)
+![img](../../Typora-Images/external/f2107a7e3c161e92.png)
 
 
 
@@ -52,19 +52,19 @@ services:
 
 我们通过上文了解到，Nexus默认会从maven.org拉取我们需要的公共库。我们需要配置一个阿里云的加速库，这样凡是需要公共库的都会优先从阿里云加速下载。在设置中，点击创建仓库。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451746.png)
+![img](../../Typora-Images/external/ed30ea30691cd444.png)
 
 可以看到，我们可以创建多种仓库，Docker、Maven、NPM、Yum都可以。本文就以Maven为例了，其他仓库都类似。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451747.png)
+![img](../../Typora-Images/external/53e44c1f7a873cd7.png)
 
 可以写个名字，然后在Remote Storage的地址栏中，输入阿里云的Maven仓库：http://maven.aliyun.com/nexus/content/groups/public/
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451748.png)
+![img](../../Typora-Images/external/662da437730c30e4.png)
 
 写好后，就可以保存了。然后再进入maven-public组的设置，将我们刚刚创建的`aliyun-repository`代理库添加到右边，并调到第一个位置。这样一些公共库比如Spring就会默认从阿里云那边下载，并且Nexus会自带缓存功能，只有第一次需要下载。后续将直接从局域网的Nexus下载，大大加快了下载速度。（非常适合没有外网开发的团队）
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451749.png)
+![img](../../Typora-Images/external/e589eff7b67359f4.png)
 
 
 
@@ -72,11 +72,11 @@ services:
 
 配置好Maven的基础加速库后，我们就来创建一个团队内部使用的Maven仓库。我们继续点击创建仓库，这里选择`maven2(hosted)`。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451750.png)
+![img](../../Typora-Images/external/52eb4fe212cc245c.png)
 
 Version policy下面有Release（正式版）、Snapshots（测试版）、Mixed（混合）三个选项，其实和我们平时引用第三方的库是一样的，只是我们一般会引用第三方库的正式版。Deployment policy这里我选择了Allow redeploy可以覆盖上传，你可以根据自身情况调整下面这些参数。
 
-![img](https://img.jbzj.com/file_images/article/202201/2022012711451751.png)
+![img](../../Typora-Images/external/0b5d57b95769abb0.png)
 
 创建好后就可以直接使用了。但在此之前，我们最好配置一下开发账号，因为上传库的时候需要有账号密码。如果直接把系统管理员的账号给开发者会比较危险，毕竟现在删库跑路的很多。
 
@@ -86,19 +86,19 @@ Version policy下面有Release（正式版）、Snapshots（测试版）、Mixed
 
 在设置页面的Roles里先创建一个角色：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451852.png)
+![img](../../Typora-Images/external/31e054b78810d61d.png)
 
 然后只给这个开发这个角色，固定仓库的浏览和编辑权限。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451853.png)
+![img](../../Typora-Images/external/65e9c89b0e4e947f.png)
 
 最后创建用户，然后将该用户名、密码和该仓库的地址给到开发者就可以了。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451854.png)
+![img](../../Typora-Images/external/9b2527a34d7f16f3.png)
 
 仓库地址可以点击列表中Copy得到：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451855.png)
+![img](../../Typora-Images/external/0a07eb848c91a9f0.png)
 
 
 
@@ -106,7 +106,7 @@ Version policy下面有Release（正式版）、Snapshots（测试版）、Mixed
 
 上传Jar包到私有仓库的方式其实有很多种，我们一般项目中一般会采用Maven或Gradle脚本来进行。Maven大家应该都比较熟了，我这里就用安卓人狂喜的Gradle来演示一下。在build.gradle中编写如下脚本即可上传。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451856.png)
+![img](../../Typora-Images/external/ab729f0e40d1cad5.png)
 
 方便大佬复制：
 
@@ -165,7 +165,7 @@ uploadArchives {
 
 和Maven一样，我们写好后，可以直接在IDEA的Gradle窗口中看到这个命令，双击即可运行上传：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2022012711451857.png)
+![img](../../Typora-Images/external/91995fdca9a76595.png)
 
 运行成功后，就可以在Maven仓库中看到该Jar包，并可以将该jar包引用到项目中去。
 

@@ -1,6 +1,6 @@
 # 思维导图
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165516)
+![图片](../../Typora-Images/external/7e142bf2e5554d98.webp)
 
 # 一、Reactor模式介绍
 
@@ -18,7 +18,7 @@ Reactor模式一般翻译成"**反应器模式**"，也有人称为"**分发者�
 
 在java中，没有NIO出现之前都是使用socket编程。socket的接收请求是阻塞的，需要处理完一个请求才能处理下一个请求，所以在面对高并发的服务请求时，性能就会很差。
 
-那有人就会说使用多线程（如下图所示）。接收到一个请求，就创建一个线程处理，这样就不会阻塞了。实际上这样的确是可以在提升性能上起到一定的作用，**但是当请求很多的时候，就会创建大量的线程，维护线程需要资源的消耗，线程之间的切换也需要消耗性能**。而且系统创建线程的数量也是有限的，所以当高并发时，会直接把系统拖垮。![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165534)
+那有人就会说使用多线程（如下图所示）。接收到一个请求，就创建一个线程处理，这样就不会阻塞了。实际上这样的确是可以在提升性能上起到一定的作用，**但是当请求很多的时候，就会创建大量的线程，维护线程需要资源的消耗，线程之间的切换也需要消耗性能**。而且系统创建线程的数量也是有限的，所以当高并发时，会直接把系统拖垮。![图片](../../Typora-Images/external/e4ca3885e0cb2e12.webp)
 
 由于以上的问题，提出了Reactor模式。
 
@@ -32,7 +32,7 @@ Reactor模式一般翻译成"**反应器模式**"，也有人称为"**分发者�
 
 ## 2.1 单Reactor单线程
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165552)
+![图片](../../Typora-Images/external/8e338dc602aede1e.webp)
 
 ### 工作流程
 
@@ -50,7 +50,7 @@ Reactor模式一般翻译成"**反应器模式**"，也有人称为"**分发者�
 
 ## 2.2 单Reactor多线程
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165517)
+![图片](../../Typora-Images/external/98a0d92aa5451333.webp)
 
 ### 工作流程
 
@@ -68,7 +68,7 @@ Reactor模式一般翻译成"**反应器模式**"，也有人称为"**分发者�
 
 ## 2.3 多Reactor多线程
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165609)
+![图片](../../Typora-Images/external/6fa02fd8e507efb3.png)
 
 ### 工作流程
 
@@ -88,7 +88,7 @@ mainReactor 主要是用来处理客户端请求连接建立的操作。subReact
 
 # 三、在Netty中的应用
 
-Netty可谓是框架中精品中的极品，要用一张图或者一段话来总结概括不太可能，所以下面我仅分析一下Netty框架的架构模型。在下一篇文章再继续深入探究Netty。![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424165627)
+Netty可谓是框架中精品中的极品，要用一张图或者一段话来总结概括不太可能，所以下面我仅分析一下Netty框架的架构模型。在下一篇文章再继续深入探究Netty。![图片](../../Typora-Images/external/93319f238a582b3a.webp)
 
 这个架构实际上跟多Reactor多线程模型比较像。
 

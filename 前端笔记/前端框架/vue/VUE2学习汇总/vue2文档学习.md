@@ -361,7 +361,7 @@ var app6 = new Vue({
 
 组件系统是 Vue 的另一个重要概念，因为它是一种抽象，允许我们使用小型、独立和通常可复用的组件构建大型应用。仔细想想，几乎任意类型的应用界面都可以抽象为一个组件树：
 
-![Component Tree](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/components.png)
+![Component Tree](../../../../Typora-Images/external/0ecbd0c7c8a644eb.png)
 
 在 Vue 里，一个组件本质上是一个拥有预定义选项的一个 Vue 实例。在 Vue 中注册组件很简单：
 
@@ -604,7 +604,7 @@ new Vue({
 
 下图展示了实例的生命周期。你不需要立马弄明白所有的东西，不过随着你的不断学习和使用，它的参考价值会越来越高。
 
-![Vue 实例生命周期](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/lifecycle.png)
+![Vue 实例生命周期](../../../../Typora-Images/external/a1514ed9b3c6d3d4.png)
 
 ## 对比其他框架
 

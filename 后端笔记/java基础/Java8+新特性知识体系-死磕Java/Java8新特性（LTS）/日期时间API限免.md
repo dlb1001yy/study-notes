@@ -1,4 +1,4 @@
-![](https://sike.skjava.com/java-features/202310091000001.png)
+![](../../../../Typora-Images/external/10942d7e7af7f7d4.png)
 
 为什么 Java 8 要重新设计日期时间 API
 ------------------------

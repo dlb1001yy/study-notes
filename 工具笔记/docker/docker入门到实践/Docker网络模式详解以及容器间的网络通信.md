@@ -39,7 +39,7 @@ cd72d6f40b2e   host      host      local
 
     关于 `bridge` 网络模式的使用，只需要在创建容器时通过参数 `--net bridge` 或者 `--network bridge` 指定即可，当然这也是创建容器默认使用的网络模式，也就是说这个参数是可以省略的。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/dc8014ffe50048b68b314297cb5513b8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/3e5efa4e60953929.webp)
 Bridge 桥接模式的实现步骤主要如下：
 
 - Docker Daemon 利用 veth pair 技术，在宿主机上创建一对对等虚拟网络接口设备，假设为 veth0 和 veth1。而 veth pair 技术的特性可以保证无论哪一个 veth 接收到网络报文，都会将报文传输给另一方。
@@ -54,28 +54,28 @@ Bridge 桥接模式的实现步骤主要如下：
 docker run -it --name=mybox busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c7160e449b374abd99973049a7b9f670~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/b0dfe3fe9d0ff157.webp)
 可以看到`mybox`容器有一个`lo 本地回环地址` 和 一个`4: eth0@if5`网卡
 
 2、查看宿主机的`ip`地址信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/fae6515e1d3048f0bb45524e7ac393c5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/93eaea6ceb9c4818.webp)
 可以看到宿主机有一个`lo 本地回环地址`、一个`ens32`网卡 (即：`eth0`)、一个`docker0`网桥和一个`5: vetha1025cd@if4`网卡。
 
 通过以上的比较可以发现，证实了之前所说的：守护进程会创建一对对等的虚拟设备接口 `veth pair`，将其中一个接口设置为容器的 `eth0` 接口（容器的网卡，即上图容器`mybox`的`4: eth0@if5`网卡），另一个接口放置在宿主机的命名空间中，以类似 `vethxxx` 这样的名字命名 (即：上图宿主机的`5: vetha1025cd@if4`网卡)。
 
 同时，守护进程还会从网桥 `docker0` 的私有地址空间中分配一个 `ip` 地址和子网给该容器，并设置 `docker0` 的 `ip` 地址为容器的默认网关。也可以安装 `yum install -y bridge-utils` 以后，通过 `brctl show` 命令查看网桥信息。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/17f6cf71fda14d21a7354a520070cf3c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/0121f80d6492a770.webp)
 
 对于每个容器的 `IP` 地址和 `Gateway` 信息，我们可以通过 `docker inspect 容器名称|ID` 进行查看，在 `NetworkSettings` 节点中可以看到详细信息。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/502a6d014c834b438f7971782bc57f7d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/bcb04732e4cacce8.webp)
 可以看到 `Gateway`网关地址为 `docker0` 的 `ip` 地址 `172.17.0.1`，容器的`ip`地址为`172.17.0.2`
 
 我们还可以通过 `docker network inspect bridge` 查看所有 `bridge` 网络模式下的容器，在 `Containers` 节点中可以看到容器名称。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e57ade457483432f930b2eb57346e369~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/0810bb06f2895008.webp)
 
 #### 1.2、host 网络模式
 
@@ -85,7 +85,7 @@ docker run -it --name=mybox busybox
 
     `host` 网络模式可以让容器共享宿主机网络栈，这样的好处是外部主机与容器直接通信，但是容器的网络缺少隔离性。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3a879f5b400545c1be5b4622884d5b07~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5a49f19547149b3b.webp)
 
 演示案例：
 
@@ -95,17 +95,17 @@ docker run -it --name=mybox busybox
 docker run -it --name=hostbox --net host busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d2a6e899b00d4e67bac5abc70dd3863f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/69d97700e8a39a89.webp)
 可以看到`hostbox`容器有一个`lo 本地回环地址`、一个`ens32`网卡 (即：`eth0`) 和 一个`docker0`网桥
 
 2、查看宿主机的 ip 地址信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/11a8ffd790b34620836d269076bb4b69~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/1f2d4aeb95005fc3.webp)
 可以看到宿主机的`ip`地址信息跟上图的`hostbox`容器的`ip`地址信息是一模一样的
 
 我们还可以通过 `docker network inspect host` 查看所有 `host` 网络模式下的容器，在 `Containers` 节点中可以看到容器名称。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a7f1a6f8b164416b8ee78be0858d5859~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/246d794ebf3f4ba2.webp)
 
 #### 1.3、none 网络模式
 
@@ -121,12 +121,12 @@ docker run -it --name=hostbox --net host busybox
 docker run -it --name=nonebox --net none busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/36730da556f84726b44febbd229eb7e9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5ed519f39a368f8c.webp)
 可以看到`nonebox`容器有一个`lo 本地回环地址`
 
 我们还可以通过 `docker network inspect none` 查看所有 `none` 网络模式下的容器，在 `Containers` 节点中可以看到容器名称。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/950dcf791fba4cb487507a480ebca600~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/bbde58361311b690.webp)
 
 #### 1.4、container 网络模式
 
@@ -134,7 +134,7 @@ docker run -it --name=nonebox --net none busybox
 
     处于这个模式下的 `Docker` 容器会共享一个网络栈，这样两个容器之间可以使用 `localhost` 高效快速通信。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f75678cd02d249ea8528d69513d9ab8d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/b01c6e87fdb01570.webp)
 **`Container` 网络模式即新创建的容器不会创建自己的网卡，配置自己的 `ip`，而是和一个指定的容器共享 `ip`、端口范围等。** 同样两个容器除了网络方面相同之外，其他的如文件系统、进程列表等还是隔离的。
 
 演示案例：
@@ -149,7 +149,7 @@ docker start mybox
 docker run -it --name=containerbox --net container:mybox busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1ce0206a0251468a8c168b29bd260220~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/12971dffed544000.webp)
 可以看到`containerbox`容器有一个`lo 本地回环地址` 和 一个`4: eth0@if5`网卡
 
 2、查看`mybox` 容器的`ip`地址信息
@@ -158,20 +158,20 @@ docker run -it --name=containerbox --net container:mybox busybox
 docker exec -it mybox ip addr
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/233638970d9e4660a92233cb09f9c0cb~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/10028146427db2eb.webp)
 可以看到`mybox` 容器的`ip`地址信息跟上图的`containerbox`容器的`ip`地址信息是一模一样的
 
 3、查看宿主机的`ip`地址信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/84517e082e0e41fc80b73566264f7959~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/ee62d41d76a2479e.webp)
 通过以上测试可以发现，`Docker` 守护进程只创建了一对对等虚拟设备接口用于连接 `mybox` 容器和宿主机，而`containerbox` 容器则直接使用了 `mybox` 容器的网卡信息。
 
 这个时候如果将`mybox`容器停止，会发现`containerbox` 容器就只剩下 `lo 本地回环地址`了
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b167d7c04dd948dcb3e482848d78f641~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/7552d0ca6e3ec14a.webp)
 如果`mybox`容器重启以后，`containerbox` 容器也重启一下，就又可以获取到网卡信息了
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f3d1cb55affd4dc99e5bd1f378d8ecc2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/f0c046982a619bfa.webp)
 
 ### 2、自定义网络
 
@@ -185,7 +185,7 @@ docker exec -it mybox ip addr
 
 1、通过 `docker network create` 命令可以创建自定义网络模式，查看 `docker network create` 命令使用详情，发现可以通过 `-d` 或者 `--driver` 指定网络模式且默认是 `bridge` 网络模式，命令提示如下：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4fd9c2fdb45c42c2b68a129e36bea82e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/fa5418b8e419a587.webp)
 
 2、创建一个基于 `bridge` 网络模式的自定义网络模式 `custom_network`，完整命令如下：
 
@@ -197,7 +197,7 @@ docker network create -d bridge custom_network
 
 3、通过 `docker network ls` 查看本地网络：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1ce31c26b3544adc9c7a0d79ccd67c65~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/1eb6cd09866104f5.webp)
 
 4、通过自定义网络模式 `custom_network` 创建容器：
 
@@ -205,7 +205,7 @@ docker network create -d bridge custom_network
 docker run -di --name=custombox --net custom_network busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7ceaa1dc44f846248974484d6ff277ef~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/0419f630041444d4.webp)
 
 5、可以通过 `docker inspect 容器名称|ID` 查看容器的网络信息，在 `NetworkSettings` 节点中可以看到详细信息
 
@@ -213,7 +213,7 @@ docker run -di --name=custombox --net custom_network busybox
 docker inspect custombox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f9034250541f483ca1e261a20f5505b6~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/92295f328c325492.webp)
 
 #### 2.2、连接网络
 
@@ -224,7 +224,7 @@ arduino
 复制代码docker network connect custom_network mybox
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/0b4b8ce5ff5b442b906c064f76ca11f5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5ea893bea75a3bae.webp)
 
 2、通过 `docker inspect 容器名称|ID` 查看容器的网络信息，可以看到`mybox`容器多增加了`custom_network`网络
 
@@ -232,7 +232,7 @@ arduino
 复制代码 docker inspect mybox
 ```
 
-![img](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/a7406cc4af2d47b19d8e4c2fd502c75e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/6c17092ecf076fb3.webp)
 
 #### 2.3、断开网络
 
@@ -242,7 +242,7 @@ arduino
 docker network disconnect custom_network mybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/fa8629f643d74fb59159e7a41981440e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/f1dccac34dadb4e7.webp)
 
 2、通过 `docker inspect 容器名称|ID` 再次查看容器的网络信息，发现只剩下默认的 `bridge`网络了
 
@@ -250,7 +250,7 @@ docker network disconnect custom_network mybox
 docker inspect mybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2c5c0d379059467582776daaaedbb69d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5a6a12dfbe023624.webp)
 
 #### 2.4、移除网络
 
@@ -260,7 +260,7 @@ docker inspect mybox
 docker network rm custom_network
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/59a3bbbc38994c1682c26a0454508f07~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/114a98a4c896181f.webp)
 `提示`：如果某个自定义网络模式被创建的容器使用了，则该网络模式无法被删除。
 
 ### 3、容器间的网络通信
@@ -275,11 +275,11 @@ docker run -di --name=box busybox
 docker run -di --name=otherbox busybox
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7c8c7ee91ecb4437b76f951d2d0d9f90~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/a505b4eb22e483e5.webp)
 
 2、通过 `docker network inspect bridge` 查看两容器的具体 `ip` 信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6012daf8af7d400c9122ba69ac353c46~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/a054f46916fe868b.webp)
 可以看到容器`box`的 ip 地址为`172.17.0.3`，容器`otherbox`的`ip`地址为`172.17.0.4`
 
 3、然后测试两容器间是否可以进行网络通信
@@ -292,10 +292,10 @@ docker exec -it box ping -c3 172.17.0.4
 docker exec -it otherbox ping -c3 172.17.0.3
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4848dfeb59634e579843fae452ac406e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/fb444cb29a9d3343.webp)
 经过测试，从结果得知两个属于同一个网络的容器是可以互相进行网络通信的，但是由于容器经常会被删除和创建，其 IP 地址经常会发生变化，是不固定的。那容器内所有通信的 IP 地址也需要进行更改，那么能否使用固定的容器名称进行网络通信呢？我们接着继续测试
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e084de4a1fb5449488abd28d9ce41e77~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/41422bf6fffb5d46.webp)
 经过测试，从结果得知使用容器名称进行网络通信是不行的，那怎么实现这个功能呢？
 
 前面说过，从 `Docker 1.10` 版本开始，`docker daemon` 实现了一个内嵌的 `DNS server`，使容器可以直接通过容器名称通信。方法很简单，只要在创建容器时使用 `--name` 为容器命名即可。
@@ -304,11 +304,11 @@ docker exec -it otherbox ping -c3 172.17.0.3
 
 4、我们先基于 `bridge` 网络模式创建自定义网络 `custom_network`，然后创建两个基于`custom_network`自定义网络模式的容器
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/006677988a7e42029879806c56180ff8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/82dc75eb85003a5c.webp)
 
 5、通过 `docker network inspect custom_network` 查看两容器的具体 `ip` 信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1dda7eb3cca34e7cad0697baf5200b99~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/155fbeb920e96667.webp)
 
 6、然后测试两容器间是否可以通过网络名称进行网络通信，分别使用具体 `ip` 和容器名称进行网络通信
 
@@ -320,7 +320,7 @@ docker exec -it custombox1 ping -c3 172.19.0.3
 docker exec -it custombox1 ping -c3 custombox2
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d1e2e4688e0043bcb73df66edbe1eec2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/639cb549147665f5.webp)
 经过测试，从结果得知两个属于同一个自定义网络的容器是可以进行网络通信的，并且可以使用容器名称进行网络通信。
 
 那如果此时我希望 `bridge` 网络下的容器也可以和 `custom_network` 网络下的容器进行网络又该如何操作？其实答案也非常简单：给 `bridge` 网络下的容器再添加一个新的 `custom_network` 网络即可。
@@ -336,4 +336,4 @@ docker exec -it custombox1 ping -c3 box
 docker exec -it box ping -c3 custombox1
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b1cb61734e984915ada49410a01d7b7d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/cdc9ccab901fd8fc.webp)

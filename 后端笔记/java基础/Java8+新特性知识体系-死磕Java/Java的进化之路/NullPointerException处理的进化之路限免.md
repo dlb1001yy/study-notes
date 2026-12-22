@@ -12,7 +12,7 @@ if (obj != null) {
 
 > `NullPointerException` 是 Java 1.0 版本引入的，引入它的主要目的是为了提供一种机制来处理 Java 程序中的空引用错误。空引用（Null Reference）是一个与空指针类似的概念，是一个已宣告但其并未引用到一个有效对象的变量。它是伟大的计算机科学家Tony Hoare 早在1965年发明的，最初作为编程语言ALGOL W的一部分。嗯，就是这位老爷子
 
-![](https://sike.skjava.com/java-features/202312061000001.jpeg)
+![](../../../../Typora-Images/external/3eb00661f435ed1a.jpg)
 
 1965年，老爷子 Tony Hoare 在设计ALGOL W语言时，为了简化ALGOL W 的设计，引入空引用的概念，他认为空引用可以方便地表示“无值”或“未知值”，其设计初衷就是要“通过编译器的自动检测机制，确保所有使用引用的地方都是绝对安全的”。但是在2009年，很多年后，他开始为自己曾经做过这样的决定而后悔不已，把它称为“一个价值十亿美元的错误”。实际上，Hoare的这段话低估了过去五十年来数百万程序员为修复空引用所耗费的代价。因为在ALGOL W之后出现的大多数现代程序设计语言，包括Java，都采用了同样的设计方式，其原因是为了与更老的语言保持兼容，或者就像Hoare曾经陈述的那样，“仅仅是因为这样实现起来更加容易”。
 
@@ -249,7 +249,7 @@ public class OptionalTest {
 
 执行结果如下：
 
-![](https://sike.skjava.com/java-features/202310071000001.jpg)
+![](../../../../Typora-Images/external/c85c19e075caded3.jpg)
 
 是不是 `orElse()` 执行了 `createUser()` ，而 `orElseGet()` 没有执行？一般而言，`orElseGet()` 比 `orElse()` 会更加灵活些。
 

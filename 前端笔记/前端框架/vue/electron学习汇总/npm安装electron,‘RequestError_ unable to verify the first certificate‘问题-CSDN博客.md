@@ -8,7 +8,7 @@ npm install --save-dev electron
 ```
 
 错误图示：  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/3483c3afae0741be9bdb395fdbad9af2.png#pic_center)  
+![在这里插入图片描述](../../../../Typora-Images/external/1c583381904a8699.png)  
 最后一句说出错原因是:  
 ‘RequestError: unable to verify the first certificate’（RequestError:无法验证第一个证书），找遍了很多方法，网络也切换了，源也改了，都无效。  
 到最后找到了这个方法就解决了：

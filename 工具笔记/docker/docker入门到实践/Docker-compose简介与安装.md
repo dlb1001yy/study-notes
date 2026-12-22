@@ -33,8 +33,8 @@
 yum install -y gcc libffi-devel python-devel openssl-devel
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e1de862be9f5496ebd74a315c06b619e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/eb0c50b2b20c4875bad93aed8e831525~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/e0199adea210fde4.webp)
+ ![img](../../../Typora-Images/external/91a7b3adb789b5f4.webp)
 
 #### 2、安装 epel-release
 
@@ -42,7 +42,7 @@ yum install -y gcc libffi-devel python-devel openssl-devel
 yum install -y epel-release
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4dcc7455eeb64c9b8de9e62e8d11ffbb~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/7fdbcbfccbe0c04a.webp)
 
 #### 3、安装 python-pip
 
@@ -50,8 +50,8 @@ yum install -y epel-release
 yum install -y python-pip
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/481144be912c4dbaa27a254f68016a1e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a0613e13554b416bb7c2f21e6953b42f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/049a4d787f5bbdb8.webp)
+ ![img](../../../Typora-Images/external/70fab50ffe8589a0.webp)
 
 #### 3、对安装好的 python-pip 进行升级
 
@@ -65,7 +65,7 @@ pip --version
 pip install --upgrade pip
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/070d492b1f0f444d9d4e0f15585f2db1~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/2b09912834c87c9a.webp)
 
 #### 4、安装 docker-compose
 
@@ -73,8 +73,8 @@ pip install --upgrade pip
 pip install docker-compose
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4ea4c02f76f64bd98d6a5b84bc39f530~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/065bfd549dae428890017f38be792fdb~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/39726019751867cc.webp)
+ ![img](../../../Typora-Images/external/847c922c6188b7f5.webp)
 
 #### 5、查看 docker-compose 版本，检验是否安装成功
 
@@ -82,7 +82,7 @@ pip install docker-compose
 docker-compose -version
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/762ac163400c4cc984f2512349b299ea~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/f1bba9c611bfea5e.webp)
 
 ### 方式二：[二进制](https://link.juejin.cn?target=https%3A%2F%2Fso.csdn.net%2Fso%2Fsearch%3Fq%3D%E4%BA%8C%E8%BF%9B%E5%88%B6%26spm%3D1001.2101.3001.7020)文件安装
 
@@ -125,11 +125,11 @@ docker-compose -version
 
 **进入到 github 下载网址：[github.com/docker/comp…](https://link.juejin.cn?target=https%3A%2F%2Fgithub.com%2Fdocker%2Fcompose%2Freleases%2Ftag%2F1.29.2)，移动到页面最下方，并下载（提示：如果想要下载其它版本，请将链接最后的 1.29.2 改为其它版本号即可）**
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6cbc55053a684b57a25ed3588af2c1d3~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/63048ea4ffb9ef61.webp)
 
 ##### 2.2、将下载好的 docker-compose 二进制文件，上传到 Linux 服务器
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7970f88ccbce4c2eb39e5aee7959254c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/920aa6ffdfdb63e4.webp)
 
 ##### 2.3、修改名称，并设置可执行权限
 
@@ -141,7 +141,7 @@ mv docker-compose-Linux-x86_64 docker-compose
 chmod +x docker-compose
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f88faf67a6714de2ae0ca6f974ca024a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/9ac0b4c7da1667bf.webp)
 
 ##### 2.4、将 docker-compose 移动至 /usr/local/bin/ 目录下
 
@@ -149,7 +149,7 @@ chmod +x docker-compose
 mv docker-compose /usr/local/bin/
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2af10e98c2694564a063d37d734017cd~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/a1587c80057e8457.webp)
  **提示：将 docker-compose 移动至 /usr/local/bin/ 目录下，是因为 /usr/local/bin/ 目录已经配置了环境变量，可以直接使用 docker-compose 命令，不然我们需要带上 docker-compose 所在目录位置的前缀**
 
 ##### 2.5、查看 docker-compose 版本，检验是否安装成功
@@ -158,5 +158,5 @@ mv docker-compose /usr/local/bin/
 docker-compose -version
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7f48304b67294d8298e6ffed6a330534~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/22e05a638829ad7d.webp)
 

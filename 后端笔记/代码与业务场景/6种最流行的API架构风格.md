@@ -2,7 +2,7 @@
 
 作为一名 Java程序员，编写业务 API是非常日常的开发工作，那么，如何选择合适的 API框架？今天我们就来一起聊聊当下最流行的 6种API架构风格。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/97e9dac769e5481296a3a959d25f42cf~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/8ef3cce1bb2e5815.webp)
 
 ## 一、SOAP 
 
@@ -10,7 +10,7 @@
 
 SOAP，Simple Object Access Protocol，中文翻译为：简单对象访问协议。它是一种基于 XML用于在网络上进行交互的通信协议，旨在支持分布式计算环境中的应用程序之间的通信。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2ee823913c7f458baa1e5ae2f30fa2cd~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/cf5f6ca24826ed9c.webp)
 
 ### 原理
 
@@ -41,15 +41,15 @@ SOAP 在早期的 Web服务领域中广泛应用，现如今，SOAP在一些情�
 
 1. 定义 SOAP 消息结构
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/84cb8ff6c23b4c588becf9b2efd92720~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/c16c74aae53ea5c1.webp)
 
 1.  定义客户端
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bb5cd1cab05c45f1a9d9d2456ba9317c~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/8a019ab3780c3040.webp)
 
 1. 定义服务端
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/644bf222826a42a5a11b30200a14f9fc~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/24ed2528ae8de48f.webp)
 
 示例演示了如何发送 SOAP 请求消息并在服务器端处理请求并返回响应消息。具体实现可能因编程语言、平台和使用的 SOAP 库而有所不同。在实际应用中，还可以使用 WSDL（Web Services Description Language）来定义 SOAP 消息的结构和服务接口。
 
@@ -59,7 +59,7 @@ SOAP 在早期的 Web服务领域中广泛应用，现如今，SOAP在一些情�
 
 RESTful，Representational State Transfer，中文翻译为：代表性状态转移。它是一种基于现有 Web标准和 HTTP协议的设计和构建网络应用程序的架构风格，旨在提供一种简洁、可扩展、可靠和可互操作的方式来进行网络通信。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f55daa8cdb744c9d841ba74dea786b50~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/595db49299bff910.webp)
 
 ### 原理
 
@@ -90,9 +90,9 @@ RESTful 的使用场景包括以下几个方面：
 
 1. 创建 Java API
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9175f065ec2b40238348a67362b63bd8~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/146a5652409e41be.webp)
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a479e1ae553f4e0b8da847f7a61ceb5a~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/99d8954e1c2da5da.webp)
 
 1. 访问API
 
@@ -106,7 +106,7 @@ RESTful 的使用场景包括以下几个方面：
 
 GraphQL 不仅是一种架构风格，同时也是一种用于构建和查询 API的查询语言，由Facebook开发并在2015年开源发布，旨在解决传统 RESTful API中的一些限制和挑战。其核心思想是客户端可以向服务器发送一个描述所需数据结构的查询，服务器将返回与查询对应的数据。这意味着客户端可以精确地指定需要的数据，并避免了在传统 RESTful API 中可能出现的过度获取或不足获取的问题。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3572c02d26b149b8b4b31e48bf630a50~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/da7b11875726a7ca.webp)
 
 ### 原理
 
@@ -139,15 +139,15 @@ GraphQL 的一些使用场景：
 
 1. 定义 GraphQL Schema
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a0ce64f7bf054f0296d1924fd733bdb4~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/693b2ccc5d6030a8.webp)
 
 1. 创建 GraphQL Servlet
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0cba957c5f544432a61ccf45683ddb98~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/9ec9c7bc1179edef.webp)
 
 1. 配置启动类
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/22086f4b828743818a1e0e39eeebb39f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/15640beb38ba82bd.webp)
 
 1. 发送 GraphQL 查询
 
@@ -159,7 +159,7 @@ GraphQL 的一些使用场景：
 
 gRPC，Google Remote Procedure Call，中文翻译为：Google 远程过程调用。它是一种高性能、跨平台的远程过程调用框架，由 Google 开发并开源。gRPC 基于 Protocol Buffers（protobuf）序列化协议和 HTTP/2 传输协议，用在分布式系统中的不同服务之间进行高效的通信。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/996438a3ce4241f3a01b4fd6e1715209~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/73d8826975a51355.webp)
 
 ### 原理
 
@@ -191,21 +191,21 @@ gRPC具有以下几个适用场景：
 
 1. 定义 gRPC 服务和消息，创建xxx.proto 的 protobuf 文件，用于定义服务和消息
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/dd206c34f383494999ef6ee82e6bae96~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/16e4ce027738abfc.webp)
 
 1. 将 xxx.proto 生成 Java 代码，指令执行后，会生成一个对应的Java文件
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f4c844220f814fd6ba9ee5d9ba194fa5~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/793540cb84224c45.webp)
 
 1. 创建服务端（包括实现和启动类）
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9fa9f10b292a46aca3dc9c9581f3412f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/e5bc9aa396ebc5c4.webp)
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/651a18db4d0d40cea609883c21d0c0cb~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/fce66fe12b5db4e6.webp)
 
 1. 创建客户端
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4393061475c9401fac4083ff586fde0a~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/38ccb7f5675d94e8.webp)
 
 1. 分别运行 GrpcServer 和 GrpcClient 类，启动 gRPC 服务端和客户端。服务端会监听端口 50051，客户端会向服务端发送请求并接收响应。
 
@@ -215,7 +215,7 @@ gRPC具有以下几个适用场景：
 
 WebSocket 是一种在 Web 应用程序中实现双向通信的协议。相对于传统的 HTTP 请求-响应模型，WebSocket 允许服务器主动向客户端推送消息，而不需要客户端先发送请求。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0c2246410f474aac951985a5518a1c79~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/2fe402253c1e3c4c.webp)
 
 ### 原理
 
@@ -255,11 +255,11 @@ WebSocket 协议在实时通信、实时数据更新、即时聊天、实时协�
 
 1. 创建服务端
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0b95449ff0884718820e84dec528d6cd~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/282358e61f1cf08d.webp)
 
 2. 创建客户端
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b16777bea13942e7ba60f8b40ae2d5a7~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/e75bc18a410812d8.webp)
 
 1. 运行服务器和客户端：分别运行 MyWebSocketServer 和 MyWebSocketClient 类，启动 WebSocket 服务器和客户端。服务器会监听端口 8080，客户端会连接到服务器并发送消息。
 
@@ -294,13 +294,13 @@ Webhooks的使用场景：
 
 示例很简单，通过编写了一个最常用的 HTTP 方式来调用指定的 webhook地址。 “YOUR_WEBHOOK_URL” 可以替换为实际 Webhook URL，而 Webhook URL对应的服务器可以是任何语言开发的。
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bd82230439cd462299046223e6ecc918~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/7a28e1f54a15a075.webp)
 
 在日常开发中，webhook使用最多的场景是三方服务对接，比如：三方支付，我们会在请求三方支付的参数中设置一个用户业务服务器回调地址，这样三方服务处理完数据后，可以把结果通过请求回调地址的方式进行返回，这样就可以减少业务服务器同步调用超时的问题，将同步改异步。
 
 再比如 github的webhook功能，可当github server收到push事件时，可以webhook对应的事件，如下图：
 
-![Image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/aec49e575b314a6da5e092e7b47fc58f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![Image](../../Typora-Images/external/9f3270223324e054.webp)
 
 ## 七、总结 
 

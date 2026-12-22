@@ -31,4 +31,4 @@ picgo set uploader
 ```
 
 Typora 这样配置就ok了
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20201110004801216.png)
+![在这里插入图片描述](../../Typora-Images/external/b59eebfef9d8ff23.png)

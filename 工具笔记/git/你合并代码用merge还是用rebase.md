@@ -20,7 +20,7 @@
 
 下图是 merge 合并分支时前后版本变化的情况。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/70.png)
+![图片](../../Typora-Images/external/a528ea48daa24ed9.png)
 
 merge 会创建一个新的合并提交，将两个分支的历史记录保留在一起。
 
@@ -28,7 +28,7 @@ merge 会创建一个新的合并提交，将两个分支的历史记录保留�
 
 以下是使用 merge 合并后的主分支 Graph 情况，看上去是不是有点乱。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/71.png)
+![图片](../../Typora-Images/external/cde055a536b2b9d1.png)
 
 假设有两个分支，`main` 和 `dev`分支，在 dev 分支上开发，然后合并到 main 分支，合并的大致流程如下。
 
@@ -45,7 +45,7 @@ git push origin main
 
 `rebase` 会将分支上的更改重新应用在目标分支上，重写提交历史。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/72.png)image.png
+![图片](../../Typora-Images/external/f34215920dcb407d.png)image.png
 
 rebase 方式提交的版本历史是线性的，不会创建新的合并提交，历史记录非常干净。
 
@@ -64,7 +64,7 @@ git push origin dev --force
 
 在rebase 的时候还可以使用 squash 参数来压缩提交记录，例如下图，Feature 1 分支的 A、B、C 三个提交记录，使用 rebase squash 后会在主分支变为一个提交记录 F。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/73.png)
+![图片](../../Typora-Images/external/a85bc22788ea4a34.png)
 
 使用方式如下，`git rebase -i HEAD~3` 命令准备压缩最近的3次提交，然后在编辑模式下将`pick` 改为 `squash`，最后推送到远端仓库。
 
@@ -90,4 +90,4 @@ git push origin dev --force
 
 之前 Vue 项目就是用 rebase 方式合并分支的。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/74.png)
+![图片](../../Typora-Images/external/46b964048927fc8f.png)

@@ -12,13 +12,13 @@
 
 MySQL配置完毕使用管理员权限打开CMD，输入net start mysql正常启动服务，然后链接数据库输入mysql -u root -p，此时出现Enter password，我们输入默认的随机密码。如下图所示：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a8a77e246cb4484293cce452cd0f97b2.png)
+![img](../../Typora-Images/external/fe652a596476b957.png)
 
 此时我们需要将默认随机密码改为root，所以我们键入alter user 'root'@'localhost' identified with mysql_native_password by 'root';
 
 出现如下图所示ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded报错：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2554cd0825214090b65cc781a223a009.png)
+![img](../../Typora-Images/external/c08c6e0fffba1583.png)
 
 ### 问题原因
 
@@ -30,11 +30,11 @@ MySQL8.4版本开始及以后官方将对mysql_native_password验证插件不再
 
 此时我们检查自己的配置文件my.ini看一下是否有此代码段，以下是8.4以下正常配置文件的截图：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b0333b76959a4f0c8e626810d8fa011f.png)
+![img](../../Typora-Images/external/21e876805c978a3d.png)
 
 经过检查并未发现此代码段，那么我们只需将其添加上即可。如下图所示：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d7fbc222de1c4b9bb18610a6636fff24.png)
+![img](../../Typora-Images/external/da051562fa31fea2.png)
 
 对于此配置文件你也可以直接使用VSCode打开将此代码段复制过去。
 my.ini配置代码段如下：
@@ -108,7 +108,7 @@ alter user 'root'@'localhost' identified with mysql_native_password by 'root';
 
 问题解决完毕，效果如下图所示：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9331fd79be6a478ab7bf0e73b6e9f446.png)
+![img](../../Typora-Images/external/0fead00f7308cb03.png)
 
 ## 如何实现Mysql截取斜杠的值
 

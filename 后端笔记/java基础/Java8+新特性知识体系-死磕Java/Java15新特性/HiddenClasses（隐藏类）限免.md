@@ -83,7 +83,7 @@ public class Test {
 
 执行得到结果：
 
-![](https://sike.skjava.com/java-features/202311221000001.png)
+![](../../../../Typora-Images/external/746f064892ee4112.png)
 
 整体就分为两个步骤：
 

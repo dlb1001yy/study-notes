@@ -1,6 +1,6 @@
 # Redis 高可用篇
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6.svg)
+![图片](../../Typora-Images/external/8d94b65f62c48033.svg)
 
 ## 一、Redis 如何实现持久化？
 

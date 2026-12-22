@@ -63,7 +63,7 @@ X-Forwarded-For 变量，这是一个squid开发的，用于识别通过HTTP代�
 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 ```
 
-意思是增加一个![proxy_add_x_forwarded_for到X-Forwarded-For里去，注意是增加，而不是覆盖，当然由于默认的X-Forwarded-For值是空的，所以我们总感觉X-Forwarded-For的值就等于](https://math.jianshu.com/math?formula=proxy_add_x_forwarded_for%E5%88%B0X-Forwarded-For%E9%87%8C%E5%8E%BB%EF%BC%8C%E6%B3%A8%E6%84%8F%E6%98%AF%E5%A2%9E%E5%8A%A0%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%A6%86%E7%9B%96%EF%BC%8C%E5%BD%93%E7%84%B6%E7%94%B1%E4%BA%8E%E9%BB%98%E8%AE%A4%E7%9A%84X-Forwarded-For%E5%80%BC%E6%98%AF%E7%A9%BA%E7%9A%84%EF%BC%8C%E6%89%80%E4%BB%A5%E6%88%91%E4%BB%AC%E6%80%BB%E6%84%9F%E8%A7%89X-Forwarded-For%E7%9A%84%E5%80%BC%E5%B0%B1%E7%AD%89%E4%BA%8E)proxy\_add\_x\_forwarded\_for的值，实际上当你搭建两台nginx在不同的ip上，并且都使用了这段配置，那你会发现在web服务器端通过request.getAttribute("X-Forwarded-For")获得的将会是客户端ip和第一台nginx的ip。
+意思是增加一个![proxy_add_x_forwarded_for到X-Forwarded-For里去，注意是增加，而不是覆盖，当然由于默认的X-Forwarded-For值是空的，所以我们总感觉X-Forwarded-For的值就等于](../../Typora-Images/external/adcd688aa7b87427.svg)proxy\_add\_x\_forwarded\_for的值，实际上当你搭建两台nginx在不同的ip上，并且都使用了这段配置，那你会发现在web服务器端通过request.getAttribute("X-Forwarded-For")获得的将会是客户端ip和第一台nginx的ip。
 
 五、$proxy\_add\_x\_forwarded\_for又是什么？
 -------------------------------------
@@ -74,11 +74,11 @@ $proxy_add_x_forwarded_for 变量包含客户端请求头中的 X-Forwarded-For 
 
 举个例子，有一个web应用，在它之前通过了两个nginx转发，www.\*\*\*.com 即用户访问该web通过两台 nginx的转发。
 
-在第一台 nginx 中使用：proxy\_set\_header X-Forwarded-For ![proxy_add_x_forwarded_for;，现在的](https://math.jianshu.com/math?formula=proxy_add_x_forwarded_for%3B%EF%BC%8C%E7%8E%B0%E5%9C%A8%E7%9A%84)proxy\_add\_x\_forwarded\_for变量的X-Forwarded-For部分是空的，所以只有![remote_addr，而](https://math.jianshu.com/math?formula=remote_addr%EF%BC%8C%E8%80%8C)remote\_addr的值是用户的真实ip，于是赋值以后，X-Forwarded-For变量的值就是用户的真实的ip地址了。
+在第一台 nginx 中使用：proxy\_set\_header X-Forwarded-For ![proxy_add_x_forwarded_for;，现在的](../../Typora-Images/external/a03c2cfb0e1eb4fb.svg)proxy\_add\_x\_forwarded\_for变量的X-Forwarded-For部分是空的，所以只有![remote_addr，而](../../Typora-Images/external/dc9a4990f6b8c7be.svg)remote\_addr的值是用户的真实ip，于是赋值以后，X-Forwarded-For变量的值就是用户的真实的ip地址了。
 
-到了第二台nginx，使用：proxy\_set\_header X-Forwarded-For ![proxy_add_x_forwarded_for;，现在的](https://math.jianshu.com/math?formula=proxy_add_x_forwarded_for%3B%EF%BC%8C%E7%8E%B0%E5%9C%A8%E7%9A%84)proxy\_add\_x\_forwarded\_for变量，X-Forwarded-For部分包含的是用户的真实ip，$remote\_addr部分的值是上一台nginx的ip地址，于是通过这个赋值以后现在的X-Forwarded-For的值就变成了“用户的真实ip，第一台nginx的ip”，这样就清楚了吧。
+到了第二台nginx，使用：proxy\_set\_header X-Forwarded-For ![proxy_add_x_forwarded_for;，现在的](../../Typora-Images/external/a03c2cfb0e1eb4fb.svg)proxy\_add\_x\_forwarded\_for变量，X-Forwarded-For部分包含的是用户的真实ip，$remote\_addr部分的值是上一台nginx的ip地址，于是通过这个赋值以后现在的X-Forwarded-For的值就变成了“用户的真实ip，第一台nginx的ip”，这样就清楚了吧。
 
-总结：获取客户端的IP地址不仅可以通过proxy\_set\_header X-real-ip ![remote_addr;获取到，也可以通过proxy_set_header X-Forwarded-For](https://math.jianshu.com/math?formula=remote_addr%3B%E8%8E%B7%E5%8F%96%E5%88%B0%EF%BC%8C%E4%B9%9F%E5%8F%AF%E4%BB%A5%E9%80%9A%E8%BF%87proxy_set_header%20X-Forwarded-For)proxy\_add\_x\_forwarded\_for;
+总结：获取客户端的IP地址不仅可以通过proxy\_set\_header X-real-ip ![remote_addr;获取到，也可以通过proxy_set_header X-Forwarded-For](../../Typora-Images/external/e1f5aebf42e91645.svg)proxy\_add\_x\_forwarded\_for;
 
 第一层nginx配置：
 

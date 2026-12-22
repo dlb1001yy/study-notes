@@ -15,7 +15,7 @@
 
 扫描下方二维码关注**「软知社」**，后台回复【001】即可免费获取分享链接，无广告拒绝套路；
 
-![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148417-601142435.png)
+![img](../../Typora-Images/external/9c9b21d4fe65eb69.png)
 
  
 
@@ -23,39 +23,39 @@
 
 　　1)双击安装，弹窗安装对话框
 
-   ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148175-613363840.png)
+   ![img](../../Typora-Images/external/3cd576276b450619.png)
 
 　　2)点击下一步
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148684-1678571875.png)
+​    ![img](../../Typora-Images/external/aa41f53987275c72.png)
 
 　　3)勾选我接受许可协议中的条款
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148823-2026700756.png)
+​    ![img](../../Typora-Images/external/4eded823620db647.png)
 
 　　4)更改安装路径
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148705-1817751007.png)
+​    ![img](../../Typora-Images/external/af44239012031739.png)
 
 　　5)安装到D盘，点击确认
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148570-1697918546.png)
+​    ![img](../../Typora-Images/external/2f0802d69b09fc9b.png)
 
 　　6)启动更新和体验计划勾选不勾选都行
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148931-859668860.png)
+​    ![img](../../Typora-Images/external/654cd2327acfa8b0.png)
 
 　　7)勾选桌面，创建快捷方式，点击下一步
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148609-980824291.png)
+​    ![img](../../Typora-Images/external/38257b2c9403b310.png)
 
 　　8)点击安装
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148659-1603414485.png)
+​    ![img](../../Typora-Images/external/c6294121e14dd449.png)
 
 　　9)安装结束，点击完成
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148876-12753402.png)
+​    ![img](../../Typora-Images/external/465bbd0358fda2b9.png)
 
 　　10)授权，复制下方许可密钥（可能会无效或过期）
 
@@ -81,10 +81,10 @@
 
 　　11)**继续**
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148704-1269361196.png)
+​    ![img](../../Typora-Images/external/458975cf1533f753.png)
 
 　　12)**完成**
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148497-902737077.png)
+​    ![img](../../Typora-Images/external/ff20564db7424bf8.png)
 
-​    ![img](https://img2024.cnblogs.com/blog/3599402/202502/3599402-20250214211148879-781983497.png)
+​    ![img](../../Typora-Images/external/ff0e993b940ec8ff.png)

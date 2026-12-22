@@ -16,7 +16,7 @@
 4. 监控、日志记录、分析和计费；
 5. 缓存；
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3b5da40665bb41b49749e4af7484c582~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/bf9810bc0763cf4e.webp)
 
 # 典型流程分析
 
@@ -26,29 +26,29 @@
 
 客户端向服务器发起一个请求，该请求通常是基于 HTTP协议，它可以是 REST、GraphQL 或其他一些更高级别的抽象。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c0620538e60d459db602eed80cb9f9d6~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/2b4c80cea84b6bf5.webp)
 
 ## 第二步： API 网关验证 HTTP 请求
 
 API网关收到客户端的请求后，会对 HTTP请求中的参数等进行校验，如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1ce92fc18afc4597a0ac75d1e08e7cf0~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/15846587c98995eb.webp)
 
 ## 第三步：IP 黑白名单校验
 
 为了安全，可以在API网关设置IP黑白单，标志允许和不允许访问服务器的IP，API 网关根据 IP黑白列表来允许和拒绝调用者的IP地址。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1ab64d1b6821497882082b49c07360fe~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/b1c12e0cd953acda.webp)
 
 同时，API网关还可以针对IP 地址和 HTTP标头等属性执行基本的速率限制检查。例如，它可以拒绝来自超过一定速率的 IP地址的请求。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/65e72bbb0c8940b1b037d8f562ebfb89~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/5568d01d0fe239f0.webp)
 
 ## 第四步：身份验证和授权
 
 API 网关将 HTTP请求传递给身份提供商以进行身份验证和授权。API 网关从提供商处接收经过身份验证的会话，其中包含允许请求执行的操作范围。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/91a21d6efd694639b35bb9bd462f38f3~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/abf2c942e154a8e7.webp)
 
 认证是验证用户或客户端身份的过程，用于确认一个实体是否为其所声称的那个实体。在API的上下文中，这意味着确保请求方是合法的用户或客户端，并且有权访问所请求的资源或服务。
 
@@ -72,7 +72,7 @@ API 网关将 HTTP请求传递给身份提供商以进行身份验证和授权�
 
 客户端请求的身份验证通过后，API网关可以做更高级别的流量控制和限流。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f11977ff1f3c415e9508aac930048aa4~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/760fa93b7dd35955.webp)
 
 流量控制和限流是在API网关中用于管理和控制请求流量的重要概念。它们有助于维护后端服务的稳定性，防止过载，并提供更好的性能和可靠性。下面详细解释这两个概念：
 
@@ -93,19 +93,19 @@ API 网关将 HTTP请求传递给身份提供商以进行身份验证和授权�
 
 当HTTP验证通过之后，API 网关通过路径匹配找到适当的后端服务来处理请求。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f6659d240a4c4bbdaf8b72102b997685~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/c49bc9a5642db758.webp)
 
 ## 第七步：动态路由
 
 匹配到对应到服务器之后，则需要将请求动态路由到任意一台匹配到的服务器。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/369c5198c59a43c19b34d21662820594~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/92cc1fc5b69cf64f.webp)
 
 ## 第8步：协议转换
 
 因为有些公司在使用微服务，微服务间使用了 RPC协议，所以在API网关，需要把HTTP协议转换成对应的RPC协议。如下图：
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c063a7e7314f4c86bc04772310c57061~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/f8f99236165de33a.webp)
 
 当后端服务处理完请求后会将响应返回给 API网关，网关会将响应转换回HTTP协议，并将响应返回给客户端。API网关还 提供其他关键服务。例如，API网关应跟踪错误，提供断路功能以防止服务过载。API 网关还应该提供日志记录、监控和分析服务，以实现操作可观察性。
 
@@ -133,7 +133,7 @@ API 网关将 HTTP请求传递给身份提供商以进行身份验证和授权�
 
 综合来说，监视和日志记录是在API网关和系统中实现可观察性和故障排查的重要手段。通过监视和日志记录，我们可以及时发现潜在的问题，优化系统性能，并提供更��的用户体验。
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8cf35e24ce5e4b35b260b1cabb90835d~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/e4625b87f34f182c.webp)
 
 # 总结
 

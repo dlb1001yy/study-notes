@@ -1,4 +1,4 @@
-![](https://sike.skjava.com/java-features/202310031000003.png)
+![](../../../../Typora-Images/external/dc3f09e9e22d4159.png)
 
 什么是 Lambda 表达式
 --------------

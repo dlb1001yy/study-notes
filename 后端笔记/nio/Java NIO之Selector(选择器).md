@@ -292,7 +292,7 @@ public class WebClient {
 **运行结果：**
 先运行服务端，再运行客户端，服务端会不断收到客户端发送过来的消息。
 
-![6164e7d53ea6af8d8578f1f9ae9e2d6e](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155852.png)
+![6164e7d53ea6af8d8578f1f9ae9e2d6e](../../Typora-Images/external/de386b9ed8c75fc9.png)
 
 **参考文档：**
 

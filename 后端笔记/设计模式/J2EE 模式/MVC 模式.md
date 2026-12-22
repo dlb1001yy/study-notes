@@ -12,7 +12,7 @@ MVC 模式代表 Model-View-Controller（模型-视图-控制器） 模式。这
 
 *MVCPatternDemo*，我们的演示类使用 *StudentController* 来演示 MVC 模式的用法。
 
-![MVC 模式的 UML 图](https://atts.w3cschool.cn/attachments/uploads/2014/08/mvc_pattern_uml_diagram.jpg)
+![MVC 模式的 UML 图](../../../Typora-Images/external/9efaa30aef860e43.jpg)
 
 ## 步骤 1
 

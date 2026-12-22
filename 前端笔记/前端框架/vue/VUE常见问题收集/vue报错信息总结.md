@@ -133,13 +133,13 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
 解决办法：
  1、更改组件命名
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5efe20704c846f0e96efe4404ac476de.png)
+![img](../../../../Typora-Images/external/a869aab5a068dcf8.png)
 
  2、配置eslint规则
 
 在vue.config.js 文件，然后将属性lintOnSave 设置为 false
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ba32177fde1321e8cad1645923903a38.png)
+![img](../../../../Typora-Images/external/d9fcc8af22043de1.png)
 
 2、路径的配置
     vue.config.js 配置了@代表src目录
@@ -160,7 +160,7 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
 
 # 使用yarn安装依赖时报错 error Error: certificate has expired
 
-![img](https://img-blog.csdnimg.cn/direct/f615777492d9454d93c7f1a5ab32b046.png)
+![img](../../../../Typora-Images/external/750724fde1bc45fd.png)
 
 报错的原因：HTTPS 证书验证失败
 
@@ -170,11 +170,11 @@ class的值是一个固定的字符串、class的值是一个变量和一个字�
 
 查看strict-ssl
 
-![img](https://img-blog.csdnimg.cn/direct/9a2ed4e1eba94d8c8782c087b98b23f4.png)
+![img](../../../../Typora-Images/external/6813f6641c037d80.png)
 
 如果是true，输入：yarn config set strict-ssl false
 
-![img](https://img-blog.csdnimg.cn/direct/e40a866a715c402bacc3d97d8ea87594.png)
+![img](../../../../Typora-Images/external/49600b456b0a4842.png)
 
 此时就解决了，重新安装即可。
 

@@ -128,7 +128,7 @@ JVM“崩溃”了。
 
   Java中的异常层次结构如下图所示：
 
- ![img](https://img.jbzj.com/file_images/article/201704/201704141022451.png)
+ ![img](../Typora-Images/external/c40b9fbf6b6ba4bf.png)
 
   我们可以看到`Throwable`类是异常层级中的基类。Error类表示内部错误，这类错误使我们无法控制的；Exception表示异常，`RuntimeException`及其子类属于未检查异常，这类异常包括`ArrayIndexOutOfBoundsException、NullPointerException`等，我们应该通过条件判断等方式语句避免未检查异常的发生`。IOException`及其子类属于已检查异常，编译器会检查我们是否为所有可能抛出的已检查异常提供了异常处理器，若没有则会报错。对于未检查异常，我们无需捕获（当然Java也允许我们捕获，但我们应该做的事避免未检查异常的发生）。
 
@@ -239,7 +239,7 @@ public class BlockingQueueTest {
 
 **26. concurrent包的整体架构**
 
-![img](https://img.jbzj.com/file_images/article/201704/201704141022453.png)
+![img](../Typora-Images/external/ac069076f07c14f3.png)
 
 **27. ArrayBlockingQueue, CountDownLatch类的作用**
 

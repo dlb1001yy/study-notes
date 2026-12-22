@@ -2,7 +2,7 @@
 
 ## 目录
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f7246b600c33874428b6dad5e3d9ccf4d62aa008.jpeg)
+![img](../../Typora-Images/external/1932837526b577f7.jpg)
 
 ## 概述
 
@@ -17,7 +17,7 @@
 
 ### 身世
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/267f9e2f07082838944f2143094fbc0c4d08f10f.jpeg)
+![img](../../Typora-Images/external/76ff534e2ad470de.jpg)
 
 接下来我将详细介绍`CompletableFuture`的实现。
 
@@ -68,15 +68,15 @@ CompletableFuture<Integer> lengthFuture = future.thenApply(String::length);
 
 **2、组合多个阶段**：`CompletionStage` 提供了 `thenCombine`, `thenCompose`, `thenAcceptBoth` 等方法，用于组合多个阶段的结果，形成新的 `CompletionStage`。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b17eca8065380cd78b751cc10e92b83958828192.jpeg)
+![img](../../Typora-Images/external/fb1b630c29c34eaf.jpg)
 
 **3、异常处理**：`CompletionStage` 提供了一系列处理异常的方法，如 `exceptionally`, `handle`，用于在异步计算过程中处理异常情况。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/faf2b2119313b07edaadf720a301842e96dd8ced.jpeg)
+![img](../../Typora-Images/external/e91d84c07cf4f4ed.jpg)
 
 **4、顺序执行**：`thenApply`, `thenAccept`, `thenRun` 等方法可以用于在上一个阶段完成后执行下一个阶段，形成顺序执行的链式操作。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c995d143ad4bd11376c6a68cf579b1024afb0563.jpeg)
+![img](../../Typora-Images/external/a5d759faf847fb4a.jpg)
 
 ## CompletableFuture-tryFire
 
@@ -84,7 +84,7 @@ CompletableFuture<Integer> lengthFuture = future.thenApply(String::length);
 
 为什么先介绍这个方法呢？因为这个方法的大部分API都是基于该方法的基础上实现的。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4610b912c8fcc3cebbcb72803d93c385d53f2059.jpeg)
+![img](../../Typora-Images/external/89498923dd41eb0d.jpg)
 
 **1、触发方式（** **mode** **）：**
 
@@ -116,7 +116,7 @@ CompletableFuture<Integer> lengthFuture = future.thenApply(String::length);
 
 #### 常量定义
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a08b87d6277f9e2f38543c14b0e6fc29b999f3a8.jpeg@f_auto)
+![img](../../Typora-Images/external/5e546793939d53f8.jpg)
 
 这三个变量用于`Completion`类中`tryFire`方法的标志，表示不同的触发模式。
 
@@ -152,7 +152,7 @@ CompletableFuture<Integer> lengthFuture = future.thenApply(String::length);
 
   
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/80cb39dbb6fd526630093ab61fce8226d5073651.jpeg)
+![img](../../Typora-Images/external/b10e3efd9d2cbf92.jpg)
 
 ## 异步编程模型
 
@@ -168,7 +168,7 @@ volatile Object result;
 
 CompletableFuture中包含两个字段：**result**和**stack**。result用于存储当前CF的结果，stack（Completion）表示当前CF完成后需要触发的依赖动作（Dependency Actions），去触发依赖它的CF的计算，依赖动作可以有多个（表示有多个依赖它的CF），以栈（Treiber stack）的形式存储，stack表示栈顶元素。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0b46f21fbe096b634915af8fa2e59249e9f8acc1.jpeg)
+![img](../../Typora-Images/external/c7148cf363d30bac.jpg)
 
 图10 CF基本结构
 
@@ -187,7 +187,7 @@ CompletableFuture中包含两个字段：**result**和**stack**。result用于�
 
 例子：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/18d8bc3eb13533fa5229bd5e0705e81240345b02.jpeg)
+![img](../../Typora-Images/external/fc4acb189a5cc038.jpg)
 
 以JDK 11为例
 
@@ -195,15 +195,15 @@ CompletableFuture中包含两个字段：**result**和**stack**。result用于�
 
 在`CompletableFuture`的`thenAccept`方法中直接调用了`uniAcceptStage`方法，该方法入参是线程池对象和JDK 8出现的函数式接口Consumer，即上文中的`result -> {System.out.println("Result: " + result);})`，这段代码的作用是获取到上一阶段的计算结果后，将计算结果传递给消费者操作f，在`thenAccept`方法中将f转换成一个新的`CompletableFuture`，将uniAccept推入观察者链中，来表示一个新的`thenAccept`阶段。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b7fd5266d01609240f52e1e47bd120f7e7cd3439.jpeg)
+![img](../../Typora-Images/external/8291d8d05293f293.jpg)
 
 以下代码是将给定的`Completion`对象推入观察者链：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0ff41bd5ad6eddc434382c75890da3f050663340.jpeg)
+![img](../../Typora-Images/external/bc7a41c10db76578.jpg)
 
 **前提：判断观察者链是否被其他线程修改是通过被保持线程可见性的类、关键字修饰的。JDK 8使用的是**`volatile`**关键字实现简单的变量的原子性和线程可见性。在JDK 11中的**`CompletableFuture`**使用的是**`VarHandle`**类型定义。**
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9d82d158ccbf6c81b24dadad13e8a43832fa4064.jpeg)
+![img](../../Typora-Images/external/a24aa002ae644f28.jpg)
 
 ## CompletableFuture线程池
 
@@ -211,19 +211,19 @@ CompletableFuture中包含两个字段：**result**和**stack**。result用于�
 
 如果你想要使用自定义的线程池，可以通过传递 Executor 对象作为参数来创建 `CompletableFuture` 实例。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3ac79f3df8dcd10003d58b72dd5d521db8122f7f.jpeg)
+![img](../../Typora-Images/external/a91b2804055a03f6.jpg)
 
 ### 默认线程池
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/37d12f2eb9389b504d966b4b2ae3f0d0e6116ea5.jpeg)
+![img](../../Typora-Images/external/649efa3beb3eef28.jpg)
 
 以上是使用默认线程池的相关代码逻辑，我们来看一下源码：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cb8065380cd7912330ff5f3d1de24c8fb3b78044.jpeg)
+![img](../../Typora-Images/external/9ff52c2f50adf9c9.jpg)
 
 public Executor defaultExecutor() { return ASYNC_POOL;}
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1b4c510fd9f9d72a9df9ab6b7bfc3d39359bbb0f.jpeg)
+![img](../../Typora-Images/external/70420c6a8e56663f.jpg)
 
 `ASYNC_POOL`中使用了默认的ForkJoinPool去开启一个线程池。
 
@@ -233,11 +233,11 @@ public Executor defaultExecutor() { return ASYNC_POOL;}
 
 以下是基于Spring Framework中的线程池实现的异步操作：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8326cffc1e178a822b06e09047d56680a977e828.jpeg)
+![img](../../Typora-Images/external/c3a9fb18c5f58966.jpg)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d043ad4bd11373f0c86585f514d95ef6faed0461.jpeg)
+![img](../../Typora-Images/external/635e0290e05edd32.jpg)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0d338744ebf81a4c2d4cd25967fc7554242da603.jpeg)
+![img](../../Typora-Images/external/d1d2c54510f76ac9.jpg)
 
 ### 并发控制
 

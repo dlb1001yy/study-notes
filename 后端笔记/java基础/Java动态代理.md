@@ -6,7 +6,7 @@
 （比如目标类只负责核心功能，其他附属功能通过代理类完成。代理类的方法名与目标类的方法相同，内容不同，在核心功能外加了一些额外逻辑）
 控制访问: 防止直接访问目标。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2f317180ae819a08f3bdb3416727a534.png)
+![在这里插入图片描述](../../Typora-Images/external/5bcdec21d84ec978.png)
 
 > 代理类代理目标类
 > 目标类是实现目标功能的类
@@ -112,7 +112,7 @@ public class Main {
 }
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/54fc7c0b21ffaa3576996a0fc649fbaf.png)
+![在这里插入图片描述](../../Typora-Images/external/4510841e06dbd687.png)
 
 ### 3.2 cglib动态代理
 
@@ -179,7 +179,7 @@ public class TestMain {
 }
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f49d23fd26e9abcbc0abd21110f41bb1.png)
+![在这里插入图片描述](../../Typora-Images/external/fff0c3680cc83d6b.png)
 
 > cglib的代理效率高于jdk代理。
 
@@ -189,7 +189,7 @@ public class TestMain {
 // CgLib提供的代理类生成器
 System.setProperty(DebuggingClassWriter.DEBUG_LOCATION_PROPERTY, "D:\\idea_workspace\\ruoyi\\wipinfo_bigscreen_manager\\admin\\src");
 ```
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6211e0bb43122942ceba8fb151fe8528.png)
+![在这里插入图片描述](../../Typora-Images/external/c115affe399d3942.png)
 
 
 参考资料：

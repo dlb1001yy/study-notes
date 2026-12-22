@@ -4,13 +4,13 @@
 
 　　把MyBatis替换成MyBatis-Plus出事了吧中有一个地方讲的有瑕疵，不知道你们发现了没有
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240223152322967-533161898.png)
+![img](../../Typora-Images/external/de6f0263d3e464ac.png)
 
 　　框住的第一句是没问题的，但第二句是不够严谨的，我自罚三耳光！
 
 　　为什么这么说，我们细看下当时的异常堆栈信息
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240223153110869-1501612006.png)
+![img](../../Typora-Images/external/6a2b6452aa9dbdfc.png)
 
 　　发现了什么？
 
@@ -38,11 +38,11 @@
 
 　　1、引入 druid 依赖
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224150745164-192970995.png)
+![img](../../Typora-Images/external/a6b5ccd3f02e0a81.png)
 
 　　2、修改数据源类型（默认的 hikari 可以不用配置 type ）
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224151600440-558653065.png)
+![img](../../Typora-Images/external/42db8ef3c361d885.png)
 
 　　数据库数据源就已经切成 druid 了
 
@@ -52,11 +52,11 @@
 
 ![img](https://images.cnblogs.com/OutliningIndicators/ContractedBlock.gif) View Code
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224152836524-1885900542.png)
+![img](../../Typora-Images/external/073a31227a50e5f4.png)
 
 　　和 hikari 对比下
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224153436979-1998691355.png)
+![img](../../Typora-Images/external/c27364db38a8e76f.png)
 
 　　可以看到，差别还是比较大的
 
@@ -74,27 +74,27 @@
 
 　　对，你想的没错，就是从异常堆栈中找关键位置
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224155545540-1615473611.png)
+![img](../../Typora-Images/external/4a1c8a7363da3a4b.png)
 
 　　我们就从 LocalDateTimeTypeHandler.java:38 开始，来看看异常是怎么产生的
 
 　　打个断点，然后再 debug 下
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224155842842-106149243.png)
+![img](../../Typora-Images/external/d29fcef90337b0c0.png)
 
 　　按 F7 ，进入 org.apache.ibatis.logging.jdbc.ResultSetLogger#invoke 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224160133672-380350944.png)
+![img](../../Typora-Images/external/bd68c07788c94e2a.png)
 
 　　红框框住的代码，大家能看懂吗？我给大家拆分下
 
 　　 method 信息如下
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224160552695-1097807923.png)
+![img](../../Typora-Images/external/159904b4c1b43077.png)
 
 　　 rs 对象
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224160713944-47006495.png)
+![img](../../Typora-Images/external/fc5566b7b5dd22b6.png)
 
 　　 method.invoke(rs, params); 作用是不是明显了？
 
@@ -102,7 +102,7 @@
 
 　　跟进去看下该方法的具体实现
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224161746698-1465778257.png)
+![img](../../Typora-Images/external/c9d658995bf87a31.png)
 
 　　哦豁，直接抛出异常 SQLFeatureNotSupportedException 
 
@@ -124,7 +124,7 @@
 
 　　这其实跟 Mybatis 3.5.1 对 LocalDateTimeTypeHandler.java 的调整有关
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224163849150-1028151599.png)
+![img](../../Typora-Images/external/7f5268a7b178a32d.png)
 
 　　 Mybatis 3.5.0 依赖下游组件的 getTimestamp(String columnLabel) 或 getTimestamp(int columnIndex) 
 
@@ -136,11 +136,11 @@
 
 　　根据官方说明，从 1.1.18 开始支持
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224165148081-95561979.png)
+![img](../../Typora-Images/external/bd27115ad77cf75e.png)
 
 　　我们来看下 1.1.18 相较于上一个版本（ 1.1.16 ，没有 1.1.17 ），对 DruidPooledResultSet 调整了什么
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224165607793-971512670.png)
+![img](../../Typora-Images/external/212477b2fddc04e0.png)
 
 　　我们将 Mybatis-Plus 改回成 3.1.1 （ Mybatis 3.5.1 ），然后将 druid 升级到 1.1.18 
 
@@ -148,7 +148,7 @@
 
 　　但是先别慌，该异常
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224170654259-1421972065.png)
+![img](../../Typora-Images/external/7a4aa67ed67e4885.png)
 
 　　是不是很眼熟？
 
@@ -170,7 +170,7 @@
 
 　　它的 HikariProxyResultSet 有实现 getObject(int columnIndex, Class<T> type) 和 getObject(String columnLabel, Class<T> type) 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240224173244763-2022319330.png)
+![img](../../Typora-Images/external/c05279dc624aafd5.png)
 
 　　具体实现交给了下游，也就是交给了 mysql-connector-java 
 

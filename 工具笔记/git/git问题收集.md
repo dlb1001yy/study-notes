@@ -26,6 +26,6 @@
 
 　　　　 7. 打开id_rsa.pub将全部的内容复制，到 git服务器的 “设置” > “安全设置” > “ssh公钥”
 
-　　　　![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1249405-20200512105912778-1748724493.png)
+　　　　![img](../../Typora-Images/external/b7c4333e5a2867c8.png)
 
 　　　　 8. 重新运行命令行就可以正常了。

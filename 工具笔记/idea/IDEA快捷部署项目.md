@@ -10,7 +10,7 @@
 - 在本地电脑安装 IntelliJ IDEA开发工具.
 - 能正常访问接口的SpringBoot项目，打包出jar包，此处用如下简单Demo进行演示.
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/113.png)
+![在这里插入图片描述](../../Typora-Images/external/8051a5d8b333b847.png)
 
 至此，准备工作已完成~
 
@@ -24,11 +24,11 @@
 
 使用这种方式进行好一系列配置后，**每次需要重新部署项目仅需点击绿色小三角（一步）即可自动完成项目部署**：
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/114.png)
+![在这里插入图片描述](../../Typora-Images/external/a834b4f5b2e45b7d.png)
 
 同时还可以非常便捷的查看项目实时运行日志：
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/115.png)
+![在这里插入图片描述](../../Typora-Images/external/347756c18ede1c50.png)
 
 是不是非常方便？接下来学习一下如何进行配置~~~
 
@@ -40,13 +40,13 @@
 
 使用`Key pair`进行连接过程比较繁琐，可参考博客：[在IDEA中通过密钥认证的方式使用SSH连接远程Linux服务器](https://link.juejin.cn?target=https%3A%2F%2Fblog.csdn.net%2Fcnds123321%2Farticle%2Fdetails%2F121947896)
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/116.png)
+![在这里插入图片描述](../../Typora-Images/external/c113f874f0b6a659.png)
 
 ### (2) 连接Docker守护进程
 
 接下来需要配置连接Docker守护进程`（File->Settings->搜索docker）`来操作Docker。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/117.png)
+![在这里插入图片描述](../../Typora-Images/external/6a6baaf1f3377828.png)
 
 `Docker daemon` 补充说明：
 
@@ -78,7 +78,7 @@ EXPOSE  8080
 
 复制主机jar包至镜像内，复制的目录需放置在 Dockerfile 文件同级目录下，例如：
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/118.png)
+![在这里插入图片描述](../../Typora-Images/external/d32f74e439451782.png)
 
 至此准备工作已经全部完成，接下来即可正式开始配置远程一键部署~
 
@@ -86,27 +86,27 @@ EXPOSE  8080
 
 1）前往创建配置
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/119.png)
+![在这里插入图片描述](../../Typora-Images/external/76414b3d59a67d28.png)
 
 2）创建配置
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/120.png)
+![在这里插入图片描述](../../Typora-Images/external/1daca7405351eea8.png)
 
 3）根据下述步骤填写之前所进行的一系列配置即可
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/121.png)
+![在这里插入图片描述](../../Typora-Images/external/bb54c354d1fecd30.png)
 
 4）至此，所有配置都已完成，最后尝试一下本文开始所述”**点击绿色小三角（一步）即可自动完成项目部署**“
 
 **正在上传文件~~~**
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/122.png)
+![在这里插入图片描述](../../Typora-Images/external/fdd19c80382c47b6.png)
 
 **已经跑起来了~~~**
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/123.png)
+![在这里插入图片描述](../../Typora-Images/external/8390d5e510464756.png)
 
 **在浏览器请求成功显示了响应结果，控制台也能看到日志输出啦~~~**
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/124.png)
+![在这里插入图片描述](../../Typora-Images/external/849e1407a7fd566c.png)
 

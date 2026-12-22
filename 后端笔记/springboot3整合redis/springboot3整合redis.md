@@ -2,7 +2,7 @@
 
 ### 1.创建项目文件
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_1.png)
+ ![](../../Typora-Images/external/37185cd011629293.png)
 
 ### 2.添加依赖
 
@@ -135,7 +135,7 @@ public class RedisConfig {
 
 创建测试类演示
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_2.png)
+ ![](../../Typora-Images/external/eb08f0f1e1f4a5ee.png)
 
 ### 1.假如现在有一个登录的token想要存在redis里面
 
@@ -169,15 +169,15 @@ public class RedisTest {
 
 启动redis
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_3.png)
+ ![](../../Typora-Images/external/6d1d2b347f1141c7.png)
 
 启动成功
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_4.png)
+ ![](../../Typora-Images/external/a2c3db38360e9c46.png)
 
 token已存入
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_5.png)
+ ![](../../Typora-Images/external/93a08b4712f5178f.png)
 
 ### 2.假如我们要对一篇文章进行访问数的统计
 
@@ -194,9 +194,9 @@ token已存入
 
 第一次执行是1，第二次就是2了
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_6.png)
+ ![](../../Typora-Images/external/ec243839a710bf92.png)
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_7.png)
+ ![](../../Typora-Images/external/c2f1ec4b6d2dee21.png)
 
 ### 3.假如想要存储一个对象
 
@@ -219,9 +219,9 @@ token已存入
 
 可以看到被存储为json格式
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_8.png)
+ ![](../../Typora-Images/external/7f6830362ef18669.png)
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_9.png)
+ ![](../../Typora-Images/external/cabd37876d324e86.png)
 
 ## 三、RedisTemplate操作-Hash
 
@@ -233,7 +233,7 @@ Hash是kv键值类型，值类型类似map结构，更适合用来保存对象
 
 所以我们这里用opsForHash().putAll(Object key,Map m)
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_10.png)
+ ![](../../Typora-Images/external/44522484a1c2b768.png)
 
 测试取出购物车有哪些商品
 
@@ -260,7 +260,7 @@ Hash是kv键值类型，值类型类似map结构，更适合用来保存对象
     }
 ```
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_11.png)
+ ![](../../Typora-Images/external/caf719a0d6987b67.png)
 
 ## 四、RedisTemplate操作-Set
 
@@ -283,9 +283,9 @@ redis中统计是非常的快的
 
 结果为粉丝量为3
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_12.png)
+ ![](../../Typora-Images/external/cf9d95450b538cd8.png)
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_13.png)
+ ![](../../Typora-Images/external/4dace9a5ead5922e.png)
 
 ## 五、RedisTemplate操作-ZSet
 
@@ -318,7 +318,7 @@ redisTemplate.opsForZSet().reverseRange(key,0,-1)
 
 最后存入的在最前面（按时间的降序来处理）
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_14.png)
+ ![](../../Typora-Images/external/740849430e24e204.png)
 
 ## 六、RedisTemplate操作-List
 
@@ -372,11 +372,11 @@ redisTemplate.opsForList().rightPop(key)
     }
 ```
 
-从右边取出的数据：订单1 ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_15.png)
+从右边取出的数据：订单1 ![](../../Typora-Images/external/0dbe3e1883f1bc65.png)
 
 还剩订单2
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_16.png)
+ ![](../../Typora-Images/external/ecd41df5245f9b2c.png)
 
 ## 七、@RedisHash注解
 
@@ -396,7 +396,7 @@ java对象的存储和检索变得更加简单
 
 @Id表示id为主键
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_17.png)
+ ![](../../Typora-Images/external/e3e554e1d44c2915.png)
 
 ```java
 package com.qqcn.entity;
@@ -424,7 +424,7 @@ public class user {
 
 定义完了接口之后就具备了对对象的 **基于redis的增删改查** 的能力
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_18.png)
+ ![](../../Typora-Images/external/705cb79274342d51.png)
 
 ```java
 package com.qqcn.repository;
@@ -479,11 +479,11 @@ public interface UserRedisRepository extends CrudRepository<User,Integer> {
 
 测试结果
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_19.png)
+ ![](../../Typora-Images/external/4b8150f3139d0d7e.png)
 
 因为没有指定key， **key默认是 路径:id** 
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_20.png)
+ ![](../../Typora-Images/external/5d3f97aa4085b896.png)
 
 ## 八、缓存管理注解
 
@@ -491,7 +491,7 @@ redis最常见的用途就是用作缓存
 
 而springboot的缓存管理功能旨在帮助开发人员轻松地在应用程序中使用缓存，以提高性能和响应速度，它提供了一套注解和配置，使得开发人员可以在方法级别上进行缓存控制，并且支持多种缓存存储提供程序
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_21.png)
+ ![](../../Typora-Images/external/7dc87e72d8aa730d.png)
 
 **@Cacheable** 一般被用于查询方法，先在redis看看有无数据，如果有就直接在缓存里面拿，如果没有就查询数据库，并且会将查询到的数据放入缓存
 
@@ -518,9 +518,9 @@ INSERT INTO product (name, description, price, stock) VALUES
 ('索尼PlayStation 6', '下一代游戏机', 4499.99, 75);
 ```
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_22.png)
+ ![](../../Typora-Images/external/fe55e9a9f055093b.png)
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_23.png)
+ ![](../../Typora-Images/external/556725e0c1883e3b.png)
 
 ### 2.根据表创建实体类
 
@@ -565,7 +565,7 @@ public interface ProductMapper extends BaseMapper<Product> {
 
 注意：要在启动类上加一个 **注解@MapperScan** 扫描一下
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_24.png)
+ ![](../../Typora-Images/external/c35c6cd6e1d08e32.png)
 
 ### 4.创建一个service
 
@@ -718,17 +718,17 @@ spring:
 
 更改之后测试成功，测试结果如下
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_25.png)
+ ![](../../Typora-Images/external/d4d48d57738bb8a8.png)
 
 redis中已缓存
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_26.png)
+ ![](../../Typora-Images/external/52f512a05ab5d87e.png)
 
 重新测第二次
 
 没有sql语句，因为我们可以在缓存中读取了
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_27.png)
+ ![](../../Typora-Images/external/a018cc69c647214f.png)
 
 #### （2）测试更新（和新增同理，这里只演示更新）
 
@@ -750,11 +750,11 @@ redis中已缓存
 
 测试结果，只有中间更新的时候有sql日志，查询走的都是缓存
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_28.png)
+ ![](../../Typora-Images/external/502233dffa21109b.png)
 
 redis已同步更改
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_29.png)
+ ![](../../Typora-Images/external/2f3cee7243108ca1.png)
 
 #### （3）测试删除
 
@@ -769,13 +769,13 @@ redis已同步更改
 
 测试结果，会打印一个删除的sql日志
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_30.png)
+ ![](../../Typora-Images/external/acf9c17d6b2a29c9.png)
 
 mysql数据表中该数据被删除
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_31.png)
+ ![](../../Typora-Images/external/2f806a050bdddcaf.png)
 
 redis中的缓存也没有了
 
- ![](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0_32.png)
+ ![](../../Typora-Images/external/e915c51d48350e58.png)
 

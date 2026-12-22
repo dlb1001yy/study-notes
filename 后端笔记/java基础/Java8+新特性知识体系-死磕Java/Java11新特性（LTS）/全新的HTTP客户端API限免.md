@@ -1,6 +1,6 @@
 Java 9 提供了新的HTTP 客户端（`HttpClient`）来处理HTTP调用，但是那时还处于孵化器阶段，经历了 Java 9 、Java 10 ，终于在Java11版本正式“转正”。
 
-![](https://sike.skjava.com/java-features/202311081000002.png)
+![](../../../../Typora-Images/external/a20e9694be6ab3a9.png)
 
 为什么要提供全新的 HTTP 客户端
 ------------------
@@ -183,7 +183,7 @@ HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.o
 
 首先构建 `HttpClient` 和 `HttpRequest` 实例对象，调用 HttpClient 的 `send()` 方法发送 HTTP 同步请求，结果如下：
 
-![](https://sike.skjava.com/java-features/202311081000001.jpg)
+![](../../../../Typora-Images/external/c3cc4db17c493d73.jpg)
 
 发送同步请求处理比较简单，我们只需要注意处理 `IOException` 和 `InterruptedException` 两个异常。
 

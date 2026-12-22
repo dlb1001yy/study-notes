@@ -20,7 +20,7 @@
 
 ### 2.1浏览器兼容性
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1607609-79dfcde3ce63707a.png)
+![img](../../../Typora-Images/external/15b5314fb8c866f1.png)
 
 ### 2.2构造函数
 
@@ -44,11 +44,11 @@
 
 ### 2.5通信过程
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/986768-20230808200428985-563556388.png)
+![img](../../../Typora-Images/external/ce440636f7a16315.png)
 
 在浏览器通信截图：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/986768-20230808200454111-327214528.png)
+![img](../../../Typora-Images/external/6d4b2226bdec05e1.png)
 
 ### 2.6服务端
 

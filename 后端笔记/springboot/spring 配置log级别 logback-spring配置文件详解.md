@@ -36,11 +36,11 @@ JUL、JCL、Jboss-logging、logback、log4j、log4j2、slf4j…
 
 **官方图：**
 
-![spring 配置log级别 logback-spring配置文件详解_spring 配置log级别](https://s2.51cto.com/images/blog/202403/28122636_6604f17c7b10f30324.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184)
+![spring 配置log级别 logback-spring配置文件详解_spring 配置log级别](../../Typora-Images/external/ebb2bd103e94f832.png)
 
 **简化的日志调用关系图：**
 
-![spring 配置log级别 logback-spring配置文件详解_logback_02](https://s2.51cto.com/images/blog/202403/28122636_6604f17c8bdcf81646.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "logback.png")
+![spring 配置log级别 logback-spring配置文件详解_logback_02](../../Typora-Images/external/6f88ba2bd387b45a.png "logback.png")
 
 2、logback-spring.xml配置详解
 ------------------------
@@ -204,11 +204,11 @@ encoder表示输出格式，具体说明如下：
 
 未设置颜色和高亮前：  
 
-![spring 配置log级别 logback-spring配置文件详解_spring boot_03](https://s2.51cto.com/images/blog/202403/28122636_6604f17c9d39b31166.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "image.png")
+![spring 配置log级别 logback-spring配置文件详解_spring boot_03](../../Typora-Images/external/59d7d7c153af0824.png "image.png")
 
 设置颜色和高亮后：  
 
-![spring 配置log级别 logback-spring配置文件详解_spring_04](https://s2.51cto.com/images/blog/202403/28122636_6604f17cb04c893655.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "image.png")
+![spring 配置log级别 logback-spring配置文件详解_spring_04](../../Typora-Images/external/977f5d46427232ed.png "image.png")
 
 2.  **文件输入appender**
 
@@ -377,7 +377,7 @@ class LogbackdemoApplicationTests {
 2022-04-26 15:37:48.441 [main] ERROR c.pikaiqu.logbackdemo.LogbackdemoApplicationTests - ======error
 ```
 
-![spring 配置log级别 logback-spring配置文件详解_java_05](https://s2.51cto.com/images/blog/202403/28122636_6604f17cc001872018.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "1.png")
+![spring 配置log级别 logback-spring配置文件详解_java_05](../../Typora-Images/external/88f20230efbf21c3.png "1.png")
 
 )  
 
@@ -414,7 +414,7 @@ class LogbackdemoApplicationTests {
 2022-04-26 15:39:09.351 [main] ERROR c.pikaiqu.logbackdemo.LogbackdemoApplicationTests - ======error
 ```
 
-![spring 配置log级别 logback-spring配置文件详解_spring_06](https://s2.51cto.com/images/blog/202403/28122636_6604f17ccf80292681.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "2.png")
+![spring 配置log级别 logback-spring配置文件详解_spring_06](../../Typora-Images/external/ad29d8394288a399.png "2.png")
 
   
 
@@ -463,7 +463,7 @@ root接到下级（即）传递的信息，交给已经配置好的名为“STDO
 2022-04-26 15:41:08.023 [main] ERROR c.pikaiqu.logbackdemo.LogbackdemoApplicationTests - ======error
 ```
 
-![spring 配置log级别 logback-spring配置文件详解_spring_07](https://s2.51cto.com/images/blog/202403/28122636_6604f17ce09dd21170.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "3.png")
+![spring 配置log级别 logback-spring配置文件详解_spring_07](../../Typora-Images/external/d56ef578caf84919.png "3.png")
 
   
 
@@ -520,7 +520,7 @@ additivity属性为false，表示此loger的打印信息不再向上级（即）
 2022-04-26 15:41:08.023 [main] ERROR c.pikaiqu.logbackdemo.LogbackdemoApplicationTests - ======error
 ```
 
-![spring 配置log级别 logback-spring配置文件详解_spring_08](https://s2.51cto.com/images/blog/202403/28122636_6604f17cf30e764210.png?x-oss-process=image/watermark,size_16,text_QDUxQ1RP5Y2a5a6i,color_FFFFFF,t_30,g_se,x_10,y_10,shadow_20,type_ZmFuZ3poZW5naGVpdGk=/format,webp/resize,m_fixed,w_1184 "4.png")
+![spring 配置log级别 logback-spring配置文件详解_spring_08](../../Typora-Images/external/33ef2d8dd5cdeb59.png "4.png")
 
   
 

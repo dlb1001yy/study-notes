@@ -6,7 +6,7 @@
 * **支持超时和延迟执行**
 * **支持子类化**
 
-![](https://sike.skjava.com/java-features/202311261000001.png)
+![](../../../../Typora-Images/external/59bca06e1a48c242.png)
 
 **新的工厂方法**
 ----------

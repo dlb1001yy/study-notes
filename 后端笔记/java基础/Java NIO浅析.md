@@ -55,7 +55,7 @@ class ConnectIOnHandler extends Thread{
 
 需要说明的是等待就绪的阻塞是不使用CPU的，是在“空等”；而真正的读写操作的阻塞是使用CPU的，真正在”干活”，而且这个过程非常快，属于memory copy，带宽通常在1GB/s级别以上，可以理解为基本不耗时。
 
-下图是几种常见I/O模型的对比：![emma_1](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417171127.jpg)
+下图是几种常见I/O模型的对比：![emma_1](../../Typora-Images/external/5ea30aacf1344c15.jpg)
 
 emma_1
 
@@ -139,7 +139,7 @@ Java的Selector对于Linux系统来说，有一个致命限制：同一个channe
 
 另外连接的处理和读写的处理通常可以选择分开，这样对于海量连接的注册和读写就可以分发。虽然read()和write()是比较高效无阻塞的函数，但毕竟会占用CPU，如果面对更高的并发则无能为力。
 
-![emma_1](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417171116.png)
+![emma_1](../../Typora-Images/external/caef275b3dad9c28.png)
 
 emma_1
 

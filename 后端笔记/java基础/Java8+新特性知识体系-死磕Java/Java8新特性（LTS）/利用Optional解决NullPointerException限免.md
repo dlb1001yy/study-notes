@@ -1,6 +1,6 @@
 `NullPointerException` 是我们最常见也是最烦的异常处理，它非常常见，处理起来有很简单，但是你又不得不去处理，超级烦。
 
-![](https://sike.skjava.com/java-features/202310071000002.png)
+![](../../../../Typora-Images/external/0617ca9996f22fb3.png)
 
 引言
 --
@@ -271,7 +271,7 @@ public class OptionalTest {
 
 执行结果如下：
 
-![](https://sike.skjava.com/java-features/202310071000001.jpg)
+![](../../../../Typora-Images/external/c85c19e075caded3.jpg)
 
 是不是 `orElse()` 执行了 `createUser()` ，而 `orElseGet()` 没有执行？一般而言，`orElseGet()` 比 `orElse()` 会更加灵活些。
 

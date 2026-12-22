@@ -1,6 +1,6 @@
 CompletableFuture 是 Java 8 中引入用于处理异步编程的核心类，它引入了一种基于 Future 的编程模型，允许我们以更加直观的方式执行异步操作，并处理它们的结果或异常。
 
-![](https://sike.skjava.com/java-features/202310211000014.png)
+![](../../../../Typora-Images/external/9d6a4855d883c27b.png)
 
 Future 的局限性
 -----------
@@ -69,7 +69,7 @@ public static CompletableFuture<Void> runAsync(Runnable runnable, Executor execu
 
 结果
 
-![](https://sike.skjava.com/java-features/202310211000001.jpg)
+![](../../../../Typora-Images/external/c19b243554efdabd.jpg)
 
 > `supplyAsync()`**：** 用于异步执行有返回值的任务。
 
@@ -105,7 +105,7 @@ public static <U> CompletableFuture<U> supplyAsync(Supplier<U> supplier, Executo
 
 结果：
 
-![](https://sike.skjava.com/java-features/202310211000002.jpg)
+![](../../../../Typora-Images/external/f80317fa3074bf77.jpg)
 
 > `completedFuture()`： 创建一个已完成的 CompletableFuture，它包含特定的结果。
 
@@ -141,7 +141,7 @@ public static <U> CompletableFuture<U> supplyAsync(Supplier<U> supplier, Executo
 
 结果：
 
-![](https://sike.skjava.com/java-features/202310211000004.jpg)
+![](../../../../Typora-Images/external/ae5cf04a70561321.jpg)
 
 CompletableFuture 任务的 for 循环只执行到 14 就结束了，并没有完成整个任务就被清理掉了。
 
@@ -273,7 +273,7 @@ public class WhenCompleteTest {
 
 结果
 
-![](https://sike.skjava.com/java-features/202310211000006.jpg)
+![](../../../../Typora-Images/external/0726c88c5d9d6a82.jpg)
 
 1. 首先 `test-thread` 线程先执行，打印 “thread 线程开始执行”
 2. 然后调用 `future.whenComplete()`，这个时候我们看到执行的线程也是 `test-thread`，在这里面它等待了 5 秒
@@ -285,7 +285,7 @@ public class WhenCompleteTest {
 
 异步执行，回调函数会在默认的 ForkJoinPool 的线程中执行，但是它不会阻塞当前线程。我们将上面例子的 `whenComplete()` 改成 `whenCompleteAsync()`，执行结果如下：
 
-![](https://sike.skjava.com/java-features/202310211000007.jpg)
+![](../../../../Typora-Images/external/2b084ccc8ec00a49.jpg)
 
 * `whenCompleteAsync()` 方法的执行线程是 `ForkJoinPool.commonPool-worker-9`
 * 没有阻塞 `test-tread` 线程的执行
@@ -340,7 +340,7 @@ public class WhenCompleteTest {
 
 结果
 
-![](https://sike.skjava.com/java-features/202310211000008.jpg)
+![](../../../../Typora-Images/external/4dcaafbdf82103b4.jpg)
 
 由于 future 抛了异常，所以调用 `future.join()` 会报错，我们需要 `try...catch` 处理下 。
 
@@ -638,7 +638,7 @@ eitherFuture 接受的结果是:死磕 Netty
 
 结果
 
-![](https://sike.skjava.com/java-features/202310211000009.jpg)
+![](../../../../Typora-Images/external/b2f7c662a5915655.jpg)
 
 `anyOf()` 比较有用，当我们需要并行执行多个异步操作，并在其中任何一个完成时执行操作时，就可以使用它，大明哥在生产过程中应用过几次。
 
@@ -646,7 +646,7 @@ eitherFuture 接受的结果是:死磕 Netty
 
 anyOf() 是任一一个异步任务完成就会触发，而 `allOf()` 则需要所有异步都要完成。我们将上面方法改为 `allOf()` 得到结果如下：
 
-![](https://sike.skjava.com/java-features/202310211000010.jpg)
+![](../../../../Typora-Images/external/d4231fe4446ff4e7.jpg)
 
 这里得到结果为 null，是因为 `allOf()` 是没有返回值的。
 
@@ -655,11 +655,11 @@ CompletableFuture 的任务编排
 
 著名数学家华罗庚先生在《统筹方法》这篇文章里介绍了一个烧水泡茶的例子，最优解如下：
 
-![](https://sike.skjava.com/java-features/202310211000011.jpg)
+![](../../../../Typora-Images/external/935ea908fa5aaf13.jpg)
 
 但是我们为了能够更好地验证 CompletableFuture 的任务编排功能，我们将其进行扩展：
 
-![](https://sike.skjava.com/java-features/202310211000012.jpg)
+![](../../../../Typora-Images/external/eaabc322aaa2c07b.jpg)
 
 ```
 public class Tea {
@@ -718,7 +718,7 @@ public class Tea {
 
 执行结果：
 
-![](https://sike.skjava.com/java-features/202310211000013.jpg)
+![](../../../../Typora-Images/external/aee97881fdf64586.jpg)
 
 结果大明哥就不分析了，各位小伙伴好好对照下就明白了。通过这个例子我们清晰的见识到 CompletableFuture 任务编排的能力。
 

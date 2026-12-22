@@ -33,7 +33,7 @@ public class HelloWorld(){
 
 运行结果如下图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915209781.png)
+![*](../../Typora-Images/external/edcfa2f1f6a0cb87.png)
 
 图1注释演示程序的运行结果
 
@@ -367,7 +367,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915216246.png)
+![*](../../Typora-Images/external/16a6f84d8e1f22ee.png)
 
 图2赋值运算符演示程序的运行结果
 
@@ -417,7 +417,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915222965.png)
+![*](../../Typora-Images/external/995ddf743573ae10.png)
 
 图3算术运算符演示程序的运行结果
 
@@ -455,7 +455,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915230838.png)
+![*](../../Typora-Images/external/861f43b8786611fb.png)
 
 图4关系运算符演示程序的运行结果
 
@@ -495,7 +495,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915237958.png)
+![*](../../Typora-Images/external/c8261a6ac13a8de4.png)
 
 图5逻辑运算符演示程序的运行结果
 
@@ -561,7 +561,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915245117.png)
+![*](../../Typora-Images/external/2a7cc534ee4f9744.png)
 
 图6位运算符演示程序的运行结果
 
@@ -592,7 +592,7 @@ public static void main(String args[]){
 
 输出结果如图：
 
-![*](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1705915251526.png)
+![*](../../Typora-Images/external/65fa50a9d2298141.png)
 
 图7三目运算符演示程序的运行结果
 

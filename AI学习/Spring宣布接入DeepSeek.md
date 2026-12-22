@@ -2,7 +2,7 @@ Spring正式宣布接入DeepSeek！说实话，这对我们开发者来说，简
 
 它不仅能够提供强大的AI服务，而且现在Spring已经帮我们把它轻松接入了，简直是开挂了！  
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ytcTQO90QutFvyQaNqQaPibjqRNbL8Q6WK9C2icfkY5uIM2vtnSSuic0J3c94iboRpDLj89zNqbNoZjbNLHmcxCUhw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](../Typora-Images/external/9d8226ca1aa4dc6d.webp)
 
 这下我们可以不再为接入各种AI模型而发愁了，尤其是在我们这些程序员日常面对不同的AI服务时，Spring的这一波操作，简直是“杀手锏”。
 
@@ -158,7 +158,7 @@ public class ChatController {          
 
 真心觉得，我们以后用AI服务的时候，配置这块的烦恼大大减少。
 
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/ytcTQO90QutFvyQaNqQaPibjqRNbL8Q6WE8Aib3T7GfqFl0ZDl8C5vd0YiblNK9EoBAlBn5DyJWwLqLCHP6zlic4Nw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](../Typora-Images/external/d467d9e8c67210fa.webp)
 
   
 

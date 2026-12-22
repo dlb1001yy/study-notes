@@ -83,7 +83,7 @@
 
 (`click`、`keyup`这些内置事件是给html元素用的。此处的自定义事件是给组件用的。)  
 通过子组件给父组件传值来举例自定义事件：  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/24534c8db8d743518ad4e9430fecb4c6.png#pic_center)  
+![在这里插入图片描述](../../../../Typora-Images/external/5d73625b538f72f1.png)  
 需求：(1) 发送学校名称给App组件，采用props的方式。（2）发送学生名称给App组件，采用自定义事件的方式
 
 ### 1\. 回顾props传值方式
@@ -123,7 +123,7 @@ methods:{
 </script>
 ```
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/85d801c169d14d4fa454b946882fd1df.png#pic_center)
+![在这里插入图片描述](../../../../Typora-Images/external/f82ce79fb2b0b7ad.png)
 
 ### 2\. 绑定自定义事件
 
@@ -164,7 +164,7 @@ methods:{
 </script>
 ```
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/2a37ce3d6784423684511e5f0d06fe2c.png#pic_center)
+![在这里插入图片描述](../../../../Typora-Images/external/42e42ac94ae99469.png)
 
 #### （2）方式二： ref
 
@@ -192,7 +192,7 @@ methods:{
 
 可实现同样的效果。  
 需要注意的是，自定义事件的两种方式：@/v-on 与ref 指的是绑定自定义事件的两种方式。无论哪种绑定方式，Student组件里触发事件使用的都是`$emit`。  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/c10df4afbb864ec5aabd7c1ef3f1e567.png#pic_center)  
+![在这里插入图片描述](../../../../Typora-Images/external/5b607228a22fcd68.png)  
 ref的方式要更灵活一点，比如要求App组件挂载之后，等5s，再给Student组件实例绑定事件。而@/v-on的方式则实现不了。
 
 ### 3\. 解绑自定义事件
@@ -222,7 +222,7 @@ ref的方式要更灵活一点，比如要求App组件挂载之后，等5s，再
 
 2、**$refs回调函数**  
 需求：将App组件将收到的学生姓名展示在页面上  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/f0d36f0ce3104cedad7450f67aa404ff.png#pic_center)  
+![在这里插入图片描述](../../../../Typora-Images/external/fa04a6d50e8d1e92.png)  
 解决：
 
 ```html
@@ -319,7 +319,7 @@ mounted () {
 
 此处只关注子组件向父组件传值的地方，即MyHeader与MyFooter向父组件App传值的地方  
 (MyList中`:todos`传递的是数据，而不是函数，`changeTodo`和`deleteTodo`涉及到App与App孙子组件的事儿，此处不进行探讨)  
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/a47215b653a64d3d83de903bd093e9f5.png#pic_center)  
+![在这里插入图片描述](../../../../Typora-Images/external/2934ba089825d774.png)  
 App组件中：
 
 ```html

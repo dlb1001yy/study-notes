@@ -33,7 +33,7 @@ workbook.save('example.xlsx')
 
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20231204150506119.png)
+![img](../../Typora-Images/external/ef2381c621f38657.png)
 
 
 
@@ -53,7 +53,7 @@ df.to_excel('example_pandas.xlsx', index=False)
 
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20231204150506120.png)
+![img](../../Typora-Images/external/8f008078f4ffa6b5.png)
 
 
 
@@ -81,6 +81,6 @@ workbook.save('example_xlwt.xls')
 
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20231204150507121.png)
+![img](../../Typora-Images/external/7ff3eeca44c8d2f4.png)
 
 以上就是向excel表格中写入内容的几种方法了，大家可以根据自己的习惯选择其一即可。

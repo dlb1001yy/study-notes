@@ -34,7 +34,7 @@
 
 每一个 IP 数据报都以一个 20 字节的首部开始（如果携带选项则会更长）。我们来逐一拆解每个字段，理解它们为何重要。
 
-![第3章 IP:网际协议_TCP/IP详解卷1 协议_即时通讯网(52im.net)](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260420162115.png)
+![第3章 IP:网际协议_TCP/IP详解卷1 协议_即时通讯网(52im.net)](../../../Typora-Images/external/43505a2283a294e0.png)
 
 #### 版本号（4 比特）
 目前取值为 **4**——这就是我们仍称之为 IPv4 的原因。（IPv6 将在第 3.10 节单独讨论。）

@@ -10,7 +10,7 @@
 
 那么，在当前的生态下，有哪些AI IDE正在重塑我们的开发方式？Easy-Vibe又提供了哪些工具学习建议？让我们一探究竟。
 
-![Image Placeholder: https://placehold.co/1200x600?text=AI+IDE+Revolution+EasyVibe+2026](https://placehold.co/1200x600?text=AI+IDE+Revolution+EasyVibe+2026)
+![Image Placeholder: ../../../../Typora-Images/external/0caf37544b6262d3.svg](../../../../Typora-Images/external/0caf37544b6262d3.svg)
 
 ## 为什么AI IDE是Vibe Coding的“入门必修课”？
 

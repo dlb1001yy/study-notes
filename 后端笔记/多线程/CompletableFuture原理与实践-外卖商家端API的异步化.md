@@ -11,7 +11,7 @@
 
 在外卖交易链路如此大的流量下，为了保证商家的用户体验，保证接口的高性能，并行从下游获取数据就成为必然。
 
-![图1 订单卡片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144205.png)
+![图1 订单卡片](../../Typora-Images/external/f9358bd2737dda83.png)
 
 图1 订单卡片
 
@@ -25,7 +25,7 @@
 
 从各个服务获取数据最常见的是同步调用，如下图所示：
 
-![图2 同步调用](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144212.png)
+![图2 同步调用](../../Typora-Images/external/e3bc7726138e7921.png)
 
 图2 同步调用
 
@@ -33,7 +33,7 @@
 
 在同步调用的场景下，接口耗时长、性能差，接口响应时长T > T1+T2+T3+……+Tn，这时为了缩短接口的响应时间，一般会使用线程池的方式并行获取数据，商家端订单卡片的组装正是使用了这种方式。
 
-![图3 并行之线程池](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144219.png)
+![图3 并行之线程池](../../Typora-Images/external/0eba3eda50aa4ddc.png)
 
 图3 并行之线程池
 
@@ -148,7 +148,7 @@ cf1.thenCombine(cf2, (result1, result2) -> {
 
 #### 3.1.2 CompletableFuture的定义
 
-![图4 CompletableFuture的定义](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144344.png)
+![图4 CompletableFuture的定义](../../Typora-Images/external/8561ee5d95608e42.png)
 
 图4 CompletableFuture的定义
 
@@ -160,7 +160,7 @@ CompletableFuture实现了两个接口（如上图所示）：Future、Completio
 
 下面我们通过一个例子来讲解CompletableFuture如何使用，使用CompletableFuture也是构建依赖树的过程。一个CompletableFuture的完成会触发另外一系列依赖它的CompletableFuture的执行：
 
-![图5 请求执行流程](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144352.png)
+![图5 请求执行流程](../../Typora-Images/external/cdbe9114e3844541.png)
 
 图5 请求执行流程
 
@@ -174,7 +174,7 @@ CompletableFuture实现了两个接口（如上图所示）：Future、Completio
 
 我们先看下如何不依赖其他CompletableFuture来创建新的CompletableFuture：
 
-![图6 零依赖](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144359.png)
+![图6 零依赖](../../Typora-Images/external/92d93e16862cabb4.png)
 
 图6 零依赖
 
@@ -234,7 +234,7 @@ public interface ThriftAsyncCall {
 
 #### 3.2.2 一元依赖：依赖一个CF
 
-![图7 一元依赖](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144406.png)
+![图7 一元依赖](../../Typora-Images/external/82b1c3d1d20f2344.png)
 
 图7 一元依赖
 
@@ -257,7 +257,7 @@ CompletableFuture<String> cf5 = cf2.thenApply(result2 -> {
 
 #### 3.2.3 二元依赖：依赖两个CF
 
-![图8 二元依赖](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144411.png)
+![图8 二元依赖](../../Typora-Images/external/e8f38a6df1d5d27e.png)
 
 图8 二元依赖
 
@@ -274,7 +274,7 @@ CompletableFuture<String> cf4 = cf1.thenCombine(cf2, (result1, result2) -> {
 
 #### 3.2.4 多元依赖：依赖多个CF
 
-![图9 多元依赖](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144416.png)
+![图9 多元依赖](../../Typora-Images/external/b3a3499008969010.png)
 
 图9 多元依赖
 
@@ -298,7 +298,7 @@ CompletableFuture<String> result = cf6.thenApply(v -> {
 
 CompletableFuture中包含两个字段：**result**和**stack**。result用于存储当前CF的结果，stack（Completion）表示当前CF完成后需要触发的依赖动作（Dependency Actions），去触发依赖它的CF的计算，依赖动作可以有多个（表示有多个依赖它的CF），以栈（[Treiber stack](https://en.wikipedia.org/wiki/Treiber_stack)）的形式存储，stack表示栈顶元素。
 
-![图10 CF基本结构](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144423.png)
+![图10 CF基本结构](../../Typora-Images/external/79e2cfbdc21a1c3e.png)
 
 图10 CF基本结构
 
@@ -309,7 +309,7 @@ CompletableFuture中包含两个字段：**result**和**stack**。result用于�
 - UniCompletion继承了Completion，是一元依赖的基类，例如thenApply的实现类UniApply就继承自UniCompletion。
 - BiCompletion继承了UniCompletion，是二元依赖的基类，同时也是多元依赖的基类。例如thenCombine的实现类BiRelay就继承自BiCompletion。
 
-![图11 CF类图](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144428.png)
+![图11 CF类图](../../Typora-Images/external/ef6ce94b661aa824.png)
 
 图11 CF类图
 
@@ -319,7 +319,7 @@ CompletableFuture中包含两个字段：**result**和**stack**。result用于�
 
 按照类似“观察者模式”的设计思想，原理分析可以从“观察者”和“被观察者”两个方面着手。由于回调种类多，但结构差异不大，所以这里单以一元依赖中的thenApply为例，不再枚举全部回调类型。如下图所示：
 
-![图12 thenApply简图](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144434.png)
+![图12 thenApply简图](../../Typora-Images/external/4203be16de9424b2.png)
 
 图12 thenApply简图
 
@@ -348,7 +348,7 @@ CompletableFuture支持很多回调方法，例如thenAccept、thenApply、excep
 2. 当CF1的操作运行完成时，会将结果赋值给CF1中的result属性。
 3. 依次弹栈，通知观察者尝试运行。
 
-![图13 执行流程简要说明](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144444.gif)
+![图13 执行流程简要说明](../../Typora-Images/external/e37ef801bd4a5555.gif)
 
 图13 执行流程简要说明
 
@@ -360,7 +360,7 @@ CompletableFuture支持很多回调方法，例如thenAccept、thenApply、excep
 
 **Q2**：在”入栈“前会有”result == null“的判断，这两个操作为非原子操作，CompletableFufure的实现也没有对两个操作进行加锁，完成时间在这两个操作之间，观察者仍然得不到通知，是不是仍然无法触发？
 
-![图14 入栈校验](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144452.png)
+![图14 入栈校验](../../Typora-Images/external/fcc1dd558f5d1551.png)
 
 图14 入栈校验
 
@@ -370,7 +370,7 @@ CompletableFuture支持很多回调方法，例如thenAccept、thenApply、excep
 
 **Q3**：当依赖多个CF时，观察者会被压入所有依赖的CF的栈中，每个CF完成的时候都会进行，那么会不会导致一个操作被多次执行呢 ？如下图所示，即当CF1、CF2同时完成时，如何避免CF3被多次触发。
 
-![图15 多次触发](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144458.png)
+![图15 多次触发](../../Typora-Images/external/fb291fa76061f219.png)
 
 图15 多次触发
 
@@ -380,7 +380,7 @@ CompletableFuture支持很多回调方法，例如thenAccept、thenApply、excep
 
 通过对以上3个问题的分析可以看出，CompletableFuture在处理并行问题时，全程无加锁操作，极大地提高了程序的执行效率。我们将并行问题考虑纳入之后，可以得到完善的整体流程图如下所示：
 
-![图16 完整流程](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144503.gif)
+![图16 完整流程](../../Typora-Images/external/a8aae71a2c48c294.gif)
 
 图16 完整流程
 
@@ -392,7 +392,7 @@ CompletableFuture支持的回调方法十分丰富，但是正如上一章节的
 
 我们以thenCombine为例来说明二元依赖：
 
-![图17 二元依赖数据结构](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144511.png)
+![图17 二元依赖数据结构](../../Typora-Images/external/555f1c1a10d5d1d9.png)
 
 图17 二元依赖数据结构
 
@@ -404,7 +404,7 @@ thenCombine操作表示依赖两个CompletableFuture。其观察者实现类为B
 
 依赖多个CompletableFuture的回调方法包括`allOf`、`anyOf`，区别在于`allOf`观察者实现类为BiRelay，需要所有被依赖的CF完成后才会执行回调；而`anyOf`观察者实现类为OrRelay，任意一个被依赖的CF完成后就会触发。二者的实现方式都是将多个被依赖的CF构建成一棵平衡二叉树，执行结果层层通知，直到根节点，触发回调监听。
 
-![图18 多元依赖结构树](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417144517.png)
+![图18 多元依赖结构树](../../Typora-Images/external/03a95b88313a108d.png)
 
 图18 多元依赖结构树
 

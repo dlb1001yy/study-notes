@@ -68,7 +68,7 @@
 
   
 
-![](https://picx.zhimg.com/v2-372088a46c3e5ab82e53175fcdb38f9f_1440w.jpg)
+![](../Typora-Images/external/7c855eea9a2cdd6a.jpg)
 
   
 
@@ -81,7 +81,7 @@
 
 [https://www.wenxiaobai.com/?forceLogin=true&source=uied&ad\_source=uied​www.wenxiaobai.com/?forceLogin=true&source=uied&ad\_source=uied](https://link.zhihu.com/?target=https%3A//www.wenxiaobai.com/%3FforceLogin%3Dtrue%26source%3Duied%26ad_source%3Duied)
 
-![](https://pic1.zhimg.com/v2-ad02a3df92c32a77e405410c504ea8b8_1440w.jpg)
+![](../Typora-Images/external/48041c318855cb11.jpg)
 
   
 
@@ -92,7 +92,7 @@
 
 [AskManyAI​dazi.co/login?i=bd8ce9a1](https://link.zhihu.com/?target=https%3A//dazi.co/login%3Fi%3Dbd8ce9a1)
 
-![](https://pic3.zhimg.com/v2-a24ab03a16f2fc20e4a5067229746340_1440w.jpg)
+![](../Typora-Images/external/fdb316d02ed30178.jpg)
 
   
 
@@ -101,9 +101,9 @@
 
 腾讯出品的AI助手，集成DeepSeek模型，提供专业的AI服务
 
-[腾讯元宝​yuanbao.tencent.com/![](https://pica.zhimg.com/v2-fbcc06eafa8de67b10f5d6811f070e64_ipico.jpg)](https://link.zhihu.com/?target=https%3A//yuanbao.tencent.com/)
+[腾讯元宝​yuanbao.tencent.com/![](../Typora-Images/external/a06afa380d0bbb48.jpg)](https://link.zhihu.com/?target=https%3A//yuanbao.tencent.com/)
 
-![](https://pic1.zhimg.com/v2-a6876904cd843dca3a1ba1fff610e412_1440w.jpg)
+![](../Typora-Images/external/fc5961c5d0f2cb8b.jpg)
 
   
 
@@ -114,7 +114,7 @@
 
 [知乎直答​zhida.zhihu.com/](https://zhida.zhihu.com/)
 
-![](https://pica.zhimg.com/v2-972f756ff20fd53a54074c4ca0b75eb6_1440w.jpg)
+![](../Typora-Images/external/6beba7df077c9297.jpg)
 
   
 
@@ -125,7 +125,7 @@
 
 [ima.copilot-腾讯智能工作台​ima.qq.com/](https://link.zhihu.com/?target=https%3A//ima.qq.com/)
 
-![](https://picx.zhimg.com/v2-081ebd5c03f325fe5ff1924df9361e89_1440w.jpg)
+![](../Typora-Images/external/eb6f38391da2fb9a.jpg)
 
   
 
@@ -136,7 +136,7 @@ DeepSeek全系上线讯飞开放平台，可免费使用，在线速度快
 
 [星火大模型精调平台​training.xfyun.cn/modelSquare](https://link.zhihu.com/?target=https%3A//training.xfyun.cn/modelSquare)
 
-![](https://picx.zhimg.com/v2-efaea8bd4c900843ac0018fc98f5a94d_1440w.jpg)
+![](../Typora-Images/external/ae02ad22e8dbc735.jpg)
 
   
 
@@ -147,7 +147,7 @@ DeepSeek全系上线讯飞开放平台，可免费使用，在线速度快
 
 [AI文档助手​docs.qq.com/ai](https://link.zhihu.com/?target=https%3A//docs.qq.com/ai)
 
-![](https://pic4.zhimg.com/v2-8304ace65ef60dff002370b8fb843167_1440w.jpg)
+![](../Typora-Images/external/9a9f976c6af9f0f8.jpg)
 
   
 
@@ -158,7 +158,7 @@ WPS官方已接入DeepSeek R1，提供智能、高效的办公体验
 
 [WPS 灵犀​lingxi.wps.cn/](https://link.zhihu.com/?target=https%3A//lingxi.wps.cn/)
 
-![](https://pic1.zhimg.com/v2-b06a08e74f7eb2fb848160b661183b08_1440w.jpg)
+![](../Typora-Images/external/f2d7d53b577c63d7.jpg)
 
 9、[QQ浏览器](https://zhida.zhihu.com/search?content_id=254206697&content_type=Article&match_order=1&q=QQ%E6%B5%8F%E8%A7%88%E5%99%A8&zhida_source=entity) DeepSeek
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -167,25 +167,25 @@ WPS官方已接入DeepSeek R1，提供智能、高效的办公体验
 
 [https://browser.qq.com​browser.qq.com](https://link.zhihu.com/?target=https%3A//browser.qq.com)
 
-![](https://pic1.zhimg.com/v2-e5a0179e2c80cc440f335c4c9866d806_1440w.jpg)
+![](../Typora-Images/external/44336a6de484fce8.jpg)
 
 10、有道翻译 DeepSeek
 ----------------
 
 免费、免登录体验DeepSeek，速度快但不支持联网
 
-[有道翻译\_文本、文档、网页、在线即时翻译​fanyi.youdao.com![](https://pica.zhimg.com/v2-b4d540783103b02646e92021daebf1b2_ipico.jpg)](https://link.zhihu.com/?target=https%3A//fanyi.youdao.com)
+[有道翻译\_文本、文档、网页、在线即时翻译​fanyi.youdao.com![](../Typora-Images/external/d1921541cad74772.jpg)](https://link.zhihu.com/?target=https%3A//fanyi.youdao.com)
 
-![](https://pic1.zhimg.com/v2-329786bb4e2f88a835edf19dc898fa90_1440w.jpg)
+![](../Typora-Images/external/ddc2f5ef76135b6f.jpg)
 
 11、[支付宝百宝箱](https://zhida.zhihu.com/search?content_id=254206697&content_type=Article&match_order=1&q=%E6%94%AF%E4%BB%98%E5%AE%9D%E7%99%BE%E5%AE%9D%E7%AE%B1&zhida_source=entity)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 支付宝官方接入DeepSeek，免费使用，需要登录账号
 
-[百宝箱​tbox.alipay.com/about![](https://pic3.zhimg.com/v2-a1f8b50b205a9ec3b33d9c1c6a98a1dc_ipico.jpg)](https://link.zhihu.com/?target=https%3A//tbox.alipay.com/about)
+[百宝箱​tbox.alipay.com/about![](../Typora-Images/external/5ea4f9f66ae6fee3.jpg)](https://link.zhihu.com/?target=https%3A//tbox.alipay.com/about)
 
-![](https://pica.zhimg.com/v2-fae5cbf7574e82a6ace130d762f5a03a_1440w.jpg)
+![](../Typora-Images/external/9e29b4c99d32a0bb.jpg)
 
 12、跃问
 -----
@@ -194,7 +194,7 @@ WPS官方已接入DeepSeek R1，提供智能、高效的办公体验
 
 [跃问​yuewen.cn/chats/new](https://link.zhihu.com/?target=https%3A//yuewen.cn/chats/new)
 
-![](https://pic4.zhimg.com/v2-b541f73e2f5c25144b9c35680669c663_1440w.jpg)
+![](../Typora-Images/external/9d880d37c1c7de7c.jpg)
 
 13、[百度搜索AI](https://zhida.zhihu.com/search?content_id=254206697&content_type=Article&match_order=1&q=%E7%99%BE%E5%BA%A6%E6%90%9C%E7%B4%A2AI&zhida_source=entity)
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -203,7 +203,7 @@ WPS官方已接入DeepSeek R1，提供智能、高效的办公体验
 
 [百度AI搜索 - 办公学习一站解决​chat.baidu.com/search](https://link.zhihu.com/?target=https%3A//chat.baidu.com/search)
 
-![](https://pic3.zhimg.com/v2-e483c00895d6769f0336292ad19d6ee6_1440w.jpg)
+![](../Typora-Images/external/560e3e9f2861efdf.jpg)
 
 14、DeepSeek API
 ---------------
@@ -212,7 +212,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//platform.deepseek.com/)
 
-![](https://pica.zhimg.com/v2-9c79b2af9b1039b1312584c3b4590b20_1440w.jpg)
+![](../Typora-Images/external/633ce1b5e27d8b32.jpg)
 
   
 
@@ -223,7 +223,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//metaso.cn/)
 
-![](https://pic1.zhimg.com/v2-e9a3f36eb287de842a0a5f9a5438d366_1440w.jpg)
+![](../Typora-Images/external/6fd0fe082bd9cf16.jpg)
 
   
 
@@ -234,7 +234,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//www.n.cn/)
 
-![](https://pic4.zhimg.com/v2-7beedca1c73aaa055eb1f27f1c9840bd_1440w.jpg)
+![](../Typora-Images/external/678539c1038db088.jpg)
 
 17、钉钉AI助理
 ---------
@@ -245,7 +245,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//page.dingtalk.com/wow/dingtalk/default/dingtalk/AIzhuli)
 
-![](https://pic1.zhimg.com/v2-cbbf6279074540af036adf1f1ef11256_1440w.jpg)
+![](../Typora-Images/external/e39d9e21c7f2ae6b.jpg)
 
   
 
@@ -258,7 +258,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//cloud.siliconflow.cn/i/AZywGNhl)
 
-![](https://pic1.zhimg.com/v2-9c42db2a3c1fd5ec8e274a61c5d81018_1440w.jpg)
+![](../Typora-Images/external/7874dfb915a52fd4.jpg)
 
 19、天工AI
 -------
@@ -269,7 +269,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
   
 
-![](https://pic2.zhimg.com/v2-5803daf06b63965140522432132ec083_1440w.jpg)
+![](../Typora-Images/external/ca2337c0aba06fce.jpg)
 
   
 20、[UIED在线](https://zhida.zhihu.com/search?content_id=254206697&content_type=Article&match_order=1&q=UIED%E5%9C%A8%E7%BA%BF&zhida_source=entity)免费Ai工具箱
@@ -281,7 +281,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
   
 
-![](https://pic3.zhimg.com/v2-b73b2458e068ae8da3835d66fc665c72_1440w.jpg)
+![](../Typora-Images/external/7468dfbf8502cead.jpg)
 
   
 21、华为小艺助手
@@ -291,7 +291,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//xiaoyi.huawei.com/chat/)
 
-![](https://pic2.zhimg.com/v2-5a6ba7450acba280372b9f4baebee1e9_1440w.jpg)
+![](../Typora-Images/external/90b21c4b725fec55.jpg)
 
   
 22、国家超算互联网平台
@@ -301,7 +301,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//chat.scnet.cn/)
 
-![](https://pic4.zhimg.com/v2-5fe56b9a48ac700321c5454e28d7294b_1440w.jpg)
+![](../Typora-Images/external/ce94c1b27ef7d82b.jpg)
 
   
 23、火山引擎
@@ -311,7 +311,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//console.volcengine.com/ark/region%3Aark%2Bcn-beijing/experience)
 
-![](https://picx.zhimg.com/v2-b63efb47790e97ac1248d03566a41ae9_1440w.jpg)
+![](../Typora-Images/external/8a46cec548017d8a.jpg)
 
   
 24、英伟达NIM微服务
@@ -322,7 +322,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//build.nvidia.com/deepseek-ai/deepseek-r1)
 
-![](https://pic1.zhimg.com/v2-da6bdce95fdb48d7a1a7ab7933cd585e_1440w.jpg)
+![](../Typora-Images/external/89f6b9f670d383f0.jpg)
 
   
 25、百度千帆
@@ -335,7 +335,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
   
 
-![](https://picx.zhimg.com/v2-0cf031d7e7e94b6bf46085552f7e185d_1440w.jpg)
+![](../Typora-Images/external/2747222c4b9c1c93.jpg)
 
   
 26、DeepSeek 导航
@@ -345,7 +345,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
 [](https://link.zhihu.com/?target=https%3A//uiedtool.com/tools/ai/deepseek-nav)
 
-![](https://pic3.zhimg.com/v2-099f6fa5692adced4754d31227889d68_1440w.jpg)
+![](../Typora-Images/external/8fbbdc4d92433742.jpg)
 
   
 27、DeepSeek提示词收集
@@ -357,7 +357,7 @@ DeepSeek API已恢复注册，仅支持+86手机号新用户，注册即送10元
 
   
 
-![](https://pic1.zhimg.com/v2-3b44eaeefc4874460961998065a3607e_1440w.jpg)
+![](../Typora-Images/external/ec81fab1d89733c1.jpg)
 
   
 28、DeepSeek本地部署+Cherry Studio
@@ -367,7 +367,7 @@ DeepSeek本地部署 + Cherry Studio 支持本地化部署，数据安全有保�
 
 [](https://link.zhihu.com/?target=https%3A//www.uied.cn/84831.html)
 
-![](https://picx.zhimg.com/v2-a6c00a62becaf097fe32ef888780eb49_1440w.jpg)
+![](../Typora-Images/external/fdbcf0a79e5104ad.jpg)
 
   
 **写在 最后**  

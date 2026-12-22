@@ -22,14 +22,14 @@ module.exports = defineConfig({  publicPath: "./", // 打包后将资源路径�
 
 前端在vue.config.js写跨域打包后会不生效。建议后端写跨域
 
-![](https://i-blog.csdnimg.cn/blog_migrate/d0ec537ecdf39daa82c675c974939bcf.png)
+![](../../Typora-Images/external/637f724627fce7cd.png)
 
 二.打包SpringBoot
 --------------
 
 1.将dist文件夹放在resources里的static里（也可以直接放在resources文件里，后面相应的路径需要修改）
 
-![](https://i-blog.csdnimg.cn/blog_migrate/8aebdb63b0ab875915c24af509441e9e.png)
+![](../../Typora-Images/external/bafd512e49e49309.png)
 
 2.修改pom.xml文件将文件添加到targe里，将一下内容添加到
 
@@ -76,11 +76,11 @@ public class StaticResourceConfig implements WebMvcConfigurer {
 
 4.进行.jar打包，点击clean后在点击package进行打包就可以了
 
-![](https://i-blog.csdnimg.cn/blog_migrate/65989e2faf505a4ad805b32a5e702c7a.png)
+![](../../Typora-Images/external/ee29d5692bfea970.png)
 
 5.在targe文件夹里生成.jar 
 
-![](https://i-blog.csdnimg.cn/blog_migrate/44674ff7999ca5cda89e6cacf5ce38f4.png)
+![](../../Typora-Images/external/0c7953bddabfd0c8.png)
 
 6.运行,在有.jar文件夹里输入运行命令 
 
@@ -94,6 +94,6 @@ java -jar  项目名称.jar
 
 7.成功界面
 
-![](https://i-blog.csdnimg.cn/blog_migrate/bac7bb77f5c89920626e5ad553c2ba07.png)
+![](../../Typora-Images/external/6f3a72f01af8751b.png)
 
 本文转自 <https://blog.csdn.net/qq_56660301/article/details/134510981>，如有侵权，请联系删除。

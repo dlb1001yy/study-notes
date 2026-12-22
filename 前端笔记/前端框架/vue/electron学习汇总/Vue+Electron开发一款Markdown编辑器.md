@@ -61,7 +61,7 @@ package 的 main 字段也变成了 background.js。我们前往项目的 src �
 
 此时我们的依赖已经安装成功了，其中当我们在控制台中敲入 yarn electron:serve 时，就会使用 Electron 自动开启项目。
 
-![vue+electron制作markdown编辑器](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20230415112014339.png)
+![vue+electron制作markdown编辑器](../../../../Typora-Images/external/8d544f16361fa673.png)
 
 
 
@@ -153,7 +153,7 @@ MacOS中，即使关闭所有窗口，程序一般还是会继续运行，直到
 
 有没有觉得之前给大家展示的 electron 的截图中，这个窗口很弱？
 
-![vue+electron制作markdown编辑器](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20230415112014355.png)
+![vue+electron制作markdown编辑器](../../../../Typora-Images/external/33ff9f79730e8603.png)
 
 
 
@@ -161,9 +161,9 @@ MacOS中，即使关闭所有窗口，程序一般还是会继续运行，直到
 
 让我们前往 background.js 中，来到之前我们讨论过的 createWindow 方法下。我们来手动为 BrowserWindow 添加一些配置，以使其达到消除边框的效果。我们给它添加一行代码 frame: false ，表示我们不想使用系统的默认窗口。添加完后，我们再次启动项目，就会发现原来的窗口边框已经消失不见了。
 
-![vue+electron制作markdown编辑器](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20230415112014904.png)
+![vue+electron制作markdown编辑器](../../../../Typora-Images/external/6ed24c8721572a15.png)
 
-![vue+electron制作markdown编辑器](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20230415112014996.png)
+![vue+electron制作markdown编辑器](../../../../Typora-Images/external/8d0338ad80c49447.png)
 
 
 

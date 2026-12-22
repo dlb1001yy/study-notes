@@ -12,7 +12,7 @@
 
   **Tips:index => "applog-%{+YYYY-MM-dd}" 这个索引会显示在kibana中创建索引模式**
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/39afd3b918874aa4bba6788f72cf9fd7.png)
+![img](../../../Typora-Images/external/624327a8a90fb697.png)
 
 ```bash
 tee /opt/elk/logstash/config/logstash.conf << \EOF
@@ -289,14 +289,14 @@ public class TestController {
 
  执行完测试代码后，在成功创建了索引模式后，就直接可以进行搜索了
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1aea668a11204825998aabf33bc036c5.png)
+![img](../../../Typora-Images/external/152ea333220ce1ef.png)
 
 通过es索引查询也能看到自己的日志数据
 
 [esIp:9200/applog-2024-05-09/_search](http://47.103.109.218:9200/applog-2024-05-09/_search)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0b362158effc4c7bbceba8fad4add437.png)
+![img](../../../Typora-Images/external/4c6a2b823fc9bd0f.png)
 
  [esIp:9200/applog-2024-05-09/_doc/sSViXI8B2YRpJOxQvFdk](http://47.103.109.218:9200/applog-2024-05-09/_doc/sSViXI8B2YRpJOxQvFdk) 可以获得具体的值：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f5ef30e7b111432aa01c64e776b8b248.png)
+![img](../../../Typora-Images/external/2d26fcec29d90490.png)

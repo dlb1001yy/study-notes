@@ -2653,7 +2653,7 @@ src: process.env.VUE_APP_BASE_API + "/doc.html",
 
 3、登录系统，访问菜单系统工具/系统接口，出现如下图表示成功。
 
-![knife4j](https://foruda.gitee.com/images/1688696549616838031/e93b634f_1151004.png)
+![knife4j](../../Typora-Images/external/af1a179f353bb326.png)
 
 提示
 

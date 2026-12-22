@@ -1,6 +1,6 @@
 Java 8 中两个最为重要的的更新：第一个是 [Lambda 表达式](https://www.skjava.com/series/article/1747461365)，另外一个就是 `Stream API`，这篇文章就来跟随大明哥彻底了解强大的 `Stream API`。
 
-![](https://sike.skjava.com/java-features/202310261000002.png)
+![](../../../../Typora-Images/external/cf94fb0e32e77015.png)
 
 什么是 Stream API
 --------------
@@ -388,7 +388,7 @@ MacBook Air
 
 这个时候执行就会报错：
 
-![](https://sike.skjava.com/java-features/202310261000001.jpg)
+![](../../../../Typora-Images/external/f75cde131b58732b.jpg)
 
 告诉你没有实现 `java.lang.Comparable` 接口。
 

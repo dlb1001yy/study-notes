@@ -4,7 +4,7 @@
 
 **mysql.help_topic本身是mysql的一张信息表,用来存储各种注释等帮助信息.比如**
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2023112416172759.png)
+![img](../../Typora-Images/external/af25aeb8915ad03e.png)
 
 同时它有一个特点,拥有一个自增为1的id属性--help_topic_id 并且 拥有固定数量的数据
 
@@ -26,7 +26,7 @@ WHERE
 
  查询结果
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2023112416172760.png)
+![img](../../Typora-Images/external/acda82444fec6477.png)
 
 ```
 ( SELECT @s := 0 ) temp
@@ -51,7 +51,7 @@ FROM
 
 查询结果
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2023112416172961.png)
+![img](../../Typora-Images/external/80adeeea3bbcb121.png)
 
 # mysql使用mysql.help_topic表实现一行转多行功能详解
 
@@ -67,13 +67,13 @@ WHERE
 	help_topic_id < (LENGTH('1,2,3,4,5')) - LENGTH(REPLACE ('1,2,3,4,5', ',', '')) + 1;
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bad551c0b6da6d6247157818f96b94b7.png)
+![在这里插入图片描述](../../Typora-Images/external/fb0ff6dc0dcb35b7.png)
 
 **SUBSTRING_INDEX(‘1,2,3,4,5’,‘,’,help_topic_id + 1)作用：**
 
 > 层级输出(‘10,21,13,34,15’)
 >
-> ![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ea828da7511269df4fe1e0cda674d58d.png)
+> ![在这里插入图片描述](../../Typora-Images/external/ef455580bb2a38e3.png)
 >
 > 如下所示：
 
@@ -81,19 +81,19 @@ WHERE
 
 > 参数-1取最后一个值，示例如下：
 >
-> ![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/488355a700e1965e3d339fcb547efbe1.png)
+> ![在这里插入图片描述](../../Typora-Images/external/a24e74acd5d1fb06.png)
 
 **(LENGTH(‘10,21,13,34,15’))作用：**
 
 > 计算字符串总长度
 >
-> ![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/69e3b238d6e7452dad69d7af1cdb3a78.png)
+> ![在这里插入图片描述](../../Typora-Images/external/faf1ec3d4430266c.png)
 
 **LENGTH(REPLACE (‘10,21,13,34,15’, ‘,’, ‘’))作用：**
 
 > 计算去除逗号的长度：
 >
-> ![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3e6dd49a2a86eb108e67fab939e3144b.png)
+> ![在这里插入图片描述](../../Typora-Images/external/3e9667d6fe0f4b28.png)
 
 
 (LENGTH(‘10,21,13,34,15’)) - LENGTH(REPLACE (‘10,21,13,34,15’, ‘,’, ‘’)) + 1作用：

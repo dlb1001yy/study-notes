@@ -6,7 +6,7 @@
 
 ## 一、错误信息
 
-我们先来看看错误信息 ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a32fbe05d28f4074969b51d0bea7d739~tplv-73owjymdk6-jj-mark:0:0:0:0:q75.awebp)
+我们先来看看错误信息 ![img](../../Typora-Images/external/7518f206066dbb07.webp)
 
 ```sql
 1055 - Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toolkit.user.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
@@ -22,7 +22,7 @@
 select @@GLOBAL.sql_mode;
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c301a957476c43b4b112f836b31c1cd7~tplv-73owjymdk6-jj-mark:0:0:0:0:q75.awebp)
+![img](../../Typora-Images/external/5e8105a10cec6512.webp)
 
 ONLY_FULL_GROUP_BY 模式在 MySQL 5.7 版本开始默认开启。这个模式的引入是为了更严格地遵守 SQL92 标准中的 GROUP BY 子句规则。在该模式下，如果查询中使用了 GROUP BY 子句，那么 SELECT 列表中的所有非聚合列都必须在 GROUP BY 子句中明确指定，或者使用聚合函数进行处理。如果在升级到 MySQL 5.7 或更高版本后遇到与 ONLY_FULL_GROUP_BY 相关的错误，可能需要修改 SQL 查询或调整 MySQL 的 sql_mode 配置来解决兼容性问题。
 
@@ -30,7 +30,7 @@ ONLY_FULL_GROUP_BY 模式在 MySQL 5.7 版本开始默认开启。这个模式�
 
 ### 3.1 方式一：修改sql语句解决
 
-使用 `ANY_VALUE()` 函数运用用在` GROUP BY` 子句中没有的字段。 ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b9c91f9fbd6d4b6992c02b6b894335b8~tplv-73owjymdk6-jj-mark:0:0:0:0:q75.awebp) 这样在sql层面上就可以修复这个问题，当然这个也是临时解决而已，这种方式就不太推荐。
+使用 `ANY_VALUE()` 函数运用用在` GROUP BY` 子句中没有的字段。 ![img](../../Typora-Images/external/7a19b91920c44d55.webp) 这样在sql层面上就可以修复这个问题，当然这个也是临时解决而已，这种方式就不太推荐。
 
 ### 3.2 方式二：修改sql_mode配置
 
@@ -63,7 +63,7 @@ SET sql_mode ='STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISI
 sql_mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c08902d7390347078505afb953315516~tplv-73owjymdk6-jj-mark:0:0:0:0:q75.awebp) 如上图所示
+![img](../../Typora-Images/external/9231d72c901697e6.webp) 如上图所示
 
 配置完成后重启mysql即可
 

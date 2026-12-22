@@ -14,12 +14,12 @@ Windows7不支持NetFramework4.8，需要先安装SP1补丁、再安装便利性
 ## 一、安装Windows7 SP1补丁包
 
 1、从微软补丁下载页获取SP1补丁文件，下载地址：[Windows7 SP1补丁 KB976932](https://www.catalog.update.microsoft.com/Search.aspx?q=KB976932)。
- ![Windows7 SP1补丁下载页图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01002471a6c9483942a49fd837a4e316cabc.png)
+ ![Windows7 SP1补丁下载页图片](../../Typora-Images/external/9a454417aa4a9e4a.png)
  注意事项：SP1补丁下载时提供了EXE、MSU两种格式文件，任选一个既可。如果安装失败可换个格式的重试看看。
- ![下载格式选择](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01002e196369226342138d69afba83017465.png)
+ ![下载格式选择](../../Typora-Images/external/5cdd16ad6b34c971.png)
  2、建议重启电脑、退出杀毒软件后，再双击打开安装包`windows6.1-kb976932-***.exe`打开补丁安装界面。
  3、安装前，可查阅下安装界面的“Service Pack 1 安装须知”了解注意事项。然后点击【下一步】耐心等待安装完成。
- ![SP1安装界面1](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0100cf1dc04012294390a4ef4578518de96a.png)
+ ![SP1安装界面1](../../Typora-Images/external/2797dd2d7dece0b3.png)
  参考资料：[微软文档：安装 Windows 7 Service Pack 1 (SP1)](https://support.microsoft.com/zh-cn/windows/安装-windows-7-service-pack-1-sp1-b3da2c0f-cdb6-0572-8596-bab972897f61)
 
 ## 二、安装Windows7 SP1便利性更新汇总
@@ -37,9 +37,9 @@ Windows7不支持NetFramework4.8，需要先安装SP1补丁、再安装便利性
 >  2022-适用于 Windows 7 的 07 服务堆栈更新，适合基于 x86 的系统 (KB5016057)
 >  2022-适用于 Windows 7 的 09 服务堆栈更新，适合基于 x86 的系统 (KB5017397)
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0100b8afc64d1127408984282e82fcd8d1fe.png)
+![image.png](../../Typora-Images/external/03bc9575edfa8f20.png)
  2、下载安装[便利性更新汇总 kb3125574](https://catalog.update.microsoft.com/search.aspx?q=kb3125574)
- ![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01009080c74d5a90404cbf11a693b0750706.png)
+ ![image.png](../../Typora-Images/external/3fcef6c11ac28ae4.png)
 
 ## 三、安装NetFramework 4.8
 
@@ -50,17 +50,17 @@ Windows7不支持NetFramework4.8，需要先安装SP1补丁、再安装便利性
 
 ## 问题一：此操作系统不支持 .NET Framework 4.8。
 
-![image.png](https://vip.kingdee.com/download/0100e2fa3ca0ce8c4d41bf4d8c57d292ddb2.png)
+![image.png](../../Typora-Images/external/872df3598a8a3b65.png)
  解决方案：操作系统的版本不受支持，对于Windows7而言，主要是未安装SP1补丁，需要确保至少已将SP1补丁安装成功。
 
 ## 问题二：已处理证书链，但是在不受信任提供程序信任的根证书中终止。
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01003fd6cfbeccfb4ed58fdd9dfdf6fbb650.png)
+![image.png](../../Typora-Images/external/e2a17b4254c0b0c9.png)
  解决方案：NetFramework安装包签名的微软根证书未受当前操作系统识别，可更新`kb3125574`处理，参考**安装步骤二**。
 
 ## 问题三：V9版本的客户端、客户端门户会卡在进程里无法启动，事件查看器里也没有报错
 
 解决方案：可尝试参考下图设置下2个相关程序的兼容性。
- ![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/010013588057713b493ab241b379744c8997.png)
+ ![image.png](../../Typora-Images/external/41aa23d95bd03cff.png)
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0100f5e699fdb4184a92b0bed6582cdfd3f2.png)
+![image.png](../../Typora-Images/external/aa664ed544936a4e.png)

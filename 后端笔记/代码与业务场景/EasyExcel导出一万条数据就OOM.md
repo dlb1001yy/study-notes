@@ -308,11 +308,11 @@ public void testExport(HttpServletResponse response) {
 
 为了更清晰地看到效果，我将内存大小限制为128M。
 
-![2222.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cfa643dc444b41ef9651a0821d4cbb84~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![2222.png](../../Typora-Images/external/e15a82d360fd8912.webp)
 
 调用一下测试接口，可以看到，导出十几万条数据时发生了OOM。
 
-![1111.png](https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/4a3ae6f8450d4a26a4f34fbd8d670a9f~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp#?w=1922&h=1272&s=128660&e=png&b=21262d)
+![1111.png](../../Typora-Images/external/5b495f43a98181af.webp)
 
 再来看看分批次导出的效果，模拟一下分页查询，假设有200页数据，每页8888条，一共是170多万条数据。
 
@@ -354,6 +354,6 @@ public void testExport(HttpServletResponse response) {
     }
 ```
 
-![3333.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/34c26e0d172f414db819d98b72a360b5~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![3333.png](../../Typora-Images/external/c00dcc24c2a38213.webp)
 
 通过分批次写入Excel的方式，成功导出了170多万条数据，相较于不分批次导出，效果显而易见。而且通过调用工具类的方式，进一步简化了导出时代码的编写。

@@ -94,7 +94,7 @@ Caused by: java.io.IOException: Cannot negotiate, proposals do not match.
 
 会抛出上述的异常，大体的意思就是密钥交换算法不匹配，导致连接失败。
 但是老版本的centos系统还是可以使用的
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9ac01223f4464b45a7bc838ed1fdfbd6.png)
+![在这里插入图片描述](../../Typora-Images/external/1693b7b9db883f81.png)
 此版本使用没有问题 ，下面是代码
 引入的maven
 

@@ -41,7 +41,7 @@ npm i docsify-cli -g
 
 安装成功后显示
 
-![docsify1](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155108.png)
+![docsify1](../../Typora-Images/external/92a38b56b1990b7b.png)
 
 #### 2. 初始化项目
 
@@ -59,7 +59,7 @@ docsify init ./docs
 
 直接编辑 `docs/README.md` 就能更新网站内容，当然也可以写多个页面。
 
-![docsify2](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155307.png)
+![docsify2](../../Typora-Images/external/d6d45eae8f973348.png)
 
 #### 3. 本地预览网站
 
@@ -69,7 +69,7 @@ docsify init ./docs
 docsify serve docs
 ```
 
-![docsify3](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155431.png)
+![docsify3](../../Typora-Images/external/6d1beb1be88f7667.png)
 
 ### 常用配置项
 
@@ -87,7 +87,7 @@ docsify serve docs
   </script>
 ```
 
-![docsify4](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155526.png)
+![docsify4](../../Typora-Images/external/b723f62f4ebb5e34.png)
 
 **封面**
 
@@ -126,7 +126,7 @@ docsify serve docs
 
 展示效果如图：
 
-![docsify4](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155749.png)
+![docsify4](../../Typora-Images/external/bfde83b71ae6bb32.png)
 
 目前的背景是随机生成的渐变色，我们自定义背景色或者背景图。可以参考官网文档[封面](https://links.jianshu.com/go?to=https%3A%2F%2Fdocsify.js.org%2F%23%2Fzh-cn%2Fcover)这一章节自行设置。
 
@@ -157,7 +157,7 @@ docsify serve docs
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-defaults.css">
 ```
 
-![docsify6](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155835.png)
+![docsify6](../../Typora-Images/external/945a7f3c7fd11c81.png)
 
 [Simple](https://links.jianshu.com/go?to=https%3A%2F%2Fjhildenbiddle.github.io%2Fdocsify-themeable%2F%23%2Fthemes%3Fid%3Dsimple)
 
@@ -168,7 +168,7 @@ docsify serve docs
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-defaults.css">
 ```
 
-![docsify7](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416155918.png)
+![docsify7](../../Typora-Images/external/c319d7d3d5c2e349.png)
 
 [Simple Dark](https://links.jianshu.com/go?to=https%3A%2F%2Fjhildenbiddle.github.io%2Fdocsify-themeable%2F%23%2Fthemes%3Fid%3Dsimple-dark)
 
@@ -179,7 +179,7 @@ docsify serve docs
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css">
 ```
 
-![docsify8](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160024.png)
+![docsify8](../../Typora-Images/external/e7a8828b36e1024f.png)
 
 另外还有一种在网上看到的样式：
 
@@ -224,12 +224,12 @@ GitHub Pages 支持从三个地方读取文件
 
 我们推荐直接将文档放在 `docs/` 目录下，找到仓库的Settings设置页面
 
-![docsify9](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160108.png)
+![docsify9](../../Typora-Images/external/a71c4192fa0cea6e.png)
 
 开启 **GitHub Pages** 功能并选择 `master branch /docs folder` 选项。
 
-![docsify10](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160203.png)
+![docsify10](../../Typora-Images/external/28983b72ab190d05.png)
 
 发布成功后会显示网站地址，通过这个地址即可在线访问你编写的技术文档了。
 
-![docsify11](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416160249.png)
+![docsify11](../../Typora-Images/external/d7f05cdf80b69267.png)

@@ -6,37 +6,37 @@
 
 2.Deoldfiy依赖库下载安装，训练模型models下载（需要梯子）
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206104852367-1328506294.png)
+![](../Typora-Images/external/22083a456c0a1637.png)
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206104920017-740239142.png)
+![](../Typora-Images/external/e295b2e745fcac28.png)
 
 3\. 运行查看效果
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206104928614-779089980.png)
+![](../Typora-Images/external/31c4604b2ba849f1.png)
 
 代码执行会报错，只需要根据报错提示修改即可：
 
 大概意思就是torch.load会有安全问题，需要把默认的权重值改为false
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206104954631-1258153746.png)
+![](../Typora-Images/external/0da36324082540af.png)
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206104958780-389522262.png)
+![](../Typora-Images/external/2d202f7941dd2f39.png)
 
 运行效果：
 
 前
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206105014222-1722353024.png)
+![](../Typora-Images/external/c0875aacc9f3337a.png)
 
 后
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206105037083-713787768.png)
+![](../Typora-Images/external/25005eb5182ab4a0.png)
 
  4. windows界面代码
 
 使用tkinter，只需要一个滑动条用于调整渲染因子，一个按钮用于获取输入图片的路径，运行后在图片路径生成着色好的图片，界面是这个样子：
 
-![](https://img2024.cnblogs.com/blog/654579/202502/654579-20250206105042442-1221858979.png)
+![](../Typora-Images/external/52dcb874bca4a2e9.png)
 
  5. 打包成windows可执行工具
 

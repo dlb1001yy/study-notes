@@ -12,7 +12,7 @@
 
 ### 2、Dockerfile 构建三步骤
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1426dea8a8f2421190f52ac87aedac73~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/c6673e278d8f83ad.webp)
 
 1. 编写 Dockerfile 文件
 2. 通过 docker build 生成镜像文件
@@ -61,7 +61,7 @@ CMD ["/bin/bash"]
 - `Docker容器`则是软件的运行态
 
 Dockerfile 面向开发，Docker 镜像成为交付标准，Docker 容器则涉及部署与运维，三者缺一不可，合力充当 Docker 体系的基石。
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/357b30415ac44e16afbf39dbd02dd6c2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/1de0e3e8c0d38d9d.webp)
 
 ### 6、Dockerfile 保留字讲解
 
@@ -298,17 +298,17 @@ docker commit -m="提交的描述信息" -a="作者" 容器ID/容器名称 要�
 案例：自定义生成一个无文档的 tomcat 镜像
 
 1、从阿里云上下拉一个 tomcat 镜像并运行
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b1c1da10c6c0404c9584fa11081fb58d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/1c634066b1822221.webp)
 
 2、浏览器访问 tomcat 和 Documenttation (tomcat 文档页面)
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c75ba99a927046b39926376c820cdb21~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9c3cf32703cc4fbc9808d2e5963d725b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/7b91ddef7291f15d.webp)
+![img](../../../Typora-Images/external/526ad9c62e58c9a5.webp)
 
 3、进入到 tomcat 容器内，并删除 webapps 目录下的 docs 目录，再次访问 Documenttation (tomcat 文档页面)
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4a50dfc181214e38b9d9f758fc95db28~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/55369f35c02843ea.webp)
 
 可以看到此时访问 Documenttation (tomcat 文档页面)，出现 404
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/02c19a7d45764c8fbadcacabcb3345b9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/9f06bf91352938d0.webp)
 
 4、以此容器，执行 docker commit 指令，生成自定义无文档的 tomcat 镜像
 
@@ -316,13 +316,13 @@ docker commit -m="提交的描述信息" -a="作者" 容器ID/容器名称 要�
 docker commit -m="tomcat without docs" -a="lemon_bin" mytomcat new-tomcat
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f6f2ee3f13874c9fbf429b4376d87961~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/b7c1c259bfef3db6.webp)
 
 5、运行我们自定义的 new-tomcat 镜像，并访问 Documenttation (tomcat 文档页面)
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/aca82af96a554746bbec71970ce523d9~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/8275b8d751117e25.webp)
 
 可以看到 Documenttation (tomcat 文档页面) 已经不存在了，自定义无文档的 tomcat 镜像就做好了
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f595eb7275f54707b3465c717865f34d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/bd0324c90ea44fb1.webp)
 
 **慎用 docker commit**
 

@@ -18,15 +18,15 @@ Markdown是一种轻量级标记语言，排版语法简洁，让人们更多地
 
  准备一个开源Gitee仓库，专门用来存放上传的图片。
 
-![开源仓库](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221305.png)
+![开源仓库](../../Typora-Images/external/6e92ce287d4671df.png)
 
  右上角个人头像---->设置---->私人令牌，勾选projects，提交。
 
-![私人令牌](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221501.png)
+![私人令牌](../../Typora-Images/external/04f288c12cf88ec6.png)
 
  保存好私人命令，复制，待会要用。
 
-![image-20220423120930318](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221520.png)
+![image-20220423120930318](../../Typora-Images/external/8bc480d69cabd36b.png)
 
 ### 设置Typora
 
@@ -36,7 +36,7 @@ Markdown是一种轻量级标记语言，排版语法简洁，让人们更多地
  上传服务设定，选择PicGo-Core(command line)，通过插件上传服务。
  点击下载或更新，确保下载完成。
 
-![偏好设置](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221703.png)
+![偏好设置](../../Typora-Images/external/3e0bd39a416a672a.png)
 
 ### 安装Node.js
 
@@ -48,19 +48,19 @@ Node.js安装传送门：https://nodejs.org/en/
 
  安装完成后，通过cmd命令行node -v查看。
 
-![image-20220423113836183](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221722.png)
+![image-20220423113836183](../../Typora-Images/external/f1126e9dd9cfe94b.png)
 
 ### 安装插件
 
  待步骤一下载完成后，找到C:\Users\这里是你的用户名\AppData\Roaming\Typora\picgo\win64目录下的picgo.exe，按住shift同时右击选择在终端打开。
 
-![image-20220423114914518](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221749.png)
+![image-20220423114914518](../../Typora-Images/external/c43434cb1102436e.png)
 
 
 能找到上面路径的这里可以跳过不看！！！，如果找不到这个路径，可以通过以下两种方式：
 方式一：打开文件资源管理器（此电脑），点击查看，显示已隐藏的项目。
 
-![方式一](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221811.png)
+![方式一](../../Typora-Images/external/2d0fa73b7df9a82d.png)
 
 方式二：通过Everything工具，进行搜索。
 
@@ -73,13 +73,13 @@ picgo install gitee-uploader
 
  等待安装成功。
 
-![安装插件命令行](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221826.png)
+![安装插件命令行](../../Typora-Images/external/362eb14b84515d43.png)
 
 ### 编辑Typora配置文件
 
 打开Typora，点击文件---->偏好设置---->图像---->打开配置文件
 
-![image-20220423130848575](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221840.png)
+![image-20220423130848575](../../Typora-Images/external/02451815b1969ae9.png)
 
 编写配置文件。
 需要修改的配置：
@@ -126,36 +126,36 @@ branch表示分支，此处默认master就OK。
 
 我的仓库结构：
 
-![image-20220423132557769](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221939.png)
+![image-20220423132557769](../../Typora-Images/external/39e4219f412d247b.png)
 
 ### 测试
 
 打开Typora，点击文件---->偏好设置---->图像---->验证图片上传选项
 
-![image-20220423133014817](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409221959.png)
+![image-20220423133014817](../../Typora-Images/external/15f51c1765d26135.png)
 
  等待验证，验证成功后，一定要点击下图绿色框框的URL进去看看图片是否能打开。
 
-![image-20220423133112375](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222019.png)
+![image-20220423133112375](../../Typora-Images/external/7f27b7da9df4516d.png)
 
 
  若成功打开显示图片并且仓库中有图片，恭喜你成功了，可以开始使用了（下面就不用看了）。
 
-![image-20220423133119798](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222033.png)
+![image-20220423133119798](../../Typora-Images/external/bba2957858563fcd.png)
 
-![image-20220423134444456](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222050.png) 
-
-若打开是验证成功但是出现404页面，并且编辑器图片显示Image load failed ，则说明配置文件有问题。
-
-![image-20220423133528771](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222141.png)
-
-图片显示Image load failed
-
-![image-20220423133920624](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222127.png)
+![image-20220423134444456](../../Typora-Images/external/aebc9f12c2c8bcfb.png) 
 
 若打开是验证成功但是出现404页面，并且编辑器图片显示Image load failed ，则说明配置文件有问题。
 
+![image-20220423133528771](../../Typora-Images/external/7f31be390708ebf5.png)
 
 图片显示Image load failed
 
-![image-20220423133528771](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20240409222149.png)
+![image-20220423133920624](../../Typora-Images/external/cb97837fb416c32c.png)
+
+若打开是验证成功但是出现404页面，并且编辑器图片显示Image load failed ，则说明配置文件有问题。
+
+
+图片显示Image load failed
+
+![image-20220423133528771](../../Typora-Images/external/45051c5731515335.png)

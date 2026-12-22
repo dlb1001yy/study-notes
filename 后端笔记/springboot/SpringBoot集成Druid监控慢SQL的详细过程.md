@@ -271,7 +271,7 @@ spring:
 
 访问 /druid/index.html，输入上面配置中的用户名与密码
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/202406210913054.png)
+![在这里插入图片描述](../../Typora-Images/external/aad5866d1d084cee.png)
 
 #### **4.spring 监控**
 
@@ -299,7 +299,7 @@ spring:
 
 进来之后发现这里有个广告。展示的不太友好啊。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/202406210913055.jpg)
+![在这里插入图片描述](../../Typora-Images/external/c6cba1844e2a7d5e.jpg)
 
 添加一个过滤器，把这里不需要显示的js给过滤掉。
 
@@ -354,13 +354,13 @@ public class DruidAdConfig {
 
 重新启动项目，重新登陆账号进入查看。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/202406210913066.jpg)
+![在这里插入图片描述](../../Typora-Images/external/240f1e88b8b9ee95.jpg)
 
 #### **6. SQL监控页面**
 
 执行一些接口调用之后，在查看SQL监控页面。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/202406210913067.jpg)
+![在这里插入图片描述](../../Typora-Images/external/f1683c2e257fc71b.jpg)
 
 提供了慢SQL的统计信息，如慢SQL的数量、总执行时间、执行行数等。
 
@@ -382,6 +382,6 @@ public class DruidStatController {
 
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/202406210913068.jpg)
+![在这里插入图片描述](../../Typora-Images/external/3050b505ea7f62cc.jpg)
 
 **Druid是一个功能强大、性能优异、易于使用、可扩展和可靠的数据库连接池。在实际应用中，它已经被广泛应用于各种高并发、大数据量和大批量请求的业务场景中，并得到了业界的广泛认可和好评。使用它可以帮我们创建和管理数据库连接，可以使用慢sql等监控功能，使用数据库密码加密等丰富的扩展功能。**

@@ -22,7 +22,7 @@ docker run -d -p 8080:8080 --name=mytomcat -v $(pwd)/webapps:/usr/local/tomcat/w
  `--name`：指定容器名称
  `-v $(pwd)/webapps:/usr/local/tomcat/webapps`：将宿主机当前目录下的 webapps 目录 映射到 tomcat 容器的应用配置程序目录，`注意`：这样映射会导致 tomcat 的 / webapps 目录下的文件或目录`全部被清空`，如果不想这样，可以映射到 tomcat 的 / webapps 目录下的`自定义文件夹`，如：/usr/local/tomcat/webapps/web
  `-v $(pwd)/logs:/usr/local/tomcat/logs`：将宿主机当前目录下的 logs 目录 映射到 tomcat 容器的日志目录
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/34e889c700d64980b39bf3678d24666d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+ ![img](../../../Typora-Images/external/ef8a1919371afa8c.webp)
 
 ### 2、docker 安装 Mysql
 
@@ -44,8 +44,8 @@ docker run -d -p 3306:3306 --name=new_mysql -v $(pwd)/conf:/etc/mysql/conf.d -v 
  `-v $(pwd)/logs:/logs`：将宿主机当前目录下的 logs 目录 映射到 mysql 容器的日志目录
  `-v $(pwd)/data:/var/lib/mysql`：将宿主机当前目录下的 data 目录 映射到 mysql 容器的数据存储目录
  `-e MYSQL_ROOT_PASSWORD=123456`：初始化 root 用户的密码
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bdfc0c3550364a1caaa19e40e5c22859~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cc73ee88804a40eeb6e9f8aac7c6b081~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+ ![img](../../../Typora-Images/external/c33ee2b5bc1c0500.webp)
+ ![img](../../../Typora-Images/external/bc753839d7ba51f7.webp)
 
 ### 3、docker 安装 Redis
 
@@ -76,9 +76,9 @@ redis.conf配置文件需要修改四处地方：
  `-v $(pwd)/redis.conf:/usr/local/etc/redis/redis.conf`：将宿主机当前目录下的 redis.conf 目录 映射到 redis 容器的配置目录，注意：`/redis.conf`是一个目录，不是文件
  `redis-server /usr/local/etc/redis/redis.conf --appendonly yes`：在容器中执行 redis-server 启动命令，并以`/usr/local/etc/redis/redis.conf`路径下的配置文件启动 redis，同时`--appendonly yes`开启持久化配置 (AOF)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/af1eecd77d4b4637a4ce9705d7c3ec2e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7cf5105dff184dab9b0219ecd349cda6~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/333dbebc649c4f0e906a0ffb95aa9825~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/3675c46762196520.webp)
+ ![img](../../../Typora-Images/external/fcffd4ccee5a5f64.webp)
+ ![img](../../../Typora-Images/external/745c6440bd9bb08f.webp)
 
 ### 4、docker 安装 [RabbitMQ](https://link.juejin.cn?target=https%3A%2F%2Fso.csdn.net%2Fso%2Fsearch%3Fq%3DRabbitMQ%26spm%3D1001.2101.3001.7020)
 
@@ -98,9 +98,9 @@ docker run -d --name=rabbitmq -p 5672:5672 -p 15672:15672 --hostname myRabbit -e
 docker run -d --name=rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3-management
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/909467ef63d941d18d326a2c62aa4958~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/675d13b4d53a4514be8d53032c8ee5e7~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1bed35174a384740bb4e02bb3c509149~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/cd22dcdf3d742b06.webp)
+ ![img](../../../Typora-Images/external/52287009c1b7f907.webp)
+ ![img](../../../Typora-Images/external/b29754a311aa2758.webp)
 
 ### 5、docker 安装 [Nginx](https://link.juejin.cn?target=https%3A%2F%2Fso.csdn.net%2Fso%2Fsearch%3Fq%3DNginx%26spm%3D1001.2101.3001.7020)
 
@@ -118,6 +118,6 @@ docker run -d -p 80:80 --name=mynginx nginx
 `-d`：表示后台运行容器
  `-p`：指定端口映射，第一个 80 表示对外暴露的端口 (即：应用服务端口)，第二个 80 表示 mysql 容器端口
  `--name`：指定容器名称
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c29bd5c71f7c4f6bbe96ba51621a7a2b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
- ![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5b79976d9dee4af9a89407f340952146~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+ ![img](../../../Typora-Images/external/9c3ede2dc23e1238.webp)
+ ![img](../../../Typora-Images/external/0d992cf2c7198af4.webp)
 

@@ -10,7 +10,7 @@
 
 cron：Cron表达式，可以精准控制秒、分、小时、日、月、周等
 
-![在这里插入图片描述](https://img.jbzj.com/file_images/article/202408/2024080809310612.png)
+![在这里插入图片描述](../../Typora-Images/external/9247947a36c70736.png)
 
 - zone：接收一个时区，比如我们一般使用的时区Asia/Shanghai，该字段我们一般留空。
 - fixedDelay：上一次执行完毕时间点之后多长时间再执行。如@Scheduled(fixedDelay = 5000)
@@ -85,4 +85,4 @@ public class StartupTasks {
 
 服务启动后，查看打印信息
 
-![在这里插入图片描述](https://img.jbzj.com/file_images/article/202408/2024080809310713.png)
+![在这里插入图片描述](../../Typora-Images/external/f163582a699255ee.png)

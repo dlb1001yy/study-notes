@@ -574,7 +574,7 @@ document.getElementById("form").addEventListener("submit", function(event) {
 
 输入一个问题，回答后接着第一个问题继续提问
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2333607cce314577870bb65e7b90dbf2.png)
+![在这里插入图片描述](../../Typora-Images/external/0bf94d8e4b3a22ac.png)
 
 #### 3.3 文生图
 
@@ -670,7 +670,7 @@ public String genImg(@RequestParam(value = "prompt", defaultValue = "Painting a 
 
 ##### 3.3.6 测试
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/519541de24b14535aea0563fadcbf584.png)
+![在这里插入图片描述](../../Typora-Images/external/bc2ca68288660ca1.png)
 
 #### 3.4 文生语音
 
@@ -809,4 +809,4 @@ public void exampleToMp3(@RequestParam(value = "message", defaultValue = "Tell m
 
 ##### 3.4.6 测试
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c2f5aed439ec49ccbc370b2c4dd31cb1.png)
+![在这里插入图片描述](../../Typora-Images/external/7d0674681140070a.png)

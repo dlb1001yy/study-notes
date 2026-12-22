@@ -2,7 +2,7 @@
 
 
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_4008cf120d8e478b8a6816d91760b0cd.png)
+![image.png](../../../Typora-Images/external/5c1055d9a80bcda8.png)
 
 核心组件
 
@@ -10,7 +10,7 @@
 
 ####  
 
-#### ![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_0847f94b9fcf42b180460376baa695a7.png)
+#### ![image](../../../Typora-Images/external/bc1b21b924b6ab5f.png)
 
 
 
@@ -32,7 +32,7 @@ Core 核心层是 Netty 最精华的内容，它提供了底层网络通信的�
 
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_fc7ae85df78f4718b05008e9bcb240a2.png)
+![image](../../../Typora-Images/external/b8d1f59f59f55fe1.png)
 
 
 
@@ -47,7 +47,7 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 - 事件调度层
 
 事件调度层的职责是通过 Reactor 线程模型对各类事件进行聚合处理，通过 Selector 主循环线程集成多种事件（ I/O 事件、信号事件、定时事件等），实际的业务处理逻辑是交由服务编排层中相关的 Handler 完成。
-事件调度层的核心组件包括 **EventLoopGroup、EventLoop**。![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_43d37e5689074a21a8aa2658a4a4401c.png)
+事件调度层的核心组件包括 **EventLoopGroup、EventLoop**。![image](../../../Typora-Images/external/0844876b58394537.png)
 
 **EventLoop** 负责处理 Channel 生命周期内的所有 I/O 事件，如 accept、connect、read、write 等 I/O 事件
 
@@ -68,13 +68,13 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 服务编排层的核心组件包括 **ChannelPipeline、ChannelHandler、ChannelHandlerContext**。
 
-**ChannelPipeline** 是 Netty 的核心编排组件，负责组装各种 ChannelHandler，ChannelPipeline 内部通过双向链表将不同的 ChannelHandler 链接在一起。当 I/O 读写事件触发时，Pipeline 会依次调用 Handler 列表对 Channel 的数据进行拦截和处理。![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_0842dea7fa0e4d47bf621362a297790f.jpeg)
+**ChannelPipeline** 是 Netty 的核心编排组件，负责组装各种 ChannelHandler，ChannelPipeline 内部通过双向链表将不同的 ChannelHandler 链接在一起。当 I/O 读写事件触发时，Pipeline 会依次调用 Handler 列表对 Channel 的数据进行拦截和处理。![image](../../../Typora-Images/external/e6f13a7df4dca6e5.jpg)
 客户端和服务端都有各自的 ChannelPipeline。客户端和服务端一次完整的请求：客户端出站（Encoder 请求数据）、服务端入站（Decoder接收数据并执行业务逻辑）、服务端出站（Encoder响应结果）。
-**ChannelHandler** 完成数据的编解码以及处理工作。![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_aa51743b4eac43cb81fe47191c69eed2.jpeg)
+**ChannelHandler** 完成数据的编解码以及处理工作。![image](../../../Typora-Images/external/2cd568232c8d4461.jpg)
 
-**ChannelHandlerContext** 用于保存Handler 上下文，通过 HandlerContext 我们可以知道 Pipeline 和 Handler 的关联关系。HandlerContext 可以实现 Handler 之间的交互，HandlerContext 包含了 Handler 生命周期的所有事件，如 connect、bind、read、flush、write、close 等。同时，HandlerContext 实现了Handler通用的逻辑的模型抽象。![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_83664f6e582447ecb6098016f6530669.jpeg)
+**ChannelHandlerContext** 用于保存Handler 上下文，通过 HandlerContext 我们可以知道 Pipeline 和 Handler 的关联关系。HandlerContext 可以实现 Handler 之间的交互，HandlerContext 包含了 Handler 生命周期的所有事件，如 connect、bind、read、flush、write、close 等。同时，HandlerContext 实现了Handler通用的逻辑的模型抽象。![image](../../../Typora-Images/external/3db69a843ea09fb4.jpg)
 
-![image.png](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_7a5098a0ac7344748aeacdc2fd1d2374.png)
+![image.png](../../../Typora-Images/external/9ef9f341acdfd407.png)
 
 网络传输
 
@@ -84,7 +84,7 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_0c6e20ba60904c6493075e18d6da820e.png)
+![image](../../../Typora-Images/external/253701b58ecbc683.png)
 
 应用进程向内核发起 I/O 请求，发起调用的线程一直等待内核返回结果。一次完整的 I/O 请求称为BIO（Blocking IO，阻塞 I/O），所以 BIO 在实现异步操作时，只能使用多线程模型，一个请求对应一个线程。但是，**线程的资源是有限且宝贵的，创建过多的线程会增加线程切换的开销。**
 
@@ -92,7 +92,7 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_926a4edd80554ca8a99611c6427c11dc.png)
+![image](../../../Typora-Images/external/32c03dea278855e2.png)
 
 
 
@@ -102,14 +102,14 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_f95b51ec8aba4bf3a824c344e2ff61c1.png)
+![image](../../../Typora-Images/external/0b400957388da71c.png)
 
 
 
 多路复用实现了**一个线程处理多个 I/O 句柄的操作**。多路指的是多个数据通道，复用指的是使用一个或多个固定线程来处理每一个 Socket。select、poll、epoll 都是 I/O 多路复用的具体实现，线程一次 select 调用可以获取内核态中多个数据通道的数据状态。其中，select只负责等，recvfrom只负责拷贝，阻塞IO中可以对多个文件描述符进行阻塞监听，是一种非常高效的 I/O 模型。
 信号驱动I/O（SIGIO）：
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_2e8ec380a0164e7783f7039447acea21.png)
+![image](../../../Typora-Images/external/6374a8dd5b9478fa.png)
 
 
 
@@ -119,7 +119,7 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_fd10aa6cb516463ca9bc2d07abd31e84.png)
+![image](../../../Typora-Images/external/8e990bfd0baee67f.png)
 
 当应用程序调用aio_read时，内核一方面去取数据报内容返回，另一方面将程序控制权还给应用进程，应用进程继续处理其他事情，是一种非阻塞的状态。当内核中有数据报就绪时，由内核将数据报拷贝到应用程序中，返回aio_read中定义好的函数处理程序。
 
@@ -127,7 +127,7 @@ Channel 的是“**通道**”，Netty Channel提供了基于NIO更高层次的�
 
 Netty 的 I/O 模型是基于非阻塞 I/O 实现的，底层依赖的是 NIO 框架的多路复用器 Selector。采用 epoll 模式后，只需要一个线程负责 Selector 的轮询。当有数据处于就绪状态后，需要一个事件分发器（Event Dispather），它负责将读写事件分发给对应的读写事件处理器（Event Handler）。事件分发器有两种设计模式：Reactor 和 Proactor，Reactor 采用同步 I/O， Proactor 采用异步 I/O。
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_3fa953f8e4bd42a390c709fa3098354e.png)
+![image](../../../Typora-Images/external/404c091075447346.png)
 
 Reactor 实现相对简单，适合处理耗时短的场景，对于耗时长的 I/O 操作容易造成阻塞。Proactor 性能更高，但是实现逻辑非常复杂，适合图片或视频流分析服务器，目前主流的事件驱动模型还是依赖 select 或 epoll 来实现。
 
@@ -135,7 +135,7 @@ Reactor 实现相对简单，适合处理耗时短的场景，对于耗时长的
 
 #### 拆包TCP 传输协议是面向流的，没有数据包界限。
 
-**MTU（Maxitum Transmission Unit）** 是链路层一次最大传输数据的大小。MTU 一般来说大小为 1500 byte。**MSS（Maximum Segement Size）** 是指 TCP 最大报文段长度，它是传输层一次发送最大数据的大小。![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_84327390fd60436fa5608c36c19016e4.png)
+**MTU（Maxitum Transmission Unit）** 是链路层一次最大传输数据的大小。MTU 一般来说大小为 1500 byte。**MSS（Maximum Segement Size）** 是指 TCP 最大报文段长度，它是传输层一次发送最大数据的大小。![image](../../../Typora-Images/external/9ac59436e0d2e0ec.png)
 
 如上图所示，如果 MSS + TCP 首部 + IP 首部 > MTU，那么数据包将会被拆分为多个发送。这就是拆包现象。
 
@@ -184,7 +184,7 @@ MessageToMessageDecoder //将一种消息类型解码为另外一种消息类型
 
 #### **▐**  **WriteAndFlush**
 
-#### ![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_0a56b172baff47589eed92f18d540afd.jpeg)
+#### ![image](../../../Typora-Images/external/72d2fdf91e8c9a78.jpg)
 
 
 
@@ -192,7 +192,7 @@ MessageToMessageDecoder //将一种消息类型解码为另外一种消息类型
 2. write 方法并没有将数据写入 Socket 缓冲区，只是将数据写入到 ChannelOutboundBuffer 缓存中，ChannelOutboundBuffer 缓存内部是由单向链表实现的。
 3. flush 方法才最终将数据写入到 Socket 缓冲区。
 
-![image.png](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_232b1cdb0ecb4f709051f380488daef8.png)
+![image.png](../../../Typora-Images/external/f8cd3ae5269d8245.png)
 
 内存管理
 
@@ -209,10 +209,10 @@ MessageToMessageDecoder //将一种消息类型解码为另外一种消息类型
 
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_353c638b93d642b288d264b7a9e26da8.png)
+![image](../../../Typora-Images/external/76a911d4ab5c005a.png)
 
 从 DirectByteBuffer 的构造函数中可以看出，真正分配堆外内存的逻辑还是通过 unsafe.allocateMemory(size)，Unsafe 是一个非常不安全的类，它用于执行内存访问、分配、修改等**敏感操作**，可以越过 JVM 限制的枷锁。Unsafe 最初并不是为开发者设计的，使用它时虽然可以获取对底层资源的控制权，但也失去了安全性的保证，使用 Unsafe 一定要慎重（Java 中是不能直接使用 Unsafe 的，但是可以通过反射获取 Unsafe 实例）。Netty 中依赖了 Unsafe 工具类，是因为 Netty 需要与底层 Socket 进行交互，Unsafe 提升 Netty 的性能。
 因为DirectByteBuffer 对象的回收需要依赖 Old GC 或者 Full GC 才能触发清理，如果长时间没有 GC执行，那么堆外内存即使不再使用，也会一直在占用内存不释放，很容易将机器的物理内存耗尽。-XX:MaxDirectMemorySize 指定堆外内存的上限大小，超出时触发GC，仍无法释放抛出OOM异常。
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_ecf3f438235d4ddb9ec759436cc2dafb.png)
+![image](../../../Typora-Images/external/816d3f07d2119230.png)
 
 当初始化堆外内存时，内存中的对象引用情况如下图所示，first 是 Cleaner 类中的静态变量，Cleaner 对象在初始化时会加入 Cleaner 链表中。DirectByteBuffer 对象包含堆外内存的地址、大小以及 Cleaner 对象的引用，ReferenceQueue 用于保存需要回收的 Cleaner 对象。

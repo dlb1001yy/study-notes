@@ -6,7 +6,7 @@
 
 - FASTJSON相对其他JSON库的特点是**快**，从2011年fastjson发布1.1.x版本之后，其**性能**从未被其他Java实现的JSON库超越。
 
-![img](https://img2023.cnblogs.com/blog/1173617/202311/1173617-20231107143128768-2102080890.png)
+![img](../../Typora-Images/external/fab076a192bf8e78.png)
 
 - Fastjson2相对Fastjson1版本可以说是一次**完全重构**。
   - 这里从代码的角度，分析两者的一些区别；
@@ -383,7 +383,7 @@ try {
 }
 ```
 
-![img](https://img2024.cnblogs.com/blog/1173617/202408/1173617-20240809163442593-494031697.png)
+![img](../../Typora-Images/external/528bb1e0c7183fbe.png)
 
 # Y FAQ
 
@@ -391,7 +391,7 @@ try {
 
 序列化的实现可以参考[官方](https://github.com/alibaba/fastjson2/wiki/design_doc_cn#3-解析关键算法)的一张类图：
 
-![img](https://img2024.cnblogs.com/blog/1173617/202408/1173617-20240809163159242-2133233566.png)
+![img](../../Typora-Images/external/6faa4119f29661fb.png)
 
 大致流程：
 

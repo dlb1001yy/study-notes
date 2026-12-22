@@ -20,7 +20,7 @@ stash 命令能够将还未 commit 的代码存起来，让你的工作目录变
 
 应用场景：某一天你正在 feature 分支开发新需求，突然产品经理跑过来说线上有bug，必须马上修复。而此时你的功能开发到一半，于是你急忙想切到 master 分支，然后你就会看到以下报错：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/22.png)
+![图片](../../Typora-Images/external/1dc1012240f9b4f4.png)
 
 因为当前有文件更改了，需要提交commit保持工作区干净才能切分支。由于情况紧急，你只有急忙 commit 上去，commit 信息也随便写了个“暂存代码”，于是该分支提交记录就留了一条黑历史…(真人真事，看过这种提交)
 
@@ -86,19 +86,19 @@ pop，drop 同理。
 
 stash 代码
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/23.png)
+![图片](../../Typora-Images/external/97fd4670ca073cec.png)
 
 填写备注内容，也可以不填直接Enter
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/24.png)
+![图片](../../Typora-Images/external/5df130f5541214bc.png)
 
 在STASHES菜单中可以看到保存的stash
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/25.png)
+![图片](../../Typora-Images/external/cda71f161aea6807.png)
 
 先点击stash记录旁的小箭头，再点击 apply 或者 pop 都可恢复 stash
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/26.png)
+![图片](../../Typora-Images/external/3a81bebf179040fc.png)
 
 ## reset --soft
 
@@ -137,7 +137,7 @@ git reset --soft HEAD^
 
 commit 记录有 c、b、a。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/27.png)
+![图片](../../Typora-Images/external/0185fc971df84509.png)
 
 reset 到 a。
 
@@ -147,7 +147,7 @@ git reset --soft 1a900ac29eba73ce817bf959f82ffcb0bfa38f75
 
 此时的 HEAD 到了 a，而 b、c 的修改内容都回到了暂存区。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/45.png)
+![图片](../../Typora-Images/external/234a697a3abba807.png)
 
 ## cherry-pick
 
@@ -171,15 +171,15 @@ commit 都提交了，为什么还要复制新的出来？
 
 现在有一条feature分支，commit 记录如下：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/28.png)
+![图片](../../Typora-Images/external/5bbdbbd8321f1f7b.png)
 
 需要把 b 复制到另一个分支，首先把 commitHash 复制下来，然后切到 master 分支。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/30.png)
+![图片](../../Typora-Images/external/d3aba4e99e30e650.png)
 
 当前 master 最新的记录是 a，使用`cherry-pick`把 b 应用到当前分支。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/29.png)
+![图片](../../Typora-Images/external/85a3f51858d67867.png)
 
 完成后看下最新的 log，b 已经应用到 master，作为最新的 commit 了。可以看到 commitHash 和之前的不一样，但是提交时间还是保留之前的。
 
@@ -207,15 +207,15 @@ git cherry-pick commit1^..commit2
 
 在`cherry-pick`多个commit时，可能会遇到代码冲突，这时`cherry-pick`会停下来，让用户决定如何继续操作。下面看看怎么解决这种场景。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/31.png)
+![图片](../../Typora-Images/external/e021eb72621e4af9.png)
 
 还是 feature 分支，现在需要把 c、d、e 都复制到 master 分支上。先把起点c和终点e的 commitHash 记下来。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/32.png)
+![图片](../../Typora-Images/external/98cec62782bf2058.png)
 
 切到 master 分支，使用区间的`cherry-pick`。可以看到 c 被成功复制，当进行到 d 时，发现代码冲突，`cherry-pick`中断了。这时需要解决代码冲突，重新提交到暂存区。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/33.png)
+![图片](../../Typora-Images/external/9efa028b55b92ee6.png)
 
 然后使用`cherry-pick --continue`让`cherry-pick`继续进行下去。最后 e 也被复制进来，整个流程就完成了。
 
@@ -257,7 +257,7 @@ git cherry-pick --quit
 
 现在 master 记录如下：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/34.png)
+![图片](../../Typora-Images/external/88be284eed1e0c8f.png)
 
 ```bash
 git revert 21dcd937fe555f58841b17466a99118deb489212
@@ -265,11 +265,11 @@ git revert 21dcd937fe555f58841b17466a99118deb489212
 
 revert 掉自己提交的 commit。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/35.png)
+![图片](../../Typora-Images/external/ba1e7d82235fcff6.png)
 
 因为 revert 会生成一条新的提交记录，这时会让你编辑提交信息，编辑完后 :wq 保存退出就好了。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/36.png)
+![图片](../../Typora-Images/external/676eadbe0701a58e.png)
 
 再来看下最新的 log，生成了一条 revert 记录，虽然自己之前的提交记录还是会保留着，但你修改的代码内容已经被撤回了。
 
@@ -277,11 +277,11 @@ revert 掉自己提交的 commit。
 
 在 git 的 commit 记录里，还有一种类型是合并提交，想要 revert 合并提交，使用上会有些不一样。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/37.png)
+![图片](../../Typora-Images/external/4ed81d71e8ea2772.png)
 
 现在的 master 分支里多了条合并提交。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/38.png)
+![图片](../../Typora-Images/external/dc3f8f933f39d21a.png)
 
 使用刚刚同样的 revert 方法，会发现命令行报错了。为什么会这样？在官方文档中有解释。
 
@@ -303,11 +303,11 @@ git revert -m 1 <commitHash>
 
 这时就需要 revert 掉之前 revert 的合并提交，有点拗口，接下来看操作吧。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/39.png)
+![图片](../../Typora-Images/external/95d050c646513bd0.png)
 
 现在 master 的记录是这样的。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/40.png)
+![图片](../../Typora-Images/external/f51daa4464ba38ee.png)
 
 再次使用 revert，之前被 revert 的修改内容就又回来了。
 
@@ -325,19 +325,19 @@ git revert -m 1 <commitHash>
 
 ### 命令使用
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/41.png)
+![图片](../../Typora-Images/external/12e9f84f822174e7.png)
 
 分支记录如上，想要 reset 到 b。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/42.png)
+![图片](../../Typora-Images/external/738f42f1f05c4b50.png)
 
 误操作 reset 过头，b 没了，最新的只剩下 a。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/43.png)
+![图片](../../Typora-Images/external/74973851df482300.png)
 
 这时用`git reflog`查看历史记录，把错误提交的那次 commitHash 记下。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/44.png)
+![图片](../../Typora-Images/external/4c9728ea22566742.png)
 
 再次 reset 回去，就会发现 b 回来了。
 

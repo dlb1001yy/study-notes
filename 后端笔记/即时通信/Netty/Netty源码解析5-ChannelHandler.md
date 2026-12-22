@@ -4,7 +4,7 @@ ChannelHandler并不处理事件，而由其子类代为处理：ChannelInboundH
 
 ## 核心类图
 
-![8367024ae2bcb818fd07d78781b83c62](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153840.png)
+![8367024ae2bcb818fd07d78781b83c62](../../../Typora-Images/external/c1715c1772b698de.png)
 上图是ChannelHandler的核心类类图，其继承层次清晰，我们逐一分析。
 
 ### 1.ChannelHandler

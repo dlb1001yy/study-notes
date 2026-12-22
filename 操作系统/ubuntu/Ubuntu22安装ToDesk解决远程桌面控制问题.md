@@ -3,9 +3,9 @@
 
 > 当前，ToDesk官方网站适用于Ubuntu的Linux客户端最新版本为`V4.7.2.0`  
 
-[ToDesk远程桌面软件-免费安全流畅的远程连接电脑手机​www.todesk.com/linux.html?from=d.liyunzhao.com![](https://pic3.zhimg.com/v2-c7967aeaf10ba38352e0f0a501ed1804_ipico.jpg)](https://link.zhihu.com/?target=https%3A//www.todesk.com/linux.html%3Ffrom%3Dd.liyunzhao.com)
+[ToDesk远程桌面软件-免费安全流畅的远程连接电脑手机​www.todesk.com/linux.html?from=d.liyunzhao.com![](../../Typora-Images/external/d1025e8b9eee5f8b.jpg)](https://link.zhihu.com/?target=https%3A//www.todesk.com/linux.html%3Ffrom%3Dd.liyunzhao.com)
 
-![](https://picx.zhimg.com/v2-05acbfb5e8403eccf1b20c71308d31ed_1440w.jpg)
+![](../../Typora-Images/external/7c268ae5282ca83d.jpg)
 
 ### **1.1 弯路1（该节可直接跳过）**
 
@@ -43,7 +43,7 @@ todesk
 
 友情提示：V4.3.1.0版本与V4.7.2.0版本是同样的问题
 
-![](https://pic4.zhimg.com/v2-80919fccab946c2e6f4aa3a65c5932c1_1440w.jpg)
+![](../../Typora-Images/external/a6f989346718d249.jpg)
 
 安装低版本，桌面正常显示软件界面
 
@@ -52,13 +52,13 @@ todesk
 
 > 问题：当前系统并无并无桌面环境，或无显示器，无法显示远程桌面，您需要自行安装X11[桌面环境](https://zhida.zhihu.com/search?content_id=240353055&content_type=Article&match_order=2&q=%E6%A1%8C%E9%9D%A2%E7%8E%AF%E5%A2%83&zhida_source=entity)，或者您仍然可以使用终端、文件传输功能。  
 
-![](https://picx.zhimg.com/v2-712dba6be34708a23f8dea3baf9ac3c1_1440w.jpg)
+![](../../Typora-Images/external/22f8f7bb6a11424f.jpg)
 
 无法显示远程桌面
 
 > 原因：当前，Todesk只支持X11协议，没有适配最新的Wayland协议，因此需要把窗口系统调整为X11。  
 
-![](https://pic2.zhimg.com/v2-1f529cc129b9d205ec8662d26a9a96c3_1440w.jpg)
+![](../../Typora-Images/external/eeda5d5099cc278a.jpg)
 
 窗口系统默认为Wayland
 
@@ -68,26 +68,26 @@ todesk
 sudo nano /etc/gdm3/custom.conf
 ```
 
-![](https://pic2.zhimg.com/v2-412dbc67965ffd92e1b79e1508d12241_1440w.jpg)
+![](../../Typora-Images/external/0dcfca56b95243f0.jpg)
 
 修改GNOME显示管理器配置文件
 
 > 将`#WaylandEnable=false`删除前面的注释符#  
 
-![](https://pic4.zhimg.com/v2-4a39dd6cb31c891938364e24d0db0373_1440w.jpg)
+![](../../Typora-Images/external/e0abc06290697259.jpg)
 
 关闭Wayland，开启X11
 
 > 依次键入：Ctrl + O，Y，保存，Ctrl + X，退出  
 > `reboot`重启系统，并打开设置进行验证修改结果。  
 
-![](https://pic2.zhimg.com/v2-a6759dd95b02643e1b45f160dc9747d9_1440w.jpg)
+![](../../Typora-Images/external/0190972461c4893d.jpg)
 
 窗口系统已修改为X11
 
 > 成功远程Ubuntu Desktop  
 
-![](https://picx.zhimg.com/v2-f4f16fbf3d4e62bcbce074609e40eb13_1440w.jpg)
+![](../../Typora-Images/external/1743651561cdd114.jpg)
 
 成功远程Ubuntu Desktop
 

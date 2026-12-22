@@ -8,13 +8,13 @@ Canal[kə'næl] 翻译过来是水道/管道/沟渠的意思，主要用于基�
 
 Canal 可以帮助我们实现 MySQL 和其他数据源比如 Elasticsearch、Kafka、RocketMQ 或者另外一台 MySQL 数据库之间的数据同步。Canal 的底层原理依赖 binlog，它会模拟 MySQL 主从复制的过程，解析 binlog 将数据同步到其他的数据源。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/161.png)
+![图片](../../Typora-Images/external/9cca1d779243f72b.png)
 
 MySQL binlog(binary log 即二进制日志文件) 主要记录了 MySQL 数据库中数据的所有变化(数据库执行的所有 DDL 和 DML 语句)。因此，我们根据主库的 MySQL binlog 日志就能够将主库的数据同步到从库中。
 
 更具体和详细的过程是这个样子的（图片来自于：**《MySQL Master-Slave Replication on the Same Machine》**[1]）：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/162.png)MySQL主从复制
+![图片](../../Typora-Images/external/155c53524be7470a.png)MySQL主从复制
 
 1. 主库将数据库中数据的变化写入到 binlog
 2. 从库连接主库
@@ -36,7 +36,7 @@ Java 解析、生成 Excel 常用的框架有 Apache poi、jxl ，但是这两�
 
 官方是这样介绍 EasyExcel 的：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/163.png)
+![图片](../../Typora-Images/external/eb606bb348457ced.png)
 
 - **官方文档** ：https://www.yuque.com/easyexcel 。
 - **Github** ：https://github.com/alibaba/easyexcel 。
@@ -45,7 +45,7 @@ Java 解析、生成 Excel 常用的框架有 Apache poi、jxl ，但是这两�
 
 Arthas 是阿里开源的一个 Java 诊断工具，能够分析、诊断、定位 Java 应用问题。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/iaIdQfEric9TwOxyuj3aJiaOfVdsuVNVuKcOLhE6GibNG6U6Nf2IicKfyFRPz17U5K8QuyiaMBHcGmmrL4icTkqEZOCAw/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)Arthas能帮我们解决的一些问题
+![图片](../../Typora-Images/external/6e04bd971643653a.png)Arthas能帮我们解决的一些问题
 
 Arthas 把一些常用的 Java 诊断相关的功能封装起来了，提供简单的命令行操作，功能强大。
 
@@ -55,7 +55,7 @@ Arthas 底层用到了字节码编程相关的技术，简单看了一下源码�
 
 Arthas 提供了详细的在线教程供我们学习，非常赞！在线教程地址：https://arthas.aliyun.com/doc/arthas-tutorials.html?language=cn
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/165.png)Arthas在线教程
+![图片](../../Typora-Images/external/39e448852c6d2b59.png)Arthas在线教程
 
 - **官网** ：https://arthas.aliyun.com/zh-cn/ 。
 - **Github** ：https://github.com/alibaba/arthas 。
@@ -71,7 +71,7 @@ FastJson 是阿里的开源一个 JSON 解析库，其底层使用了 ASM 来动
 
 FastJson 几乎是作者温少大佬一个人开发和维护的，真心厉害！佩服！
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/167.png)
+![图片](../../Typora-Images/external/df037c30e953eec3.png)
 
 知乎上有网友说："温少几乎凭一己之力撑起了一个被广泛使用 JSON 库，而其他库几乎都是靠一整个团队，就凭这一点，温少作为初心不改的阿里初代开源人，当之无愧！"。
 
@@ -92,7 +92,7 @@ Github 地址：https://github.com/alibaba/druid 。
 
 Sentinel 是阿里巴巴体提供的面向分布式服务架构的流量控制组件，主要以流量为切入点，提供 **流量控制**、**熔断降级**、**系统自适应保护**等功能来保护系统的稳定性和可用性。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/168.png)
+![图片](../../Typora-Images/external/48e457a5ec8831c1.png)
 
 - **官方文档**：**https://sentinelguard.io/zh-cn/docs/introduction.html**[3] 。
 - **Github** ：https://github.com/alibaba/Sentinel 。
@@ -116,14 +116,14 @@ Nacos 的关键特性包括:
 
 Nacos 生态图如下，可以看出 Nacos 无缝支持一些主流的开源生态如 Spring Cloud、Dubbo、K8S 等等。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/169.png)
+![图片](../../Typora-Images/external/407148ad2700f6d1.png)
 
 - **官网**：https://nacos.io/zh-cn/index.html 。
 - **Github** ：https://github.com/alibaba/nacos 。
 
 ### RocketMQ
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/170.png)
+![图片](../../Typora-Images/external/de136eb27bcd3e23.png)
 
 RocketMQ 是一款高性能、高可靠、高实时、分布式的消息队列，由阿里巴巴团队开发，在 2016 年底贡献给 Apache 并且顺利成为了 Apache 的一个顶级项目。
 
@@ -143,7 +143,7 @@ Apache Dubbo |ˈdʌbəʊ| 是一款高性能、轻量级的开源 Java RPC 框�
 5. 运行期流量调度。
 6. 可视化的服务治理与运维。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/171.png)Dubbo提供的六大核心能力
+![图片](../../Typora-Images/external/1fb3ee489b1aeb63.png)Dubbo提供的六大核心能力
 
 简单来说就是：**Dubbo 不光可以帮助我们调用远程服务，还提供了一些其他开箱即用的功能比如智能负载均衡。**
 
@@ -158,7 +158,7 @@ Seata 是一款开源的分布式事务解决方案，致力于在微服务架�
 
 数据库事务可以保证多个对数据库的操作（也就是 SQL 语句）构成一个逻辑上的整体。构成这个逻辑上的整体的这些数据库操作遵循：**要么全部执行成功,要么全部不执行** 。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/172.png)
+![图片](../../Typora-Images/external/b9a20f5ae3c52774.png)
 
 但是，微服务架构下，一个系统被拆分为多个小的微服务。每个微服务都可能存在不同的机器上，并且每个微服务可能都有一个单独的数据库供自己使用。这种情况下，一组操作可能会涉及到多个微服务以及多个数据库。
 
@@ -192,7 +192,7 @@ P3C 项目包含了阿里巴巴 Java 开发手册（整合了阿里巴巴技术�
 
 安装完成之后建议将与语言替换成中文，提示更加友好一点。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/173.png)
+![图片](../../Typora-Images/external/02a546606f4a3a9c.png)
 
 根据官方描述：
 
@@ -200,11 +200,11 @@ P3C 项目包含了阿里巴巴 Java 开发手册（整合了阿里巴巴技术�
 
 你还可以手动配置相关 inspection 规则：
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/174.png)
+![图片](../../Typora-Images/external/8139b8f00fe3345f.png)
 
 这个插件会实时检测出我们的代码不匹配它的规则的地方，并且会给出修改建议。比如我们按照下面的方式去创建线程池的话，这个插件就会帮我们检测出来,如下图所示。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/175.png)
+![图片](../../Typora-Images/external/78bf1f0b894afb0c.png)
 
 ## Alink
 
@@ -214,7 +214,7 @@ Alink 提供了一系列算法，可以帮助处理各种机器学习任务比�
 
 Alink 覆盖了机器学习核心的三类算法：分类算法、聚类算法、回归算法。并且，还包括联规则和协同过滤算法、相似度算法等数据挖掘方面算法。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/176.png)Alink 开源算法列表
+![图片](../../Typora-Images/external/7d272d6a8405f027.png)Alink 开源算法列表
 
 - **Github** ：https://github.com/alibaba/Alink 。
 - **官方文档** ：https://www.yuque.com/pinshu/alink_doc

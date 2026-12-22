@@ -1,4 +1,4 @@
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260812091210.png)
+![img](../Typora-Images/external/0ed948afad3f0208.png)
 
 AI过去一年在卷什么？卷推理、卷Agent、卷成本、卷上下文窗口，什么都在卷，唯独没有再碰最笨、最烧钱、最能证明硬实力的方向，把模型本身做得更大。
 

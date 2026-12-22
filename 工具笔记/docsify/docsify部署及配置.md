@@ -137,7 +137,7 @@ subMaxLevel: 2,
 
 配合 loadSidebar，效果如下：
 
-![subMaxLevel](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416204619.png)
+![subMaxLevel](../../Typora-Images/external/4ed1d650512a8b57.png)
 
 ### auto2top
 
@@ -189,7 +189,7 @@ try_files $uri $uri/ /index.html;
 
 不过 docsify 的封面还是很好看的。
 
-![docsify](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416204636.png)
+![docsify](../../Typora-Images/external/ebefcc8961b7b899.png)
 
 ### topMargin
 
@@ -229,7 +229,7 @@ search: {
 
 效果如下：
 
-![Full text search](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416204645.png)
+![Full text search](../../Typora-Images/external/955a63f070ad187e.png)
 
 ### Copy to Clipboard
 
@@ -243,7 +243,7 @@ search: {
 
 效果如下：
 
-![Copy to Clipboard](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416204652.png)
+![Copy to Clipboard](../../Typora-Images/external/2b94ef735728e99e.png)
 
 ### Pagination
 

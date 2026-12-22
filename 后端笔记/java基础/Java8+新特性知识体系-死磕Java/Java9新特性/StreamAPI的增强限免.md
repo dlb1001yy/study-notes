@@ -6,7 +6,7 @@
 2. 重载 `iterate()`
 3. 新增 `dropWhile()` 和 `takeWhile()`
 
-![](https://sike.skjava.com/java-features/202311011000001.png)
+![](../../../../Typora-Images/external/063f2179138b8ac1.png)
 
 新增 ofNullable()
 ---------------

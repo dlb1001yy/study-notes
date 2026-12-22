@@ -1,4 +1,4 @@
-![](https://sike.skjava.com/java-features/202311291000001.png)
+![](../../../../Typora-Images/external/db693c48175cfe7e.png)
 
 Switch 表达式
 ----------

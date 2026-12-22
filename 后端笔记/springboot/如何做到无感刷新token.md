@@ -226,7 +226,7 @@ export async function refresh() : Promise<string>{
 
 > **注意>>>>>处输出的结果是点击该按钮后点击事件返回的结果，对应着Q3的思考，具体分析会结合失败的例子来演示**
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/46.png)
+![图片](../../Typora-Images/external/9d1924a65b1d34a8.png)
 
 下面来看异常情况的分析，由于token太长了，所以拆分两张图片更容易看一点，从左边的图开始分析
 
@@ -239,7 +239,7 @@ export async function refresh() : Promise<string>{
 - 紧接上面，用新的token发送请求，此时在请求拦截器处捕获到的token是不是就是更新好的 以`V0dYcMA`结尾，而`refreshToken`则以`suvm-EgQ`结尾（得出结论`refreshToken`用做刷新，但本身并不刷新）
 - 此时捕获到`Uncaught error status 511` 这不就是我们一开始的报错吗？其实就是这样的，原来的按钮点击事件调用`getAllUser`方法已经结束！！！返回的结果是error 即是这里的511（把左右三个有颜色的块拼起来一起看就懂了）而由于refresh方法是异步调用的所以其执行顺序穿插在其中
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/47.png)
+![图片](../../Typora-Images/external/14f1ddf63331f2d9.png)
 
 最后返回结果可以看到已经没有上面注意部分提到的>>>>>输出内容，令通过更新好的token发送二次请求得到的结果记作data，此时的data已经不能返回原来的`getAllUser`方法调用处，因为原来的方法已经结束，**通俗点话说就是这样的二次调用结果毫无意义，用户还是需要刷新网页或者二次点击以获取资源**
 
@@ -356,7 +356,7 @@ const submit = () => {
 
 而后续换成`jwt.verify()`使用密钥来解码同样报错，甚至无法加载出页面，console中报错信息如下
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/48.png)
+![图片](../../Typora-Images/external/79c3f248edb1b2a5.png)
 
 半天这token解析不了就很奇怪了，后面在网上查阅资料的过程中总结出来，由于后端生成的token是通过jjwt这个依赖实现的，对于不同的库底层的编码实现逻辑会有差异导致a库加密生成的token并不能完全被b库的方法来解密
 
@@ -506,7 +506,7 @@ window.addEventListener('load', () => {
 - 可以看到红色的框框就是进入监控器输出的内容，每次进入都会比对token的过期时间判断是否小于阈值（刷新完后还会用新的过期时间继续比较）
 - 当小于阈值（这里设置1min = 60000ms）则进入refresh逻辑，这个就是上面讲到的内容，一样样的，这样就保证每次刷新携带的token大概率都是最新的！！！😁到此客户端实现功能已经全部讲完啦
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/50.png)
+![图片](../../Typora-Images/external/3a6464b69a5f1d97.png)
 
 ## 3. 服务器端实现
 

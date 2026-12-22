@@ -86,5 +86,5 @@
 
 其中的数字计算，容易让人失去耐心，使用逆向思维，放上结果反推：
 
-![42a9d3e0d278b97382fcbd706a3d29d2](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424153854.png)
+![42a9d3e0d278b97382fcbd706a3d29d2](../../../Typora-Images/external/a2aec57b5c45e184.png)
 

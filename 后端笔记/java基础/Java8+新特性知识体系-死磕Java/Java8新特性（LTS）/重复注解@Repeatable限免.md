@@ -1,4 +1,4 @@
-![](https://sike.skjava.com/java-features/202310102000002.png)
+![](../../../../Typora-Images/external/6a05229034685547.png)
 
 Java 8 之前如何使用重复注解
 -----------------
@@ -121,7 +121,7 @@ public class MyAnnotationTest {
 
 ```
 
-![](https://sike.skjava.com/java-features/202310102000001.jpg)
+![](../../../../Typora-Images/external/2988eca8ea663eb5.jpg)
 
 我们还可以直接获取它的容器注解：
 

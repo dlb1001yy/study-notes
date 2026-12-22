@@ -1,0 +1,116 @@
+# 图片本地化失败清单（保留原外链，可稍后重跑脚本重试）
+
+- http://can.sfhfpc.com/7798.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/java基础/Java全栈知识体系/架构/分布式系统/分布式系统-全局唯一ID实现方案.md`
+- http://image.bubuko.com/info/201912/20191203020240534292.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020240644637.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020240755958.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020240945399.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020241089921.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020241198312.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020241291080.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020241424860.jpg
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image.bubuko.com/info/201912/20191203020242013690.png
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`操作系统/win/VMware Workstation 与 Device_Credential Guard 不兼容.在禁用 Device_Credenti.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_10_20240410025019594_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_1_20240410025017719_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_2_20240410025017985_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_3_20240410025018188_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_4_20240410025018251_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_5_20240410025018579.gif
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_6_20240410025018813.gif
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_7_20240410025018954.gif
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_8_20240410025019110.gif
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://image109.360doc.com/DownloadImg/2024/04/1014/282220335_9_20240410025019282_wm.jpg
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://pubimage.360doc.com/wz/default.gif
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`前端笔记/前端框架/vue/VUE3学习汇总/vue3快速入门系列 —— 基础.md`
+- http://www.5imoban.net/uploadfile/2023/0415/20230415112014692.png
+  - 原因：ValueError: 返回的是网页而非图片，疑似防盗链拦截
+  - 出处：`前端笔记/前端框架/vue/electron学习汇总/Vue+Electron开发一款Markdown编辑器.md`
+- http://www.5imoban.net/uploadfile/2023/0415/20230415112014791.png
+  - 原因：ValueError: 返回的是网页而非图片，疑似防盗链拦截
+  - 出处：`前端笔记/前端框架/vue/electron学习汇总/Vue+Electron开发一款Markdown编辑器.md`
+- http://www.5imoban.net/uploadfile/2023/0415/20230415112014944.png
+  - 原因：ValueError: 返回的是网页而非图片，疑似防盗链拦截
+  - 出处：`前端笔记/前端框架/vue/electron学习汇总/Vue+Electron开发一款Markdown编辑器.md`
+- http://yy.vip.cpolar.top/doc-file/pageFiles/1/106/AGyb9KLrh0MLMaQdKVW6lt.png
+  - 原因：HTTPError: HTTP Error 404: Not Found
+  - 出处：`其他语言笔记/python/Python中pip常用命令.md`
+- http://yy.vip.cpolar.top/doc-file/pageFiles/1/106/YOmXsWPVQfHFbuO7rCQHQp.png
+  - 原因：HTTPError: HTTP Error 404: Not Found
+  - 出处：`其他语言笔记/python/Python中pip常用命令.md`
+- https://camo.githubusercontent.com/77f72259e1eb58596b564d1ad823af1853bc60a3/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`面试积累/项目系统设计.md`
+- https://cdn.rawgit.com/akullpp/23246ca832bda82bb505230bf3538e2a/raw/d9bcdb769bf025292f9c6bc1290f01f1fcd1f864/commercial.svg
+  - 原因：HTTPError: HTTP Error 502: Bad Gateway
+  - 出处：`后端笔记/java基础/Java全栈知识体系/Java/Java其它相关/AwesomeJava.md`
+- https://cloud.cxykk.com/images/2024/1/22/1720/1705915257918.png
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`后端笔记/java基础/Java基础语法.md`
+- https://images.cnblogs.com/OutliningIndicators/ContractedBlock.gif
+  - 原因：ValueError: 文件过小(80B)，疑似拦截页
+  - 出处：`后端笔记/MyBatis/把MyBatis替换成MyBatis-Plus出事了后续补充.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2740f62656284ef781e121ce03062651~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=G8K90%2FFnBKRDWjqE8iTIuj4LHJs%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/40c46a764a4e4bea81b2266eb016545d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=%2FBWKjUdOORa0nGTjRCs83%2BnYS%2FE%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/518d789749504927919b818e0bf772a0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=9rd1pJFiv86hSq971688b%2BymOGA%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/867085a84c9d471e88a568192619b54d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=xe%2BAA2fTXiPoFaI8uruG5EPl6Tg%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fd2c3c5fc737466f9a391968936b7551~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=KlZ7DZzXE4bKi7yNsE2OcqSG%2FFw%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fded246e569f4a61b63e0e6b478b7f65~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5b-X5ZOl6IGK5oqA5pyv:q75.awebp?rk3s=f64ab15b&x-expires=1734043843&x-signature=ivVDbH5NdtaVHXM8u51bhB7UGt8%3D
+  - 原因：HTTPError: HTTP Error 403: Forbidden
+  - 出处：`后端笔记/springboot/利用SpringBoot+rabbitmq 实现邮件异步发送，保证100百分投递成功在之前的文章中，我们详细介绍了 Spr.md`
+- https://static01.imgkr.com/temp/db050d0052a44605a13043a0bec204f0.png
+  - 原因：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>
+  - 出处：`后端笔记/java基础/Java全栈知识体系/Java/JVM相关/JVM基础-JVM内存结构.md`
+- https://www.gitbook.com/assets/images/editor/preview_windows.png
+  - 原因：HTTPError: HTTP Error 404: Not Found
+  - 出处：`前端笔记/前端工具/GitBook使用指南.md`

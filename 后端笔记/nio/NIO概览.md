@@ -11,7 +11,7 @@ http://tutorials.jenkov.com/java-nio/index.html
 
 #### 从Java IO入手
 先看一张网上流传的http://java.io包的类结构图：
-![3db10ad6b31d95ebfa36d39645e342fc](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424150953.png)
+![3db10ad6b31d95ebfa36d39645e342fc](../../Typora-Images/external/9b40cfd81a8ffc59.png)
 当你看到这幅图的时候，我相信，你跟我一样内心是崩溃的。
 有些人不怕枯燥，不怕寂寞，硬着头皮看源码，但是，能坚持下去全部看完的又有几个呢！
 然而，就算源码全部看完看懂，过不了几天，脑子里也会变成一团浆糊。
@@ -37,7 +37,7 @@ http://tutorials.jenkov.com/java-nio/index.html
 处理流：与节点流一块使用，在节点流的基础上，再套接一层，套接在节点流上的就是处理流。
 **为什么要有处理流？**直接使用节点流，读写不方便，为了更快的读写文件，才有了处理流。
 根据以上分类，以及jdk的说明，我们可以画出更详细的类结构图，如下:
-![08a43f0086bd0b2f2c6adbe12ba53203](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155532.jpg)
+![08a43f0086bd0b2f2c6adbe12ba53203](../../Typora-Images/external/58b5b21533d1baee.jpg)
 **分类说明：**
 **1） 输入字节流InputStream:**
 
@@ -60,7 +60,7 @@ DataOutputStream 将基础数据类型写入到文件中
 ObjectOutputStream 和所有 FilterOutputStream 的子类都是装饰流。
 
 节流的输入和输出类结构图：
-![ad1daa76924b325f7f5a5b580c5d5872](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155542.png)
+![ad1daa76924b325f7f5a5b580c5d5872](../../Typora-Images/external/5d05e9f94c339cde.png)
 3）字符输入流Reader：
 
 FileReader、CharReader、StringReader 是三种基本的介质流，它们分在本地文件、Char 数组、String中读取数据。
@@ -86,10 +86,10 @@ PrintWriter 和PrintStream 将对象的格式表示打印到文本输出流。 �
 OutputStreamWriter： 是OutputStream 到Writer 转换的桥梁，它的子类FileWriter 其实就是一个实现此功能的具体类（具体可以研究一SourceCode）。功能和使用和OutputStream 极其类似，后面会有它们的对应图。
 
 字符流的输入和输出类结构图：
-![952c1fdeadfaeb2ed13a785208e0aea2](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155550.png)
+![952c1fdeadfaeb2ed13a785208e0aea2](../../Typora-Images/external/73d52ec9f9e5e88c.png)
 
 #### **分类二：按操作对象**
-![2539ba1fc433a54b14cebfc79019c2ba](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155558.jpg)
+![2539ba1fc433a54b14cebfc79019c2ba](../../Typora-Images/external/74cdf815f83e179d.jpg)
 **分类说明：**
 **对文件进行操作（节点流）：**
 

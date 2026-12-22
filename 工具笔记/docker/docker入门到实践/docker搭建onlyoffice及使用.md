@@ -57,7 +57,7 @@ sudo docker exec 856d790c064b /var/www/onlyoffice/documentserver/npm/json -f /et
 
 查看OnlyOffice版本号
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b30928b65a388a0fbf0b06576d09e6e7.png)
+![img](../../../Typora-Images/external/b27159c4d554850e.png)
 
 
 参考文档：
@@ -83,11 +83,11 @@ Docker安装实践（超简单） + 安装OnlyOffice_onlyoffice docker-CSDN博�
 准备字体文件
 复制c:\windows\fonts文件夹中想要安装的字体，如“仿宋 常规”
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/887f94f0fe608204845cd2135059dd01.png)
+![img](../../../Typora-Images/external/7e19e47cd3c4491e.png)
 
 粘贴到新建的“仿宋 常规”文件夹中
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8236cf8e3adb4506892453af8e25f7d7.png)
+![img](../../../Typora-Images/external/979c527181bd7b12.png)
 
 
 使用FontCreator软件制作字体
@@ -95,7 +95,7 @@ Docker安装实践（超简单） + 安装OnlyOffice_onlyoffice docker-CSDN博�
 
 点击File->Export Font as->Export Desktop Font(ttf/otf),保存字体文件为ttf格式，导出文件如下图所示：
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cf7acdd74b5a59a33bdba04417679108.png)
+![img](../../../Typora-Images/external/5101ca329b97e8bd.png)
 
 使用Xftp将存放导出字体的fonts文件夹上传到“/home/fonts”目录下
 进入OnlyOffice容器
@@ -109,7 +109,7 @@ rm -rf *
 exit
 在容器外面将字体复制到容器中，注意：文件夹一定要是“fonts”，需要覆盖容器下的“fonts文件夹。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/55a45c852519870b3b55bae885fb56b8.png)
+![img](../../../Typora-Images/external/bdd2348805e5def8.png)
 
 sudo docker cp /home/fonts 856d790c064b:/usr/share
 进入容器
@@ -119,7 +119,7 @@ cd /usr/bin
 ./documentserver-generate-allfonts.sh
 清除浏览器缓存后即可看到安装的字体
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/82b080f1c495d98bbaec2338830c25ed.png)
+![img](../../../Typora-Images/external/9961b8c7a82e78d3.png)
 
 
 修改字号：
@@ -134,7 +134,7 @@ docker restart 856d790c064b
 
 清除浏览器缓存后即可看到安装的字号
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/05ecbfe4ca763a0e0e991197410a02a9.png)
+![img](../../../Typora-Images/external/edd5657fd18d331c.png)
 
 ## 常见问题：
 
@@ -224,7 +224,7 @@ https://www.cnblogs.com/WangJianqiu/p/17373887.html
 
 ### 常见错误一：打开文档时提示下载失败
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/caf5fbb85c814805a50f9df0bd55bf15.png)
+![img](../../../Typora-Images/external/1e9db4a8508e9350.png)
 
 
 onlyoffice在创建文档的时候，会复制一个空白文档到指定的文件存储目录下，提示下载失败，大概率是文件夹没有写入权限导致的。

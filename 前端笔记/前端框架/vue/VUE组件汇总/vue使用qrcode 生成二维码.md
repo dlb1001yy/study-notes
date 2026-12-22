@@ -56,6 +56,6 @@ import QRCode from 'qrcode';
 
 ###### 七、效果图
 
-![](https://i-blog.csdnimg.cn/blog_migrate/f681ea0530e412856526fa7dae1a4ca4.png)
+![](../../../../Typora-Images/external/c4fefc0d5d4422f7.png)
 
 本文转自 <https://blog.csdn.net/S_htxzdj/article/details/136337416>，如有侵权，请联系删除。

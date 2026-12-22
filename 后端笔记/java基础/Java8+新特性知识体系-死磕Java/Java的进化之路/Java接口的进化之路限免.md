@@ -2,7 +2,7 @@ Java 接口我相信所有学过 Java 的人一定都知道，而且我也相信
 
 这篇文章就跟着大明哥一起来探索 Java 接口的进化之路。
 
-![](https://sike.skjava.com/java-features/202311192000001.png)
+![](../../../../Typora-Images/external/039bbda4b52017b2.png)
 
 出生：Java 1.0 引入接口
 ----------------

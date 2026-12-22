@@ -6,7 +6,7 @@
 下载链接https://downloads.mysql.com/archives/community/
 ```
 
-![image-20240304200302401](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/67dd1681f7ba629f258a06795f597e1f.png)
+![image-20240304200302401](../../Typora-Images/external/b5eb15271dcfa3b8.png)
 
 
 注意
@@ -18,13 +18,13 @@
 
 建议在同一目录，方便后期查找维护，解压后的效果如下所示
 
-![image-20240304200623026](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c1aecde308c1b4a19b504f141afca2da.png)
+![image-20240304200623026](../../Typora-Images/external/4437ca9dbfd314b5.png)
 
 ## 3、手动配置安装MySQL5和8
 
 打开解压好的文件夹，里面是没有data文件夹和my.ini文件的，如果有data，删掉它
 
-![image-20240304201112828](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b9ee8a967f6ebd7264a72c50fc048ae1.png)
+![image-20240304201112828](../../Typora-Images/external/173bf36c03f1eeb1.png)
 
 安装过程
 
@@ -107,11 +107,11 @@ interactive_timeout=31536000
 	在里面搜索password，记录下刚才生成的密码！！
 ```
 
-![image-20240304205441089](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f1776544bfde8fd0539ac1955f5422af.png)
+![image-20240304205441089](../../Typora-Images/external/be2a779b32a57cef.png)
 
-![image-20240304202714639](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9b08f32165df49c400252efb065d664a.png)
+![image-20240304202714639](../../Typora-Images/external/7d1593651f204eb5.png)
 
-![image-20240304202824293](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/118946281f4753abfa3a4ed31a445318.png)
+![image-20240304202824293](../../Typora-Images/external/442c5c3646466103.png)
 
 ### 安装MySQL8
 
@@ -185,9 +185,9 @@ interactive_timeout=31536000
 	在里面搜索password，记录下刚才生成的密码！！！
 ```
 
-![image-20240304202714639](https://i-blog.csdnimg.cn/blog_migrate/9b08f32165df49c400252efb065d664a.png)
+![image-20240304202714639](../../Typora-Images/external/ee1ba2e836bed55e.png)
 
-![image-20240304202824293](https://i-blog.csdnimg.cn/blog_migrate/118946281f4753abfa3a4ed31a445318.png)
+![image-20240304202824293](../../Typora-Images/external/b53ac4eae873309b.png)
 
 
 
@@ -201,13 +201,13 @@ MYSQL5_HOME、MYSQL8_HOME
 3、点击三次确定即可
 ```
 
-![image-20240304204108362](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b258094ea98143699a798fbd30d1006b.png)
+![image-20240304204108362](../../Typora-Images/external/ab3d5488918b79d4.png)
 
-![image-20240304203314177](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ada11d3e7e8d6d4b6be47bde6c68a227.png)
+![image-20240304203314177](../../Typora-Images/external/de2fcb10720dc33f.png)
 
-![image-20240304204244635](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/eaefbc4fc0337fa42143f5727ea61990.png)
+![image-20240304204244635](../../Typora-Images/external/6fd73e834f872c4d.png)
 
-![image-20240304203757417](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/63cc401175d277c594ff758b3f6049cc.png)
+![image-20240304203757417](../../Typora-Images/external/8cb8a5e114ae6543.png)
 
 
 
@@ -227,7 +227,7 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '你的�
 6、刷新权限：flush privileges;
 ```
 
-![image-20240304205214828](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a754aaa37f2d821dc1a2a05839a3bfb6.png)
+![image-20240304205214828](../../Typora-Images/external/e376950902c502af.png)
 
 配置MySQL8
 
@@ -244,5 +244,5 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '你的�
 ```
 
 
-![image-20240304205039711](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/779ee1cc9a499699fe95003b00b9e152.png)
+![image-20240304205039711](../../Typora-Images/external/add5c68710651c36.png)
 

@@ -47,7 +47,7 @@ Cookie 主要是用来服务服务器的，在浏览器里，每个域 Cookie �
 
 先看看一个真实的 Cookie 吧，如下：
 
-![img](https://i-blog.csdnimg.cn/blog_migrate/9439315218ec27721a9058e3b5c5f65e.png)
+![img](../../../Typora-Images/external/abfb1f59810fff23.png)
 
 
 

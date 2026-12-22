@@ -8,7 +8,7 @@
 ### 二、安装 Vue CLI
 
 在命令行输入npm install -g @vue/cli （推荐使用cnpm install -g @vue/cli 以加快速度）全局安装 Vue CLI，安装完成后输入vue -V（V 大写），能显示版本号即安装成功。  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/eac9794ca5d844ca9b5eb7fe643432f2.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/5a0a5b41be9c8db9.png)  
 命令行创建（vue create 方式)  
 进入创建目录：通过命令行进入想要创建项目的文件夹
 
@@ -16,12 +16,12 @@
 vue create 项目名
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9061ec425e8441549ab5087542408679.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/3723e132f9820fc5.png)  
 Vue CLI 创建 [Vue 项目](https://so.csdn.net/so/search?q=Vue%20%E9%A1%B9%E7%9B%AE&spm=1001.2101.3001.7020)时选择预设（preset)的界面 。
 
 1.`Default ([Vue 3] babel, eslint)：默认预设，基于 Vue 3，集成了 Babel（用于将 ES6+ 代码转换为浏览器可识别的 ES5 代码）和 ESLint（代码风格检查工具） 。 2.`Default (\[Vue 2\] babel, eslint)`：基于 Vue 2，同样集成 Babel 和 ESLint 。 3.`Manually select features\`：手动选择特性。  
 这里选最后一个  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c821e8dbde1a4272851f126adb5b8887.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/7f140da1ac670148.png)  
 Vue CLI 创建项目时手动选择功能特性的界面
 
 1.`Babel`：用于将 ECMAScript 2015+（ES6 及更高版本）的代码转换为向后兼容的 JavaScript 代码，使新语法能在旧版浏览器中正常运行，是现代前端开发必备工具。
@@ -40,7 +40,7 @@ Linter / Formatter：代码检查和格式化工具，如 ESLint 结合 Prettier
 7.`E2E Testing`：端到端测试，模拟用户实际使用场景，从应用的入口开始测试，遍历多个页面和功能流程，确保应用在真实环境下能正常工作，常用工具如 Cypress、Nightwatch 等。
 
 空格选择，  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ea40b4a57fcc4cd392753369772dd638.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/a44ede6bf6909a91.png)  
 Vue CLI 创建项目过程中，选择 Vue.js 版本的界面。
 
 `3.x`：代表 Vue 3 版本。Vue 3 相比 Vue 2 在性能上有较大提升，比如优化了虚拟 DOM 的算法，提高了渲染速度；采用了 Composition API，让代码逻辑的复用和组织更加灵活；并且在响应式原理等方面也有改进，适合开发新的、对性能和代码组织灵活性有较高要求的项目。
@@ -48,7 +48,7 @@ Vue CLI 创建项目过程中，选择 Vue.js 版本的界面。
 `2.x`：代表 Vue 2 版本。Vue 2 是较为成熟稳定的版本，生态丰富，有大量的第三方插件和教程可供参考，在一些对兼容性要求较高，或者已经基于 Vue 2 有一定代码积累的项目中仍然广泛使用。
 
 根据需求选择  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9a6e3afa8299478f960bd0a4186e62d5.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/51a7b8dfec58d011.png)  
 Vue Router 中，有两种常见的路由模式：hash 模式和 history 模式。
 
 1.`hash` 模式：URL 中会带有 “#” 符号，如http://example.com/#/home ，“#” 后面的部分是路由的路径，它的改变不会引起页面的重新加载，浏览器会根据 hash 值的变化触发hashchange事件，Vue Router 利用这个特性实现路由跳转。
@@ -56,7 +56,7 @@ Vue Router 中，有两种常见的路由模式：hash 模式和 history 模式�
 2.`history`模式：URL 看起来更简洁美观，如http://example.com/home ，它利用 HTML5 的history.pushState()和history.replaceState()方法来改变 URL，不会重新加载页面。但这种模式在生产环境下，服务器需要正确配置，当用户直接访问如http://example.com/home这样的页面时，服务器要能返回正确的 index.html 文件（即设置好 index fallback ），否则会出现 404 错误。
 
 根据需求选择  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3866e2ac297e400681b45a50958af05d.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/8b16769ad94d15f3.png)  
 Vue CLI 创建项目时，让你选择 CSS 预处理器的界面。
 
 `Sass/SCSS (with dart-sass)` ：Sass 是一种 CSS 预处理器，SCSS 是 Sass 的一种语法，更接近原生 CSS 。dart-sass是 Sass 的一种实现方式，功能强大，支持变量、嵌套、混合（mixin）、函数等特性 ，能提高样式代码的可维护性和复用性，是目前前端开发中广泛使用的预处理器之一。
@@ -65,7 +65,7 @@ Vue CLI 创建项目时，让你选择 CSS 预处理器的界面。
 
 `Stylus`：同样是 CSS 预处理器，它具有简洁的语法，支持函数、变量、混合等特性，同时还提供了强大的缩进语法，代码风格较为灵活，但在社区活跃度和使用广泛程度上相比 Sass 和 Less 略低。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/d163720ff2c040fb9b7c5e2426bb6e61.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/19eee619a20ccaa6.png)  
 Vue CLI创建项目时，选择代码检查和格式化配置（Linter / formatter config)的界面。
 
 *   **`ESLint with error prevention only`**：仅使用ESLint进行错误预防检查。ESLint是一个广泛使用的JavaScript代码检查工具，此配置只关注代码中会导致错误的问题，对代码风格的限制相对宽松，适合希望快速开发，不太强调严格代码风格统一，仅保证代码基本正确性的场景。
@@ -75,30 +75,30 @@ Vue CLI创建项目时，选择代码检查和格式化配置（Linter / formatt
 
 可依据团队习惯、项目对代码规范的要求，使用方向键选择对应选项，按回车键继续项目创建流程。
 
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/041afc6e575949139e877aa3e64c6469.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/b5eebeb7a03bf0a0.png)  
 Vue CLI 创建项目时，选择额外代码检查特性的界面
 
 `Lint on save`：开启此选项后，在保存文件时，ESLint 等代码检查工具会自动运行，检查代码是否符合设定的规则。能及时发现代码中的问题，便于开发者随时修正，保证代码质量处于可控状态 ，有助于养成良好的编码习惯。  
 `Lint and fix on commit (requires Git)` ：该选项要求项目使用 Git 版本控制。开启后，在执行git commit操作时，代码检查工具不仅会检查代码，还会尝试自动修复一些可修复的格式和语法问题。这能确保提交到代码仓库的代码都符合规范，减少后续代码审查时因格式问题产生的分歧 ，但可能会因为自动修复导致一些意外的代码变更，需要开发者留意。
 
 根据项目需求和开发习惯，按提示使用空格键勾选选项，按a键全选，按i键反选，按回车键继续项目创建流程。  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c10bb64fd6944ae7b86ffc8f53434eeb.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/096c109e50f29e0d.png)  
 Vue CLI创建项目时，询问配置文件放置方式的界面
 
 *   **`In dedicated config files`**：将Babel、ESLint等配置放在独立的配置文件中，例如`.babelrc`、`.eslintrc` 等。这种方式使配置文件更加清晰直观，便于单独查看和修改各项配置，对于大型项目或配置较为复杂的情况，更利于管理和维护，也方便团队成员了解和调整具体配置。
 *   **`In package.json`**：把相关配置整合到`package.json`文件中，`package.json`是项目的包描述文件，管理项目的依赖、脚本等信息。将配置放在这里，项目文件结构相对简洁，所有项目相关信息集中在一个文件中，但随着配置增多，`package.json`文件可能会变得冗长复杂，不利于查找和修改特定配置。
 
 可根据项目规模、个人偏好和团队协作需求，使用方向键选择，按回车键继续项目创建流程。  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/22a95102a467442a9f67a11daeb2feca.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/fd503a52b4f26375.png)  
 Vue CLI 创建项目时，询问是否将当前配置保存为预设以便未来项目使用的界面。  
 根据自身需求，输入 “Y”（或 “y”）保存，或直接按回车键（默认 “N” ）不保存，继续完成项目创建流程  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bf1f8d4d1b75406daa9a26cd98fd33ee.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/95da26db29e2ffa5.png)  
 等待加载  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/68a3555e2e664061a181ea438c4ed698.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/e51b46dee495e5a5.png)  
 这样就表示创建成功  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8f4c96149f9a4f9793fd1f74cd43395d.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/4085b0456536eae4.png)  
 在按照蓝色文字输入一遍  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e8c91fd8dddd4f4ca7231555cc94288f.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/e76981d8f883a28a.png)  
 这样的界面就代表启动成功  
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/44080ef1486246ef9ab6f9ce4f36fa2c.png)  
+![在这里插入图片描述](../../../../Typora-Images/external/9a3d524c96db34f1.png)  
 

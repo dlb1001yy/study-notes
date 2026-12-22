@@ -56,7 +56,7 @@ ShardingSphere 成员中的 sharding-jdbc 以 `JAR` 包的形式下提供分库�
 
 
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/52bee195a7e8bc6bb7977884974bff2c.png)
+![图片](../../Typora-Images/external/c1c1b721bba0d06f.png)
 
 ## 三、ShardingSphere 成员
 
@@ -68,7 +68,7 @@ ShardingSphere 的主要组成成员为`sharding-jdbc`、`sharding-proxy`，它�
 
 
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/47e468e04d36bed94dc7e9e7913e1d92.png)
+![图片](../../Typora-Images/external/633fe08b062fe29c.png)
 
 ### sharding-proxy
 
@@ -76,7 +76,7 @@ ShardingSphere 的主要组成成员为`sharding-jdbc`、`sharding-proxy`，它�
 
 
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/036796dc091a6e309d817d31d477d4e3.png)
+![图片](../../Typora-Images/external/ce425c0804b9c674.png)
 
 ## 四、快速实现
 
@@ -106,7 +106,7 @@ db1
 
 
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a4f170f0c64d582fe0f8ea2d4bcf31a7.png)
+![图片](../../Typora-Images/external/fbe1ce2422cf4a63.png)
 
 shardingsphere-jdbc-core-spring-boot-starter 是 ShardingSphere 框架的核心组件，提供了对 JDBC 的分库分表支持；而 mysql-connector-java 则是 MySQL JDBC 驱动程序的实现，用于连接MySQL数据库。除此之外，我使用了`JPA`作为持久化工具还引入了相应的依赖包。
 
@@ -321,7 +321,7 @@ spring:
 
 
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ed241dd498ba4e1700a38a35611ca7be.png)
+![图片](../../Typora-Images/external/325cde0cd8d3f23a.png)
 
 ### JAVA 编码
 
@@ -462,11 +462,11 @@ public final class ShardingRuleConfiguration implements DatabaseRuleConfiguratio
 
 经过查看控制台打印的真实 SQL日志，发现在使用 `ShardingSphere` 进行数据插入时，其内部实现会先根据分片键 `order_id` 查询记录是否存在。如果记录不存在，则执行插入操作；如果记录已存在，则进行更新操作。看似只会执行10条插入SQL，但实际上需要执行20条SQL语句，多少会对数据库的性能产生一定的影响。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a6d6c9b6a93b73ae495ace1f79b2e97d.png)
+![图片](../../Typora-Images/external/944a67cf708a474a.png)
 
 功能挺简单的，但由于**不同版本的 ShardingSphere 的 API 变化较大** ，网上类似的资料太不靠谱，本来想着借助 GPT 快点实现这段代码，结果差点和它干起来，最后还是扒了扒看了源码完成的。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6d30dde75bcee3ce9659d716596873cc.png)
+![图片](../../Typora-Images/external/fcb707346ff84bde.png)
 
 ### 默认数据源
 
@@ -474,15 +474,15 @@ public final class ShardingRuleConfiguration implements DatabaseRuleConfiguratio
 
 仔细看了下官方的技术文档，其实已经回答了小伙伴这个问题，如果只有部分数据库分库分表，是否需要将不分库分表的表也配置在分片规则中？官方回答：**不需要** 。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8774f7bb26252db3d4e7e1580d33dd76.png)
+![图片](../../Typora-Images/external/718688f2d524f995.png)
 
 我们创建一张`t_user`表，并且不对其进行任何分片规则的配置。在我的印象中没有通过设置 `default-data-source-name` 默认的数据源，操作未分片的表应该会报错的！
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a996ea35acd11c3f41dd1a1b7d88f092.png)
+![图片](../../Typora-Images/external/215e9fef8c422a15.png)
 
 我们向`t_user`尝试插入一条数据，结果居然成功了？翻了翻库表发现数据只被插在了 db1 库里，说明没有走广播路由。
 
-![图片](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/45c22f85479ed14ac673164d6acaa36c.png)
+![图片](../../Typora-Images/external/a26ef6a14ad4e1aa.png)
 
 shardingsphere-jdbc `5.x版本`移除了原本的默认数据源配置，自动使用了默认数据源的规则，为验证我多增加了数据源，尝试性的调整了`db2`、`db0`、`db1`的顺序，再次插入数据，这回记录被插在了 `db2` 库，反复试验初步得出结论。
 

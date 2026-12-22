@@ -36,7 +36,7 @@ nginxexe -s reload
 tasklist /fi "imagename eq nginx.exe"
 ```
 
-### ![](https://i-blog.csdnimg.cn/blog_migrate/dca92679e4d08e24203c3fb1a4f2d971.png)
+### ![](../../Typora-Images/external/9583d8e673449df8.png)
 
 ### 7.查看nginx版本号
 

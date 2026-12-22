@@ -153,7 +153,7 @@ TCP粘包/分包的原因：
 
 ## 10.NIOEventLoopGroup源码
 
-![9a1e7b6b029777b40e9c8213d50be95c](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424160305.png)
+![9a1e7b6b029777b40e9c8213d50be95c](../../../Typora-Images/external/5d60a0efae4ba36c.png)
 
 * NioEventLoopGroup(其实是MultithreadEventExecutorGroup) 内部维护一个类型为 EventExecutor children [], 默认大小是处理器核数 * 2, 这样就构成了一个线程池，初始化EventExecutor时NioEventLoopGroup重载newChild方法，所以children元素的实际类型为NioEventLoop。
 

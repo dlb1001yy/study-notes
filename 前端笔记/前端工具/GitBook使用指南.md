@@ -13,21 +13,21 @@
 
 PS：GitBook的book页面默认没有download按钮的
 
-![GitBook](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/74f2f6b41926ae8d9836c997adb4c922.webp)
+![GitBook](../../Typora-Images/external/93654274d43385e5.webp)
 
 需要到设置中打开，打开后再次publish生效
 
-![GitBook](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/108d95ab2546498c8f84439e1a0dfe37.webp)
+![GitBook](../../Typora-Images/external/804e4e2a353dc8d5.webp)
 
 ### **同步GitHub**
 
-![gitbook](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01454404f36037f274187d7696a6484e.webp)
+![gitbook](../../Typora-Images/external/45188f0b9a169944.webp)
 
 ### **更新失败，无法转换成pdf/mobi/epub格式**
 
-![gitbook](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/14e0e1cb6c3c799662ba5d18a5b03f71.webp)
+![gitbook](../../Typora-Images/external/a8c5eb2cc462e4f0.webp)
 
-![gitbook](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8a7d1aadf9b6b78b39b819a47b058576.webp)
+![gitbook](../../Typora-Images/external/49a48fa25e20a175.webp)
 
 ### **Token**
 
@@ -36,7 +36,7 @@ git config --global gitbook.user username
 git config --global gitbook.token yourtoken
 ```
 
-![token](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6504c9c38da308ed70e2477f95cda9cc.webp)
+![token](../../Typora-Images/external/a75995680dcb50a8.webp)
 
 **2\. 安装 nodejs**
 -----------------
@@ -176,7 +176,7 @@ GitBook version: 3.2.2
 
 ### gitbook pdf
 
-![gitbook pdf](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/39e04e09a9b790220c2165d7fd1ffbe4.webp)
+![gitbook pdf](../../Typora-Images/external/fd57bb94f7c25d73.webp)
 
 ```
 C:\Users\AllenIverson\Desktop\gitcourse>gitbook pdf
@@ -307,7 +307,7 @@ info: >> 1 file(s) generated
 
 [下载地址](http://calibre-ebook.com/download)
 
-![calibre](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/70bc97eb49750f0613ea8c788cb97420.webp)
+![calibre](../../Typora-Images/external/669abb485bf10b76.webp)
 
 ### ebook-convert
 
@@ -348,11 +348,11 @@ Created by: Kovid Goyal <kovid@kovidgoyal.net>
 
 ### 使用
 
-![calibre](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/574f0173dce6db528a555cea6f8f5ac3.webp)
+![calibre](../../Typora-Images/external/7245d0bece118a2f.webp)
 
-![calibre](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/865f38c945cd336b4780ffc37e68cfe9.webp)
+![calibre](../../Typora-Images/external/274971dc413c732c.webp)
 
-![calibre](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/18ed8637963e22a07bafa3c2db7b5250.webp)
+![calibre](../../Typora-Images/external/16124b75e36b2444.webp)
 
 **7\. GitBook 编译，生成pdf报错**
 --------------------------
@@ -401,7 +401,7 @@ Error: Couldn't locate plugins "baidu, donate", Run 'gitbook install' to install
 
 这是提示插件没有安装的错误。大家执行 gitbook install 命令完成安装即可
 
-![gitbook install](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4c796988ad5c18dac6db1b8da3afc1ce.webp)
+![gitbook install](../../Typora-Images/external/f710bfa3c6eed371.webp)
 
 [**8.gitbook-convert**](https://github.com/GitbookIO/gitbook-convert)
 ---------------------------------------------------------------------
@@ -416,7 +416,7 @@ $ npm install gitbook-convert -g
 
 ### 常用命令
 
-![gitbook-convert](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/49c449808828261f87d1365ee0caec32.webp)
+![gitbook-convert](../../Typora-Images/external/840ce20195aa4ec9.webp)
 
 ### 使用
 
@@ -424,9 +424,9 @@ $ npm install gitbook-convert -g
 $ gitbook-convert [options] <file> [export-directory]
 ```
 
-![gitbook-convert](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/57a1ac81e97767650d4b6187cc993312.webp)
+![gitbook-convert](../../Typora-Images/external/59e24b37282ad0cf.webp)
 
-![gitbook-convert](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5f9f6e04aca3cb976ea2583f700ae882.webp)
+![gitbook-convert](../../Typora-Images/external/943b9ced2b839446.webp)
 
 **9\. 常用插件**
 ------------

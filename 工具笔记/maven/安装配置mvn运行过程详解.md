@@ -202,13 +202,13 @@ OS name: "linux", version: "3.10.0-693.2.2.el7.x86_64", arch: "amd64", family: "
 
 更改安装地址，如下：
 
-![128](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/128.png)
+![128](../../Typora-Images/external/f42a714a8ed78156.png)
 
 > 上图中的地址为默认地址，本次我们将其改为`D:\installsoft\Java\jdk1.8.0_121`，大家也可以根据自己的需求修改安装地址。
 
 然后点击`下一步`
 
-![129](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/129.png)
+![129](../../Typora-Images/external/f22b3256547b6c42.png)
 
 > 上图中是jre的默认地址，我们将其改为`D:\installsoft\Java\jre1.8.0_121`。
 
@@ -216,17 +216,17 @@ OS name: "linux", version: "3.10.0-693.2.2.el7.x86_64", arch: "amd64", family: "
 
 > 桌面上选中`此电脑`->鼠标右键点击`属性`->`高级系统设置`->`高级`->`环境变量`->`新建`，如下：
 
-![130](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/130.png)
+![130](../../Typora-Images/external/d9d5a26fac9f61dc.png)
 
-![131](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/131.png)
+![131](../../Typora-Images/external/63e9ac655d9d4029.png)
 
-![132](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/132.png)
+![132](../../Typora-Images/external/2eefdda863cb9e0a.png)
 
-![133](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/133.png)
+![133](../../Typora-Images/external/d1b91af55a545be8.png)
 
 上图中新建环境变量`JAVA_HOME`,值为`D:\installsoft\Java\jdk1.8.0_121`，如下图：
 
-![134](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/134.png)
+![134](../../Typora-Images/external/445715181f5b0e36.png)
 
 新建环境变量`CLASSPATH`，值为`.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar`
 
@@ -271,7 +271,7 @@ hello maven！
 
 > 放在D:\installsoft\maven目录
 
-![135](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/135.png)
+![135](../../Typora-Images/external/e9be00b0cfa1fa50.png)
 
 #### 配置环境变量
 

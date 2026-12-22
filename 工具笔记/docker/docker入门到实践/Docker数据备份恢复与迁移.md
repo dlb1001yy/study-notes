@@ -30,7 +30,7 @@ $(pwd)/newtomcat.tar 表示在当前目录下生成一个newtomcat.tar压缩文�
 容器可以不启动进行备份操作
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/9244d79a9ba444e789bb8c747e2cdd21~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/562864f27bebf3d2.webp)
 
 #### 2、docker 容器的迁移与恢复 (导入)
 
@@ -45,7 +45,7 @@ docker import $(pwd)/newtomcat.tar newtomcat:v1.0
 docker import http://example.com/exampleimage.tgz example/imagerepo
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/01db7c766d874bf7a9d16cb9ac4f3f31~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/fd8c5f5c7c6cb24a.webp)
 
 ### 方式二：docker 镜像的备份、恢复与迁移
 
@@ -62,7 +62,7 @@ docker save -o $(pwd)/mytomcat.tar newtomcat:v1.0
 docker save newtomcat:v1.0 > $(pwd)/mytomcat.tar 
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2f11d87db54746be8f421a064176414f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/3bc0c13b5d270d3e.webp)
 
 #### 2、docker 镜像的迁移与恢复 (导入)
 
@@ -77,7 +77,7 @@ docker load -i $(pwd)/mytomcat.tar
 docker load < $(pwd)/mytomcat.tar
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b3402b9628ba41378ad5ce02fea3a2e5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/bb51daa7cde72fcf.webp)
 注意：用户既可以使用 `docker load` 来导入`镜像存储文件`到本地镜像库，也可以使用 `docker import` 来导入一个`容器快照`到本地镜像库。这两者的区别在于`容器快照文件`将丢弃所有的`历史记录和元数据信息`（即仅保存容器当时的快照状态)，而镜像存储文件将`保存完整记录，体积也要大`。此外，`容器快照文件`方式导入可以`重新指定镜像标签等元数据信息`。
 
 ### 方式三：docker 数据卷的备份、恢复与迁移
@@ -107,7 +107,7 @@ docker run --rm --volumes-from mycentos -v $(pwd):/backup centos tar cvf /backup
 1. 数据卷容器可以`不启动(即容器退出停止)`进行备份操作
 2. 这里的`数据卷压缩文件的路径`要选择导出到`容器备份目录下`，即 如果`容器备份目录`为 / backup，则`数据卷压缩文件的路径`为`/backup/newcentos.tar`，因为`宿主机备份目录`与`容器备份目录`做了`数据卷挂载`，只有将`数据卷压缩文件的导出路径`选择在`容器备份目录`下，才能同步到`宿主机备份目录`下。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/227f0e2ebcc14152a10b70377843b463~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5385293aa89b1a67.webp)
 
 #### 2、docker 数据卷的迁移与恢复 (导入)
 
@@ -129,7 +129,7 @@ docker run --rm --volumes-from mycentos -v $(pwd):/backup centos tar xvf /backup
 3. 这里的`数据卷压缩文件`要选择`容器备份目录下`的，(即 如果`容器备份目录`为`/backup`，则`数据卷导出文件的路径`为`/backup/newcentos.tar`)
 
 1、删除数据卷容器 mycentos 中的数据卷里的 data.txt 文件，模拟数据的丢失
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3245cfa6f76f4243a0b01ce7a887bc1a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/b456bc55d3271a2a.webp)
 
 2、对丢失数据的数据卷容器 mycentos 进行数据的恢复
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b358638585f04dd49247121dc02aadd6~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/c3c727e45f1c2007.webp)

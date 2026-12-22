@@ -1,4 +1,4 @@
-![](https://sike.skjava.com/java-features/202311251000001.png)
+![](../../../../Typora-Images/external/23bc960e04c10c3e.png)
 
 引言
 --

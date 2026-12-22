@@ -16,7 +16,7 @@
 
 
 
-![《TCP/IP详解》学习笔记（一）：基本概念_QQ20160319-0.png](http://www.52im.net/data/attachment/forum/201603/19/081735ywskxngss02wniks.png)
+![《TCP/IP详解》学习笔记（一）：基本概念_QQ20160319-0.png](../../../Typora-Images/external/05e33e296b433d87.png)
 
 
 

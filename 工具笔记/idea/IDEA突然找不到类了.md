@@ -2,7 +2,7 @@
 
 我们本地使用 IDEA 运行 maven 项目的时候，有时候运气不好，就会遇到某些 maven 依赖无法正常找到、导入。这就会导致 IDEA  构建项目的时候爆出一堆醒目的红色 Error。
 
-![图片来自网络](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ad6d58523bca4399b94a0f6c8c7ce479~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![图片来自网络](../../Typora-Images/external/0159b548fae0d081.webp)
 
 那最近小黑哥新拉取一个项目源码，本地运行项目，又碰到这种情况。按照以前的解决经验，捣鼓了一下，发现没办法解决。于是研究了一下午，终于解决这个问题🤔。
 
@@ -10,7 +10,7 @@
 
 那今天这篇的文章，总结一下 IDEA 运行 maven 项目找不到相关依赖报错的问题原因以及解决办法。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/45b9394003fe4dc8b73d38e878e87b25~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/28d6deded0a039a0.webp)
 
 ## 网络问题，无法下载 maven 依赖
 
@@ -41,11 +41,11 @@ xml复制代码<mirrors>
 
 maven 依赖下载的时候，如果碰到网络较差，依赖下载失败，maven 本地将会生成 lastUpdated 为后缀的文件。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c0ab2de85526400b99b4912e93d0fb4c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/1a13b1cdf6a223c3.webp)
 
-那正常的 maven 依赖如下![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/276178e515174c87895ee7dccd0459aa~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+那正常的 maven 依赖如下![img](../../Typora-Images/external/96d7618fb031d450.webp)
 
-lastUpdated 为后缀的文件作用如下：![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e2547744cd304d638b0862935b4fbf9c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+lastUpdated 为后缀的文件作用如下：![img](../../Typora-Images/external/9f52accbebdd9327.webp)
 
 只要 lastUpdated 文件存在，maven 依赖将不会重新下载，所以做简单的方法就是，删除 lastUpdated 文件，重新刷新下载即可。
 
@@ -83,11 +83,11 @@ pause
 
 那 maven 有一个依赖传递的特性，如果 A 依赖 B，而 B 依赖 C，那么 C 这个依赖就会通过 B 间接传递给 A。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3a033bd22bce473a80e2214f636729c3~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/e4f85ddea545f428.webp)
 
 那如果有多个间接依赖存在，但是彼此版本却不一样，这就会导致**依赖冲突**。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1970a152363e4a2e8cac6f9c091058d1~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/3a195e003ea24b9e.webp)
 
 如上所示，如果 A 应用 使用了 E2.0 新增某些类或者方法，那这个时候由于依赖冲突，A 实际上间接依赖的是 E1.0，这就导致 IDEA 编译的时候找不到 E 新增这些类或方法。
 
@@ -97,7 +97,7 @@ pause
 
 选中其中一个依赖包，就可以在右侧看到所有冲突依赖包的版本。选中其中一个版本，右键选中 Exclude 即可。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7a11d7346800437cabd47f3a0b09699e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/4d915172b6233cc9.webp)
 
 上面的办法我们通过排除其他间接依赖从而解决问题。那下面还有一种解决办法，将间接依赖转化为直接依赖。
 
@@ -109,7 +109,7 @@ pause
 
 项目中依赖关系如下所示。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/46baf1c6546144f19a9c9dabca2b7dd6~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/44c86052a2639b3a.webp)
 
 A 应用依赖 B ，那 B 是一个开源项目，但是公司内部对 B 进行一些修改。修改之后， B 依赖 C ，所以 A 中使用 C 依赖某些类。
 
@@ -133,4 +133,4 @@ IDEA 之所以快，那是因为 IDEA 打开新的工程的时候，它会构建
 
 在 IDEA 中点击 **File/Invalidate Cached** 即可。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/8b40752fe8d84ae4a7b5c051fd85827e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../Typora-Images/external/e61d73efe360f9d4.webp)

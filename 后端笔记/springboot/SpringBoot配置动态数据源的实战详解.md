@@ -12,19 +12,19 @@ Spring对数据源的管理类似于策略模式，不懂策略模式也没关�
 
 1.从类关系图中可以看出`AbstractRoutingDataSource`类实现了`DataSource`接口，后者有两个`getConnection()`方法，即获取DB连接的作用。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2024082514211928.jpg)
+![在这里插入图片描述](../../Typora-Images/external/a7781bb3032e5de4.jpg)
 
 2.`AbstractRoutingDataSource`实现了这两个方法
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2024082514211929.png)
+![在这里插入图片描述](../../Typora-Images/external/6858554daa442ed2.png)
 
 其中`determineTargetDataSource()`方法的作用就是获取实际的数据源，其内部调用了`determineCurrentLookupKey()`方法，取到当前设定的key，通过key在上下文`this.resolvedDataSources`属性中尝试获取DataSource对象，这个对象即当前连接的数据源
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2024082514211930.jpg)
+![在这里插入图片描述](../../Typora-Images/external/2f7133e2c10f949e.jpg)
 
 3.那么`this.resolvedDataSources`在哪里维护呢？ 继续在`AbstractRoutingDataSource`类里找，可以找到`afterPropertiesSet()`方法，这个方法是`InitializingBean`接口的，作用是在bean的所有属性设置完成后便会调用此方法。可以看到`this.resolvedDataSources`是从`this.targetDataSources`取的信息。
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2024082514211931.jpg)
+![在这里插入图片描述](../../Typora-Images/external/794ee387ff01d04d.jpg)
 
 所以只需要改变this.targetDataSources，即可改变this.resolvedDataSources；后续改变determineCurrentLookupKey()的返回值（key），在调用getConnection()时即可获取到指定的数据源
 

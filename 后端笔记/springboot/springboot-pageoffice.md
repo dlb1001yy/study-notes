@@ -24,7 +24,7 @@ pageoffice.jar的所有Releases版本都已上传到了Maven中央仓库，具�
 
 运行成功截图：
 
-![beabdca15ba466c7961ca265fd4c51e8_680x444](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/beabdca15ba466c7961ca265fd4c51e8_680x444.png)
+![beabdca15ba466c7961ca265fd4c51e8_680x444](../../Typora-Images/external/be081e560d6439fa.png)
 
 ### 3.在pom.xml中添加依赖：
 

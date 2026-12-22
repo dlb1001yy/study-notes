@@ -2,7 +2,7 @@
 
 为了更好地实现对项目的管理，我们将组内一个项目迁移到MDP框架（基于Spring Boot），随后我们就发现系统会频繁报出Swap区域使用量过高的异常。笔者被叫去帮忙查看原因，发现配置了4G堆内内存，但是实际使用的物理内存竟然高达7G，确实不正常。JVM参数配置是“-XX:MetaspaceSize=256M -XX:MaxMetaspaceSize=256M -XX:+AlwaysPreTouch -XX:ReservedCodeCacheSize=128m -XX:InitialCodeCacheSize=128m, -Xss512k -Xmx4g -Xms4g,-XX:+UseG1GC -XX:G1HeapRegionSize=4M”，实际使用的物理内存如下图所示：
 
-![top命令显示的内存情况](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164612.png)
+![top命令显示的内存情况](../../Typora-Images/external/c5fc10ab31c2a6d0.png)
 
 top命令显示的内存情况
 
@@ -14,7 +14,7 @@ top命令显示的内存情况
 
 笔者在项目中添加`-XX:NativeMemoryTracking=detail`JVM参数重启项目，使用命令`jcmd pid VM.native_memory detail`查看到的内存分布如下：
 
-![jcmd显示的内存情况](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164618.png)
+![jcmd显示的内存情况](../../Typora-Images/external/6c73f08cfd240df6.png)
 
 jcmd显示的内存情况
 
@@ -24,7 +24,7 @@ jcmd显示的内存情况
 
 为了防止误判，笔者使用了pmap查看内存分布，发现大量的64M的地址；而这些地址空间不在jcmd命令所给出的地址空间里面，基本上就断定就是这些64M的内存所导致。
 
-![pmap显示的内存情况](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164625.png)
+![pmap显示的内存情况](../../Typora-Images/external/75ceffa8f2af4e99.png)
 
 pmap显示的内存情况
 
@@ -38,7 +38,7 @@ pmap显示的内存情况
 
 gperftools的使用方法可以参考[gperftools](https://github.com/gperftools/gperftools)，gperftools的监控如下：
 
-![gperftools监控](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164631.png)
+![gperftools监控](../../Typora-Images/external/4dfa47de8e29425f.png)
 
 gperftools监控
 
@@ -50,7 +50,7 @@ gperftools监控
 
 因为使用gperftools没有追踪到这些内存，于是直接使用命令“strace -f -e”brk,mmap,munmap” -p pid”追踪向OS申请内存请求，但是并没有发现有可疑内存申请。strace监控如下图所示:
 
-![strace监控](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164642.jpg)
+![strace监控](../../Typora-Images/external/decd078a05a3d53b.jpg)
 
 strace监控
 
@@ -60,7 +60,7 @@ strace监控
 
 因为使用strace没有追踪到可疑内存申请；于是想着看看内存中的情况。就是直接使用命令`gdp -pid pid`进入GDB之后，然后使用命令`dump memory mem.bin startAddress endAddress`dump内存，其中startAddress和endAddress可以从/proc/pid/smaps中查找。然后使用`strings mem.bin`查看dump的内容，如下：
 
-![gperftools监控](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164648.jpg)
+![gperftools监控](../../Typora-Images/external/2b4c9a4cab8b0581.jpg)
 
 gperftools监控
 
@@ -72,7 +72,7 @@ gperftools监控
 
 项目启动使用strace追踪系统调用，发现确实申请了很多64M的内存空间，截图如下：
 
-![strace监控](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164654.png)
+![strace监控](../../Typora-Images/external/2b82ffc84dab7202.png)
 
 strace监控
 
@@ -80,7 +80,7 @@ strace监控
 
 使用该mmap申请的地址空间在pmap对应如下：
 
-![strace申请内容对应的pmap地址空间](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164659.png)
+![strace申请内容对应的pmap地址空间](../../Typora-Images/external/1eee54e8d9e77874.png)
 
 strace申请内容对应的pmap地址空间
 
@@ -90,7 +90,7 @@ strace申请内容对应的pmap地址空间
 
 因为strace命令中已经显示申请内存的线程ID。直接使用命令`jstack pid`去查看线程栈，找到对应的线程栈（注意10进制和16进制转换）如下：
 
-![strace申请空间的线程栈](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164705.png)
+![strace申请空间的线程栈](../../Typora-Images/external/42641dcb42dcd9a4.png)
 
 strace申请空间的线程栈
 
@@ -98,7 +98,7 @@ strace申请空间的线程栈
 
 这里基本上就可以看出问题来了：MCC（美团统一配置中心）使用了Reflections进行扫包，底层使用了Spring Boot去加载JAR。因为解压JAR使用Inflater类，需要用到堆外内存，然后使用Btrace去追踪这个类，栈如下：
 
-![btrace追踪栈](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164711.png)
+![btrace追踪栈](../../Typora-Images/external/eea46431a6e458c3.png)
 
 btrace追踪栈
 
@@ -125,7 +125,7 @@ btrace追踪栈
 
 继续探究，发现系统默认的内存分配器（glibc 2.12版本）和使用gperftools内存地址分布差别很明显，2.5G地址使用smaps发现它是属于Native Stack。内存地址分布如下：
 
-![gperftools显示的内存地址分布](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164718.png)
+![gperftools显示的内存地址分布](../../Typora-Images/external/2003907391639759.png)
 
 gperftools显示的内存地址分布
 
@@ -133,7 +133,7 @@ gperftools显示的内存地址分布
 
 到此，基本上可以确定是内存分配器在捣鬼；搜索了一下glibc 64M，发现glibc从2.11开始对每个线程引入内存池（64位机器大小就是64M内存），原文如下：
 
-![glib内存池说明](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164725.jpg)
+![glib内存池说明](../../Typora-Images/external/6cbfa5ba3a116d37.jpg)
 
 glib内存池说明
 
@@ -208,7 +208,7 @@ void free (void* ptr )
 
 笔者做了一下测试，使用不同分配器进行不同程度的扫包，占用的内存如下：
 
-![内存测试对比](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164733.jpg)
+![内存测试对比](../../Typora-Images/external/e3417e9903536acd.jpg)
 
 内存测试对比
 
@@ -222,7 +222,7 @@ void free (void* ptr )
 
 ## 总结
 
-![流程图](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260417164738.jpg)
+![流程图](../../Typora-Images/external/ffacbd75f199b7fb.jpg)
 
 流程图
 

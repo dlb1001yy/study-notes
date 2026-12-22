@@ -35,7 +35,7 @@ info No lockfile found.[1/4] Resolving packages...error Error: certificate has e
 使用命令yarn config set strict-ssl false将其改为 false 即可  
 再次运行安装命令即可顺利安装
 
-![](https://i-blog.csdnimg.cn/direct/e23dff273b944f3d908da89c4b802f91.png)
+![](../../../../Typora-Images/external/5a84ffd3358e245e.png)
 
 使用命令yarn config set strict-ssl false将其改为 false 即可
 
@@ -67,7 +67,7 @@ npm包管理器安装时也遇到过类似的问题，问题原因也是和上�
 yarn config set ignore-engines true
 ```
 
-![](https://i-blog.csdnimg.cn/direct/248d73c49d944c5e8ab0409e8153f2ab.png)
+![](../../../../Typora-Images/external/5926e17f938ac0d0.png)
 
 参考地址：[error Found incompatible module.-CSDN博客](https://blog.csdn.net/qq_44413835/article/details/123924233 "error Found incompatible module.-CSDN博客")
 

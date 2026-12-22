@@ -151,7 +151,7 @@ xhr.onreadystatechange = function(){
 }
 ```
 
-![在这里插入图片描述](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e051cf7d0caffdcfa362af1f02586ba6.png)
+![在这里插入图片描述](../../Typora-Images/external/05f88b233102af07.png)
 
 ## 三、属性
 

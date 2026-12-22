@@ -2,7 +2,7 @@
 
 相当于就是一个网页版的 Xshell 工具，操作起来跟 Xshell 操作一样。前端主要使用 Vue + Xterm + Websocket/Stomp，后端主要使用 SpringBoot + Websocket/Stomp + JSch
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1158910-20210717212440765-572504413.png)
+![img](../../Typora-Images/external/71f1cf3a22cd4dfe.png)
 
 ## 一、前端实现代码
 
@@ -16,7 +16,7 @@ Vue + websocket / stomp + xterm.js ，不清楚的自己查资料咯，我主要
 
 　　可以看下终端返回的数据都是这种带彩色的格式的，所以我们直接拿终端返回的数据去 write 是最合适的了。
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1158910-20210717220458918-948183702.png)
+![img](../../Typora-Images/external/77dc11480f73073c.png)
 
 ```vue
 <template>

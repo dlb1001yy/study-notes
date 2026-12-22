@@ -50,7 +50,7 @@ arduino复制代码//这里没有使用--name=容器名称 去指定容器名称
 docker run -it -v /centosVolume centos
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ea0c0e41319a499db2e9f5fe6b7201e2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5796ca2e346d674f.webp)
 
 2、查看数据卷是否挂载成功
 
@@ -58,7 +58,7 @@ docker run -it -v /centosVolume centos
 docker inspect 81b687fb8e88 (容器ID)
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/08a7b4ef8a1d4fb8b980fb4bfabad053~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/4fa075e4652be7cf.webp)
 可以看到，centos 容器内的`/centosVolume`数据卷挂载到宿主机`/var/lib/docker/volumes`路径下的`/0a4ea838c43ccc9af377af6d2e641b2c9fd4977c4a56408d76d31c8719b9dd8f/_data`目录了
 
 ##### 具名目录挂载
@@ -85,7 +85,7 @@ docker run -d -v 目录名称:容器内目录/文件的绝对路径[:rw/ro] -p �
 docker run -it -v hostVolume:/myVolume centos
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5dea1511ce9f4015a3c8d8d844e91c47~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/eab851ed0127e68a.webp)
 
 2、查看数据卷是否挂载成功
 
@@ -93,7 +93,7 @@ docker run -it -v hostVolume:/myVolume centos
 docker inspect 8961c0a39ce8 (容器ID)
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f397a7d45d1a4915825317c14932241d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5ed7a17a399a9a66.webp)
 可以看到，centos 容器内的`/myVolume`数据卷挂载到 宿主机的`/var/lib/docker/volumes/hostVolume/_data`目录了，这时的宿主机目录名称不在是一串随机的数字了，而是我们指定的目录名称`hostVolume`。
 
 ##### 指定目录挂载
@@ -120,21 +120,21 @@ docker run -d -v 宿主机目录/文件的绝对路径:容器内目录/文件的
 docker run -it -v /root/hostVolume:/containerVolume centos
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1ec0a7047788406cb012b38db71c2d53~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/50e44e2b4faca4be.webp)
 可以看到，此时由 root@localhost 转变成为 root@13243e227243 (容器 ID)，表示我们已经由宿主机进入到 centos 容器中。
 
 2、查看数据卷是否挂载成功
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b9fb070749e54bada0c0296a98df945d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/98417ddd493f02b8.webp)
 可以看到`centos容器`的`根目录`下多了一个 containerVolume 目录，`宿主机`的 `/root目录`下多了一个 hostVolume 目录
 
 同时还可以在`宿主机`中使用指令`docker inspect 容器ID/容器名称`来查看是否挂载成功
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bcca3bcde26a41aa9b1e84e26e75b0d2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/ac36c235efa89d32.webp)
 
 3、容器与宿主机之间进行通信
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4627692484cc428d9b042e95829b44e0~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/0f6ef47be1f2e1ba.webp)
 
 4、关闭容器后，更改宿主机 hostVolume 目录中的 host.txt 文件，容器再次启动后数据仍然同步
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/dbb5f635517d4f91ae1a63ba9e4115a7~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/c0b9f292f9d886f3.webp)
 
 #### 方式二：通过 DockerFile 添加数据卷
 
@@ -159,10 +159,10 @@ CMD /bin/bash
 docker build -f 宿主机中DockerFile文件的绝对路径 -t 新镜像名称[:版本号] .
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5a5ffeda124e4d1c8cbf527c9db77355~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/cfe5184af57502ea.webp)
 
 3、运行我们生成的 new-centos 镜像，就能够查看到在容器内中生成的数据卷
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e8d9468ac6c64101a42611242a11ec87~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/1677403f8e1ddb1b.webp)
 
 4、那么容器内的数据卷文件 / 目录地址已经知道，对应的宿主机文件 / 目录的地址怎么查看？通过如下指令
 
@@ -170,7 +170,7 @@ docker build -f 宿主机中DockerFile文件的绝对路径 -t 新镜像名称[:
 docker inspect 容器ID/容器名称
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/b7b14640335d470d9fa59d767f5ae309~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/8ce481bbe97570e3.webp)
 
 ## 三、数据卷容器
 
@@ -187,7 +187,7 @@ docker run -it/-d  -p 主机端口:容器端口 --name=容器名称 --volumes-fr
 案例：创建父容器，并在父容器的数据卷中添加数据，以挂载父容器生成子容器，实现数据共享
 
 1、启动父容器，并在父容器的 dataVolumeContainer1 目录下新增内容
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/cbdf1360fe8c47e19ca8be84644d7906~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/5e35794abf13543d.webp)
 
 2、基于父容器生成子容器 son-centos，注意是在`宿主机中`使用如下指令
 
@@ -195,10 +195,10 @@ docker run -it/-d  -p 主机端口:容器端口 --name=容器名称 --volumes-fr
 docker run -it --name=son-centos --volumes-from father-centos new-centos
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/16992757da1344fb97666d7cbd4fa788~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/29b31e99055342a2.webp)
 
 3、子容器添加数据，父容器查看数据
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0233de71bb0e40be961cefb11a726e5d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/f3090eef9f007296.webp)
 
 4、删除父容器，子容器数据依然保留
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c0c881aa106f442a8727832d25e71fad~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/d508995f3a3219ac.webp)

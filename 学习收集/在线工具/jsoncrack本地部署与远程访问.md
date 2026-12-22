@@ -30,7 +30,7 @@ docker-compose up -d
 
 浏览器访问 **http://localhost:8888**
 
-![387c460c63d38b7b1277aadbef0d57c](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/92f707eff55d355fe5875ed2a5fa052e.png)
+![387c460c63d38b7b1277aadbef0d57c](../../Typora-Images/external/5d3e1c8eabd9b594.png)
 
 我们运行 JSON Crack 后,在浏览器输入Linux局域网IP加8888端口,即可成功访问 JSON Crack 管理界面,下面安装介绍安装Cpolar内网穿透工具,实现无公网也可以远程访问本地 JSON Crack 界面
 
@@ -60,7 +60,7 @@ sudo systemctl start cpolar
 
 Cpolar安装成功后，在外部浏览器上访问Linux 的9200端口 即:【http://局域网ip:9200】，使用Cpolar账号登录,登录后即可看到cpolar web 配置界面,结下来在web 管理界面配置即可
 
-![image-20231016143741228](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5c2ad6b93ca2701a6a1a687cafe0a6a6.png)
+![image-20231016143741228](../../Typora-Images/external/ec995a05b8b1d52e.png)
 
 ## 3. 配置JSON Crack界面公网地址
 
@@ -74,17 +74,17 @@ Cpolar安装成功后，在外部浏览器上访问Linux 的9200端口 即:【ht
 
 点击`创建`
 
-![image-20231228164652547](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4c0ebe69c700cec7732bf45a83542350.png)
+![image-20231228164652547](../../Typora-Images/external/8eddb389a8a072af.png)
 
 隧道创建成功后，点击左侧的状态——在线隧道列表,查看所生成的公网访问地址，有两种访问方式,一种是http 和https
 
-![image-20231228164738903](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/be4fc11d10e96122b037a8f6d699b9a1.png)
+![image-20231228164738903](../../Typora-Images/external/511ade063b1f7897.png)
 
 ## 4. 远程访问 JSONCrack 界面
 
 使用上面的Cpolar https公网地址,在任意设备的浏览器进行访问,即可成功看到 JSONCrack 界面,这样一个公网地址且可以远程访问就创建好了,使用了Cpolar的公网域名,无需自己购买云服务器,即可发布到公网进行远程访问 !
 
-![image-20231228164952980](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/534077882336749700329e969addae53.png)
+![image-20231228164952980](../../Typora-Images/external/f534dc672e01ce25.png)
 
 为了更好地演示，我们在前述过程中使用了cpolar生成的隧道，其公网地址是随机生成的。
 
@@ -100,15 +100,15 @@ Cpolar安装成功后，在外部浏览器上访问Linux 的9200端口 即:【ht
 
 [登录cpolar官网](https://dashboard.cpolar.com/)，点击左侧的预留，选择保留二级子域名，设置一个二级子域名名称，点击保留,保留成功后复制保留的二级子域名名称
 
-![image-20231228165620117](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/46d283125a1307f8c332b81b7dd8e798.png)
+![image-20231228165620117](../../Typora-Images/external/ddec2dc146758e45.png)
 
 保留成功后复制保留成功的二级子域名的名称
 
-![image-20231228165646803](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/55b510e64568eac7cef06715a9edd834.png)
+![image-20231228165646803](../../Typora-Images/external/e2d3e863dbac2d0b.png)
 
 返回登录Cpolar web UI管理界面，点击左侧仪表盘的隧道管理——隧道列表，找到所要配置的隧道，点击右侧的编辑
 
-![image-20231228165741383](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4a79cf3a3fa8b16b6d9df1d685e82f74.png)
+![image-20231228165741383](../../Typora-Images/external/dc3260b175432aa5.png)
 
 修改隧道信息，将保留成功的二级子域名配置到隧道中
 
@@ -117,10 +117,10 @@ Cpolar安装成功后，在外部浏览器上访问Linux 的9200端口 即:【ht
 
 点击`更新`(注意,点击一次更新即可,不需要重复提交)
 
-![image-20231228165902171](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6a28b309e61714bad9e8f67445e11e5d.png)
+![image-20231228165902171](../../Typora-Images/external/1586b30ccdaf91f1.png)
 
 更新完成后,打开在线隧道列表,此时可以看到公网地址已经发生变化,地址名称也变成了固定的二级子域名名称的域名
 
-![image-20231228165935182](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/dd44e98bd5231691940ea455e479beb4.png)
+![image-20231228165935182](../../Typora-Images/external/3202388d1ec34950.png)
 
 最后,我们使用固定的公网https地址访问,可以看到访问成功,这样一个固定且永久不变的公网地址就设置好了,随时随地都可以远程访问本地 JSONCrack 界面进行[数据可视化](https://so.csdn.net/so/search?q=数据可视化&spm=1001.2101.3001.7020)管理.

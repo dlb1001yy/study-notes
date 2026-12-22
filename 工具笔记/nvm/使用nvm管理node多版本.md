@@ -39,13 +39,13 @@ nvm（node.js version management），是一个nodejs的版本管理工具。nvm
 
 [github.com/coreybutler…](https://link.juejin.cn?target=https%3A%2F%2Fgithub.com%2Fcoreybutler%2Fnvm-windows%2Freleases) 选最新版本进入即可
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/93a9a254b8f84ba08281df99e6414b3a~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/50191995bb2ff29e.webp)
 
 ## 2. 安装nvm-setup.exe
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/65c8aa8adada4ca1bd73f54e4d45df3b~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/f4e31ab17b10a579.webp)
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e989bda4a1d44df2869bdf5dc48ad838~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/906321af4436efac.webp)
 
 上面nvm和nodejs默认安装地址都是C盘，我们最好换成其他的盘，我是换成D盘。
 
@@ -62,7 +62,7 @@ node_mirror: https://npmmirror.com/mirrors/node/
 npm_mirror: https://npmmirror.com/mirrors/npm/
 ```
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/0244e3c7161f4179a1ff04cc1fbe9556~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/80cba264a5ee9cad.webp)
 
 > 第一行是 nvm 安装路径 第二行是 nodejs 路径 第三行是 node 下载镜像 第四行是 npm 下载镜像
 
@@ -70,7 +70,7 @@ npm_mirror: https://npmmirror.com/mirrors/npm/
 
 `win+R`,调用`cmd`,输入`nvm`,如下图则表示安装成功
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/af7bb7001cbe4a33a7526bd278be335b~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/c4312f11871402e0.webp)
 
 ------
 
@@ -78,7 +78,7 @@ npm_mirror: https://npmmirror.com/mirrors/npm/
 
 **管理员身份运行终端**, 先查询可使用版本号, 终端输入`nvm list available`, LST代表稳定版本
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f15c0c18073b4137973d439b1d7ecc77~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/f8c5323589b6783a.webp)
 
 1. 安装指定node版本
 
@@ -94,11 +94,11 @@ nvm use 20.13.1
 
 1. `use`完成后可以分别输入命令行 `node -v` 和 `npm -v`,检验是否安装成功
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/11e302d9318e4ca3bcd47ac4b967ca5d~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/1e90d15b06c37059.webp)
 
 1. `nvm list` 查看已安装nodejs版本, * 号表示正在使用
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f58b2414d4fd45a9bb8b1563bab1da7c~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/da5c0b72a07eadcd.webp)
 
 1. 删除某nodejs版本
 
@@ -128,7 +128,7 @@ npm config get registry
 
 1. **为了防止nvm切换node版本之后全局安装的包无法使用**,我们直接在nvm目录下创建`"node_cache"`和`"node_global"`文件夹
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/32faf34798264b35aba5dfc817935ffe~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/e4d430852f0c8b6a.webp)
 
 1. 打开命令行工具, 输入下面两句指令
 
@@ -157,17 +157,17 @@ npm config get cache
 
 1. 在[系统环境变量]新建环境变量`NODE_PATH`值为`D:\nvm\node_global\node_modules`
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/86ca9264f56b4b3a82708b96fdb2f256~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/b4ca23339d72c968.webp)
 
 1. 修改[用户变量]中的`path`变量
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6782156641aa441b90140901de3528ef~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/d9ab768200558e16.webp)
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/de79019d232e46678c96ea19ef532d2e~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/b7104c28a414d051.webp)
 
 1. 另外, 在下载完`nvm`后, 系统环境变量和用户环境变量会默认配置好`NVM_HOME`和`NVM_SYMLINK`
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f7c18d763288430ab97edb6c5f9772c1~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/10e87d652ce3912a.webp)
 
 1. 点击确定后配置完成
 
@@ -181,12 +181,12 @@ npm config get cache
 npm install http-server -g
 ```
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/f385c55115aa47ae9815761125b3bdbd~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+![image.png](../../Typora-Images/external/274a80d3948fff78.webp)
 
 ------
 
 # 八、测试切换node版本全局模块是否存在
 
-- 当前node版本运行 `http-server` ![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c5ab6b07d70641c7bde944ca1274a4b4~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
-- 切换版本后重新运行 ![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/7b05c71170554c30936300fc54af1b96~tplv-k3u1fbpfcp-jj-mark:3024:0:0:0:q75.awebp)
+- 当前node版本运行 `http-server` ![image.png](../../Typora-Images/external/b9f84f8ce7a818b7.webp)
+- 切换版本后重新运行 ![image.png](../../Typora-Images/external/9a981865780221d3.webp)
 - 测试完成,可以看到切换node版本后全局模块依然可以使用

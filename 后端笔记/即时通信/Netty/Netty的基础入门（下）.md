@@ -9,7 +9,7 @@
 3. limit：buffer 中有效的数据长度大小；
 4. capacity：初始化时的空间容量。
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_96093c0c7dab4001948d6b38384da6e0.png)
+![image](../../../Typora-Images/external/825a3232ceca26ca.png)
 
 第一，ByteBuffer 分配的长度是固定的，无法动态扩缩容，每次在存放数据的时候对容量大小做校验，扩容需要将已有的数据迁移。第二，ByteBuffer 只能通过 position 获取当前可操作的位置，因为读写共用的 position 指针，所以需要频繁调用 flip、rewind 方法切换读写状态。
 
@@ -20,7 +20,7 @@ Netty中的ByteBuf
 3. **可写字节**，向 ByteBuf 中写入数据都会存储到可写字节区域。当 writeIndex 超过 capacity，表示 ByteBuf 容量不足，需要扩容。
 4. **可扩容字节**，表示 ByteBuf 最多还可以扩容多少字节，最多扩容到 maxCapacity 为止，超过 maxCapacity 再写入就会出错。
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_7cbeb34f0278416b97ba20beb0c4f44c.png)
+![image](../../../Typora-Images/external/8dbd4373cc42046f.png)
 
 - 引用计数
 
@@ -37,7 +37,7 @@ JVM 并不知道 Netty 的引用计数是如何实现的，当 ByteBuf 对象不
 
 ####  
 
-#### ![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_9070b32896e44b9e9b42728dd3c5c3eb.png)
+#### ![image](../../../Typora-Images/external/0d3b126dfd523586.png)
 
 
 
@@ -47,7 +47,7 @@ JVM 并不知道 Netty 的引用计数是如何实现的，当 ByteBuf 对象不
 
 是一种非常经典的内存分配算法，它采用了**分离适配的设计思想**，将物理内存按照 2 的次幂进行划分，内存分配时也是按照 2 的次幂大小进行按需分配。
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_a1bb3c0c755d432f9fc0ee11822a1d9c.png)
+![image](../../../Typora-Images/external/376b8be636745eeb.png)
 
 
 
@@ -60,7 +60,7 @@ JVM 并不知道 Netty 的引用计数是如何实现的，当 ByteBuf 对象不
 
 Slab 算法在伙伴算法的基础上，对小内存的场景专门做了优化，采用了内存池的方案，解决内部碎片问题。
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_666e7400b05b404982ff85a0c8d17de1.png)
+![image](../../../Typora-Images/external/30d3b0b84a7e10e5.png)
 
 
 
@@ -78,7 +78,7 @@ kmem_cache 中包含三个 Slab 链表：**完全分配使用 slab_full**、**�
 
 
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_4bb13979fc434dbea8bdb70184528d64.png)
+![image](../../../Typora-Images/external/7d3485d150e181f0.png)
 
 
 
@@ -91,7 +91,7 @@ kmem_cache 中包含三个 Slab 链表：**完全分配使用 slab_full**、**�
 
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_72b5ae1b56334225b2f71ad76d4b57b9.png)
+![image](../../../Typora-Images/external/697979f1af47edb9.png)
 
 
 
@@ -109,10 +109,10 @@ Huge 场景，如果请求分配内存的大小大于 chunk 的大小，那么�
 4. 最终 send() 系统调用结束返回给用户进程，发生了第四次上下文切换。**第四次拷贝会异步执行**，从 Socket 缓冲区拷贝到协议引擎中。
 
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_08b0d23edd914fa1a051e525d58ef216.png)
+![image](../../../Typora-Images/external/07d544c01612b37a.png)
 
 **在 Linux 中**系统调用 sendfile() 可以实现将数据从一个文件描述符传输到另一个文件描述符，从而实现了零拷贝技术。**在 Java 中**也使用了零拷贝技术，它就是 NIO FileChannel 类中的 transferTo() 方法，它可以将数据从 FileChannel 直接传输到另外一个 Channel。
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_e99dc2b8ae114c459853648d87bbaf20.png)
+![image](../../../Typora-Images/external/4edb430aa80e9391.png)
 
 **Netty 中的零拷贝**技术除了操作系统级别的功能封装，更多的是面向用户态的数据操作优化，主要体现在以下 5 个方面：
 
@@ -123,7 +123,7 @@ Huge 场景，如果请求分配内存的大小大于 chunk 的大小，那么�
 5. Netty 使用 封装了transferTo() 方法 FileRegion，可以将文件缓冲区的数据直接传输到目标 Channel，避免内核缓冲区和用户态缓冲区之间的数据拷贝。
 
 
-![image.png](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_376d5eae2af54d33980cecde0937cd83.png)
+![image.png](../../../Typora-Images/external/e57b091c6b038d38.png)
 
 高性能数据结构
 
@@ -133,29 +133,29 @@ ThreadLocal 可以理解为线程本地变量。ThreadLocal 为变量在每个�
 
 既然多线程访问 ThreadLocal 变量时都会有自己独立的实例副本，那么很容易想到的方案就是在 ThreadLocal 中维护一个 Map，记录线程与实例之间的映射关系。当新增线程和销毁线程时都需要更新 Map 中的映射关系，因为会存在多线程并发修改，所以需要保证 Map 是线程安全的。但是在高并发的场景并发修改 Map 需要加锁，势必会降低性能。
 
-![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_2fb2bfbfcd2b4574aec6509f283ee8a4.png)
+![image](../../../Typora-Images/external/0631c1b37693911f.png)
 
 
 
 JDK 为了避免加锁，采用了相反的设计思路。以 Thread 入手，在 Thread 中维护一个 Map，记录 ThreadLocal 与实例之间的映射关系，这样在同一个线程内，Map 就不需要加锁了。
 
-#### ![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_bffbe2d166264a268e97db448799284c.png)
+#### ![image](../../../Typora-Images/external/57809eb817e6e40b.png)
 
 ThreadLocalMap 是一种使用线性探测法实现的哈希表，底层采用数组存储数据，通过魔数0x61c88647来使散列更加平衡。ThreadLocalMap 初始化一个长度为 16 的 Entry 数组。与 HashMap 不同的是，Entry 的 key 就是 ThreadLocal对象本身，value 就是用户具体需要存储的值。
 
-#### ![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_e6d865429518459c9eb0e5df4d0851d3.png)
+#### ![image](../../../Typora-Images/external/cbd5525c17086818.png)
 
 ####  
 
 Entry 继承自弱引用类 WeakReference，Entry 的 key 是弱引用，value 是强引用。在 JVM 垃圾回收时，只要发现了弱引用的对象，不管内存是否充足，都会被回收。那么为什么 Entry 的 key 要设计成弱引用呢？如果 key 都是强引用，当线 ThreadLocal 不再使用时，然而 ThreadLocalMap 中还是存在对 ThreadLocal 的强引用，那么 GC 是无法回收的，从而造成内存泄漏。
 
-#### ![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_f2c21a2f64f1489fa5fcff33e55c89de.png)
+#### ![image](../../../Typora-Images/external/9e9827cb39f27ebe.png)
 
 ####  
 
 虽然 Entry 的 key 设计成了弱引用，但是当 ThreadLocal不再使用(业务逻辑走完，但是由于线程复用导致线程并没有结束)被 GC 回收后，ThreadLocalMap 中可能出现 Entry 的 key 为 NULL，那么 Entry 的 value 一直会强引用数据而得不到释放，只能等待线程销毁。那么应该如何避免 ThreadLocalMap 内存泄漏呢？ThreadLocal 已经帮助我们做了一定的保护措施，在执行 ThreadLocal.set()/get() 方法时，ThreadLocal 会清除 ThreadLocalMap 中 key 为 NULL 的 Entry 对象，让它还能够被 GC 回收。除此之外，当线程中某个 ThreadLocal 对象不再使用时，立即调用 remove() 方法删除 Entry 对象。如果是在异常的场景中，应在 finally 代码块中进行清理，保持良好的编码意识。在Netty中，可以方便的使用FashThreadLocal来防止内存泄漏。
 
-#### ![image](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4z2t66vn63tou_57c27924191040c0a9c9287f3ef097e2.png)
+#### ![image](../../../Typora-Images/external/0652cb310fad7641.png)
 
 ####  
 
@@ -166,7 +166,7 @@ FastThreadLocal 使用 Object 数组替代了 Entry 数组，Object[0] 存储的
 1. 找到数组下标 index 位置，设置新的 value。
 2. 将 **FastThreadLocal 对象保存到待清理的 Set 中**。
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_6746df70dc6c4498910a94e99ce046b7.png)
+![image](../../../Typora-Images/external/6717b758203d7f3c.png)
 
 **高效查找。**FastThreadLocal 在定位数据的时候可以直接根据数组下标 index 获取，时间复杂度 O(1)。而 JDK 原生的 ThreadLocal 在数据较多时哈希表很容易发生 Hash 冲突，线性探测法在解决 Hash 冲突时需要不停地向下寻找，效率较低。此外，FastThreadLocal 相比 ThreadLocal 数据扩容更加简单高效，FastThreadLocal 以 index 为基准向上取整到 2 的次幂作为扩容后容量，然后把原数据拷贝到新数组。而 ThreadLocal 由于采用的哈希表，所以在扩容后需要再做一轮 rehash。
 
@@ -213,7 +213,7 @@ TimerTask 如果执行出现异常，Timer 并不会捕获，会导致线程终�
 
 - 时间轮原理分析
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_77d29a2b22a345b49bc478d7317be4a8.png)
+![image](../../../Typora-Images/external/889f06bae323ed4e.png)
 
 根据任务的到期时间进行取余和取模，然后根据取余结果将任务分布到不同的 slot 中，每个slot中根据round值决定是否操作，每次轮询到指定slot时，总时遍历最少round的对象进行执行，这样新增、执行两个操作的时间复杂度都近似O(1)。如果冲突较大可以增加数组长度，或者采用多级时间轮的方式处理。
 
@@ -221,7 +221,7 @@ TimerTask 如果执行出现异常，Timer 并不会捕获，会导致线程终�
 public HashedWheelTimer(        ThreadFactory threadFactory, //线程池，但是只创建了一个线程        long tickDuration, //时针每次 tick 的时间，相当于时针间隔多久走到下一个 slot        TimeUnit unit,             //表示 tickDuration 的时间单位，tickDuration * unit        int ticksPerWheel,  //时间轮上一共有多少个 slot，默认 512 个。boolean leakDetection,        long maxPendingTimeouts) {//最大允许等待任务数    // 省略其他代码    wheel = createWheel(ticksPerWheel); // 创建时间轮的环形数组结构    mask = wheel.length - 1; // 用于快速取模的掩码    long duration = unit.toNanos(tickDuration); // 转换成纳秒处理    workerThread = threadFactory.newThread(worker); // 创建工作线程    leak = leakDetection || !workerThread.isDaemon() ? leakDetector.track(this) : null; // 是否开启内存泄漏检测    this.maxPendingTimeouts = maxPendingTimeouts; // 最大允许等待任务数，HashedWheelTimer 中任务超出该阈值时会抛出异常}
 ```
 
-![image](https://ucc.alicdn.com/pic/developer-ecology/4z2t66vn63tou_853d18137b924b72b2229f4815d7c15f.png)
+![image](../../../Typora-Images/external/071933ad7a4cc228.png)
 
 - 时间轮空推进问题
   Netty 中的时间轮是通过固定的时间间隔 tickDuration 进行推动的，如果长时间没有到期任务，那么会存在时间轮空推进的现象，从而造成一定的性能损耗。此外，如果任务的到期时间跨度很大，例如 A 任务 1s 后执行，B 任务 6 小时之后执行，也会造成空推进的问题。

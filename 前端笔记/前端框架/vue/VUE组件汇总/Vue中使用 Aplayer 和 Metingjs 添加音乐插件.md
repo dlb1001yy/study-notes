@@ -50,7 +50,7 @@ Aplayer官网文档](https://aplayer.js.org/#/)
 
 - **使用效果如下：**
 
-  ![在这里插入图片描述](https://img-blog.csdnimg.cn/bf646b7c1a574687b1b214e32992c425.png)
+  ![在这里插入图片描述](../../../../Typora-Images/external/adef2ef99ac09c47.png)
 
   - **部分参数说明：**
 
@@ -66,7 +66,7 @@ Aplayer官网文档](https://aplayer.js.org/#/)
 
     **备注：在 `我喜欢 `中的音乐也可以一键导出歌单**
 
-  ![在这里插入图片描述](https://img-blog.csdnimg.cn/0cc5ce5f2a6f4394a815c90fe6e4afa0.png)
+  ![在这里插入图片描述](../../../../Typora-Images/external/711b7f9c556acd43.png)
 
   - **复制的音乐链接如下：**
 
@@ -76,8 +76,8 @@ Aplayer官网文档](https://aplayer.js.org/#/)
 
   **可以看到，这个链接好像没有我们想要的歌单id，不要着急，只需要将复制的链接用浏览器打开就能够的得到我们想要的播放类型和歌单id了**
 
-  ![在这里插入图片描述](https://img-blog.csdnimg.cn/6bc7f1db7230449895c22b5e1a6263f7.png)
-  ![在这里插入图片描述](https://img-blog.csdnimg.cn/723fe9a21c9346699126e47f6247436a.png)
+  ![在这里插入图片描述](../../../../Typora-Images/external/11b05bd1726fc21a.png)
+  ![在这里插入图片描述](../../../../Typora-Images/external/ae80c08acf8d9f5f.png)
 
   **通过浏览器打开链接，我们在浏览器地址栏得到以下地址：**
 

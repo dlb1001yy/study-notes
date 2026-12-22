@@ -54,7 +54,7 @@ docker --help
 docker images
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/a4225c49dc8b4a7ebbaaf0506034fdd4~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/296521d0b59bbf92.webp)
 `REPOSITORY`：镜像的仓库源，即镜像名称
 
 `TAG`：镜像版本标签，即版本号
@@ -74,7 +74,7 @@ docker images
 docker images --help
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6afd5836eef44a19b7a4d345624b300e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/9036d19516e99b7b.webp)
 **docker images 相关命令的主要用法为：** `docker images [OPTIONS] [REPOSITORY[:TAG]]`，即 docker images [docker 镜像命令选项] [镜像名称 [: 版本号]]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker images 镜像命令选项有：
@@ -109,7 +109,7 @@ docker images -aq
 docker search 镜像名称
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/357f3d9a86854d3aa19c405d626a604e~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/bda0540f28167655.webp)
 `NAME`：仓库名称
 
 `DESCRIPTION`：镜像描述
@@ -126,7 +126,7 @@ docker search 镜像名称
 docker search --help
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c100d3f9d62d443f9aed9a3711bf3d1d~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/3a1c9825076f4b8a.webp)
 **docker search 相关命令的主要用法为：** `docker search [OPTIONS] TERM`，即 docker search [docker 镜像命令选项] 镜像，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker search 镜像命令选项有：
@@ -160,7 +160,7 @@ docker search --limit n 镜像名称
 docker pull 镜像名称[:版本号]
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/27c839793e3a49d9aed425af16bf89f8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/64183e1857a374f9.webp)
 
 #### 2.5、删除 docker 镜像
 
@@ -178,7 +178,7 @@ docker rmi [-f] 镜像1ID/镜像1名称[:版本号] 镜像2ID/镜像2名称[:版
 docker rmi [-f] $(docker images -aq)
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/bf0c4d659fe8488cb1815fffb54474db~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/156f2e77ae0e90b3.webp)
 
 #### 2.6、获取 docker 镜像元信息
 
@@ -186,7 +186,7 @@ docker rmi [-f] $(docker images -aq)
 docker inspect 镜像ID/镜像名称[:版本号]
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/215c2042ba5a4f6bafbab9dcf686b08c~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/9d4354b3ef2b586a.webp)
 
 ### 3、容器相关命令
 
@@ -196,7 +196,7 @@ docker inspect 镜像ID/镜像名称[:版本号]
 docker run --help
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/abaadd314a6b42adb3f54bf61e78faf5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/df025c1145e4348c.webp)
 **docker run 相关命令的主要用法为：** `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`，即 docker run [docker 容器命令选项] 镜像 [命令] [参数]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker run 容器命令选项有：
@@ -229,10 +229,10 @@ docker run -d -v 宿主机目录/文件的绝对路径:容器内目录/文件的
 ```
 
 **注意：这里启动容器时，没有挂载容器数据卷，一般建议挂载容器数据卷，实现数据持久化操作**
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/eb35f1cb72764b08ba77fc8fa626ef67~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/02f30bf84370962b.webp)
 
 **在浏览器中，输入你的 Linux 系统的 ip 地址: 主机 (宿主机) 端口，即可访问**
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/262c8225cd10444e950e3fb549e09bb2~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/08c59a5f0cd5c82e.webp)
 
 #### 3.3、查看 docker ps 容器命令的帮助文档
 
@@ -240,7 +240,7 @@ docker run -d -v 宿主机目录/文件的绝对路径:容器内目录/文件的
 docker ps --help
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/2041e07b386e4bb3a738e7231953637b~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/d9db0d217fd87dc2.webp)
 **docker ps 相关命令的主要用法为：** `docker ps [OPTIONS]`，即 docker ps [docker 容器命令选项]，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker ps 容器命令选项有：
@@ -283,7 +283,7 @@ docker ps -aq
 docker ps
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/3393dceb47384a58a0681987582b7af5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/64569c3a1c455107.webp)
 `CONTAINER ID`：容器 ID
 
 `IMAGE`：镜像
@@ -327,7 +327,7 @@ docker rm -f 容器ID/容器名称
 docker rm -f $(docker ps -qa)
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/e05dfa2095294c2d99c2113596cd09a5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/7eb4292ebb37878c.webp)
 
 #### 3.7、查看容器内部运行的进程
 
@@ -335,7 +335,7 @@ docker rm -f $(docker ps -qa)
 docker top 容器ID/容器名称
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/47d6e392cc7f40ba9494066291bf3cc5~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/022f1a5b296052f4.webp)
 
 #### 3.8、查看容器内部元信息
 
@@ -343,7 +343,7 @@ docker top 容器ID/容器名称
 docker inspect 容器ID/容器名称
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/003f910abc7a4d5596a39f1911134d2a~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/745276b2f56b681b.webp)
 
 #### 3.9、进入正在运行的容器内并以命令行交互
 
@@ -391,7 +391,7 @@ docker cp 宿主机目录/文件的绝对路径 容器ID/容器名称:容器内�
 docker logs --help
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/c0b70b94c96f4974a56e3213bcdd9a3f~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/ea1638cc3a51613b.webp)
 **docker logs 相关命令的主要用法为：** `docker logs [OPTIONS]`CONTAINER，即 docker ps [docker 容器命令选项] 容器，`中括号[]`表示该命令选项 `可选可不选`
 
 常用的 docker logs 容器命令选项有：
@@ -421,4 +421,4 @@ docker logs --tail n 容器ID/容器名称
 docker logs -f -t 容器ID/容器名称
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/6a89ba15ad18483ea0443f899da253b8~tplv-k3u1fbpfcp-zoom-in-crop-mark:1512:0:0:0.awebp)
+![img](../../../Typora-Images/external/c5854c7fba2e9b76.webp)

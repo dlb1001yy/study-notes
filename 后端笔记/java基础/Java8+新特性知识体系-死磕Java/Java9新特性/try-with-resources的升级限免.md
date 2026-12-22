@@ -1,6 +1,6 @@
 只要学过 Java 的小伙伴都需要知道，资源用了是要关闭的，否则会发生大麻烦，轻则被骂，重则滚蛋，不要以为是玩笑话，很严重的！！
 
-![](https://sike.skjava.com/java-features/202310311000003.png)
+![](../../../../Typora-Images/external/97a8c4bd7648f1c5.png)
 
 Java 7 之前，资源需要手动关闭
 ------------------
@@ -135,11 +135,11 @@ Java 9 对 try-with-resources 的改进
 
 Java 7 虽然利用 `try-with-resources` 来优化了资源的管理，无须我们手动关闭资源，但是它依然是不够完美，它要求管理的资源必须在 `try` 子句中初始化，否则编译不通过，如下：
 
-![](https://sike.skjava.com/java-features/202310311000001.jpg)
+![](../../../../Typora-Images/external/1fff1c64fca48cb8.jpg)
 
 为了解决这个问题，Java 9 对其改进了：\*\*如果你已经有一个资源是 final 或等效于 final 变量,您可以在 try-with-resources 语句中使用该变量，而无需在 try-with-resources 语句中声明一个新变量。\*\*例如我们将编译环境调整到 Java 9 及以上去：
 
-![](https://sike.skjava.com/java-features/202310311000002.jpg)
+![](../../../../Typora-Images/external/5e3f915ffab0df38.jpg)
 
 执行结果：
 

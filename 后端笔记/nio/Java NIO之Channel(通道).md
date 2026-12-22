@@ -34,7 +34,7 @@ http://tutorials.jenkov.com/java-nio/index.html
 
 **类层次结构：**
 下面的UML图使用Idea生成的。
-![5153431ea4cfbf8d64f746d098f8bda5](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155704.png)
+![5153431ea4cfbf8d64f746d098f8bda5](../../Typora-Images/external/a49f56d925b0bb6a.png)
 
 
 #### FileChannel的使用
@@ -83,7 +83,7 @@ public class FileChannelTxt {
 
 ```
 运行效果：
-![93e3d051206ec5c22f1997fae7e3a143](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155712.png)
+![93e3d051206ec5c22f1997fae7e3a143](../../Typora-Images/external/25c6e469cd1ce2ac.png)
 通过上述实例代码，我们可以大概总结出FileChannel的一般使用规则：
 >**1. 开启FileChannel**
 
@@ -208,9 +208,9 @@ public class WebServer {
 ```
 **运行效果**
 客户端：
-![37ac5661df301bcc55f3bab690d6c3ea](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155722.png)
+![37ac5661df301bcc55f3bab690d6c3ea](../../Typora-Images/external/18806d983eea0351.png)
 服务端：
-![d6b8298bd2108e3fcd6ed422cec8daa8](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155727.png)
+![d6b8298bd2108e3fcd6ed422cec8daa8](../../Typora-Images/external/3653e915482ecf8c.png)
 通过上述实例代码，我们可以大概总结出SocketChannel和ServerSocketChannel的使用的一般使用规则：
 考虑到篇幅问题，下面只给出大致步骤，不贴代码，可以结合上述实例理解。
 **客户端**
@@ -266,7 +266,7 @@ Scatter/Gather功能是通道(Channel)提供的  并不是Buffer。
 
 **Scattering Reads**
 "scattering read"是把数据从单个Channel写入到多个buffer,如下图所示：
-![820b8ed4fd205e451772c9d18e0d629f](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155734.png)
+![820b8ed4fd205e451772c9d18e0d629f](../../Typora-Images/external/07e25622992b687a.png)
 示例代码:
 
 ```
@@ -281,7 +281,7 @@ read()方法内部会负责把数据按顺序写进传入的buffer数组内。�
 无论是scatter还是gather操作，都是按照buffer在数组中的顺序来依次读取或写入的；
 **Gathering Writes**
 "gathering write"把多个buffer的数据写入到同一个channel中，下面是示意图
-![f39ff57a4463a05cc93ae22f402e6683](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260424155741.png)
+![f39ff57a4463a05cc93ae22f402e6683](../../Typora-Images/external/33651dc857bda6b7.png)
 示例代码：
 ```
 ByteBuffer header = ByteBuffer.allocate(128);

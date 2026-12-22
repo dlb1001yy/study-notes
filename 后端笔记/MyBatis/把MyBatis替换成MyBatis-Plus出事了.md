@@ -14,7 +14,7 @@
 
 　　先准备一张表 tbl_order ，然后初始化 2 条数据
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222101019744-1964200206.png)
+![img](../../Typora-Images/external/e48ad0bf4163372e.png)
 
 　　为了简化演示，我就直接用 Mybatis-Plus 搭建一个示例 demo ，以此来模拟下 "小伙" 替换的过程
 
@@ -28,7 +28,7 @@
 
 　　注意看 Caused by 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222103221851-487859531.png)
+![img](../../Typora-Images/external/1676ade4723187eb.png)
 
 　　不支持的转换类型： java.time.LocalDateTime 
 
@@ -36,13 +36,13 @@
 
 　　那 mysql-connector-java 哪个版本支持了，答案是： 5.1.37 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222113046932-82285823.png)
+![img](../../Typora-Images/external/455129ef5e817032.png)
 
 ### 升级mysql-connector-java
 
 　　将 mysql-connector-java 升级到 5.1.37 ，再执行下 com.qsl.OrderTest#orderListAllTest 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222132631551-1985154516.png)
+![img](../../Typora-Images/external/16c6a33c7fa2fa07.png)
 
 　　不再报异常，查询结果也正确
 
@@ -60,11 +60,11 @@
 
 　　很简单，直接从异常堆栈入手
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222135635555-1859103631.png)
+![img](../../Typora-Images/external/1311b2683df3d970.png)
 
 　　点了之后，你会发现方法很简单
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222135835612-1282280785.png)
+![img](../../Typora-Images/external/f5637457d18aacc3.png)
 
 　　这么简单的代码能有什么问题？
 
@@ -76,13 +76,13 @@
 
 　　你看下 MyBatis-Plus 的[官方说明](https://baomidou.com/pages/24112f/)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222140851216-2882371.png)
+![img](../../Typora-Images/external/269126d57f185ea3.png)
 
 　　既然基于 Mybatis 3.5.0 没有抛异常，而基于 3.5.1 抛了异常， LocalDateTimeTypeHandler 在 3.5.1 肯定做了调整
 
 　　我们来看下调整了什么？
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222142256146-1372417338.png)
+![img](../../Typora-Images/external/7da0427a3f185e50.png)
 
 　　看出什么了？
 
@@ -100,11 +100,11 @@
 
 　　我们同样从异常堆栈入手
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222145015996-377621436.png)
+![img](../../Typora-Images/external/2066c85cb68d608c.png)
 
 　　点了之后，可以看到下图
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222145423305-1072496934.png)
+![img](../../Typora-Images/external/0fa98d675a2ece66.png)
 
 　　往上滑动鼠标，就可以看到支持的类型了
 
@@ -124,7 +124,7 @@
 
 　　再执行 com.qsl.OrderTest#orderListAllTest 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222152610041-59612503.png)
+![img](../../Typora-Images/external/f3906f05a570fb8f.png)
 
 　　此刻我就想问 "小伙" ：刺不刺激？
 
@@ -132,7 +132,7 @@
 
 　　同样从异常堆栈入手
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222153950067-494161739.png)
+![img](../../Typora-Images/external/c5466a6ea8b22cbf.png)
 
 　　看出什么了？
 
@@ -140,11 +140,11 @@
 
 　　修复问题要紧，我们先看哪个版本进行修复了？
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222155351634-1362266220.png)
+![img](../../Typora-Images/external/d82506b732748d96.png)
 
 　　将 mysql-connector-java 升级到 5.1.42 
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222160016325-1330480154.png)
+![img](../../Typora-Images/external/911d8e6aea6ebc97.png)
 
 　　问题得以修复
 
@@ -176,7 +176,7 @@
 
 ### 优化前的校验
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222185229128-1291256876.png)
+![img](../../Typora-Images/external/77b9ed7611ad0e3e.png)
 
 　　 listFileGenerateLog 作用是根据参数查询文件生成记录，具体实现不用关注
 
@@ -188,7 +188,7 @@
 
 　　碰到 Bug 你能忍？我是忍不了一点，反手就是一个优化
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/747662-20240222185823429-1773930370.png)
+![img](../../Typora-Images/external/e1aba5f2ad99c518.png)
 
 　　这是不是就符合业务要求了？
 

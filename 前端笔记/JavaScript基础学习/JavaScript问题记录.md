@@ -107,19 +107,19 @@ BAD_SSL_CLIENT_AUTH_CERT：由于客户端证书有误，无法登录到网站(�
 
 post请求接口报错net::ERR_CONNECTION_REFUSED，AxiosError中 code: "ERR_NETWORK"。百度了有说跨域有说请求格式不对，我的跨域已经在nodejs中设置了cors，还是不知道什么原因
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/721f1f70c68699c8d9691fccccdaf260.png)
+![img](../../Typora-Images/external/90fd318fa82ef5a3.png)
 
 
 
-查看network发现请求了两次接口，百度说**strict-origin-when-cross-origin**跨域报错，按照说的操作还是不行![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/4cc9677a393406f582a9d29e384dd5a0.png)
+查看network发现请求了两次接口，百度说**strict-origin-when-cross-origin**跨域报错，按照说的操作还是不行![img](../../Typora-Images/external/48637a9a690de610.png)
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/5425ef992e2a730494896a39916c34b6.png)
+![img](../../Typora-Images/external/e3ff2cd920c73a2a.png)
 
 
 
  最后看是请求头不一致，API接口的里的Content-Type：application/x-www-form-urlencoded，前端请求头显示Content-Type:application/json
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/1c6a70c90a9d6d4ddec44f97d32b7b08.png)
+![img](../../Typora-Images/external/97706292ee89b73e.png)
 
 
 
@@ -144,7 +144,7 @@ insertTodo(kw){
     },
 ```
 
-![img](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/ff170b150b87c2af37cc143139cd698c.png)
+![img](../../Typora-Images/external/e3df7c9257adb4da.png)
 
 ​    前端向后端传输数据时，如果是get传输，直接传在url后;如果是post传输，则在请求体body中传输。在body中的数据格式又有两种，一种是 json 数据格式，另一种是 字符串。具体要用哪种格式取决于后端入参的格式
 ​    如果后端接收ison数据类型，post 的 headers 需要设置{'content-type': 'application/ison' }，传给后端的数据就形如{'name':'edward’,'age':'25'}

@@ -1,4 +1,4 @@
-![dlb-logo](https://gitee.com/dlbyy/dlb-file/raw/master/Typora-Images/20260416111501.png)
+![dlb-logo](Typora-Images/external/499672cbabfd692b.png)
 
 # 我的文档
 
