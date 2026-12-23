@@ -1,0 +1,568 @@
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" stroke-linejoin="round" stroke-linecap="round">
+   <rect width="1600" height="900" fill="#fffdf7">
+   </rect>
+   <defs>
+    <pattern width="24" height="24" patternUnits="userSpaceOnUse">
+     <circle cx="4" cy="4" r="1" fill="#e7e4da">
+     </circle>
+    </pattern>
+   </defs>
+   <rect width="1600" height="900" fill="url(#dot)">
+   </rect>
+   <path d="M50 96 Q220 90 430 95" stroke="#ffcb7a" stroke-width="11" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="76" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="46" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    企业 Agent 运行时：内核必备，钩子与事件按需
+   </text>
+   <text x="1552" y="74" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    Pi Agent    /    03   ·   07
+   </text>
+   <path d="M48 818 Q800 814 1552 818" stroke="#51647a" stroke-width="2" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="868" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    内核硬规则不可裁剪；钩子、队列、事件按需实现；对外只开放申请过的策略位，模型接入与出域闸门留在平台。
+   </text>
+   <text x="1552" y="869" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#137666">
+    
+    
+    
+    方才编程
+   </text>
+   <path d="M50 112 q486.0 -2 952 0 q10 0 10 10 l0 570 q0 10 -10 10 q-486.0 2 -952 0 q-10 0 -10 -10 l0 -570 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#eef4ff" stroke-dasharray="none">
+   </path>
+   <path d="M44 116 Q623.1999999999999 109 997 114" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="60" y="146" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#365da2">
+    
+    
+    
+    共享运行时（平台资产）：内核必备，钩子与事件分三档
+   </text>
+   <text x="994" y="146" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    业务不改内核
+   </text>
+   <path d="M66 158 q470.0 -2 920 0 q10 0 10 10 l0 124 q0 10 -10 10 q-470.0 2 -920 0 q-10 0 -10 -10 l0 -124 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2.2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <path d="M60 162 Q620.0 155 981 160" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="72" y="184" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.5" font-weight="600" text-anchor="start" fill="#365da2">
+    
+    
+    
+    ① 必备内核 · 不可裁剪，业务不可改
+   </text>
+   <path d="M82 196 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M76 200 Q250.79999999999998 193 355 198" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="221.0" y="217" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    两层循环
+   </text>
+   <text x="221.0" y="236.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    内层 Turn + 外层 follow-up
+   </text>
+   <path d="M392 196 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M386 200 Q560.8 193 665 198" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="531.0" y="217" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    stopReason 分支
+   </text>
+   <text x="531.0" y="236.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    5 个取值，业务不可覆盖
+   </text>
+   <path d="M702 196 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M696 200 Q870.8 193 975 198" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="841.0" y="217" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    截断保护
+   </text>
+   <text x="841.0" y="236.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    length 且带 toolCall → 整批不执行
+   </text>
+   <path d="M82 248 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M76 252 Q250.79999999999998 245 355 250" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="221.0" y="269" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    失败分类
+   </text>
+   <text x="221.0" y="288.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    工具失败写回，请求失败硬退出
+   </text>
+   <path d="M392 248 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M386 252 Q560.8 245 665 250" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="531.0" y="269" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    工具执行管线
+   </text>
+   <text x="531.0" y="288.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    查找 → 校验 → 审核 → 执行 → 回填
+   </text>
+   <path d="M702 248 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M696 252 Q870.8 245 975 250" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="841.0" y="269" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    消息配对与原序
+   </text>
+   <text x="841.0" y="288.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    toolCall / toolResult 成对回填
+   </text>
+   <path d="M66 312 q470.0 -2 920 0 q10 0 10 10 l0 128 q0 10 -10 10 q-470.0 2 -920 0 q-10 0 -10 -10 l0 -128 q0 -10 10 -10Z" stroke="#137666" stroke-width="2.2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <path d="M60 316 Q620.0 309 981 314" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="72" y="338" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.5" font-weight="600" text-anchor="start" fill="#137666">
+    
+    
+    
+    ② 建议基线 · 默认装上，平台统一实现（3 个钩子 + 4 组最小事件）
+   </text>
+   <path d="M82 350 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M76 354 Q250.79999999999998 347 355 352" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="221.0" y="371" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    streamFn
+   </text>
+   <text x="221.0" y="390.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    调模型：接企业模型网关
+   </text>
+   <path d="M392 350 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M386 354 Q560.8 347 665 352" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="531.0" y="371" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    convertToLlm
+   </text>
+   <text x="531.0" y="390.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    出域转换：内部消息 → 模型消息
+   </text>
+   <path d="M702 350 q149.0 -2 278 0 q10 0 10 10 l0 26 q0 10 -10 10 q-149.0 2 -278 0 q-10 0 -10 -10 l0 -26 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M696 354 Q870.8 347 975 352" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="841.0" y="371" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    beforeToolCall
+   </text>
+   <text x="841.0" y="390.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    执行前审核：可 block 拦截
+   </text>
+   <path d="M82 404 q108.0 -2 196 0 q10 0 10 10 l0 20 q0 10 -10 10 q-108.0 2 -196 0 q-10 0 -10 -10 l0 -20 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M76 408 Q201.6 401 273 406" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="180.0" y="428.725" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    agent_start / agent_end
+   </text>
+   <path d="M310 404 q108.0 -2 196 0 q10 0 10 10 l0 20 q0 10 -10 10 q-108.0 2 -196 0 q-10 0 -10 -10 l0 -20 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M304 408 Q429.6 401 501 406" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="408.0" y="428.725" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    turn_start / turn_end
+   </text>
+   <path d="M538 404 q108.0 -2 196 0 q10 0 10 10 l0 20 q0 10 -10 10 q-108.0 2 -196 0 q-10 0 -10 -10 l0 -20 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M532 408 Q657.6 401 729 406" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="636.0" y="428.725" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    message_start / message_end
+   </text>
+   <path d="M766 404 q108.0 -2 196 0 q10 0 10 10 l0 20 q0 10 -10 10 q-108.0 2 -196 0 q-10 0 -10 -10 l0 -20 q0 -10 10 -10Z" stroke="#137666" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M760 408 Q885.6 401 957 406" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="864.0" y="428.725" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    tool_execution_end
+   </text>
+   <path d="M66 470 q470.0 -2 920 0 q10 0 10 10 l0 196 q0 10 -10 10 q-470.0 2 -920 0 q-10 0 -10 -10 l0 -196 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2.2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <path d="M60 474 Q620.0 467 981 472" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="72" y="496" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.5" font-weight="600" text-anchor="start" fill="#aa470f">
+    
+    
+    
+    ③ 按业务判断 · 按需实现，有场景才加（没有场景就不做、不开放）
+   </text>
+   <path d="M82 508 q86.0 -2 152 0 q10 0 10 10 l0 32 q0 10 -10 10 q-86.0 2 -152 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M76 512 Q175.2 505 229 510" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="158.0" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    finishTurn
+   </text>
+   <text x="158.0" y="551" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    验收 / 预算上限
+   </text>
+   <path d="M266 508 q86.0 -2 152 0 q10 0 10 10 l0 32 q0 10 -10 10 q-86.0 2 -152 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M260 512 Q359.2 505 413 510" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="342.0" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    prepareNextTurn
+   </text>
+   <text x="342.0" y="551" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    压缩 / 换模型
+   </text>
+   <path d="M450 508 q86.0 -2 152 0 q10 0 10 10 l0 32 q0 10 -10 10 q-86.0 2 -152 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M444 512 Q543.2 505 597 510" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="526.0" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    prepareRequest
+   </text>
+   <text x="526.0" y="551" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    投影 / 路由
+   </text>
+   <path d="M634 508 q86.0 -2 152 0 q10 0 10 10 l0 32 q0 10 -10 10 q-86.0 2 -152 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M628 512 Q727.2 505 781 510" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="710.0" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    transformContext
+   </text>
+   <text x="710.0" y="551" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    裁剪 / 摘要
+   </text>
+   <path d="M818 508 q86.0 -2 152 0 q10 0 10 10 l0 32 q0 10 -10 10 q-86.0 2 -152 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M812 512 Q911.2 505 965 510" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="894.0" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    afterToolCall
+   </text>
+   <text x="894.0" y="551" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    结果脱敏 / 截断
+   </text>
+   <path d="M90 572 q107.0 -2 194 0 q10 0 10 10 l0 32 q0 10 -10 10 q-107.0 2 -194 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M84 576 Q208.4 569 279 574" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="187.0" y="596" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    steering 队列
+   </text>
+   <text x="187.0" y="615" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    运行中插话
+   </text>
+   <path d="M316 572 q107.0 -2 194 0 q10 0 10 10 l0 32 q0 10 -10 10 q-107.0 2 -194 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M310 576 Q434.4 569 505 574" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="413.0" y="596" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    follow-up 队列
+   </text>
+   <text x="413.0" y="615" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    结束后追加
+   </text>
+   <path d="M542 572 q107.0 -2 194 0 q10 0 10 10 l0 32 q0 10 -10 10 q-107.0 2 -194 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M536 576 Q660.4 569 731 574" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="639.0" y="596" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    message_update
+   </text>
+   <text x="639.0" y="615" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    流式 UI 刷新
+   </text>
+   <path d="M768 572 q107.0 -2 194 0 q10 0 10 10 l0 32 q0 10 -10 10 q-107.0 2 -194 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2" fill="#ffffff" stroke-dasharray="none">
+   </path>
+   <path d="M762 576 Q886.4 569 957 574" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="865.0" y="596" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    tool_execution_*
+   </text>
+   <text x="865.0" y="615" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    start / update 进度
+   </text>
+   <text x="72" y="656" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    开了不用的钩子只多一层排错成本，还会放大「钩子顺序是契约」的升级面。
+   </text>
+   <path d="M1046 112 h500 q14 0 14 14 v562 q0 14 -14 14 h-500 q-14 0 -14 -14 v-562 q0 -14 14 -14Z" stroke="#51647a" stroke-width="2.2" fill="none" stroke-dasharray="9 7">
+   </path>
+   <text x="1048" y="146" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    对外暴露分级：开放策略位，不开放全部钩子
+   </text>
+   <path d="M1058 160 q248.0 -2 476 0 q10 0 10 10 l0 92 q0 10 -10 10 q-248.0 2 -476 0 q-10 0 -10 -10 l0 -92 q0 -10 10 -10Z" stroke="#137666" stroke-width="2.5" fill="#e3f5ed" stroke-dasharray="none">
+   </path>
+   <path d="M1052 164 Q1345.6 157 1529 162" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1062" y="186" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#137666">
+    
+    
+    
+    默认开放 · 低风险
+   </text>
+   <text x="1062" y="210" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 业务工具注册（统一过工具网关）
+   </text>
+   <text x="1062" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 事件订阅：只读通知，按需订阅
+   </text>
+   <text x="1062" y="252" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 订阅方异常隔离，不影响循环
+   </text>
+   <path d="M1058 284 q248.0 -2 476 0 q10 0 10 10 l0 118 q0 10 -10 10 q-248.0 2 -476 0 q-10 0 -10 -10 l0 -118 q0 -10 10 -10Z" stroke="#aa470f" stroke-width="2.5" fill="#ffe8ca" stroke-dasharray="none">
+   </path>
+   <path d="M1052 288 Q1345.6 281 1529 286" stroke="#aa470f" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1062" y="310" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#aa470f">
+    
+    
+    
+    申请开放 · 改变循环走向
+   </text>
+   <text x="1062" y="334" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · beforeToolCall 审批规则
+   </text>
+   <text x="1062" y="355.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · finishTurn 验收 / 预算上限
+   </text>
+   <text x="1062" y="377" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · afterToolCall 脱敏 · 压缩阈值 / 路由
+   </text>
+   <text x="1062" y="398.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 治理：契约版本化 · 超时兜底 · 回归用例
+   </text>
+   <path d="M1058 434 q248.0 -2 476 0 q10 0 10 10 l0 118 q0 10 -10 10 q-248.0 2 -476 0 q-10 0 -10 -10 l0 -118 q0 -10 10 -10Z" stroke="#794c97" stroke-width="2.5" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M1052 438 Q1345.6 431 1529 436" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1062" y="460" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#794c97">
+    
+    
+    
+    平台保留 · 业务只交配置
+   </text>
+   <text x="1062" y="484" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · streamFn 模型接入（模型网关）
+   </text>
+   <text x="1062" y="505.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · convertToLlm 出域闸门（只此一处）
+   </text>
+   <text x="1062" y="527" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · prepareRequest 投影对齐 · 队列投递
+   </text>
+   <text x="1062" y="548.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 业务只交配置：路由 / 脱敏字段 / 阈值
+   </text>
+   <path d="M1058 584 q248.0 -2 476 0 q10 0 10 10 l0 84 q0 10 -10 10 q-248.0 2 -476 0 q-10 0 -10 -10 l0 -84 q0 -10 10 -10Z" stroke="#51647a" stroke-width="2.5" fill="#f1f2f3" stroke-dasharray="none">
+   </path>
+   <path d="M1052 588 Q1345.6 581 1529 586" stroke="#51647a" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1062" y="610" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    按产品形态开放 · 交互式产品才开
+   </text>
+   <text x="1062" y="634" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · message_update / tool_execution_update
+   </text>
+   <text x="1062" y="655" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · steering / follow-up 干预入口
+   </text>
+   <text x="1062" y="676" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    · 后台任务、定时任务不暴露
+   </text>
+   <path d="M50 712 q760.0 -2 1500 0 q10 0 10 10 l0 62 q0 10 -10 10 q-760.0 2 -1500 0 q-10 0 -10 -10 l0 -62 q0 -10 10 -10Z" stroke="#365da2" stroke-width="2.2" fill="#eef4ff" stroke-dasharray="none">
+   </path>
+   <path d="M44 716 Q952.0 709 1545 714" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="60" y="746" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.5" font-weight="600" text-anchor="start" fill="#365da2">
+    
+    
+    
+    平台依赖（横切所有边界）：模型网关 · 工具网关 · 会话存储 · 审计与可观测
+   </text>
+   <text x="60" y="777" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.5" font-weight="600" text-anchor="start" fill="#aa470f">
+    
+    
+    
+    超时与取消 → AbortSignal 穿透模型请求、工具执行与审核等待；信号在每个等待边界各查一次。
+   </text>
+  </svg>

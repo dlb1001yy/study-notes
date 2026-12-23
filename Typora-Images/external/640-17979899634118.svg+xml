@@ -1,0 +1,270 @@
+  <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" stroke-linejoin="round" stroke-linecap="round">
+   <rect width="1200" height="760" fill="#fffdf7">
+   </rect>
+   <defs>
+    <pattern width="24" height="24" patternUnits="userSpaceOnUse">
+     <circle cx="4" cy="4" r="1" fill="#e7e4da">
+     </circle>
+    </pattern>
+   </defs>
+   <rect width="1200" height="760" fill="url(#dot)">
+   </rect>
+   <path d="M47 82 Q180 76 360 81" stroke="#ffcb7a" stroke-width="10" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="44" y="64" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="38" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    stopReason：循环唯一的信号灯
+   </text>
+   <text x="1156" y="62" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    Pi Agent    /    03   ·   01b
+   </text>
+   <path d="M44 682 Q600 678 1156 682" stroke="#51647a" stroke-width="2" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="44" y="722" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    循环只认 stopReason 做分支；error / aborted 之后是否重试，由产品层看 errorMessage 决定。
+   </text>
+   <text x="1156" y="723" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="end" fill="#137666">
+    
+    
+    
+    方才编程
+   </text>
+   <path d="M350 112 q260.0 -2 500 0 q10 0 10 10 l0 32 q0 10 -10 10 q-260.0 2 -500 0 q-10 0 -10 -10 l0 -32 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M344 116 Q652.0 109 845 114" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="600.0" y="144.425" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    ④ 流式拿回答结束：AssistantMessage 带 stopReason（停止原因）
+   </text>
+   <path d="M600 164 L600 190" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M600 190 L592.8756888217057 179.12598555110256" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M600 190 L607.1243111782943 179.12598555110256" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M350 190 q260.0 -2 500 0 q10 0 10 10 l0 30 q0 10 -10 10 q-260.0 2 -500 0 q-10 0 -10 -10 l0 -30 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M344 194 Q652.0 187 845 192" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="600.0" y="221.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    ⑤ 看 stopReason 分支（内核判断，业务不可覆盖）
+   </text>
+   <path d="M600 240 L600 266 L185 266 L185 288" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M600 266 L457 266 L457 288" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M457 288 L450 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M457 288 L464 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M600 266 L729 266 L729 288" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 288 L722 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 288 L736 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M600 266 L1001 266 L1001 288" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1001 288 L994 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1001 288 L1008 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M185 288 L178 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M185 288 L192 277" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M66 290 q129.0 -2 238 0 q10 0 10 10 l0 162 q0 10 -10 10 q-129.0 2 -238 0 q-10 0 -10 -10 l0 -162 q0 -10 10 -10Z" stroke="#b43f39" stroke-width="3" fill="#ffebe7" stroke-dasharray="none">
+   </path>
+   <path d="M60 294 Q210.79999999999998 287 299 292" stroke="#b43f39" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="185" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    error / aborted（出错 / 中断）
+   </text>
+   <text x="185" y="344" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    红卡 A：硬退出
+   </text>
+   <text x="185" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    不执行工具、不看队列
+   </text>
+   <text x="185" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    finishTurn → turn_end
+   </text>
+   <text x="185" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    → agent_end → return
+   </text>
+   <path d="M338 290 q129.0 -2 238 0 q10 0 10 10 l0 162 q0 10 -10 10 q-129.0 2 -238 0 q-10 0 -10 -10 l0 -162 q0 -10 10 -10Z" stroke="#b43f39" stroke-width="3" fill="#ffebe7" stroke-dasharray="none">
+   </path>
+   <path d="M332 294 Q482.79999999999995 287 571 292" stroke="#b43f39" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="457" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    length 且带 toolCall
+   </text>
+   <text x="457" y="344" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    红卡 B：整批失败
+   </text>
+   <text x="457" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    不执行；每个调用各得
+   </text>
+   <text x="457" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    一条错误 toolResult
+   </text>
+   <text x="457" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    随后照常进 ⑦
+   </text>
+   <path d="M610 290 q129.0 -2 238 0 q10 0 10 10 l0 162 q0 10 -10 10 q-129.0 2 -238 0 q-10 0 -10 -10 l0 -162 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M604 294 Q754.8 287 843 292" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="729" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    有 toolCall（非 length）
+   </text>
+   <text x="729" y="344" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    进入 ⑥ 执行工具批次
+   </text>
+   <text x="729" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    结果按原序写回
+   </text>
+   <text x="729" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    toolResult 交回模型
+   </text>
+   <text x="729" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    再进 ⑦ finishTurn
+   </text>
+   <path d="M882 290 q129.0 -2 238 0 q10 0 10 10 l0 162 q0 10 -10 10 q-129.0 2 -238 0 q-10 0 -10 -10 l0 -162 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M876 294 Q1026.8 287 1115 292" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1001" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    stop / length 且无 toolCall
+   </text>
+   <text x="1001" y="344" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    绕过 ⑥
+   </text>
+   <text x="1001" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    不执行工具
+   </text>
+   <text x="1001" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    直接进 ⑦ finishTurn
+   </text>
+   <text x="1001" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    由外部决定去留
+   </text>
+   <path d="M457 472 L457 492" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 472 L729 492" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1001 472 L1001 492" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M457 492 L1001 492" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 492 L729 508" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 508 L721.8756888217057 497.1259855511026" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M729 508 L736.1243111782943 497.1259855511026" stroke="#51647a" stroke-width="2.5" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M330 508 q390.0 -2 760 0 q10 0 10 10 l0 24 q0 10 -10 10 q-390.0 2 -760 0 q-10 0 -10 -10 l0 -24 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M324 512 Q788.0 505 1085 510" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="710.0" y="536.25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    三路汇合 → ⑦ finishTurn（本轮收尾）→ 发 turn_end → 判断去留
+   </text>
+   <path d="M66 572 q544.0 -2 1068 0 q10 0 10 10 l0 24 q0 10 -10 10 q-544.0 2 -1068 0 q-10 0 -10 -10 l0 -24 q0 -10 10 -10Z" stroke="#794c97" stroke-width="2" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M60 576 Q708.8 569 1129 574" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="70" y="600" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#794c97">
+    
+    
+    
+    5 个取值：toolUse 要用工具 · stop 正常结束 · length 达到上限（模型 API 给）；error 出错 · aborted 中断信号（流式层 catch 兜底注入）
+   </text>
+   <path d="M66 624 q544.0 -2 1068 0 q10 0 10 10 l0 24 q0 10 -10 10 q-544.0 2 -1068 0 q-10 0 -10 -10 l0 -24 q0 -10 10 -10Z" stroke="#51647a" stroke-width="2" fill="#f1f2f3" stroke-dasharray="none">
+   </path>
+   <path d="M60 628 Q708.8 621 1129 626" stroke="#51647a" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="70" y="652" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    继续条件：toolCalls 非空，且不是全部 terminate（every 不是 some）——只要有一个工具还在正常工作就继续
+   </text>
+  </svg>

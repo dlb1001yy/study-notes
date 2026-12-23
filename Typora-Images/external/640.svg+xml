@@ -1,0 +1,230 @@
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" stroke-linejoin="round" stroke-linecap="round">
+   <rect width="1600" height="900" fill="#fffdf7">
+   </rect>
+   <defs>
+    <pattern width="24" height="24" patternUnits="userSpaceOnUse">
+     <circle cx="4" cy="4" r="1" fill="#e7e4da">
+     </circle>
+    </pattern>
+   </defs>
+   <rect width="1600" height="900" fill="url(#dot)">
+   </rect>
+   <path d="M51 94 Q200 87 372 93" stroke="#ffcb7a" stroke-width="11" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="75" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="41.3" font-weight="700" text-anchor="start" fill="#20334a">
+    
+    
+    
+    一次会话活动里，Trace、Turn、Message、ToolExecution 怎么嵌套
+   </text>
+   <text x="1548" y="72" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    Pi Agent    /    03   ·   02
+   </text>
+   <path d="M48 816 Q700 812 1552 816" stroke="#51647a" stroke-width="2" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="867" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="26.0" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    一个 Turn 包含一次模型调用和它触发的整批工具。agent_end 之后，会话活动可能仍在继续。
+   </text>
+   <text x="1552" y="868" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" text-anchor="end" fill="#137666">
+    
+    
+    
+    方才编程
+   </text>
+   <path d="M55 124 q755.0 -2 1490 0 q11 0 10 10 l1 639 q0 10 -11 10 q-755.0 2 -1490 0 q-11 0 -10 -10 l-1 -639 q0 -10 11 -10Z" stroke="#137666" stroke-width="3" fill="#e3f5ed" stroke-dasharray="none">
+   </path>
+   <path d="M49 128 Q951.0 121 1540 126 M1552 136 l5 645" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="65" y="163" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28.0" font-weight="700" text-anchor="start" fill="#137666">
+    
+    
+    
+    Session 活动   ·   AgentSession
+   </text>
+   <text x="1536" y="161" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    agent.prompt → agent_settled
+   </text>
+   <path d="M82 196 q727.5 -2 1435 0 q11 0 10 10 l1 404 q0 10 -11 10 q-727.5 2 -1435 0 q-11 0 -10 -10 l-1 -404 q0 -10 11 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M76 200 Q945.0 193 1512 198 M1524 208 l5 410" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="92" y="235" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28.0" font-weight="700" text-anchor="start" fill="#365da2">
+    
+    
+    
+    Trace 1   ·   内核运行
+   </text>
+   <text x="1508" y="233" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    agent_start → agent_end
+   </text>
+   <path d="M103.0 251 q227.0 -2 434.0 0 q11 0 10 10 l1 329 q0 10 -11 10 q-227.0 2 -434.0 0 q-11 0 -10 -10 l-1 -329 q0 -10 11 -10Z" stroke="#794c97" stroke-width="3" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M97.0 255 Q365.4 248 532.0 253 M544.0 263 l5 335" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="113.0" y="290" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28.0" font-weight="700" text-anchor="start" fill="#794c97">
+    
+    
+    
+    Turn 1
+   </text>
+   <path d="M121.0 312.0 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="320.0" y="330.3433333333333" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    模型调用 → toolUse
+   </text>
+   <text x="320.0" y="352.7833333333333" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    message_start → message_update
+   </text>
+   <text x="320.0" y="375.2233333333333" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="17.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    → message_end
+   </text>
+   <path d="M121.0 411.6666666666667 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="320.0" y="439.68" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    read 工具执行
+   </text>
+   <text x="320.0" y="468.72" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    tool_execution_start → update → end
+   </text>
+   <path d="M320.0 385.6666666666667 L320.0 407.6666666666667" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M326.4755845848076 397.56385496471944 L320.0 407.6666666666667 L313.5244154151924 397.56385496471944" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M121.0 511.33333333333337 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="320.0" y="553.8666666666668" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    turn_end
+   </text>
+   <path d="M320.0 485.33333333333337 L320.0 507.33333333333337" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M326.4755845848076 497.2305216313861 L320.0 507.33333333333337 L313.5244154151924 497.2305216313861" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M583.0 251 q227.0 -2 434.0 0 q11 0 10 10 l1 329 q0 10 -11 10 q-227.0 2 -434.0 0 q-11 0 -10 -10 l-1 -329 q0 -10 11 -10Z" stroke="#794c97" stroke-width="3" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M577.0 255 Q845.4 248 1012.0 253 M1024.0 263 l5 335" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="593.0" y="290" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28.0" font-weight="700" text-anchor="start" fill="#794c97">
+    
+    
+    
+    Turn 2
+   </text>
+   <path d="M601.0 312.0 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="800.0" y="354.5333333333333" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    模型调用 → toolUse
+   </text>
+   <path d="M601.0 411.6666666666667 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="800.0" y="454.2" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    edit 工具执行
+   </text>
+   <path d="M800.0 385.6666666666667 L800.0 407.6666666666667" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M806.4755845848076 397.56385496471944 L800.0 407.6666666666667 L793.5244154151924 397.56385496471944" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M601.0 511.33333333333337 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="800.0" y="553.8666666666668" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    turn_end
+   </text>
+   <path d="M800.0 485.33333333333337 L800.0 507.33333333333337" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M806.4755845848076 497.2305216313861 L800.0 507.33333333333337 L793.5244154151924 497.2305216313861" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1063.0 251 q227.0 -2 434.0 0 q11 0 10 10 l1 329 q0 10 -11 10 q-227.0 2 -434.0 0 q-11 0 -10 -10 l-1 -329 q0 -10 11 -10Z" stroke="#794c97" stroke-width="3" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M1057.0 255 Q1325.4 248 1492.0 253 M1504.0 263 l5 335" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1073.0" y="290" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="28.0" font-weight="700" text-anchor="start" fill="#794c97">
+    
+    
+    
+    Turn 3
+   </text>
+   <path d="M1081.0 312.0 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1280.0" y="354.5333333333333" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    模型调用 → stop
+   </text>
+   <path d="M1081.0 411.6666666666667 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1280.0" y="454.2" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    无工具调用
+   </text>
+   <path d="M1280.0 385.6666666666667 L1280.0 407.6666666666667" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1286.4755845848076 397.56385496471944 L1280.0 407.6666666666667 L1273.5244154151924 397.56385496471944" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1081.0 511.33333333333337 q209.0 -2 398.0 0 q11 0 10 10 l1 49.66666666666667 q0 10 -11 10 q-209.0 2 -398.0 0 q-11 0 -10 -10 l-1 -49.66666666666667 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1280.0" y="553.8666666666668" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="22.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    turn_end
+   </text>
+   <path d="M1280.0 485.33333333333337 L1280.0 507.33333333333337" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M1286.4755845848076 497.2305216313861 L1280.0 507.33333333333337 L1273.5244154151924 497.2305216313861" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M84 648 H1514 V755 H84 Z" stroke="#365da2" stroke-width="2" fill="none" stroke-dasharray="9 7">
+   </path>
+   <text x="799" y="693" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="27.0" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    Trace 2   ·   重试后的第二次运行     agent_start → agent_end
+   </text>
+   <text x="799" y="735" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    重试、溢出恢复或后续追加任务，都可能让同一次会话活动包含多次运行。
+   </text>
+  </svg>

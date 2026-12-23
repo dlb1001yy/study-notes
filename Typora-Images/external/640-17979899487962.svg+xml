@@ -1,0 +1,240 @@
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" stroke-linejoin="round" stroke-linecap="round">
+   <rect width="1600" height="900" fill="#fffdf7">
+   </rect>
+   <defs>
+    <pattern width="24" height="24" patternUnits="userSpaceOnUse">
+     <circle cx="4" cy="4" r="1" fill="#e7e4da">
+     </circle>
+    </pattern>
+   </defs>
+   <rect width="1600" height="900" fill="url(#dot)">
+   </rect>
+   <path d="M51 94 Q200 87 372 93" stroke="#ffcb7a" stroke-width="11" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="75" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="49.0" font-weight="700" text-anchor="start" fill="#20334a">
+    
+    
+    
+    会话投影：请求前重算的当前视图
+   </text>
+   <text x="1548" y="72" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    Pi Agent    /    03   ·   01h
+   </text>
+   <path d="M48 816 Q700 812 1552 816" stroke="#51647a" stroke-width="2" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="48" y="867" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="25.0" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    写侧只追加事实，读侧按 leafId 重建；回退、分叉、压缩都只改「看哪条路径」，不改历史。
+   </text>
+   <text x="1548" y="868" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="end" fill="#137666">
+    
+    
+    
+    方才编程
+   </text>
+   <path d="M56 160 q225 -2 450 0 q11 0 10 10 l1 580 q0 10 -11 10 q-225 2 -450 0 q-11 0 -10 -10 l-1 -580 q0 -10 11 -10Z" stroke="#137666" stroke-width="3" fill="#e3f5ed" stroke-dasharray="none">
+   </path>
+   <path d="M50 164 Q283 157 511 162 M523 172 l5 588" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="76" y="204" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="27.0" font-weight="700" text-anchor="start" fill="#137666">
+    
+    
+    
+    会话树 · 事实日志（只追加）
+   </text>
+   <text x="76" y="236" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19.0" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    同一份历史长成多条分支，每条记录带 parentId
+   </text>
+   <line x1="154" y1="300" x2="266" y2="300" stroke="#137666" stroke-width="2" fill="none">
+   </line>
+   <line x1="314" y1="300" x2="426" y2="300" stroke="#137666" stroke-width="2" stroke-dasharray="6 5" fill="none">
+   </line>
+   <line x1="290" y1="324" x2="290" y2="376" stroke="#137666" stroke-width="2" fill="none">
+   </line>
+   <line x1="314" y1="400" x2="426" y2="400" stroke="#137666" stroke-width="2" fill="none">
+   </line>
+   <line x1="154" y1="300" x2="266" y2="300" stroke="#ffcb7a" stroke-width="6" fill="none">
+   </line>
+   <line x1="290" y1="324" x2="290" y2="376" stroke="#ffcb7a" stroke-width="6" fill="none">
+   </line>
+   <line x1="314" y1="400" x2="426" y2="400" stroke="#ffcb7a" stroke-width="6" fill="none">
+   </line>
+   <circle cx="130" cy="300" r="24" fill="#e8f1ff" stroke="#365da2" stroke-width="3">
+   </circle>
+   <text x="130" y="300" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#365da2">
+    
+    
+    
+    A
+   </text>
+   <circle cx="290" cy="300" r="24" fill="#e8f1ff" stroke="#365da2" stroke-width="3">
+   </circle>
+   <text x="290" y="300" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#365da2">
+    
+    
+    
+    B
+   </text>
+   <circle cx="450" cy="300" r="24" fill="#fffdf7" stroke="#51647a" stroke-width="3">
+   </circle>
+   <text x="450" y="300" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#51647a">
+    
+    
+    
+    C
+   </text>
+   <circle cx="290" cy="400" r="24" fill="#e8f1ff" stroke="#365da2" stroke-width="3">
+   </circle>
+   <text x="290" y="400" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#365da2">
+    
+    
+    
+    D
+   </text>
+   <circle cx="450" cy="400" r="28" fill="#e8f1ff" stroke="#aa470f" stroke-width="4">
+   </circle>
+   <text x="450" y="400" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" dominant-baseline="central" fill="#aa470f">
+    
+    
+    
+    E
+   </text>
+   <text x="450" y="452" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="20.0" font-weight="700" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    当前 leafId
+   </text>
+   <text x="450" y="344" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="18.0" font-weight="600" text-anchor="middle" fill="#51647a">
+    
+    
+    
+    旧分支
+   </text>
+   <text x="76" y="520" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="21.0" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    回退 / 分叉：只移动 leafId
+   </text>
+   <text x="76" y="556" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="21.0" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    旧分支保留，历史不改写
+   </text>
+   <path d="M518 340 L552 340" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M546 334 L552 340 L546 346" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M560 160 q225 -2 450 0 q11 0 10 10 l1 580 q0 10 -11 10 q-225 2 -450 0 q-11 0 -10 -10 l-1 -580 q0 -10 11 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M554 164 Q787 157 1015 162 M1027 172 l5 588" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="580" y="204" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="27.0" font-weight="700" text-anchor="start" fill="#365da2">
+    
+    
+    
+    buildSessionProjection
+   </text>
+   <text x="580" y="236" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19.0" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    按 leafId 沿父指针回溯
+   </text>
+   <path d="M580 270 q195 -2 390 0 q11 0 10 10 l1 54 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -54 q0 -10 11 -10Z" stroke="#365da2" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="775" y="308" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="24.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    只取 A→B→D→E 一条路径
+   </text>
+   <path d="M580 356 q195 -2 390 0 q11 0 10 10 l1 54 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -54 q0 -10 11 -10Z" stroke="#365da2" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="775" y="394" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="24.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    压缩：旧消息换成摘要
+   </text>
+   <path d="M580 442 q195 -2 390 0 q11 0 10 10 l1 54 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -54 q0 -10 11 -10Z" stroke="#365da2" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="775" y="480" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="24.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    context_edit：排除或替换
+   </text>
+   <path d="M580 544 q195 -2 390 0 q11 0 10 10 l1 64 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -64 q0 -10 11 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <text x="775" y="591" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    messages / model / thinkingLevel
+   </text>
+   <path d="M1022 340 L1058 340" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M1052 334 L1058 340 L1052 346" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M1064 160 q225 -2 450 0 q11 0 10 10 l1 580 q0 10 -11 10 q-225 2 -450 0 q-11 0 -10 -10 l-1 -580 q0 -10 11 -10Z" stroke="#794c97" stroke-width="3" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M1058 164 Q1291 157 1519 162 M1531 172 l5 588" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1084" y="204" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="27.0" font-weight="700" text-anchor="start" fill="#794c97">
+    
+    
+    
+    prepareRequest · 请求前
+   </text>
+   <text x="1084" y="236" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="19.0" font-weight="600" text-anchor="start" fill="#51647a">
+    
+    
+    
+    这次请求发出之前的最后一次修改
+   </text>
+   <path d="M1084 270 q195 -2 390 0 q11 0 10 10 l1 64 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -64 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1279" y="317" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    对齐会话投影 + 虚拟模型路由
+   </text>
+   <path d="M1279 358 L1279 378" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M1285.5 372 L1279 378 L1272.5 372" stroke="#51647a" stroke-width="3" fill="none">
+   </path>
+   <path d="M1084 384 q195 -2 390 0 q11 0 10 10 l1 64 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -64 q0 -10 11 -10Z" stroke="#794c97" stroke-width="2" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1279" y="431" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#20334a">
+    
+    
+    
+    streamFn → 模型
+   </text>
+   <path d="M1084 474 q195 -2 390 0 q11 0 10 10 l1 110 q0 10 -11 10 q-195 2 -390 0 q-11 0 -10 -10 l-1 -110 q0 -10 11 -10Z" stroke="#aa470f" stroke-width="3" fill="#fffdf7" stroke-dasharray="none">
+   </path>
+   <text x="1279" y="526" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    发出去的是投影，
+   </text>
+   <text x="1279" y="562" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="23.0" font-weight="600" text-anchor="middle" fill="#aa470f">
+    
+    
+    
+    不是内存里碰巧留下的数组
+   </text>
+  </svg>

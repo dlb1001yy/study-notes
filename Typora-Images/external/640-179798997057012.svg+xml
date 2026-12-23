@@ -1,0 +1,240 @@
+  <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" stroke-linejoin="round" stroke-linecap="round">
+   <rect width="1200" height="660" fill="#fffdf7">
+   </rect>
+   <defs>
+    <pattern width="24" height="24" patternUnits="userSpaceOnUse">
+     <circle cx="4" cy="4" r="1" fill="#e7e4da">
+     </circle>
+    </pattern>
+   </defs>
+   <rect width="1200" height="660" fill="url(#dot)">
+   </rect>
+   <path d="M47 82 Q180 76 360 81" stroke="#ffcb7a" stroke-width="10" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="44" y="64" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    失败分类：工具失败写回结果，请求失败或中断直接退出循环
+   </text>
+   <text x="1156" y="62" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#51647a">
+    
+    
+    
+    Pi Agent    /    03   ·   01d
+   </text>
+   <path d="M44 582 Q600 578 1156 582" stroke="#51647a" stroke-width="2" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="44" y="622" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    判断标准：谁该看到这个失败、谁该决定下一步——模型该看到写 toolResult，产品该决定就直接退出循环。
+   </text>
+   <text x="1156" y="623" font-family="Kaiti SC, STKaiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" text-anchor="end" fill="#137666">
+    
+    
+    
+    方才编程
+   </text>
+   <path d="M66 140 q125.0 -2 230 0 q10 0 10 10 l0 76 q0 10 -10 10 q-125.0 2 -230 0 q-10 0 -10 -10 l0 -76 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M60 144 Q206.0 137 291 142" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="181.0" y="174.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    工具失败
+   </text>
+   <text x="181.0" y="194.075" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    缺工具 / 校验失败
+   </text>
+   <text x="181.0" y="213.65" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    审核拦截 / 执行抛错
+   </text>
+   <path d="M306 188 L340 188" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M340 188 L329.1259855511026 195.12431117829436" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M340 188 L329.1259855511026 180.87568882170564" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M350 140 q125.0 -2 230 0 q10 0 10 10 l0 76 q0 10 -10 10 q-125.0 2 -230 0 q-10 0 -10 -10 l0 -76 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M344 144 Q490.0 137 575 142" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="465.0" y="184.287" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    写成错误 toolResult
+   </text>
+   <text x="465.0" y="203.863" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    （工具结果消息）
+   </text>
+   <path d="M590 188 L624 188" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M624 188 L613.1259855511025 195.12431117829436" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M624 188 L613.1259855511025 180.87568882170564" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M634 140 q110.0 -2 200 0 q10 0 10 10 l0 76 q0 10 -10 10 q-110.0 2 -200 0 q-10 0 -10 -10 l0 -76 q0 -10 10 -10Z" stroke="#365da2" stroke-width="3" fill="#e8f1ff" stroke-dasharray="none">
+   </path>
+   <path d="M628 144 Q756.0 137 829 142" stroke="#365da2" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="734.0" y="184.287" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    交回模型
+   </text>
+   <text x="734.0" y="203.863" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#365da2">
+    
+    
+    
+    （写进上下文）
+   </text>
+   <path d="M844 188 L878 188" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M878 188 L867.1259855511025 195.12431117829436" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M878 188 L867.1259855511025 180.87568882170564" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M888 140 q133.0 -2 246 0 q10 0 10 10 l0 76 q0 10 -10 10 q-133.0 2 -246 0 q-10 0 -10 -10 l0 -76 q0 -10 10 -10Z" stroke="#137666" stroke-width="3" fill="#e3f5ed" stroke-dasharray="none">
+   </path>
+   <path d="M882 144 Q1037.6 137 1129 142" stroke="#137666" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="1011.0" y="174.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    下一轮模型看到报错
+   </text>
+   <text x="1011.0" y="194.075" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    可换条命令重试
+   </text>
+   <text x="1011.0" y="213.65" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#137666">
+    
+    
+    
+    循环不被打断
+   </text>
+   <text x="56" y="268" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    工具失败是模型下一轮需要看见的信息：让模型自我修正，不打断循环。
+   </text>
+   <path d="M66 310 q125.0 -2 230 0 q10 0 10 10 l0 90 q0 10 -10 10 q-125.0 2 -230 0 q-10 0 -10 -10 l0 -90 q0 -10 10 -10Z" stroke="#b43f39" stroke-width="3" fill="#ffebe7" stroke-dasharray="none">
+   </path>
+   <path d="M60 314 Q206.0 307 291 312" stroke="#b43f39" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="181.0" y="351.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    请求失败 / 中断
+   </text>
+   <text x="181.0" y="371.075" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    stopReason =
+   </text>
+   <text x="181.0" y="390.65" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    error / aborted
+   </text>
+   <path d="M306 365 L340 365" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M340 365 L329.1259855511026 372.12431117829436" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M340 365 L329.1259855511026 357.87568882170564" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M350 310 q150.0 -2 280 0 q10 0 10 10 l0 90 q0 10 -10 10 q-150.0 2 -280 0 q-10 0 -10 -10 l0 -90 q0 -10 10 -10Z" stroke="#b43f39" stroke-width="3" fill="#ffebe7" stroke-dasharray="none">
+   </path>
+   <path d="M344 314 Q520.0 307 625 312" stroke="#b43f39" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="490.0" y="351.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    直接退出循环（红卡 A）
+   </text>
+   <text x="490.0" y="371.075" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    finishTurn → turn_end
+   </text>
+   <text x="490.0" y="390.65" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    → agent_end → return
+   </text>
+   <path d="M640 365 L674 365" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M674 365 L663.1259855511025 372.12431117829436" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M674 365 L663.1259855511025 357.87568882170564" stroke="#51647a" stroke-width="3" fill="none" stroke-dasharray="none">
+   </path>
+   <path d="M684 310 q235.0 -2 450 0 q10 0 10 10 l0 90 q0 10 -10 10 q-235.0 2 -450 0 q-10 0 -10 -10 l0 -90 q0 -10 10 -10Z" stroke="#b43f39" stroke-width="3" fill="#ffebe7" stroke-dasharray="none">
+   </path>
+   <path d="M678 314 Q956.0 307 1129 312" stroke="#b43f39" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="909.0" y="351.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    产品层看 errorMessage（错误信息）决定
+   </text>
+   <text x="909.0" y="371.075" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    重试 / 降级 / 转人工
+   </text>
+   <text x="909.0" y="390.65" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#b43f39">
+    
+    
+    
+    不执行工具、不看队列
+   </text>
+   <text x="56" y="452" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    请求失败 / 中断是产品层的策略问题：循环不替产品做决定，也不写成 toolResult 误导模型再试一次。
+   </text>
+   <path d="M66 482 q544.0 -2 1068 0 q10 0 10 10 l0 56 q0 10 -10 10 q-544.0 2 -1068 0 q-10 0 -10 -10 l0 -56 q0 -10 10 -10Z" stroke="#794c97" stroke-width="2" fill="#f3eafa" stroke-dasharray="none">
+   </path>
+   <path d="M60 486 Q708.8 479 1129 484" stroke="#794c97" stroke-width="1" fill="none" stroke-dasharray="none">
+   </path>
+   <text x="70" y="512" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="600" text-anchor="start" fill="#794c97">
+    
+    
+    
+    为什么要分开：两类失败看起来都是「出错了」，但谁该看到它、谁该决定下一步完全不同。
+   </text>
+   <text x="70" y="542" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#20334a">
+    
+    
+    
+    模型该看到 → 写成 toolResult 交回；产品该决定 → 直接退出循环，重试 / 降级 / 转人工留给产品层。
+   </text>
+  </svg>

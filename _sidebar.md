@@ -8,6 +8,7 @@
   * [如何让AI在复杂代码库中高效工作](AI新闻/如何让AI在复杂代码库中高效工作.md)
   * [为什么“软件工厂”会失败](AI新闻/为什么“软件工厂”会失败.md)
 * [AI学习](#)
+  * [AgentLoop学会了开发智能体真的不难](AI学习/AgentLoop学会了开发智能体真的不难.md)
   * [DeepSeek从入门到精通(清华大学版)脑图](<AI学习/DeepSeek从入门到精通(清华大学版)脑图.md>)
   * [Spring宣布接入DeepSeek](AI学习/Spring宣布接入DeepSeek.md)
   * [Vibe Coding 是什么当“感觉编程”遇上数据库](<AI学习/Vibe Coding 是什么当“感觉编程”遇上数据库.md>)
