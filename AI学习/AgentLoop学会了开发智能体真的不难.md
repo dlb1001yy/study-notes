@@ -372,3 +372,254 @@ while (true) {                                              // 外层：follow-u
 方才也建立了Agent学习交流群，有需要的伙伴后台踢我加入。
 
 收录于零基础Agent开发系列教程
+
+# Java 最小 Agent Loop 示例
+
+配合 study-notes 里《AgentLoop学会了，开发智能体真的不难》食用。单文件、无第三方依赖，JDK 17+ 即可。
+
+```Java
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * 最小可运行的 Agent Loop 示例（单文件，无第三方依赖，JDK 17+）。
+ *
+ * 核心就一件事，循环三步：
+ *   1. 把对话历史 + 工具清单发给模型；
+ *   2. 模型要么直接回答（结束），要么要求调用工具；
+ *   3. 程序执行工具，把结果塞回对话历史，回到第 1 步。
+ *
+ * 这里的模型是 MockModel（假模型，按剧本决策），所以不需要 API Key 就能跑。
+ * 真实项目里把 MockModel 换成调大模型 API 的实现即可，循环本身不用改。
+ *
+ * 运行：javac -encoding UTF-8 AgentLoopDemo.java && java AgentLoopDemo
+ */
+public class AgentLoopDemo {
+
+    // ---------- 数据结构 ----------
+
+    /** 一条对话消息。role 取值：user / assistant / tool */
+    record Message(String role, String content) {}
+
+    /** 模型要求调用的一次工具：工具名 + 参数 */
+    record ToolCall(String name, Map<String, String> args) {}
+
+    /** 模型一次回复：要么有最终文本，要么有一批工具调用（二选一） */
+    record ModelResponse(String text, List<ToolCall> toolCalls) {
+        static ModelResponse answer(String text) {
+            return new ModelResponse(text, List.of());
+        }
+        static ModelResponse callTools(ToolCall... calls) {
+            return new ModelResponse(null, List.of(calls));
+        }
+        boolean wantsTool() {
+            return !toolCalls.isEmpty();
+        }
+    }
+
+    // ---------- 两个可替换的接口 ----------
+
+    /** 模型：看对话历史和工具清单，决定下一步。真实项目里这里调大模型 API。 */
+    interface ChatModel {
+        ModelResponse chat(List<Message> messages, List<Tool> tools);
+    }
+
+    /** 工具：就是你平时写的 Service 方法，只是多了一份给模型看的说明书。 */
+    interface Tool {
+        String name();
+        String description(); // 模型靠这句描述决定要不要用这个工具
+        String execute(Map<String, String> args);
+    }
+
+    // ---------- Agent Loop 本体（全文最核心的二十几行） ----------
+
+    static class AgentLoop {
+        private static final int MAX_TURNS = 10; // 安全阀：防止模型无限循环调工具
+
+        private final ChatModel model;
+        private final Map<String, Tool> tools;
+
+        AgentLoop(ChatModel model, List<Tool> tools) {
+            this.model = model;
+            this.tools = new java.util.HashMap<>();
+            for (Tool tool : tools) {
+                this.tools.put(tool.name(), tool);
+            }
+        }
+
+        String run(String userInput) {
+            List<Message> messages = new ArrayList<>();
+            messages.add(new Message("user", userInput));
+
+            for (int turn = 1; turn <= MAX_TURNS; turn++) {
+                // 第 1 步：问模型
+                ModelResponse response = model.chat(messages, List.copyOf(tools.values()));
+
+                // 第 2 步：模型没要求用工具 => 任务完成，这就是停止条件
+                if (!response.wantsTool()) {
+                    System.out.println("  [第" + turn + "轮] 模型直接回答，循环结束");
+                    return response.text();
+                }
+
+                // 第 3 步：执行模型要求的工具，结果塞回历史，再问模型
+                for (ToolCall call : response.toolCalls()) {
+                    System.out.println("  [第" + turn + "轮] 模型要求调用工具: "
+                            + call.name() + call.args());
+                    String result;
+                    try {
+                        Tool tool = tools.get(call.name());
+                        if (tool == null) {
+                            throw new IllegalArgumentException("没有这个工具: " + call.name());
+                        }
+                        result = tool.execute(call.args());
+                    } catch (Exception e) {
+                        // 文章里的关键原则：工具执行失败是"模型该知道的错误"，
+                        // 把错误写进结果喂回去，让模型自己决定重试还是换方法，
+                        // 而不是让整个程序崩掉。
+                        result = "工具执行失败: " + e.getMessage();
+                    }
+                    System.out.println("           工具结果: " + result);
+                    messages.add(new Message("tool", call.name() + " -> " + result));
+                }
+            }
+            return "达到最大轮数 " + MAX_TURNS + "，强制结束（防止无限循环）";
+        }
+    }
+
+    // ---------- 两个示例工具 ----------
+
+    static class WeatherTool implements Tool {
+        public String name() { return "get_weather"; }
+        public String description() { return "查询某个城市今天的天气，参数 city"; }
+        public String execute(Map<String, String> args) {
+            // 真实项目里这里调天气 API，这里写死假数据
+            return switch (args.getOrDefault("city", "")) {
+                case "西安" -> "西安今天多云转晴，-3~6°C";
+                case "北京" -> "北京今天晴，-5~2°C";
+                default -> throw new IllegalArgumentException(
+                        "查不到城市「" + args.get("city") + "」的天气");
+            };
+        }
+    }
+
+    static class CalculatorTool implements Tool {
+        public String name() { return "calculate"; }
+        public String description() { return "做加减乘除，参数 a、op（+ - * /）、b"; }
+        public String execute(Map<String, String> args) {
+            double a = Double.parseDouble(args.get("a"));
+            double b = Double.parseDouble(args.get("b"));
+            double r = switch (args.get("op")) {
+                case "+" -> a + b;
+                case "-" -> a - b;
+                case "*" -> a * b;
+                case "/" -> {
+                    if (b == 0) throw new ArithmeticException("除数不能为 0");
+                    yield a / b;
+                }
+                default -> throw new IllegalArgumentException("不支持的运算符: " + args.get("op"));
+            };
+            return a + " " + args.get("op") + " " + b + " = " + r;
+        }
+    }
+
+    // ---------- 假模型：按剧本"决策"，模拟真实大模型的行为 ----------
+
+    static class MockModel implements ChatModel {
+        public ModelResponse chat(List<Message> messages, List<Tool> tools) {
+            String userInput = messages.get(0).content();
+            List<String> toolResults = messages.stream()
+                    .filter(m -> m.role().equals("tool"))
+                    .map(Message::content)
+                    .toList();
+
+            // 还没有任何工具结果 => 先调工具（真实模型是自己判断的，这里按关键词演）
+            if (toolResults.isEmpty()) {
+                if (userInput.contains("火星")) {
+                    return ModelResponse.callTools(
+                            new ToolCall("get_weather", Map.of("city", "火星")));
+                }
+                // 一次要求两个工具，演示并行工具调用
+                return ModelResponse.callTools(
+                        new ToolCall("get_weather", Map.of("city", "西安")),
+                        new ToolCall("calculate", Map.of("a", "6", "op", "-", "b", "-3")));
+            }
+
+            // 已经拿到工具结果 => 汇总成最终回答（包括工具失败的情况）
+            String joined = String.join("；", toolResults);
+            if (joined.contains("失败")) {
+                return ModelResponse.answer("抱歉，这个我查不到。工具返回：" + joined);
+            }
+            return ModelResponse.answer("查好了：" + joined);
+        }
+    }
+
+    // ---------- 入口：跑两个演示 ----------
+
+    public static void main(String[] args) {
+        AgentLoop agent = new AgentLoop(new MockModel(),
+                List.of(new WeatherTool(), new CalculatorTool()));
+
+        System.out.println("演示一：正常调工具（一次调两个）");
+        System.out.println("用户: 西安今天天气怎么样？顺便算一下 6 减 -3 等于多少");
+        System.out.println("智能体: " + agent.run("西安今天天气怎么样？顺便算一下 6 减 -3 等于多少"));
+
+        System.out.println();
+        System.out.println("演示二：工具失败，错误喂回模型处理");
+        System.out.println("用户: 火星今天天气怎么样？");
+        System.out.println("智能体: " + agent.run("火星今天天气怎么样？"));
+    }
+}
+```
+
+## 怎么跑
+
+```bash
+javac -encoding UTF-8 AgentLoopDemo.java
+java AgentLoopDemo
+```
+
+不需要 API Key：里面的模型是 `MockModel`（假模型，按关键词演决策过程），目的是让你先看清循环本身怎么转。预期输出大致是：
+
+```
+演示一：正常调工具（一次调两个）
+用户: 西安今天天气怎么样？顺便算一下 6 减 -3 等于多少
+  [第1轮] 模型要求调用工具: get_weather{city=西安}
+           工具结果: 西安今天多云转晴，-3~6°C
+  [第1轮] 模型要求调用工具: calculate{a=6, op=-, b=-3}
+           工具结果: 6.0 - -3.0 = 9.0
+  [第2轮] 模型直接回答，循环结束
+智能体: 查好了：get_weather -> 西安今天多云转晴，-3~6°C；calculate -> 6.0 - -3.0 = 9.0
+
+演示二：工具失败，错误喂回模型处理
+...
+智能体: 抱歉，这个我查不到。工具返回：get_weather -> 工具执行失败: 查不到城市「火星」的天气
+```
+
+## 文章概念和代码的对应关系
+
+| 文章里的概念                   | 代码里在哪                                                   |
+| ------------------------------ | ------------------------------------------------------------ |
+| Agent Loop 循环骨架            | `AgentLoop.run()` 的 for 循环，就是问模型 → 执行工具 → 结果喂回去 |
+| 停止条件（模型不再要求工具）   | `if (!response.wantsTool()) return ...`                      |
+| 工具 = 带说明书的函数          | `Tool` 接口：`name()` + `description()` 给模型看，`execute()` 是你写的业务逻辑 |
+| 模型决定调哪个工具、传什么参数 | `ChatModel.chat()` 返回的 `ToolCall`（工具名 + 参数 Map）    |
+| 工具错误喂回模型、不要崩程序   | `run()` 里的 try/catch：异常转成「工具执行失败: ...」塞回消息历史 |
+| 防止无限循环                   | `MAX_TURNS = 10` 安全阀                                      |
+| Turn / Trace                   | 一轮 for 循环是一个 Turn；一次 `run()` 全过程是一个 Trace    |
+
+## 怎么换成真实大模型
+
+循环不用改，只换 `MockModel` 一个类：
+
+1. 实现 `ChatModel` 接口，`chat()` 里用 `java.net.http.HttpClient` 调大模型 API（如 DeepSeek、通义千问、OpenAI 兼容接口）；
+2. 把 `messages` 转成 API 要的 JSON，把每个 `Tool` 的 `name/description` 和参数说明转成 API 的 tools 字段（这一步真实模型才知道有哪些工具可用、参数长什么样）；
+3. 解析 API 返回：如果含 tool_calls，就组装成 `ModelResponse.callTools(...)`；否则把文本组装成 `ModelResponse.answer(...)`。
+
+换完之后，模型会自己根据用户问题决定调不调工具、调哪个、参数填什么——这正是 Agent 和普通 Workflow 的区别。
+
+## 可以自己改着玩的三个练习
+
+1. 加一个新工具（比如 `get_time` 查当前时间），在 `MockModel` 里加一条关键词规则，看循环不用改就能用上新工具；
+2. 把演示一改成需要两轮工具的任务：先查天气拿到温度，再用计算器算温差（MockModel 第二轮再返回一个 ToolCall）；
+3. 故意让 `MockModel` 永远返回工具调用，看 `MAX_TURNS` 怎么兜底。
